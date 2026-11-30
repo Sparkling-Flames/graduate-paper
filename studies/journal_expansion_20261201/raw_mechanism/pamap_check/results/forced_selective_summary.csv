@@ -1,0 +1,9 @@
+view,policy,encoding,submissions,automatic,si_automatic,g_automatic,si_wrong,g_wrong,wrong,review,coverage,auto_error
+archived_highpass,forced,SI,27,27,27,0,0,0,0,0,1.0,0.0
+archived_highpass,forced,g,27,27,0,27,0,0,0,0,1.0,0.0
+archived_highpass,selective,SI,27,26,26,0,0,0,0,1,0.9629629629629629,0.0
+archived_highpass,selective,g,27,26,0,26,0,0,0,1,0.9629629629629629,0.0
+window_demean,forced,SI,27,27,27,0,0,0,0,0,1.0,0.0
+window_demean,forced,g,27,27,0,27,0,0,0,0,1.0,0.0
+window_demean,selective,SI,27,25,25,0,0,0,0,2,0.9259259259259259,0.0
+window_demean,selective,g,27,25,0,25,0,0,0,2,0.9259259259259259,0.0

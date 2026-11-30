@@ -1,0 +1,30 @@
+{
+  "trials": 30,
+  "seed_start": 917,
+  "source_files": {
+    "HAR_PMD": "har_pmd/results",
+    "RIDI": "ridi_results",
+    "OxIOD_strict": "oxiod_results",
+    "OxIOD_clock_sensitivity": "oxiod_clock_sensitivity"
+  },
+  "methods": [
+    "record_A",
+    "record_B",
+    "bundle_median",
+    "bundle_topgyro3",
+    "low_motion_borrow"
+  ],
+  "scenarios": [
+    "shared",
+    "one_exception",
+    "independent_half"
+  ],
+  "unit_candidates": [
+    1,
+    9.80665
+  ],
+  "automatic_fraction": "13/17",
+  "review_bundle_fraction": "4/17",
+  "raw_signal_reprocessed": false,
+  "paired_worlds": true
+}

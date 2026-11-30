@@ -1,0 +1,99 @@
+{
+  "real_external_recordings": 1445,
+  "external_datasets": {
+    "RIDI": 52,
+    "OxIOD": 85,
+    "HAR-PMD": 1308
+  },
+  "source_windows": 2420,
+  "source_people": 21,
+  "source_resampled_batches": 2100,
+  "primary_requests": {
+    "RIDI": 80,
+    "OxIOD": 130,
+    "HAR-PMD": 2000
+  },
+  "lodo_total_errors": {
+    "HAR-PMD": {
+      "LDA_ratio_gyro": 21,
+      "LR_ratio": 45,
+      "LR_ratio_gyro": 44,
+      "LR_ratio_gyro_low_gate": 1,
+      "Tree_ratio_gyro": 83,
+      "acc_q75": 405,
+      "acc_q75_low_gate": 306,
+      "paired_ratio": 25,
+      "paired_ratio_low_gate": 0,
+      "separate_medians": 28,
+      "separate_medians_low_gate": 1
+    },
+    "OxIOD": {
+      "LDA_ratio_gyro": 0,
+      "LR_ratio": 0,
+      "LR_ratio_gyro": 0,
+      "LR_ratio_gyro_low_gate": 0,
+      "Tree_ratio_gyro": 5,
+      "acc_q75": 7,
+      "acc_q75_low_gate": 7,
+      "paired_ratio": 2,
+      "paired_ratio_low_gate": 2,
+      "separate_medians": 5,
+      "separate_medians_low_gate": 5
+    },
+    "RIDI": {
+      "LDA_ratio_gyro": 0,
+      "LR_ratio": 0,
+      "LR_ratio_gyro": 0,
+      "LR_ratio_gyro_low_gate": 0,
+      "Tree_ratio_gyro": 0,
+      "acc_q75": 0,
+      "acc_q75_low_gate": 0,
+      "paired_ratio": 0,
+      "paired_ratio_low_gate": 0,
+      "separate_medians": 0,
+      "separate_medians_low_gate": 0
+    }
+  },
+  "source_total_errors": {
+    "HAR-PMD": {
+      "LDA_ratio_gyro": 43,
+      "LR_ratio": 40,
+      "LR_ratio_gyro": 43,
+      "LR_ratio_gyro_low_gate": 1,
+      "Tree_ratio_gyro": 47,
+      "acc_q75": 405,
+      "acc_q75_low_gate": 306,
+      "paired_ratio": 25,
+      "paired_ratio_low_gate": 0,
+      "separate_medians": 28,
+      "separate_medians_low_gate": 1
+    },
+    "OxIOD": {
+      "LDA_ratio_gyro": 0,
+      "LR_ratio": 0,
+      "LR_ratio_gyro": 0,
+      "LR_ratio_gyro_low_gate": 0,
+      "Tree_ratio_gyro": 2,
+      "acc_q75": 7,
+      "acc_q75_low_gate": 7,
+      "paired_ratio": 2,
+      "paired_ratio_low_gate": 2,
+      "separate_medians": 5,
+      "separate_medians_low_gate": 5
+    },
+    "RIDI": {
+      "LDA_ratio_gyro": 0,
+      "LR_ratio": 0,
+      "LR_ratio_gyro": 0,
+      "LR_ratio_gyro_low_gate": 0,
+      "Tree_ratio_gyro": 0,
+      "acc_q75": 0,
+      "acc_q75_low_gate": 0,
+      "paired_ratio": 0,
+      "paired_ratio_low_gate": 0,
+      "separate_medians": 0,
+      "separate_medians_low_gate": 0
+    }
+  },
+  "status": "exploratory; old low-motion gate was motivated by previously seen HAR-PMD errors; no independent confirmation claimed"
+}

@@ -1,0 +1,15 @@
+view,k,submissions,si_automatic,g_automatic,si_wrong,g_wrong,wrong,review,coverage,auto_error,point
+archived_highpass,41,54,20,21,0,0,0,13,0.7592592592592593,0.0,primary_13_of_17
+window_demean,41,54,20,21,0,0,0,13,0.7592592592592593,0.0,primary_13_of_17
+archived_highpass,27,54,13,14,0,0,0,27,0.5,0.0,coverage_50
+window_demean,27,54,13,14,0,0,0,27,0.5,0.0,coverage_50
+archived_highpass,32,54,16,16,0,0,0,22,0.5925925925925926,0.0,coverage_60
+window_demean,32,54,16,16,0,0,0,22,0.5925925925925926,0.0,coverage_60
+archived_highpass,38,54,19,19,0,0,0,16,0.7037037037037037,0.0,coverage_70
+window_demean,38,54,19,19,0,0,0,16,0.7037037037037037,0.0,coverage_70
+archived_highpass,43,54,22,21,0,0,0,11,0.7962962962962963,0.0,coverage_80
+window_demean,43,54,22,21,0,0,0,11,0.7962962962962963,0.0,coverage_80
+archived_highpass,49,54,25,24,0,0,0,5,0.9074074074074074,0.0,coverage_90
+window_demean,49,54,25,24,0,0,0,5,0.9074074074074074,0.0,coverage_90
+archived_highpass,54,54,27,27,0,0,0,0,1.0,0.0,coverage_100
+window_demean,54,54,27,27,0,0,0,0,1.0,0.0,coverage_100

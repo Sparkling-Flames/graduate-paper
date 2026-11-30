@@ -1,0 +1,38 @@
+{
+  "source_candidate_pairs": 115,
+  "policy_batch_outcomes": 920,
+  "methods": [
+    "BN",
+    "as_received",
+    "documented",
+    "entropy",
+    "fixed_ratio",
+    "gyro_64",
+    "relative_BN",
+    "source_RMS"
+  ],
+  "primary_external_batch_views": 23,
+  "external_views": 5,
+  "external_collections": 4,
+  "primary_external_distinct_collection_persons": 20,
+  "primary_windows": 6871,
+  "source_sha256": {
+    "experiment/unit_choice/candidate_scores.csv": "0f49f0d68c9fd626ab61655b47ff9310d2111450e99da957dcd14058e7ae1ef6",
+    "experiment/unit_choice/decisions.csv": "4125f57e969d49103025f8bb3df432d11c240f76c3182c92b0f453edc715c565",
+    "experiment/unit_choice/calibration_rows.csv.gz": "27601db20be2cd9764973fcb4538dec8067ddc11c0238d30b5606d1a8c2dfabb",
+    "argument/gyro_reference/decisions.csv": "91a8b3048360423987c0b98551caa79f715d3948ea69e2e77ae848d042e9668a",
+    "argument/gyro_reference/ratio_decisions.csv": "65dbf80137f72787aa06a051850ed2fe2cffe5eeae200f7373e3f0c5705d55dc",
+    "argument/unit_external/predictions.csv.gz": "d9f041d95449d5d776083db82fd8558f41fcd4490bada2d92e04d6c1df1b0142",
+    "design/unit_transfer/paired_predictions.csv.gz": "e3edfedc4cc39f7efa3dd081f4787940e66102fd9e04e3cfbf14f6a415c856f6"
+  },
+  "queue_simulations_per_mixture": 1000,
+  "seed": 20261201,
+  "uncertainty_bands": "5th and 95th workload-simulation percentiles, not statistical confidence intervals",
+  "not_identifiable": [
+    "HAPT native-SI overexpansion predictions are absent; no HAPT two-condition mixture.",
+    "Six-model native-SI overexpansion predictions are absent; only existing ResNet candidate counts support that direction.",
+    "HAPT random32/first32 global calibration-row to window_in_person mapping is absent; no guessed window-level join.",
+    "HAR-PMD/RIDI/OxIOD/HHAR records do not match these saved classifier predictions; no cross-study hard join.",
+    "No deployable target-loss predictor or actual human review time/error is established."
+  ]
+}

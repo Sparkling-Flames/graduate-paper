@@ -1,0 +1,4 @@
+view,inputs,native_errors,view_errors,corrected,newly_wrong
+acc_minus_gra,432,10,18,0,8
+hp03_raw_acc,432,10,3,10,3
+window_demean,432,10,2,8,0

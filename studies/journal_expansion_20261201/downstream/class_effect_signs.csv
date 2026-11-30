@@ -1,0 +1,6 @@
+truth,class_name,positive,negative,zero
+0,sitting,17,1,0
+1,standing,2,16,0
+2,walking,16,2,0
+3,upstairs,17,1,0
+4,downstairs,18,0,0

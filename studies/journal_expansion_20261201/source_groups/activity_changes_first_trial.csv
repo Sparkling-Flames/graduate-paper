@@ -1,0 +1,2857 @@
+dataset,scenario,method,activity,encoding,files,corrected,damaged
+HAR_PMD,exception_10pct,bundle_median,crutches,SI,219,1,2
+HAR_PMD,exception_10pct,bundle_median,crutches,g,219,0,2
+HAR_PMD,exception_10pct,bundle_median,electric,SI,218,0,2
+HAR_PMD,exception_10pct,bundle_median,electric,g,218,1,2
+HAR_PMD,exception_10pct,bundle_median,manual,SI,217,0,1
+HAR_PMD,exception_10pct,bundle_median,manual,g,217,0,1
+HAR_PMD,exception_10pct,bundle_median,still,SI,218,0,1
+HAR_PMD,exception_10pct,bundle_median,still,g,218,50,0
+HAR_PMD,exception_10pct,bundle_median,walker,SI,218,3,2
+HAR_PMD,exception_10pct,bundle_median,walker,g,218,1,3
+HAR_PMD,exception_10pct,bundle_median,walking,SI,218,0,2
+HAR_PMD,exception_10pct,bundle_median,walking,g,218,0,2
+HAR_PMD,exception_10pct,bundle_topgyro3,crutches,SI,219,1,2
+HAR_PMD,exception_10pct,bundle_topgyro3,crutches,g,219,0,2
+HAR_PMD,exception_10pct,bundle_topgyro3,electric,SI,218,0,2
+HAR_PMD,exception_10pct,bundle_topgyro3,electric,g,218,1,2
+HAR_PMD,exception_10pct,bundle_topgyro3,manual,SI,217,0,1
+HAR_PMD,exception_10pct,bundle_topgyro3,manual,g,217,0,1
+HAR_PMD,exception_10pct,bundle_topgyro3,still,SI,218,0,1
+HAR_PMD,exception_10pct,bundle_topgyro3,still,g,218,50,0
+HAR_PMD,exception_10pct,bundle_topgyro3,walker,SI,218,3,2
+HAR_PMD,exception_10pct,bundle_topgyro3,walker,g,218,1,3
+HAR_PMD,exception_10pct,bundle_topgyro3,walking,SI,218,0,2
+HAR_PMD,exception_10pct,bundle_topgyro3,walking,g,218,0,2
+HAR_PMD,exception_10pct,guarded_low_borrow,crutches,SI,219,0,0
+HAR_PMD,exception_10pct,guarded_low_borrow,crutches,g,219,0,0
+HAR_PMD,exception_10pct,guarded_low_borrow,electric,SI,218,0,0
+HAR_PMD,exception_10pct,guarded_low_borrow,electric,g,218,0,0
+HAR_PMD,exception_10pct,guarded_low_borrow,manual,SI,217,0,0
+HAR_PMD,exception_10pct,guarded_low_borrow,manual,g,217,0,0
+HAR_PMD,exception_10pct,guarded_low_borrow,still,SI,218,0,1
+HAR_PMD,exception_10pct,guarded_low_borrow,still,g,218,47,0
+HAR_PMD,exception_10pct,guarded_low_borrow,walker,SI,218,0,0
+HAR_PMD,exception_10pct,guarded_low_borrow,walker,g,218,0,0
+HAR_PMD,exception_10pct,guarded_low_borrow,walking,SI,218,0,0
+HAR_PMD,exception_10pct,guarded_low_borrow,walking,g,218,0,0
+HAR_PMD,exception_10pct,low_motion_borrow,crutches,SI,219,0,0
+HAR_PMD,exception_10pct,low_motion_borrow,crutches,g,219,0,0
+HAR_PMD,exception_10pct,low_motion_borrow,electric,SI,218,0,0
+HAR_PMD,exception_10pct,low_motion_borrow,electric,g,218,0,0
+HAR_PMD,exception_10pct,low_motion_borrow,manual,SI,217,0,0
+HAR_PMD,exception_10pct,low_motion_borrow,manual,g,217,0,0
+HAR_PMD,exception_10pct,low_motion_borrow,still,SI,218,0,1
+HAR_PMD,exception_10pct,low_motion_borrow,still,g,218,50,0
+HAR_PMD,exception_10pct,low_motion_borrow,walker,SI,218,0,0
+HAR_PMD,exception_10pct,low_motion_borrow,walker,g,218,0,0
+HAR_PMD,exception_10pct,low_motion_borrow,walking,SI,218,0,0
+HAR_PMD,exception_10pct,low_motion_borrow,walking,g,218,0,0
+HAR_PMD,exception_10pct,low_motion_defer,crutches,SI,219,0,0
+HAR_PMD,exception_10pct,low_motion_defer,crutches,g,219,0,0
+HAR_PMD,exception_10pct,low_motion_defer,electric,SI,218,0,0
+HAR_PMD,exception_10pct,low_motion_defer,electric,g,218,0,0
+HAR_PMD,exception_10pct,low_motion_defer,manual,SI,217,0,0
+HAR_PMD,exception_10pct,low_motion_defer,manual,g,217,0,0
+HAR_PMD,exception_10pct,low_motion_defer,still,SI,218,0,0
+HAR_PMD,exception_10pct,low_motion_defer,still,g,218,0,0
+HAR_PMD,exception_10pct,low_motion_defer,walker,SI,218,0,0
+HAR_PMD,exception_10pct,low_motion_defer,walker,g,218,0,0
+HAR_PMD,exception_10pct,low_motion_defer,walking,SI,218,0,0
+HAR_PMD,exception_10pct,low_motion_defer,walking,g,218,0,0
+HAR_PMD,exception_10pct,record_A,crutches,SI,219,0,0
+HAR_PMD,exception_10pct,record_A,crutches,g,219,0,0
+HAR_PMD,exception_10pct,record_A,electric,SI,218,0,0
+HAR_PMD,exception_10pct,record_A,electric,g,218,0,0
+HAR_PMD,exception_10pct,record_A,manual,SI,217,0,0
+HAR_PMD,exception_10pct,record_A,manual,g,217,0,0
+HAR_PMD,exception_10pct,record_A,still,SI,218,0,0
+HAR_PMD,exception_10pct,record_A,still,g,218,0,0
+HAR_PMD,exception_10pct,record_A,walker,SI,218,0,0
+HAR_PMD,exception_10pct,record_A,walker,g,218,0,0
+HAR_PMD,exception_10pct,record_A,walking,SI,218,0,0
+HAR_PMD,exception_10pct,record_A,walking,g,218,0,0
+HAR_PMD,exception_10pct,record_B,crutches,SI,219,0,2
+HAR_PMD,exception_10pct,record_B,crutches,g,219,0,0
+HAR_PMD,exception_10pct,record_B,electric,SI,218,0,1
+HAR_PMD,exception_10pct,record_B,electric,g,218,0,0
+HAR_PMD,exception_10pct,record_B,manual,SI,217,0,0
+HAR_PMD,exception_10pct,record_B,manual,g,217,0,0
+HAR_PMD,exception_10pct,record_B,still,SI,218,0,1
+HAR_PMD,exception_10pct,record_B,still,g,218,3,1
+HAR_PMD,exception_10pct,record_B,walker,SI,218,0,6
+HAR_PMD,exception_10pct,record_B,walker,g,218,1,0
+HAR_PMD,exception_10pct,record_B,walking,SI,218,0,0
+HAR_PMD,exception_10pct,record_B,walking,g,218,0,0
+HAR_PMD,exception_25pct,bundle_median,crutches,SI,219,1,6
+HAR_PMD,exception_25pct,bundle_median,crutches,g,219,0,6
+HAR_PMD,exception_25pct,bundle_median,electric,SI,218,0,2
+HAR_PMD,exception_25pct,bundle_median,electric,g,218,1,2
+HAR_PMD,exception_25pct,bundle_median,manual,SI,217,0,4
+HAR_PMD,exception_25pct,bundle_median,manual,g,217,0,4
+HAR_PMD,exception_25pct,bundle_median,still,SI,218,0,5
+HAR_PMD,exception_25pct,bundle_median,still,g,218,50,4
+HAR_PMD,exception_25pct,bundle_median,walker,SI,218,4,5
+HAR_PMD,exception_25pct,bundle_median,walker,g,218,1,5
+HAR_PMD,exception_25pct,bundle_median,walking,SI,218,0,6
+HAR_PMD,exception_25pct,bundle_median,walking,g,218,0,6
+HAR_PMD,exception_25pct,bundle_topgyro3,crutches,SI,219,1,6
+HAR_PMD,exception_25pct,bundle_topgyro3,crutches,g,219,0,6
+HAR_PMD,exception_25pct,bundle_topgyro3,electric,SI,218,0,2
+HAR_PMD,exception_25pct,bundle_topgyro3,electric,g,218,1,2
+HAR_PMD,exception_25pct,bundle_topgyro3,manual,SI,217,0,4
+HAR_PMD,exception_25pct,bundle_topgyro3,manual,g,217,0,4
+HAR_PMD,exception_25pct,bundle_topgyro3,still,SI,218,0,5
+HAR_PMD,exception_25pct,bundle_topgyro3,still,g,218,50,4
+HAR_PMD,exception_25pct,bundle_topgyro3,walker,SI,218,4,5
+HAR_PMD,exception_25pct,bundle_topgyro3,walker,g,218,1,5
+HAR_PMD,exception_25pct,bundle_topgyro3,walking,SI,218,0,6
+HAR_PMD,exception_25pct,bundle_topgyro3,walking,g,218,0,6
+HAR_PMD,exception_25pct,guarded_low_borrow,crutches,SI,219,0,0
+HAR_PMD,exception_25pct,guarded_low_borrow,crutches,g,219,0,0
+HAR_PMD,exception_25pct,guarded_low_borrow,electric,SI,218,0,0
+HAR_PMD,exception_25pct,guarded_low_borrow,electric,g,218,0,0
+HAR_PMD,exception_25pct,guarded_low_borrow,manual,SI,217,0,0
+HAR_PMD,exception_25pct,guarded_low_borrow,manual,g,217,0,0
+HAR_PMD,exception_25pct,guarded_low_borrow,still,SI,218,0,5
+HAR_PMD,exception_25pct,guarded_low_borrow,still,g,218,37,4
+HAR_PMD,exception_25pct,guarded_low_borrow,walker,SI,218,0,0
+HAR_PMD,exception_25pct,guarded_low_borrow,walker,g,218,0,0
+HAR_PMD,exception_25pct,guarded_low_borrow,walking,SI,218,0,0
+HAR_PMD,exception_25pct,guarded_low_borrow,walking,g,218,0,0
+HAR_PMD,exception_25pct,low_motion_borrow,crutches,SI,219,0,0
+HAR_PMD,exception_25pct,low_motion_borrow,crutches,g,219,0,0
+HAR_PMD,exception_25pct,low_motion_borrow,electric,SI,218,0,0
+HAR_PMD,exception_25pct,low_motion_borrow,electric,g,218,0,0
+HAR_PMD,exception_25pct,low_motion_borrow,manual,SI,217,0,0
+HAR_PMD,exception_25pct,low_motion_borrow,manual,g,217,0,0
+HAR_PMD,exception_25pct,low_motion_borrow,still,SI,218,0,5
+HAR_PMD,exception_25pct,low_motion_borrow,still,g,218,50,4
+HAR_PMD,exception_25pct,low_motion_borrow,walker,SI,218,0,0
+HAR_PMD,exception_25pct,low_motion_borrow,walker,g,218,0,0
+HAR_PMD,exception_25pct,low_motion_borrow,walking,SI,218,0,0
+HAR_PMD,exception_25pct,low_motion_borrow,walking,g,218,0,0
+HAR_PMD,exception_25pct,low_motion_defer,crutches,SI,219,0,0
+HAR_PMD,exception_25pct,low_motion_defer,crutches,g,219,0,0
+HAR_PMD,exception_25pct,low_motion_defer,electric,SI,218,0,0
+HAR_PMD,exception_25pct,low_motion_defer,electric,g,218,0,0
+HAR_PMD,exception_25pct,low_motion_defer,manual,SI,217,0,0
+HAR_PMD,exception_25pct,low_motion_defer,manual,g,217,0,0
+HAR_PMD,exception_25pct,low_motion_defer,still,SI,218,0,0
+HAR_PMD,exception_25pct,low_motion_defer,still,g,218,0,0
+HAR_PMD,exception_25pct,low_motion_defer,walker,SI,218,0,0
+HAR_PMD,exception_25pct,low_motion_defer,walker,g,218,0,0
+HAR_PMD,exception_25pct,low_motion_defer,walking,SI,218,0,0
+HAR_PMD,exception_25pct,low_motion_defer,walking,g,218,0,0
+HAR_PMD,exception_25pct,record_A,crutches,SI,219,0,0
+HAR_PMD,exception_25pct,record_A,crutches,g,219,0,0
+HAR_PMD,exception_25pct,record_A,electric,SI,218,0,0
+HAR_PMD,exception_25pct,record_A,electric,g,218,0,0
+HAR_PMD,exception_25pct,record_A,manual,SI,217,0,0
+HAR_PMD,exception_25pct,record_A,manual,g,217,0,0
+HAR_PMD,exception_25pct,record_A,still,SI,218,0,0
+HAR_PMD,exception_25pct,record_A,still,g,218,0,0
+HAR_PMD,exception_25pct,record_A,walker,SI,218,0,0
+HAR_PMD,exception_25pct,record_A,walker,g,218,0,0
+HAR_PMD,exception_25pct,record_A,walking,SI,218,0,0
+HAR_PMD,exception_25pct,record_A,walking,g,218,0,0
+HAR_PMD,exception_25pct,record_B,crutches,SI,219,0,2
+HAR_PMD,exception_25pct,record_B,crutches,g,219,0,0
+HAR_PMD,exception_25pct,record_B,electric,SI,218,0,1
+HAR_PMD,exception_25pct,record_B,electric,g,218,0,0
+HAR_PMD,exception_25pct,record_B,manual,SI,217,0,0
+HAR_PMD,exception_25pct,record_B,manual,g,217,0,0
+HAR_PMD,exception_25pct,record_B,still,SI,218,0,1
+HAR_PMD,exception_25pct,record_B,still,g,218,3,1
+HAR_PMD,exception_25pct,record_B,walker,SI,218,0,6
+HAR_PMD,exception_25pct,record_B,walker,g,218,1,0
+HAR_PMD,exception_25pct,record_B,walking,SI,218,0,0
+HAR_PMD,exception_25pct,record_B,walking,g,218,0,0
+HAR_PMD,exception_50pct,bundle_median,crutches,SI,219,1,12
+HAR_PMD,exception_50pct,bundle_median,crutches,g,219,0,12
+HAR_PMD,exception_50pct,bundle_median,electric,SI,218,0,10
+HAR_PMD,exception_50pct,bundle_median,electric,g,218,1,10
+HAR_PMD,exception_50pct,bundle_median,manual,SI,217,0,8
+HAR_PMD,exception_50pct,bundle_median,manual,g,217,0,8
+HAR_PMD,exception_50pct,bundle_median,still,SI,218,0,9
+HAR_PMD,exception_50pct,bundle_median,still,g,218,49,7
+HAR_PMD,exception_50pct,bundle_median,walker,SI,218,4,5
+HAR_PMD,exception_50pct,bundle_median,walker,g,218,1,5
+HAR_PMD,exception_50pct,bundle_median,walking,SI,218,0,11
+HAR_PMD,exception_50pct,bundle_median,walking,g,218,0,11
+HAR_PMD,exception_50pct,bundle_topgyro3,crutches,SI,219,1,12
+HAR_PMD,exception_50pct,bundle_topgyro3,crutches,g,219,0,12
+HAR_PMD,exception_50pct,bundle_topgyro3,electric,SI,218,0,10
+HAR_PMD,exception_50pct,bundle_topgyro3,electric,g,218,1,10
+HAR_PMD,exception_50pct,bundle_topgyro3,manual,SI,217,0,8
+HAR_PMD,exception_50pct,bundle_topgyro3,manual,g,217,0,8
+HAR_PMD,exception_50pct,bundle_topgyro3,still,SI,218,0,9
+HAR_PMD,exception_50pct,bundle_topgyro3,still,g,218,49,7
+HAR_PMD,exception_50pct,bundle_topgyro3,walker,SI,218,4,5
+HAR_PMD,exception_50pct,bundle_topgyro3,walker,g,218,1,5
+HAR_PMD,exception_50pct,bundle_topgyro3,walking,SI,218,0,11
+HAR_PMD,exception_50pct,bundle_topgyro3,walking,g,218,0,11
+HAR_PMD,exception_50pct,guarded_low_borrow,crutches,SI,219,0,0
+HAR_PMD,exception_50pct,guarded_low_borrow,crutches,g,219,0,0
+HAR_PMD,exception_50pct,guarded_low_borrow,electric,SI,218,0,0
+HAR_PMD,exception_50pct,guarded_low_borrow,electric,g,218,0,0
+HAR_PMD,exception_50pct,guarded_low_borrow,manual,SI,217,0,0
+HAR_PMD,exception_50pct,guarded_low_borrow,manual,g,217,0,0
+HAR_PMD,exception_50pct,guarded_low_borrow,still,SI,218,0,8
+HAR_PMD,exception_50pct,guarded_low_borrow,still,g,218,28,6
+HAR_PMD,exception_50pct,guarded_low_borrow,walker,SI,218,0,0
+HAR_PMD,exception_50pct,guarded_low_borrow,walker,g,218,0,0
+HAR_PMD,exception_50pct,guarded_low_borrow,walking,SI,218,0,0
+HAR_PMD,exception_50pct,guarded_low_borrow,walking,g,218,0,0
+HAR_PMD,exception_50pct,low_motion_borrow,crutches,SI,219,0,0
+HAR_PMD,exception_50pct,low_motion_borrow,crutches,g,219,0,0
+HAR_PMD,exception_50pct,low_motion_borrow,electric,SI,218,0,0
+HAR_PMD,exception_50pct,low_motion_borrow,electric,g,218,0,0
+HAR_PMD,exception_50pct,low_motion_borrow,manual,SI,217,0,0
+HAR_PMD,exception_50pct,low_motion_borrow,manual,g,217,0,0
+HAR_PMD,exception_50pct,low_motion_borrow,still,SI,218,0,8
+HAR_PMD,exception_50pct,low_motion_borrow,still,g,218,49,6
+HAR_PMD,exception_50pct,low_motion_borrow,walker,SI,218,0,0
+HAR_PMD,exception_50pct,low_motion_borrow,walker,g,218,0,0
+HAR_PMD,exception_50pct,low_motion_borrow,walking,SI,218,0,0
+HAR_PMD,exception_50pct,low_motion_borrow,walking,g,218,0,0
+HAR_PMD,exception_50pct,low_motion_defer,crutches,SI,219,0,0
+HAR_PMD,exception_50pct,low_motion_defer,crutches,g,219,0,0
+HAR_PMD,exception_50pct,low_motion_defer,electric,SI,218,0,0
+HAR_PMD,exception_50pct,low_motion_defer,electric,g,218,0,0
+HAR_PMD,exception_50pct,low_motion_defer,manual,SI,217,0,0
+HAR_PMD,exception_50pct,low_motion_defer,manual,g,217,0,0
+HAR_PMD,exception_50pct,low_motion_defer,still,SI,218,0,0
+HAR_PMD,exception_50pct,low_motion_defer,still,g,218,0,0
+HAR_PMD,exception_50pct,low_motion_defer,walker,SI,218,0,0
+HAR_PMD,exception_50pct,low_motion_defer,walker,g,218,0,0
+HAR_PMD,exception_50pct,low_motion_defer,walking,SI,218,0,0
+HAR_PMD,exception_50pct,low_motion_defer,walking,g,218,0,0
+HAR_PMD,exception_50pct,record_A,crutches,SI,219,0,0
+HAR_PMD,exception_50pct,record_A,crutches,g,219,0,0
+HAR_PMD,exception_50pct,record_A,electric,SI,218,0,0
+HAR_PMD,exception_50pct,record_A,electric,g,218,0,0
+HAR_PMD,exception_50pct,record_A,manual,SI,217,0,0
+HAR_PMD,exception_50pct,record_A,manual,g,217,0,0
+HAR_PMD,exception_50pct,record_A,still,SI,218,0,0
+HAR_PMD,exception_50pct,record_A,still,g,218,0,0
+HAR_PMD,exception_50pct,record_A,walker,SI,218,0,0
+HAR_PMD,exception_50pct,record_A,walker,g,218,0,0
+HAR_PMD,exception_50pct,record_A,walking,SI,218,0,0
+HAR_PMD,exception_50pct,record_A,walking,g,218,0,0
+HAR_PMD,exception_50pct,record_B,crutches,SI,219,0,2
+HAR_PMD,exception_50pct,record_B,crutches,g,219,0,0
+HAR_PMD,exception_50pct,record_B,electric,SI,218,0,1
+HAR_PMD,exception_50pct,record_B,electric,g,218,0,0
+HAR_PMD,exception_50pct,record_B,manual,SI,217,0,0
+HAR_PMD,exception_50pct,record_B,manual,g,217,0,0
+HAR_PMD,exception_50pct,record_B,still,SI,218,0,1
+HAR_PMD,exception_50pct,record_B,still,g,218,3,1
+HAR_PMD,exception_50pct,record_B,walker,SI,218,0,6
+HAR_PMD,exception_50pct,record_B,walker,g,218,1,0
+HAR_PMD,exception_50pct,record_B,walking,SI,218,0,0
+HAR_PMD,exception_50pct,record_B,walking,g,218,0,0
+HAR_PMD,independent_half,bundle_median,crutches,SI,219,0,61
+HAR_PMD,independent_half,bundle_median,crutches,g,219,0,80
+HAR_PMD,independent_half,bundle_median,electric,SI,218,0,73
+HAR_PMD,independent_half,bundle_median,electric,g,218,0,90
+HAR_PMD,independent_half,bundle_median,manual,SI,217,0,68
+HAR_PMD,independent_half,bundle_median,manual,g,217,0,86
+HAR_PMD,independent_half,bundle_median,still,SI,218,0,89
+HAR_PMD,independent_half,bundle_median,still,g,218,15,71
+HAR_PMD,independent_half,bundle_median,walker,SI,218,1,78
+HAR_PMD,independent_half,bundle_median,walker,g,218,1,99
+HAR_PMD,independent_half,bundle_median,walking,SI,218,0,73
+HAR_PMD,independent_half,bundle_median,walking,g,218,0,91
+HAR_PMD,independent_half,bundle_topgyro3,crutches,SI,219,0,83
+HAR_PMD,independent_half,bundle_topgyro3,crutches,g,219,0,82
+HAR_PMD,independent_half,bundle_topgyro3,electric,SI,218,0,109
+HAR_PMD,independent_half,bundle_topgyro3,electric,g,218,0,106
+HAR_PMD,independent_half,bundle_topgyro3,manual,SI,217,0,99
+HAR_PMD,independent_half,bundle_topgyro3,manual,g,217,0,97
+HAR_PMD,independent_half,bundle_topgyro3,still,SI,218,0,107
+HAR_PMD,independent_half,bundle_topgyro3,still,g,218,26,80
+HAR_PMD,independent_half,bundle_topgyro3,walker,SI,218,1,102
+HAR_PMD,independent_half,bundle_topgyro3,walker,g,218,1,103
+HAR_PMD,independent_half,bundle_topgyro3,walking,SI,218,0,52
+HAR_PMD,independent_half,bundle_topgyro3,walking,g,218,0,50
+HAR_PMD,independent_half,guarded_low_borrow,crutches,SI,219,0,0
+HAR_PMD,independent_half,guarded_low_borrow,crutches,g,219,0,0
+HAR_PMD,independent_half,guarded_low_borrow,electric,SI,218,0,0
+HAR_PMD,independent_half,guarded_low_borrow,electric,g,218,0,0
+HAR_PMD,independent_half,guarded_low_borrow,manual,SI,217,0,0
+HAR_PMD,independent_half,guarded_low_borrow,manual,g,217,0,0
+HAR_PMD,independent_half,guarded_low_borrow,still,SI,218,0,0
+HAR_PMD,independent_half,guarded_low_borrow,still,g,218,1,0
+HAR_PMD,independent_half,guarded_low_borrow,walker,SI,218,0,0
+HAR_PMD,independent_half,guarded_low_borrow,walker,g,218,0,0
+HAR_PMD,independent_half,guarded_low_borrow,walking,SI,218,0,0
+HAR_PMD,independent_half,guarded_low_borrow,walking,g,218,0,0
+HAR_PMD,independent_half,low_motion_borrow,crutches,SI,219,0,0
+HAR_PMD,independent_half,low_motion_borrow,crutches,g,219,0,0
+HAR_PMD,independent_half,low_motion_borrow,electric,SI,218,0,2
+HAR_PMD,independent_half,low_motion_borrow,electric,g,218,0,2
+HAR_PMD,independent_half,low_motion_borrow,manual,SI,217,0,1
+HAR_PMD,independent_half,low_motion_borrow,manual,g,217,0,1
+HAR_PMD,independent_half,low_motion_borrow,still,SI,218,0,87
+HAR_PMD,independent_half,low_motion_borrow,still,g,218,26,62
+HAR_PMD,independent_half,low_motion_borrow,walker,SI,218,0,0
+HAR_PMD,independent_half,low_motion_borrow,walker,g,218,0,0
+HAR_PMD,independent_half,low_motion_borrow,walking,SI,218,0,0
+HAR_PMD,independent_half,low_motion_borrow,walking,g,218,0,0
+HAR_PMD,independent_half,low_motion_defer,crutches,SI,219,0,0
+HAR_PMD,independent_half,low_motion_defer,crutches,g,219,0,0
+HAR_PMD,independent_half,low_motion_defer,electric,SI,218,0,0
+HAR_PMD,independent_half,low_motion_defer,electric,g,218,0,0
+HAR_PMD,independent_half,low_motion_defer,manual,SI,217,0,0
+HAR_PMD,independent_half,low_motion_defer,manual,g,217,0,0
+HAR_PMD,independent_half,low_motion_defer,still,SI,218,0,0
+HAR_PMD,independent_half,low_motion_defer,still,g,218,0,0
+HAR_PMD,independent_half,low_motion_defer,walker,SI,218,0,0
+HAR_PMD,independent_half,low_motion_defer,walker,g,218,0,0
+HAR_PMD,independent_half,low_motion_defer,walking,SI,218,0,0
+HAR_PMD,independent_half,low_motion_defer,walking,g,218,0,0
+HAR_PMD,independent_half,record_A,crutches,SI,219,0,0
+HAR_PMD,independent_half,record_A,crutches,g,219,0,0
+HAR_PMD,independent_half,record_A,electric,SI,218,0,0
+HAR_PMD,independent_half,record_A,electric,g,218,0,0
+HAR_PMD,independent_half,record_A,manual,SI,217,0,0
+HAR_PMD,independent_half,record_A,manual,g,217,0,0
+HAR_PMD,independent_half,record_A,still,SI,218,0,0
+HAR_PMD,independent_half,record_A,still,g,218,0,0
+HAR_PMD,independent_half,record_A,walker,SI,218,0,0
+HAR_PMD,independent_half,record_A,walker,g,218,0,0
+HAR_PMD,independent_half,record_A,walking,SI,218,0,0
+HAR_PMD,independent_half,record_A,walking,g,218,0,0
+HAR_PMD,independent_half,record_B,crutches,SI,219,0,2
+HAR_PMD,independent_half,record_B,crutches,g,219,0,0
+HAR_PMD,independent_half,record_B,electric,SI,218,0,1
+HAR_PMD,independent_half,record_B,electric,g,218,0,0
+HAR_PMD,independent_half,record_B,manual,SI,217,0,0
+HAR_PMD,independent_half,record_B,manual,g,217,0,0
+HAR_PMD,independent_half,record_B,still,SI,218,0,1
+HAR_PMD,independent_half,record_B,still,g,218,3,1
+HAR_PMD,independent_half,record_B,walker,SI,218,0,6
+HAR_PMD,independent_half,record_B,walker,g,218,1,0
+HAR_PMD,independent_half,record_B,walking,SI,218,0,0
+HAR_PMD,independent_half,record_B,walking,g,218,0,0
+HAR_PMD,one_exception,bundle_median,crutches,SI,219,0,14
+HAR_PMD,one_exception,bundle_median,crutches,g,219,0,15
+HAR_PMD,one_exception,bundle_median,electric,SI,218,0,18
+HAR_PMD,one_exception,bundle_median,electric,g,218,1,18
+HAR_PMD,one_exception,bundle_median,manual,SI,217,0,13
+HAR_PMD,one_exception,bundle_median,manual,g,217,0,13
+HAR_PMD,one_exception,bundle_median,still,SI,218,0,19
+HAR_PMD,one_exception,bundle_median,still,g,218,50,18
+HAR_PMD,one_exception,bundle_median,walker,SI,218,4,25
+HAR_PMD,one_exception,bundle_median,walker,g,218,1,25
+HAR_PMD,one_exception,bundle_median,walking,SI,218,0,20
+HAR_PMD,one_exception,bundle_median,walking,g,218,0,20
+HAR_PMD,one_exception,bundle_topgyro3,crutches,SI,219,0,16
+HAR_PMD,one_exception,bundle_topgyro3,crutches,g,219,0,15
+HAR_PMD,one_exception,bundle_topgyro3,electric,SI,218,0,20
+HAR_PMD,one_exception,bundle_topgyro3,electric,g,218,1,18
+HAR_PMD,one_exception,bundle_topgyro3,manual,SI,217,0,15
+HAR_PMD,one_exception,bundle_topgyro3,manual,g,217,0,13
+HAR_PMD,one_exception,bundle_topgyro3,still,SI,218,0,21
+HAR_PMD,one_exception,bundle_topgyro3,still,g,218,50,18
+HAR_PMD,one_exception,bundle_topgyro3,walker,SI,218,2,25
+HAR_PMD,one_exception,bundle_topgyro3,walker,g,218,1,25
+HAR_PMD,one_exception,bundle_topgyro3,walking,SI,218,0,21
+HAR_PMD,one_exception,bundle_topgyro3,walking,g,218,0,19
+HAR_PMD,one_exception,guarded_low_borrow,crutches,SI,219,0,0
+HAR_PMD,one_exception,guarded_low_borrow,crutches,g,219,0,0
+HAR_PMD,one_exception,guarded_low_borrow,electric,SI,218,0,0
+HAR_PMD,one_exception,guarded_low_borrow,electric,g,218,0,0
+HAR_PMD,one_exception,guarded_low_borrow,manual,SI,217,0,0
+HAR_PMD,one_exception,guarded_low_borrow,manual,g,217,0,0
+HAR_PMD,one_exception,guarded_low_borrow,still,SI,218,0,13
+HAR_PMD,one_exception,guarded_low_borrow,still,g,218,11,12
+HAR_PMD,one_exception,guarded_low_borrow,walker,SI,218,0,0
+HAR_PMD,one_exception,guarded_low_borrow,walker,g,218,0,0
+HAR_PMD,one_exception,guarded_low_borrow,walking,SI,218,0,0
+HAR_PMD,one_exception,guarded_low_borrow,walking,g,218,0,0
+HAR_PMD,one_exception,low_motion_borrow,crutches,SI,219,0,0
+HAR_PMD,one_exception,low_motion_borrow,crutches,g,219,0,0
+HAR_PMD,one_exception,low_motion_borrow,electric,SI,218,0,0
+HAR_PMD,one_exception,low_motion_borrow,electric,g,218,0,0
+HAR_PMD,one_exception,low_motion_borrow,manual,SI,217,0,0
+HAR_PMD,one_exception,low_motion_borrow,manual,g,217,0,0
+HAR_PMD,one_exception,low_motion_borrow,still,SI,218,0,15
+HAR_PMD,one_exception,low_motion_borrow,still,g,218,50,12
+HAR_PMD,one_exception,low_motion_borrow,walker,SI,218,0,0
+HAR_PMD,one_exception,low_motion_borrow,walker,g,218,0,0
+HAR_PMD,one_exception,low_motion_borrow,walking,SI,218,0,0
+HAR_PMD,one_exception,low_motion_borrow,walking,g,218,0,0
+HAR_PMD,one_exception,low_motion_defer,crutches,SI,219,0,0
+HAR_PMD,one_exception,low_motion_defer,crutches,g,219,0,0
+HAR_PMD,one_exception,low_motion_defer,electric,SI,218,0,0
+HAR_PMD,one_exception,low_motion_defer,electric,g,218,0,0
+HAR_PMD,one_exception,low_motion_defer,manual,SI,217,0,0
+HAR_PMD,one_exception,low_motion_defer,manual,g,217,0,0
+HAR_PMD,one_exception,low_motion_defer,still,SI,218,0,0
+HAR_PMD,one_exception,low_motion_defer,still,g,218,0,0
+HAR_PMD,one_exception,low_motion_defer,walker,SI,218,0,0
+HAR_PMD,one_exception,low_motion_defer,walker,g,218,0,0
+HAR_PMD,one_exception,low_motion_defer,walking,SI,218,0,0
+HAR_PMD,one_exception,low_motion_defer,walking,g,218,0,0
+HAR_PMD,one_exception,record_A,crutches,SI,219,0,0
+HAR_PMD,one_exception,record_A,crutches,g,219,0,0
+HAR_PMD,one_exception,record_A,electric,SI,218,0,0
+HAR_PMD,one_exception,record_A,electric,g,218,0,0
+HAR_PMD,one_exception,record_A,manual,SI,217,0,0
+HAR_PMD,one_exception,record_A,manual,g,217,0,0
+HAR_PMD,one_exception,record_A,still,SI,218,0,0
+HAR_PMD,one_exception,record_A,still,g,218,0,0
+HAR_PMD,one_exception,record_A,walker,SI,218,0,0
+HAR_PMD,one_exception,record_A,walker,g,218,0,0
+HAR_PMD,one_exception,record_A,walking,SI,218,0,0
+HAR_PMD,one_exception,record_A,walking,g,218,0,0
+HAR_PMD,one_exception,record_B,crutches,SI,219,0,2
+HAR_PMD,one_exception,record_B,crutches,g,219,0,0
+HAR_PMD,one_exception,record_B,electric,SI,218,0,1
+HAR_PMD,one_exception,record_B,electric,g,218,0,0
+HAR_PMD,one_exception,record_B,manual,SI,217,0,0
+HAR_PMD,one_exception,record_B,manual,g,217,0,0
+HAR_PMD,one_exception,record_B,still,SI,218,0,1
+HAR_PMD,one_exception,record_B,still,g,218,3,1
+HAR_PMD,one_exception,record_B,walker,SI,218,0,6
+HAR_PMD,one_exception,record_B,walker,g,218,1,0
+HAR_PMD,one_exception,record_B,walking,SI,218,0,0
+HAR_PMD,one_exception,record_B,walking,g,218,0,0
+HAR_PMD,shared,bundle_median,crutches,SI,219,1,0
+HAR_PMD,shared,bundle_median,crutches,g,219,0,0
+HAR_PMD,shared,bundle_median,electric,SI,218,0,0
+HAR_PMD,shared,bundle_median,electric,g,218,1,0
+HAR_PMD,shared,bundle_median,manual,SI,217,0,0
+HAR_PMD,shared,bundle_median,manual,g,217,0,0
+HAR_PMD,shared,bundle_median,still,SI,218,0,0
+HAR_PMD,shared,bundle_median,still,g,218,51,0
+HAR_PMD,shared,bundle_median,walker,SI,218,4,0
+HAR_PMD,shared,bundle_median,walker,g,218,1,0
+HAR_PMD,shared,bundle_median,walking,SI,218,0,0
+HAR_PMD,shared,bundle_median,walking,g,218,0,0
+HAR_PMD,shared,bundle_topgyro3,crutches,SI,219,1,0
+HAR_PMD,shared,bundle_topgyro3,crutches,g,219,0,0
+HAR_PMD,shared,bundle_topgyro3,electric,SI,218,0,0
+HAR_PMD,shared,bundle_topgyro3,electric,g,218,1,0
+HAR_PMD,shared,bundle_topgyro3,manual,SI,217,0,0
+HAR_PMD,shared,bundle_topgyro3,manual,g,217,0,0
+HAR_PMD,shared,bundle_topgyro3,still,SI,218,0,0
+HAR_PMD,shared,bundle_topgyro3,still,g,218,51,0
+HAR_PMD,shared,bundle_topgyro3,walker,SI,218,4,0
+HAR_PMD,shared,bundle_topgyro3,walker,g,218,1,0
+HAR_PMD,shared,bundle_topgyro3,walking,SI,218,0,0
+HAR_PMD,shared,bundle_topgyro3,walking,g,218,0,0
+HAR_PMD,shared,guarded_low_borrow,crutches,SI,219,0,0
+HAR_PMD,shared,guarded_low_borrow,crutches,g,219,0,0
+HAR_PMD,shared,guarded_low_borrow,electric,SI,218,0,0
+HAR_PMD,shared,guarded_low_borrow,electric,g,218,0,0
+HAR_PMD,shared,guarded_low_borrow,manual,SI,217,0,0
+HAR_PMD,shared,guarded_low_borrow,manual,g,217,0,0
+HAR_PMD,shared,guarded_low_borrow,still,SI,218,0,0
+HAR_PMD,shared,guarded_low_borrow,still,g,218,51,0
+HAR_PMD,shared,guarded_low_borrow,walker,SI,218,0,0
+HAR_PMD,shared,guarded_low_borrow,walker,g,218,0,0
+HAR_PMD,shared,guarded_low_borrow,walking,SI,218,0,0
+HAR_PMD,shared,guarded_low_borrow,walking,g,218,0,0
+HAR_PMD,shared,low_motion_borrow,crutches,SI,219,0,0
+HAR_PMD,shared,low_motion_borrow,crutches,g,219,0,0
+HAR_PMD,shared,low_motion_borrow,electric,SI,218,0,0
+HAR_PMD,shared,low_motion_borrow,electric,g,218,0,0
+HAR_PMD,shared,low_motion_borrow,manual,SI,217,0,0
+HAR_PMD,shared,low_motion_borrow,manual,g,217,0,0
+HAR_PMD,shared,low_motion_borrow,still,SI,218,0,0
+HAR_PMD,shared,low_motion_borrow,still,g,218,51,0
+HAR_PMD,shared,low_motion_borrow,walker,SI,218,0,0
+HAR_PMD,shared,low_motion_borrow,walker,g,218,0,0
+HAR_PMD,shared,low_motion_borrow,walking,SI,218,0,0
+HAR_PMD,shared,low_motion_borrow,walking,g,218,0,0
+HAR_PMD,shared,low_motion_defer,crutches,SI,219,0,0
+HAR_PMD,shared,low_motion_defer,crutches,g,219,0,0
+HAR_PMD,shared,low_motion_defer,electric,SI,218,0,0
+HAR_PMD,shared,low_motion_defer,electric,g,218,0,0
+HAR_PMD,shared,low_motion_defer,manual,SI,217,0,0
+HAR_PMD,shared,low_motion_defer,manual,g,217,0,0
+HAR_PMD,shared,low_motion_defer,still,SI,218,0,0
+HAR_PMD,shared,low_motion_defer,still,g,218,0,0
+HAR_PMD,shared,low_motion_defer,walker,SI,218,0,0
+HAR_PMD,shared,low_motion_defer,walker,g,218,0,0
+HAR_PMD,shared,low_motion_defer,walking,SI,218,0,0
+HAR_PMD,shared,low_motion_defer,walking,g,218,0,0
+HAR_PMD,shared,record_A,crutches,SI,219,0,0
+HAR_PMD,shared,record_A,crutches,g,219,0,0
+HAR_PMD,shared,record_A,electric,SI,218,0,0
+HAR_PMD,shared,record_A,electric,g,218,0,0
+HAR_PMD,shared,record_A,manual,SI,217,0,0
+HAR_PMD,shared,record_A,manual,g,217,0,0
+HAR_PMD,shared,record_A,still,SI,218,0,0
+HAR_PMD,shared,record_A,still,g,218,0,0
+HAR_PMD,shared,record_A,walker,SI,218,0,0
+HAR_PMD,shared,record_A,walker,g,218,0,0
+HAR_PMD,shared,record_A,walking,SI,218,0,0
+HAR_PMD,shared,record_A,walking,g,218,0,0
+HAR_PMD,shared,record_B,crutches,SI,219,0,2
+HAR_PMD,shared,record_B,crutches,g,219,0,0
+HAR_PMD,shared,record_B,electric,SI,218,0,1
+HAR_PMD,shared,record_B,electric,g,218,0,0
+HAR_PMD,shared,record_B,manual,SI,217,0,0
+HAR_PMD,shared,record_B,manual,g,217,0,0
+HAR_PMD,shared,record_B,still,SI,218,0,1
+HAR_PMD,shared,record_B,still,g,218,3,1
+HAR_PMD,shared,record_B,walker,SI,218,0,6
+HAR_PMD,shared,record_B,walker,g,218,1,0
+HAR_PMD,shared,record_B,walking,SI,218,0,0
+HAR_PMD,shared,record_B,walking,g,218,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,multi users,SI,30,0,1
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,multi users,g,30,0,1
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,trolley,SI,13,11,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_median,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,multi users,SI,30,0,1
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,multi users,g,30,0,1
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,trolley,SI,13,11,0
+OxIOD_clock_sensitivity,exception_10pct,bundle_topgyro3,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,exception_10pct,guarded_low_borrow,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_borrow,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,exception_10pct,low_motion_defer,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_A,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_10pct,record_B,trolley,SI,13,0,2
+OxIOD_clock_sensitivity,exception_10pct,record_B,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,multi users,SI,30,0,2
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,multi users,g,30,0,2
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,trolley,SI,13,11,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_median,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,multi users,SI,30,0,2
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,multi users,g,30,0,2
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,trolley,SI,13,11,0
+OxIOD_clock_sensitivity,exception_25pct,bundle_topgyro3,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,exception_25pct,guarded_low_borrow,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_borrow,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,exception_25pct,low_motion_defer,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_A,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_25pct,record_B,trolley,SI,13,0,2
+OxIOD_clock_sensitivity,exception_25pct,record_B,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,large scale,SI,29,0,2
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,large scale,g,29,0,2
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,multi devices,SI,18,0,1
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,multi devices,g,18,0,1
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,multi users,SI,30,0,1
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,multi users,g,30,0,1
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,trolley,SI,13,10,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_median,trolley,g,13,0,1
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,large scale,SI,29,0,2
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,large scale,g,29,0,2
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,multi devices,SI,18,0,1
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,multi devices,g,18,0,1
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,multi users,SI,30,0,1
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,multi users,g,30,0,1
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,trolley,SI,13,10,0
+OxIOD_clock_sensitivity,exception_50pct,bundle_topgyro3,trolley,g,13,0,1
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,exception_50pct,guarded_low_borrow,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_borrow,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,exception_50pct,low_motion_defer,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_A,trolley,g,13,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,handbag,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,handheld,g,24,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,large scale,g,29,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,multi users,g,30,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,pocket,g,11,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,running,SI,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,running,g,7,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,exception_50pct,record_B,trolley,SI,13,0,2
+OxIOD_clock_sensitivity,exception_50pct,record_B,trolley,g,13,0,0
+OxIOD_clock_sensitivity,independent_half,bundle_median,handbag,SI,7,0,7
+OxIOD_clock_sensitivity,independent_half,bundle_median,handbag,g,7,0,0
+OxIOD_clock_sensitivity,independent_half,bundle_median,handheld,SI,24,0,24
+OxIOD_clock_sensitivity,independent_half,bundle_median,handheld,g,24,0,0
+OxIOD_clock_sensitivity,independent_half,bundle_median,large scale,SI,29,0,12
+OxIOD_clock_sensitivity,independent_half,bundle_median,large scale,g,29,0,12
+OxIOD_clock_sensitivity,independent_half,bundle_median,multi devices,SI,18,0,6
+OxIOD_clock_sensitivity,independent_half,bundle_median,multi devices,g,18,0,6
+OxIOD_clock_sensitivity,independent_half,bundle_median,multi users,SI,30,0,19
+OxIOD_clock_sensitivity,independent_half,bundle_median,multi users,g,30,0,7
+OxIOD_clock_sensitivity,independent_half,bundle_median,pocket,SI,11,0,11
+OxIOD_clock_sensitivity,independent_half,bundle_median,pocket,g,11,0,0
+OxIOD_clock_sensitivity,independent_half,bundle_median,running,SI,7,0,7
+OxIOD_clock_sensitivity,independent_half,bundle_median,running,g,7,0,0
+OxIOD_clock_sensitivity,independent_half,bundle_median,slow walking,SI,8,0,8
+OxIOD_clock_sensitivity,independent_half,bundle_median,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,independent_half,bundle_median,trolley,SI,13,0,2
+OxIOD_clock_sensitivity,independent_half,bundle_median,trolley,g,13,0,0
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,handbag,SI,7,0,3
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,handbag,g,7,0,3
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,handheld,SI,24,0,12
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,handheld,g,24,0,12
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,large scale,SI,29,0,16
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,large scale,g,29,0,16
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,multi devices,SI,18,0,9
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,multi devices,g,18,0,9
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,multi users,SI,30,0,16
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,multi users,g,30,0,16
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,pocket,SI,11,0,7
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,pocket,g,11,0,7
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,running,SI,7,0,2
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,running,g,7,0,2
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,slow walking,SI,8,0,3
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,slow walking,g,8,0,3
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,trolley,SI,13,7,1
+OxIOD_clock_sensitivity,independent_half,bundle_topgyro3,trolley,g,13,0,5
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,handbag,g,7,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,handheld,g,24,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,large scale,g,29,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,multi users,g,30,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,pocket,g,11,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,running,SI,7,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,running,g,7,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,independent_half,guarded_low_borrow,trolley,g,13,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,handbag,g,7,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,handheld,g,24,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,large scale,g,29,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,multi users,g,30,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,pocket,g,11,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,running,SI,7,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,running,g,7,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_borrow,trolley,g,13,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,handbag,g,7,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,handheld,g,24,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,large scale,g,29,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,multi users,g,30,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,pocket,g,11,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,running,SI,7,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,running,g,7,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,independent_half,low_motion_defer,trolley,g,13,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,handbag,g,7,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,handheld,g,24,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,large scale,g,29,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,multi users,g,30,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,pocket,g,11,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,running,SI,7,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,running,g,7,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,independent_half,record_A,trolley,g,13,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,handbag,g,7,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,handheld,g,24,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,large scale,g,29,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,multi users,g,30,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,pocket,g,11,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,running,SI,7,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,running,g,7,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,independent_half,record_B,trolley,SI,13,0,2
+OxIOD_clock_sensitivity,independent_half,record_B,trolley,g,13,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_median,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_median,handbag,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_median,handheld,SI,24,0,1
+OxIOD_clock_sensitivity,one_exception,bundle_median,handheld,g,24,0,1
+OxIOD_clock_sensitivity,one_exception,bundle_median,large scale,SI,29,0,2
+OxIOD_clock_sensitivity,one_exception,bundle_median,large scale,g,29,0,2
+OxIOD_clock_sensitivity,one_exception,bundle_median,multi devices,SI,18,0,2
+OxIOD_clock_sensitivity,one_exception,bundle_median,multi devices,g,18,0,2
+OxIOD_clock_sensitivity,one_exception,bundle_median,multi users,SI,30,0,4
+OxIOD_clock_sensitivity,one_exception,bundle_median,multi users,g,30,0,4
+OxIOD_clock_sensitivity,one_exception,bundle_median,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_median,pocket,g,11,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_median,running,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_median,running,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_median,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_median,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_median,trolley,SI,13,11,0
+OxIOD_clock_sensitivity,one_exception,bundle_median,trolley,g,13,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,handbag,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,handheld,SI,24,0,1
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,handheld,g,24,0,1
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,large scale,SI,29,0,2
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,large scale,g,29,0,2
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,multi devices,SI,18,0,2
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,multi devices,g,18,0,2
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,multi users,SI,30,0,4
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,multi users,g,30,0,4
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,pocket,g,11,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,running,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,running,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,trolley,SI,13,11,0
+OxIOD_clock_sensitivity,one_exception,bundle_topgyro3,trolley,g,13,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,handbag,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,handheld,g,24,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,large scale,g,29,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,multi users,g,30,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,pocket,g,11,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,running,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,running,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,one_exception,guarded_low_borrow,trolley,g,13,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,handbag,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,handheld,g,24,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,large scale,g,29,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,multi users,g,30,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,pocket,g,11,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,running,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,running,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_borrow,trolley,g,13,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,handbag,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,handheld,g,24,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,large scale,g,29,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,multi users,g,30,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,pocket,g,11,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,running,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,running,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,one_exception,low_motion_defer,trolley,g,13,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,handbag,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,handheld,g,24,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,large scale,g,29,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,multi users,g,30,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,pocket,g,11,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,running,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,running,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,one_exception,record_A,trolley,g,13,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,handbag,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,handheld,g,24,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,large scale,g,29,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,multi users,g,30,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,pocket,g,11,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,running,SI,7,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,running,g,7,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,one_exception,record_B,trolley,SI,13,0,2
+OxIOD_clock_sensitivity,one_exception,record_B,trolley,g,13,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,handbag,g,7,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,handheld,g,24,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,large scale,g,29,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,multi users,g,30,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,pocket,g,11,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,running,SI,7,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,running,g,7,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,shared,bundle_median,trolley,SI,13,11,0
+OxIOD_clock_sensitivity,shared,bundle_median,trolley,g,13,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,handbag,g,7,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,handheld,g,24,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,large scale,g,29,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,multi users,g,30,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,pocket,g,11,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,running,SI,7,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,running,g,7,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,trolley,SI,13,11,0
+OxIOD_clock_sensitivity,shared,bundle_topgyro3,trolley,g,13,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,handbag,g,7,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,handheld,g,24,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,large scale,g,29,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,multi users,g,30,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,pocket,g,11,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,running,SI,7,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,running,g,7,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,shared,guarded_low_borrow,trolley,g,13,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,handbag,g,7,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,handheld,g,24,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,large scale,g,29,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,multi users,g,30,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,pocket,g,11,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,running,SI,7,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,running,g,7,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,shared,low_motion_borrow,trolley,g,13,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,handbag,g,7,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,handheld,g,24,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,large scale,g,29,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,multi users,g,30,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,pocket,g,11,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,running,SI,7,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,running,g,7,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,shared,low_motion_defer,trolley,g,13,0,0
+OxIOD_clock_sensitivity,shared,record_A,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,shared,record_A,handbag,g,7,0,0
+OxIOD_clock_sensitivity,shared,record_A,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,shared,record_A,handheld,g,24,0,0
+OxIOD_clock_sensitivity,shared,record_A,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,shared,record_A,large scale,g,29,0,0
+OxIOD_clock_sensitivity,shared,record_A,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,shared,record_A,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,shared,record_A,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,shared,record_A,multi users,g,30,0,0
+OxIOD_clock_sensitivity,shared,record_A,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,shared,record_A,pocket,g,11,0,0
+OxIOD_clock_sensitivity,shared,record_A,running,SI,7,0,0
+OxIOD_clock_sensitivity,shared,record_A,running,g,7,0,0
+OxIOD_clock_sensitivity,shared,record_A,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,shared,record_A,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,shared,record_A,trolley,SI,13,0,0
+OxIOD_clock_sensitivity,shared,record_A,trolley,g,13,0,0
+OxIOD_clock_sensitivity,shared,record_B,handbag,SI,7,0,0
+OxIOD_clock_sensitivity,shared,record_B,handbag,g,7,0,0
+OxIOD_clock_sensitivity,shared,record_B,handheld,SI,24,0,0
+OxIOD_clock_sensitivity,shared,record_B,handheld,g,24,0,0
+OxIOD_clock_sensitivity,shared,record_B,large scale,SI,29,0,0
+OxIOD_clock_sensitivity,shared,record_B,large scale,g,29,0,0
+OxIOD_clock_sensitivity,shared,record_B,multi devices,SI,18,0,0
+OxIOD_clock_sensitivity,shared,record_B,multi devices,g,18,0,0
+OxIOD_clock_sensitivity,shared,record_B,multi users,SI,30,0,0
+OxIOD_clock_sensitivity,shared,record_B,multi users,g,30,0,0
+OxIOD_clock_sensitivity,shared,record_B,pocket,SI,11,0,0
+OxIOD_clock_sensitivity,shared,record_B,pocket,g,11,0,0
+OxIOD_clock_sensitivity,shared,record_B,running,SI,7,0,0
+OxIOD_clock_sensitivity,shared,record_B,running,g,7,0,0
+OxIOD_clock_sensitivity,shared,record_B,slow walking,SI,8,0,0
+OxIOD_clock_sensitivity,shared,record_B,slow walking,g,8,0,0
+OxIOD_clock_sensitivity,shared,record_B,trolley,SI,13,0,2
+OxIOD_clock_sensitivity,shared,record_B,trolley,g,13,0,0
+OxIOD_strict,exception_10pct,bundle_median,handbag,SI,7,0,0
+OxIOD_strict,exception_10pct,bundle_median,handbag,g,7,0,0
+OxIOD_strict,exception_10pct,bundle_median,handheld,SI,13,0,0
+OxIOD_strict,exception_10pct,bundle_median,handheld,g,13,0,0
+OxIOD_strict,exception_10pct,bundle_median,large scale,SI,22,0,0
+OxIOD_strict,exception_10pct,bundle_median,large scale,g,22,0,0
+OxIOD_strict,exception_10pct,bundle_median,multi users,SI,26,0,1
+OxIOD_strict,exception_10pct,bundle_median,multi users,g,26,0,1
+OxIOD_strict,exception_10pct,bundle_median,pocket,SI,9,0,0
+OxIOD_strict,exception_10pct,bundle_median,pocket,g,9,0,0
+OxIOD_strict,exception_10pct,bundle_median,slow walking,SI,1,0,0
+OxIOD_strict,exception_10pct,bundle_median,slow walking,g,1,0,0
+OxIOD_strict,exception_10pct,bundle_median,trolley,SI,7,7,0
+OxIOD_strict,exception_10pct,bundle_median,trolley,g,7,0,0
+OxIOD_strict,exception_10pct,bundle_topgyro3,handbag,SI,7,0,0
+OxIOD_strict,exception_10pct,bundle_topgyro3,handbag,g,7,0,0
+OxIOD_strict,exception_10pct,bundle_topgyro3,handheld,SI,13,0,0
+OxIOD_strict,exception_10pct,bundle_topgyro3,handheld,g,13,0,0
+OxIOD_strict,exception_10pct,bundle_topgyro3,large scale,SI,22,0,0
+OxIOD_strict,exception_10pct,bundle_topgyro3,large scale,g,22,0,0
+OxIOD_strict,exception_10pct,bundle_topgyro3,multi users,SI,26,0,1
+OxIOD_strict,exception_10pct,bundle_topgyro3,multi users,g,26,0,1
+OxIOD_strict,exception_10pct,bundle_topgyro3,pocket,SI,9,0,0
+OxIOD_strict,exception_10pct,bundle_topgyro3,pocket,g,9,0,0
+OxIOD_strict,exception_10pct,bundle_topgyro3,slow walking,SI,1,0,0
+OxIOD_strict,exception_10pct,bundle_topgyro3,slow walking,g,1,0,0
+OxIOD_strict,exception_10pct,bundle_topgyro3,trolley,SI,7,7,0
+OxIOD_strict,exception_10pct,bundle_topgyro3,trolley,g,7,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,handbag,SI,7,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,handbag,g,7,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,handheld,SI,13,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,handheld,g,13,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,large scale,SI,22,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,large scale,g,22,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,multi users,SI,26,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,multi users,g,26,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,pocket,SI,9,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,pocket,g,9,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,slow walking,SI,1,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,slow walking,g,1,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,trolley,SI,7,0,0
+OxIOD_strict,exception_10pct,guarded_low_borrow,trolley,g,7,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,handbag,SI,7,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,handbag,g,7,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,handheld,SI,13,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,handheld,g,13,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,large scale,SI,22,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,large scale,g,22,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,multi users,SI,26,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,multi users,g,26,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,pocket,SI,9,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,pocket,g,9,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,slow walking,SI,1,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,slow walking,g,1,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,trolley,SI,7,0,0
+OxIOD_strict,exception_10pct,low_motion_borrow,trolley,g,7,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,handbag,SI,7,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,handbag,g,7,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,handheld,SI,13,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,handheld,g,13,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,large scale,SI,22,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,large scale,g,22,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,multi users,SI,26,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,multi users,g,26,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,pocket,SI,9,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,pocket,g,9,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,slow walking,SI,1,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,slow walking,g,1,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,trolley,SI,7,0,0
+OxIOD_strict,exception_10pct,low_motion_defer,trolley,g,7,0,0
+OxIOD_strict,exception_10pct,record_A,handbag,SI,7,0,0
+OxIOD_strict,exception_10pct,record_A,handbag,g,7,0,0
+OxIOD_strict,exception_10pct,record_A,handheld,SI,13,0,0
+OxIOD_strict,exception_10pct,record_A,handheld,g,13,0,0
+OxIOD_strict,exception_10pct,record_A,large scale,SI,22,0,0
+OxIOD_strict,exception_10pct,record_A,large scale,g,22,0,0
+OxIOD_strict,exception_10pct,record_A,multi users,SI,26,0,0
+OxIOD_strict,exception_10pct,record_A,multi users,g,26,0,0
+OxIOD_strict,exception_10pct,record_A,pocket,SI,9,0,0
+OxIOD_strict,exception_10pct,record_A,pocket,g,9,0,0
+OxIOD_strict,exception_10pct,record_A,slow walking,SI,1,0,0
+OxIOD_strict,exception_10pct,record_A,slow walking,g,1,0,0
+OxIOD_strict,exception_10pct,record_A,trolley,SI,7,0,0
+OxIOD_strict,exception_10pct,record_A,trolley,g,7,0,0
+OxIOD_strict,exception_10pct,record_B,handbag,SI,7,0,0
+OxIOD_strict,exception_10pct,record_B,handbag,g,7,0,0
+OxIOD_strict,exception_10pct,record_B,handheld,SI,13,0,0
+OxIOD_strict,exception_10pct,record_B,handheld,g,13,0,0
+OxIOD_strict,exception_10pct,record_B,large scale,SI,22,0,0
+OxIOD_strict,exception_10pct,record_B,large scale,g,22,0,0
+OxIOD_strict,exception_10pct,record_B,multi users,SI,26,0,0
+OxIOD_strict,exception_10pct,record_B,multi users,g,26,0,0
+OxIOD_strict,exception_10pct,record_B,pocket,SI,9,0,0
+OxIOD_strict,exception_10pct,record_B,pocket,g,9,0,0
+OxIOD_strict,exception_10pct,record_B,slow walking,SI,1,0,0
+OxIOD_strict,exception_10pct,record_B,slow walking,g,1,0,0
+OxIOD_strict,exception_10pct,record_B,trolley,SI,7,0,0
+OxIOD_strict,exception_10pct,record_B,trolley,g,7,0,0
+OxIOD_strict,exception_25pct,bundle_median,handbag,SI,7,0,0
+OxIOD_strict,exception_25pct,bundle_median,handbag,g,7,0,0
+OxIOD_strict,exception_25pct,bundle_median,handheld,SI,13,0,0
+OxIOD_strict,exception_25pct,bundle_median,handheld,g,13,0,0
+OxIOD_strict,exception_25pct,bundle_median,large scale,SI,22,0,0
+OxIOD_strict,exception_25pct,bundle_median,large scale,g,22,0,0
+OxIOD_strict,exception_25pct,bundle_median,multi users,SI,26,0,2
+OxIOD_strict,exception_25pct,bundle_median,multi users,g,26,0,2
+OxIOD_strict,exception_25pct,bundle_median,pocket,SI,9,0,0
+OxIOD_strict,exception_25pct,bundle_median,pocket,g,9,0,0
+OxIOD_strict,exception_25pct,bundle_median,slow walking,SI,1,0,0
+OxIOD_strict,exception_25pct,bundle_median,slow walking,g,1,0,0
+OxIOD_strict,exception_25pct,bundle_median,trolley,SI,7,7,0
+OxIOD_strict,exception_25pct,bundle_median,trolley,g,7,0,0
+OxIOD_strict,exception_25pct,bundle_topgyro3,handbag,SI,7,0,0
+OxIOD_strict,exception_25pct,bundle_topgyro3,handbag,g,7,0,0
+OxIOD_strict,exception_25pct,bundle_topgyro3,handheld,SI,13,0,0
+OxIOD_strict,exception_25pct,bundle_topgyro3,handheld,g,13,0,0
+OxIOD_strict,exception_25pct,bundle_topgyro3,large scale,SI,22,0,0
+OxIOD_strict,exception_25pct,bundle_topgyro3,large scale,g,22,0,0
+OxIOD_strict,exception_25pct,bundle_topgyro3,multi users,SI,26,0,2
+OxIOD_strict,exception_25pct,bundle_topgyro3,multi users,g,26,0,2
+OxIOD_strict,exception_25pct,bundle_topgyro3,pocket,SI,9,0,0
+OxIOD_strict,exception_25pct,bundle_topgyro3,pocket,g,9,0,0
+OxIOD_strict,exception_25pct,bundle_topgyro3,slow walking,SI,1,0,0
+OxIOD_strict,exception_25pct,bundle_topgyro3,slow walking,g,1,0,0
+OxIOD_strict,exception_25pct,bundle_topgyro3,trolley,SI,7,7,0
+OxIOD_strict,exception_25pct,bundle_topgyro3,trolley,g,7,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,handbag,SI,7,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,handbag,g,7,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,handheld,SI,13,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,handheld,g,13,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,large scale,SI,22,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,large scale,g,22,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,multi users,SI,26,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,multi users,g,26,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,pocket,SI,9,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,pocket,g,9,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,slow walking,SI,1,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,slow walking,g,1,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,trolley,SI,7,0,0
+OxIOD_strict,exception_25pct,guarded_low_borrow,trolley,g,7,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,handbag,SI,7,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,handbag,g,7,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,handheld,SI,13,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,handheld,g,13,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,large scale,SI,22,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,large scale,g,22,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,multi users,SI,26,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,multi users,g,26,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,pocket,SI,9,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,pocket,g,9,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,slow walking,SI,1,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,slow walking,g,1,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,trolley,SI,7,0,0
+OxIOD_strict,exception_25pct,low_motion_borrow,trolley,g,7,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,handbag,SI,7,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,handbag,g,7,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,handheld,SI,13,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,handheld,g,13,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,large scale,SI,22,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,large scale,g,22,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,multi users,SI,26,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,multi users,g,26,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,pocket,SI,9,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,pocket,g,9,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,slow walking,SI,1,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,slow walking,g,1,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,trolley,SI,7,0,0
+OxIOD_strict,exception_25pct,low_motion_defer,trolley,g,7,0,0
+OxIOD_strict,exception_25pct,record_A,handbag,SI,7,0,0
+OxIOD_strict,exception_25pct,record_A,handbag,g,7,0,0
+OxIOD_strict,exception_25pct,record_A,handheld,SI,13,0,0
+OxIOD_strict,exception_25pct,record_A,handheld,g,13,0,0
+OxIOD_strict,exception_25pct,record_A,large scale,SI,22,0,0
+OxIOD_strict,exception_25pct,record_A,large scale,g,22,0,0
+OxIOD_strict,exception_25pct,record_A,multi users,SI,26,0,0
+OxIOD_strict,exception_25pct,record_A,multi users,g,26,0,0
+OxIOD_strict,exception_25pct,record_A,pocket,SI,9,0,0
+OxIOD_strict,exception_25pct,record_A,pocket,g,9,0,0
+OxIOD_strict,exception_25pct,record_A,slow walking,SI,1,0,0
+OxIOD_strict,exception_25pct,record_A,slow walking,g,1,0,0
+OxIOD_strict,exception_25pct,record_A,trolley,SI,7,0,0
+OxIOD_strict,exception_25pct,record_A,trolley,g,7,0,0
+OxIOD_strict,exception_25pct,record_B,handbag,SI,7,0,0
+OxIOD_strict,exception_25pct,record_B,handbag,g,7,0,0
+OxIOD_strict,exception_25pct,record_B,handheld,SI,13,0,0
+OxIOD_strict,exception_25pct,record_B,handheld,g,13,0,0
+OxIOD_strict,exception_25pct,record_B,large scale,SI,22,0,0
+OxIOD_strict,exception_25pct,record_B,large scale,g,22,0,0
+OxIOD_strict,exception_25pct,record_B,multi users,SI,26,0,0
+OxIOD_strict,exception_25pct,record_B,multi users,g,26,0,0
+OxIOD_strict,exception_25pct,record_B,pocket,SI,9,0,0
+OxIOD_strict,exception_25pct,record_B,pocket,g,9,0,0
+OxIOD_strict,exception_25pct,record_B,slow walking,SI,1,0,0
+OxIOD_strict,exception_25pct,record_B,slow walking,g,1,0,0
+OxIOD_strict,exception_25pct,record_B,trolley,SI,7,0,0
+OxIOD_strict,exception_25pct,record_B,trolley,g,7,0,0
+OxIOD_strict,exception_50pct,bundle_median,handbag,SI,7,0,0
+OxIOD_strict,exception_50pct,bundle_median,handbag,g,7,0,0
+OxIOD_strict,exception_50pct,bundle_median,handheld,SI,13,0,0
+OxIOD_strict,exception_50pct,bundle_median,handheld,g,13,0,0
+OxIOD_strict,exception_50pct,bundle_median,large scale,SI,22,0,0
+OxIOD_strict,exception_50pct,bundle_median,large scale,g,22,0,0
+OxIOD_strict,exception_50pct,bundle_median,multi users,SI,26,0,3
+OxIOD_strict,exception_50pct,bundle_median,multi users,g,26,0,3
+OxIOD_strict,exception_50pct,bundle_median,pocket,SI,9,0,0
+OxIOD_strict,exception_50pct,bundle_median,pocket,g,9,0,0
+OxIOD_strict,exception_50pct,bundle_median,slow walking,SI,1,0,1
+OxIOD_strict,exception_50pct,bundle_median,slow walking,g,1,0,1
+OxIOD_strict,exception_50pct,bundle_median,trolley,SI,7,7,0
+OxIOD_strict,exception_50pct,bundle_median,trolley,g,7,0,0
+OxIOD_strict,exception_50pct,bundle_topgyro3,handbag,SI,7,0,0
+OxIOD_strict,exception_50pct,bundle_topgyro3,handbag,g,7,0,0
+OxIOD_strict,exception_50pct,bundle_topgyro3,handheld,SI,13,0,0
+OxIOD_strict,exception_50pct,bundle_topgyro3,handheld,g,13,0,0
+OxIOD_strict,exception_50pct,bundle_topgyro3,large scale,SI,22,0,0
+OxIOD_strict,exception_50pct,bundle_topgyro3,large scale,g,22,0,0
+OxIOD_strict,exception_50pct,bundle_topgyro3,multi users,SI,26,0,3
+OxIOD_strict,exception_50pct,bundle_topgyro3,multi users,g,26,0,3
+OxIOD_strict,exception_50pct,bundle_topgyro3,pocket,SI,9,0,0
+OxIOD_strict,exception_50pct,bundle_topgyro3,pocket,g,9,0,0
+OxIOD_strict,exception_50pct,bundle_topgyro3,slow walking,SI,1,0,1
+OxIOD_strict,exception_50pct,bundle_topgyro3,slow walking,g,1,0,1
+OxIOD_strict,exception_50pct,bundle_topgyro3,trolley,SI,7,7,0
+OxIOD_strict,exception_50pct,bundle_topgyro3,trolley,g,7,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,handbag,SI,7,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,handbag,g,7,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,handheld,SI,13,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,handheld,g,13,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,large scale,SI,22,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,large scale,g,22,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,multi users,SI,26,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,multi users,g,26,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,pocket,SI,9,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,pocket,g,9,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,slow walking,SI,1,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,slow walking,g,1,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,trolley,SI,7,0,0
+OxIOD_strict,exception_50pct,guarded_low_borrow,trolley,g,7,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,handbag,SI,7,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,handbag,g,7,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,handheld,SI,13,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,handheld,g,13,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,large scale,SI,22,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,large scale,g,22,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,multi users,SI,26,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,multi users,g,26,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,pocket,SI,9,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,pocket,g,9,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,slow walking,SI,1,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,slow walking,g,1,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,trolley,SI,7,0,0
+OxIOD_strict,exception_50pct,low_motion_borrow,trolley,g,7,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,handbag,SI,7,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,handbag,g,7,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,handheld,SI,13,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,handheld,g,13,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,large scale,SI,22,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,large scale,g,22,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,multi users,SI,26,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,multi users,g,26,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,pocket,SI,9,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,pocket,g,9,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,slow walking,SI,1,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,slow walking,g,1,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,trolley,SI,7,0,0
+OxIOD_strict,exception_50pct,low_motion_defer,trolley,g,7,0,0
+OxIOD_strict,exception_50pct,record_A,handbag,SI,7,0,0
+OxIOD_strict,exception_50pct,record_A,handbag,g,7,0,0
+OxIOD_strict,exception_50pct,record_A,handheld,SI,13,0,0
+OxIOD_strict,exception_50pct,record_A,handheld,g,13,0,0
+OxIOD_strict,exception_50pct,record_A,large scale,SI,22,0,0
+OxIOD_strict,exception_50pct,record_A,large scale,g,22,0,0
+OxIOD_strict,exception_50pct,record_A,multi users,SI,26,0,0
+OxIOD_strict,exception_50pct,record_A,multi users,g,26,0,0
+OxIOD_strict,exception_50pct,record_A,pocket,SI,9,0,0
+OxIOD_strict,exception_50pct,record_A,pocket,g,9,0,0
+OxIOD_strict,exception_50pct,record_A,slow walking,SI,1,0,0
+OxIOD_strict,exception_50pct,record_A,slow walking,g,1,0,0
+OxIOD_strict,exception_50pct,record_A,trolley,SI,7,0,0
+OxIOD_strict,exception_50pct,record_A,trolley,g,7,0,0
+OxIOD_strict,exception_50pct,record_B,handbag,SI,7,0,0
+OxIOD_strict,exception_50pct,record_B,handbag,g,7,0,0
+OxIOD_strict,exception_50pct,record_B,handheld,SI,13,0,0
+OxIOD_strict,exception_50pct,record_B,handheld,g,13,0,0
+OxIOD_strict,exception_50pct,record_B,large scale,SI,22,0,0
+OxIOD_strict,exception_50pct,record_B,large scale,g,22,0,0
+OxIOD_strict,exception_50pct,record_B,multi users,SI,26,0,0
+OxIOD_strict,exception_50pct,record_B,multi users,g,26,0,0
+OxIOD_strict,exception_50pct,record_B,pocket,SI,9,0,0
+OxIOD_strict,exception_50pct,record_B,pocket,g,9,0,0
+OxIOD_strict,exception_50pct,record_B,slow walking,SI,1,0,0
+OxIOD_strict,exception_50pct,record_B,slow walking,g,1,0,0
+OxIOD_strict,exception_50pct,record_B,trolley,SI,7,0,0
+OxIOD_strict,exception_50pct,record_B,trolley,g,7,0,0
+OxIOD_strict,independent_half,bundle_median,handbag,SI,7,0,7
+OxIOD_strict,independent_half,bundle_median,handbag,g,7,0,0
+OxIOD_strict,independent_half,bundle_median,handheld,SI,13,0,13
+OxIOD_strict,independent_half,bundle_median,handheld,g,13,0,0
+OxIOD_strict,independent_half,bundle_median,large scale,SI,22,0,7
+OxIOD_strict,independent_half,bundle_median,large scale,g,22,0,7
+OxIOD_strict,independent_half,bundle_median,multi users,SI,26,0,9
+OxIOD_strict,independent_half,bundle_median,multi users,g,26,0,9
+OxIOD_strict,independent_half,bundle_median,pocket,SI,9,0,9
+OxIOD_strict,independent_half,bundle_median,pocket,g,9,0,0
+OxIOD_strict,independent_half,bundle_median,slow walking,SI,1,0,1
+OxIOD_strict,independent_half,bundle_median,slow walking,g,1,0,0
+OxIOD_strict,independent_half,bundle_median,trolley,SI,7,0,0
+OxIOD_strict,independent_half,bundle_median,trolley,g,7,0,0
+OxIOD_strict,independent_half,bundle_topgyro3,handbag,SI,7,0,3
+OxIOD_strict,independent_half,bundle_topgyro3,handbag,g,7,0,3
+OxIOD_strict,independent_half,bundle_topgyro3,handheld,SI,13,0,8
+OxIOD_strict,independent_half,bundle_topgyro3,handheld,g,13,0,8
+OxIOD_strict,independent_half,bundle_topgyro3,large scale,SI,22,0,10
+OxIOD_strict,independent_half,bundle_topgyro3,large scale,g,22,0,10
+OxIOD_strict,independent_half,bundle_topgyro3,multi users,SI,26,0,9
+OxIOD_strict,independent_half,bundle_topgyro3,multi users,g,26,0,9
+OxIOD_strict,independent_half,bundle_topgyro3,pocket,SI,9,0,3
+OxIOD_strict,independent_half,bundle_topgyro3,pocket,g,9,0,3
+OxIOD_strict,independent_half,bundle_topgyro3,slow walking,SI,1,0,0
+OxIOD_strict,independent_half,bundle_topgyro3,slow walking,g,1,0,0
+OxIOD_strict,independent_half,bundle_topgyro3,trolley,SI,7,3,0
+OxIOD_strict,independent_half,bundle_topgyro3,trolley,g,7,0,4
+OxIOD_strict,independent_half,guarded_low_borrow,handbag,SI,7,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,handbag,g,7,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,handheld,SI,13,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,handheld,g,13,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,large scale,SI,22,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,large scale,g,22,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,multi users,SI,26,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,multi users,g,26,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,pocket,SI,9,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,pocket,g,9,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,slow walking,SI,1,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,slow walking,g,1,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,trolley,SI,7,0,0
+OxIOD_strict,independent_half,guarded_low_borrow,trolley,g,7,0,0
+OxIOD_strict,independent_half,low_motion_borrow,handbag,SI,7,0,0
+OxIOD_strict,independent_half,low_motion_borrow,handbag,g,7,0,0
+OxIOD_strict,independent_half,low_motion_borrow,handheld,SI,13,0,0
+OxIOD_strict,independent_half,low_motion_borrow,handheld,g,13,0,0
+OxIOD_strict,independent_half,low_motion_borrow,large scale,SI,22,0,0
+OxIOD_strict,independent_half,low_motion_borrow,large scale,g,22,0,0
+OxIOD_strict,independent_half,low_motion_borrow,multi users,SI,26,0,0
+OxIOD_strict,independent_half,low_motion_borrow,multi users,g,26,0,0
+OxIOD_strict,independent_half,low_motion_borrow,pocket,SI,9,0,0
+OxIOD_strict,independent_half,low_motion_borrow,pocket,g,9,0,0
+OxIOD_strict,independent_half,low_motion_borrow,slow walking,SI,1,0,0
+OxIOD_strict,independent_half,low_motion_borrow,slow walking,g,1,0,0
+OxIOD_strict,independent_half,low_motion_borrow,trolley,SI,7,0,0
+OxIOD_strict,independent_half,low_motion_borrow,trolley,g,7,0,0
+OxIOD_strict,independent_half,low_motion_defer,handbag,SI,7,0,0
+OxIOD_strict,independent_half,low_motion_defer,handbag,g,7,0,0
+OxIOD_strict,independent_half,low_motion_defer,handheld,SI,13,0,0
+OxIOD_strict,independent_half,low_motion_defer,handheld,g,13,0,0
+OxIOD_strict,independent_half,low_motion_defer,large scale,SI,22,0,0
+OxIOD_strict,independent_half,low_motion_defer,large scale,g,22,0,0
+OxIOD_strict,independent_half,low_motion_defer,multi users,SI,26,0,0
+OxIOD_strict,independent_half,low_motion_defer,multi users,g,26,0,0
+OxIOD_strict,independent_half,low_motion_defer,pocket,SI,9,0,0
+OxIOD_strict,independent_half,low_motion_defer,pocket,g,9,0,0
+OxIOD_strict,independent_half,low_motion_defer,slow walking,SI,1,0,0
+OxIOD_strict,independent_half,low_motion_defer,slow walking,g,1,0,0
+OxIOD_strict,independent_half,low_motion_defer,trolley,SI,7,0,0
+OxIOD_strict,independent_half,low_motion_defer,trolley,g,7,0,0
+OxIOD_strict,independent_half,record_A,handbag,SI,7,0,0
+OxIOD_strict,independent_half,record_A,handbag,g,7,0,0
+OxIOD_strict,independent_half,record_A,handheld,SI,13,0,0
+OxIOD_strict,independent_half,record_A,handheld,g,13,0,0
+OxIOD_strict,independent_half,record_A,large scale,SI,22,0,0
+OxIOD_strict,independent_half,record_A,large scale,g,22,0,0
+OxIOD_strict,independent_half,record_A,multi users,SI,26,0,0
+OxIOD_strict,independent_half,record_A,multi users,g,26,0,0
+OxIOD_strict,independent_half,record_A,pocket,SI,9,0,0
+OxIOD_strict,independent_half,record_A,pocket,g,9,0,0
+OxIOD_strict,independent_half,record_A,slow walking,SI,1,0,0
+OxIOD_strict,independent_half,record_A,slow walking,g,1,0,0
+OxIOD_strict,independent_half,record_A,trolley,SI,7,0,0
+OxIOD_strict,independent_half,record_A,trolley,g,7,0,0
+OxIOD_strict,independent_half,record_B,handbag,SI,7,0,0
+OxIOD_strict,independent_half,record_B,handbag,g,7,0,0
+OxIOD_strict,independent_half,record_B,handheld,SI,13,0,0
+OxIOD_strict,independent_half,record_B,handheld,g,13,0,0
+OxIOD_strict,independent_half,record_B,large scale,SI,22,0,0
+OxIOD_strict,independent_half,record_B,large scale,g,22,0,0
+OxIOD_strict,independent_half,record_B,multi users,SI,26,0,0
+OxIOD_strict,independent_half,record_B,multi users,g,26,0,0
+OxIOD_strict,independent_half,record_B,pocket,SI,9,0,0
+OxIOD_strict,independent_half,record_B,pocket,g,9,0,0
+OxIOD_strict,independent_half,record_B,slow walking,SI,1,0,0
+OxIOD_strict,independent_half,record_B,slow walking,g,1,0,0
+OxIOD_strict,independent_half,record_B,trolley,SI,7,0,0
+OxIOD_strict,independent_half,record_B,trolley,g,7,0,0
+OxIOD_strict,one_exception,bundle_median,handbag,SI,7,0,0
+OxIOD_strict,one_exception,bundle_median,handbag,g,7,0,0
+OxIOD_strict,one_exception,bundle_median,handheld,SI,13,0,1
+OxIOD_strict,one_exception,bundle_median,handheld,g,13,0,1
+OxIOD_strict,one_exception,bundle_median,large scale,SI,22,0,2
+OxIOD_strict,one_exception,bundle_median,large scale,g,22,0,2
+OxIOD_strict,one_exception,bundle_median,multi users,SI,26,0,4
+OxIOD_strict,one_exception,bundle_median,multi users,g,26,0,4
+OxIOD_strict,one_exception,bundle_median,pocket,SI,9,0,0
+OxIOD_strict,one_exception,bundle_median,pocket,g,9,0,0
+OxIOD_strict,one_exception,bundle_median,slow walking,SI,1,0,0
+OxIOD_strict,one_exception,bundle_median,slow walking,g,1,0,0
+OxIOD_strict,one_exception,bundle_median,trolley,SI,7,7,0
+OxIOD_strict,one_exception,bundle_median,trolley,g,7,0,0
+OxIOD_strict,one_exception,bundle_topgyro3,handbag,SI,7,0,0
+OxIOD_strict,one_exception,bundle_topgyro3,handbag,g,7,0,0
+OxIOD_strict,one_exception,bundle_topgyro3,handheld,SI,13,0,1
+OxIOD_strict,one_exception,bundle_topgyro3,handheld,g,13,0,1
+OxIOD_strict,one_exception,bundle_topgyro3,large scale,SI,22,0,2
+OxIOD_strict,one_exception,bundle_topgyro3,large scale,g,22,0,2
+OxIOD_strict,one_exception,bundle_topgyro3,multi users,SI,26,0,4
+OxIOD_strict,one_exception,bundle_topgyro3,multi users,g,26,0,4
+OxIOD_strict,one_exception,bundle_topgyro3,pocket,SI,9,0,0
+OxIOD_strict,one_exception,bundle_topgyro3,pocket,g,9,0,0
+OxIOD_strict,one_exception,bundle_topgyro3,slow walking,SI,1,0,0
+OxIOD_strict,one_exception,bundle_topgyro3,slow walking,g,1,0,0
+OxIOD_strict,one_exception,bundle_topgyro3,trolley,SI,7,7,0
+OxIOD_strict,one_exception,bundle_topgyro3,trolley,g,7,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,handbag,SI,7,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,handbag,g,7,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,handheld,SI,13,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,handheld,g,13,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,large scale,SI,22,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,large scale,g,22,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,multi users,SI,26,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,multi users,g,26,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,pocket,SI,9,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,pocket,g,9,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,slow walking,SI,1,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,slow walking,g,1,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,trolley,SI,7,0,0
+OxIOD_strict,one_exception,guarded_low_borrow,trolley,g,7,0,0
+OxIOD_strict,one_exception,low_motion_borrow,handbag,SI,7,0,0
+OxIOD_strict,one_exception,low_motion_borrow,handbag,g,7,0,0
+OxIOD_strict,one_exception,low_motion_borrow,handheld,SI,13,0,0
+OxIOD_strict,one_exception,low_motion_borrow,handheld,g,13,0,0
+OxIOD_strict,one_exception,low_motion_borrow,large scale,SI,22,0,0
+OxIOD_strict,one_exception,low_motion_borrow,large scale,g,22,0,0
+OxIOD_strict,one_exception,low_motion_borrow,multi users,SI,26,0,0
+OxIOD_strict,one_exception,low_motion_borrow,multi users,g,26,0,0
+OxIOD_strict,one_exception,low_motion_borrow,pocket,SI,9,0,0
+OxIOD_strict,one_exception,low_motion_borrow,pocket,g,9,0,0
+OxIOD_strict,one_exception,low_motion_borrow,slow walking,SI,1,0,0
+OxIOD_strict,one_exception,low_motion_borrow,slow walking,g,1,0,0
+OxIOD_strict,one_exception,low_motion_borrow,trolley,SI,7,0,0
+OxIOD_strict,one_exception,low_motion_borrow,trolley,g,7,0,0
+OxIOD_strict,one_exception,low_motion_defer,handbag,SI,7,0,0
+OxIOD_strict,one_exception,low_motion_defer,handbag,g,7,0,0
+OxIOD_strict,one_exception,low_motion_defer,handheld,SI,13,0,0
+OxIOD_strict,one_exception,low_motion_defer,handheld,g,13,0,0
+OxIOD_strict,one_exception,low_motion_defer,large scale,SI,22,0,0
+OxIOD_strict,one_exception,low_motion_defer,large scale,g,22,0,0
+OxIOD_strict,one_exception,low_motion_defer,multi users,SI,26,0,0
+OxIOD_strict,one_exception,low_motion_defer,multi users,g,26,0,0
+OxIOD_strict,one_exception,low_motion_defer,pocket,SI,9,0,0
+OxIOD_strict,one_exception,low_motion_defer,pocket,g,9,0,0
+OxIOD_strict,one_exception,low_motion_defer,slow walking,SI,1,0,0
+OxIOD_strict,one_exception,low_motion_defer,slow walking,g,1,0,0
+OxIOD_strict,one_exception,low_motion_defer,trolley,SI,7,0,0
+OxIOD_strict,one_exception,low_motion_defer,trolley,g,7,0,0
+OxIOD_strict,one_exception,record_A,handbag,SI,7,0,0
+OxIOD_strict,one_exception,record_A,handbag,g,7,0,0
+OxIOD_strict,one_exception,record_A,handheld,SI,13,0,0
+OxIOD_strict,one_exception,record_A,handheld,g,13,0,0
+OxIOD_strict,one_exception,record_A,large scale,SI,22,0,0
+OxIOD_strict,one_exception,record_A,large scale,g,22,0,0
+OxIOD_strict,one_exception,record_A,multi users,SI,26,0,0
+OxIOD_strict,one_exception,record_A,multi users,g,26,0,0
+OxIOD_strict,one_exception,record_A,pocket,SI,9,0,0
+OxIOD_strict,one_exception,record_A,pocket,g,9,0,0
+OxIOD_strict,one_exception,record_A,slow walking,SI,1,0,0
+OxIOD_strict,one_exception,record_A,slow walking,g,1,0,0
+OxIOD_strict,one_exception,record_A,trolley,SI,7,0,0
+OxIOD_strict,one_exception,record_A,trolley,g,7,0,0
+OxIOD_strict,one_exception,record_B,handbag,SI,7,0,0
+OxIOD_strict,one_exception,record_B,handbag,g,7,0,0
+OxIOD_strict,one_exception,record_B,handheld,SI,13,0,0
+OxIOD_strict,one_exception,record_B,handheld,g,13,0,0
+OxIOD_strict,one_exception,record_B,large scale,SI,22,0,0
+OxIOD_strict,one_exception,record_B,large scale,g,22,0,0
+OxIOD_strict,one_exception,record_B,multi users,SI,26,0,0
+OxIOD_strict,one_exception,record_B,multi users,g,26,0,0
+OxIOD_strict,one_exception,record_B,pocket,SI,9,0,0
+OxIOD_strict,one_exception,record_B,pocket,g,9,0,0
+OxIOD_strict,one_exception,record_B,slow walking,SI,1,0,0
+OxIOD_strict,one_exception,record_B,slow walking,g,1,0,0
+OxIOD_strict,one_exception,record_B,trolley,SI,7,0,0
+OxIOD_strict,one_exception,record_B,trolley,g,7,0,0
+OxIOD_strict,shared,bundle_median,handbag,SI,7,0,0
+OxIOD_strict,shared,bundle_median,handbag,g,7,0,0
+OxIOD_strict,shared,bundle_median,handheld,SI,13,0,0
+OxIOD_strict,shared,bundle_median,handheld,g,13,0,0
+OxIOD_strict,shared,bundle_median,large scale,SI,22,0,0
+OxIOD_strict,shared,bundle_median,large scale,g,22,0,0
+OxIOD_strict,shared,bundle_median,multi users,SI,26,0,0
+OxIOD_strict,shared,bundle_median,multi users,g,26,0,0
+OxIOD_strict,shared,bundle_median,pocket,SI,9,0,0
+OxIOD_strict,shared,bundle_median,pocket,g,9,0,0
+OxIOD_strict,shared,bundle_median,slow walking,SI,1,0,0
+OxIOD_strict,shared,bundle_median,slow walking,g,1,0,0
+OxIOD_strict,shared,bundle_median,trolley,SI,7,7,0
+OxIOD_strict,shared,bundle_median,trolley,g,7,0,0
+OxIOD_strict,shared,bundle_topgyro3,handbag,SI,7,0,0
+OxIOD_strict,shared,bundle_topgyro3,handbag,g,7,0,0
+OxIOD_strict,shared,bundle_topgyro3,handheld,SI,13,0,0
+OxIOD_strict,shared,bundle_topgyro3,handheld,g,13,0,0
+OxIOD_strict,shared,bundle_topgyro3,large scale,SI,22,0,0
+OxIOD_strict,shared,bundle_topgyro3,large scale,g,22,0,0
+OxIOD_strict,shared,bundle_topgyro3,multi users,SI,26,0,0
+OxIOD_strict,shared,bundle_topgyro3,multi users,g,26,0,0
+OxIOD_strict,shared,bundle_topgyro3,pocket,SI,9,0,0
+OxIOD_strict,shared,bundle_topgyro3,pocket,g,9,0,0
+OxIOD_strict,shared,bundle_topgyro3,slow walking,SI,1,0,0
+OxIOD_strict,shared,bundle_topgyro3,slow walking,g,1,0,0
+OxIOD_strict,shared,bundle_topgyro3,trolley,SI,7,7,0
+OxIOD_strict,shared,bundle_topgyro3,trolley,g,7,0,0
+OxIOD_strict,shared,guarded_low_borrow,handbag,SI,7,0,0
+OxIOD_strict,shared,guarded_low_borrow,handbag,g,7,0,0
+OxIOD_strict,shared,guarded_low_borrow,handheld,SI,13,0,0
+OxIOD_strict,shared,guarded_low_borrow,handheld,g,13,0,0
+OxIOD_strict,shared,guarded_low_borrow,large scale,SI,22,0,0
+OxIOD_strict,shared,guarded_low_borrow,large scale,g,22,0,0
+OxIOD_strict,shared,guarded_low_borrow,multi users,SI,26,0,0
+OxIOD_strict,shared,guarded_low_borrow,multi users,g,26,0,0
+OxIOD_strict,shared,guarded_low_borrow,pocket,SI,9,0,0
+OxIOD_strict,shared,guarded_low_borrow,pocket,g,9,0,0
+OxIOD_strict,shared,guarded_low_borrow,slow walking,SI,1,0,0
+OxIOD_strict,shared,guarded_low_borrow,slow walking,g,1,0,0
+OxIOD_strict,shared,guarded_low_borrow,trolley,SI,7,0,0
+OxIOD_strict,shared,guarded_low_borrow,trolley,g,7,0,0
+OxIOD_strict,shared,low_motion_borrow,handbag,SI,7,0,0
+OxIOD_strict,shared,low_motion_borrow,handbag,g,7,0,0
+OxIOD_strict,shared,low_motion_borrow,handheld,SI,13,0,0
+OxIOD_strict,shared,low_motion_borrow,handheld,g,13,0,0
+OxIOD_strict,shared,low_motion_borrow,large scale,SI,22,0,0
+OxIOD_strict,shared,low_motion_borrow,large scale,g,22,0,0
+OxIOD_strict,shared,low_motion_borrow,multi users,SI,26,0,0
+OxIOD_strict,shared,low_motion_borrow,multi users,g,26,0,0
+OxIOD_strict,shared,low_motion_borrow,pocket,SI,9,0,0
+OxIOD_strict,shared,low_motion_borrow,pocket,g,9,0,0
+OxIOD_strict,shared,low_motion_borrow,slow walking,SI,1,0,0
+OxIOD_strict,shared,low_motion_borrow,slow walking,g,1,0,0
+OxIOD_strict,shared,low_motion_borrow,trolley,SI,7,0,0
+OxIOD_strict,shared,low_motion_borrow,trolley,g,7,0,0
+OxIOD_strict,shared,low_motion_defer,handbag,SI,7,0,0
+OxIOD_strict,shared,low_motion_defer,handbag,g,7,0,0
+OxIOD_strict,shared,low_motion_defer,handheld,SI,13,0,0
+OxIOD_strict,shared,low_motion_defer,handheld,g,13,0,0
+OxIOD_strict,shared,low_motion_defer,large scale,SI,22,0,0
+OxIOD_strict,shared,low_motion_defer,large scale,g,22,0,0
+OxIOD_strict,shared,low_motion_defer,multi users,SI,26,0,0
+OxIOD_strict,shared,low_motion_defer,multi users,g,26,0,0
+OxIOD_strict,shared,low_motion_defer,pocket,SI,9,0,0
+OxIOD_strict,shared,low_motion_defer,pocket,g,9,0,0
+OxIOD_strict,shared,low_motion_defer,slow walking,SI,1,0,0
+OxIOD_strict,shared,low_motion_defer,slow walking,g,1,0,0
+OxIOD_strict,shared,low_motion_defer,trolley,SI,7,0,0
+OxIOD_strict,shared,low_motion_defer,trolley,g,7,0,0
+OxIOD_strict,shared,record_A,handbag,SI,7,0,0
+OxIOD_strict,shared,record_A,handbag,g,7,0,0
+OxIOD_strict,shared,record_A,handheld,SI,13,0,0
+OxIOD_strict,shared,record_A,handheld,g,13,0,0
+OxIOD_strict,shared,record_A,large scale,SI,22,0,0
+OxIOD_strict,shared,record_A,large scale,g,22,0,0
+OxIOD_strict,shared,record_A,multi users,SI,26,0,0
+OxIOD_strict,shared,record_A,multi users,g,26,0,0
+OxIOD_strict,shared,record_A,pocket,SI,9,0,0
+OxIOD_strict,shared,record_A,pocket,g,9,0,0
+OxIOD_strict,shared,record_A,slow walking,SI,1,0,0
+OxIOD_strict,shared,record_A,slow walking,g,1,0,0
+OxIOD_strict,shared,record_A,trolley,SI,7,0,0
+OxIOD_strict,shared,record_A,trolley,g,7,0,0
+OxIOD_strict,shared,record_B,handbag,SI,7,0,0
+OxIOD_strict,shared,record_B,handbag,g,7,0,0
+OxIOD_strict,shared,record_B,handheld,SI,13,0,0
+OxIOD_strict,shared,record_B,handheld,g,13,0,0
+OxIOD_strict,shared,record_B,large scale,SI,22,0,0
+OxIOD_strict,shared,record_B,large scale,g,22,0,0
+OxIOD_strict,shared,record_B,multi users,SI,26,0,0
+OxIOD_strict,shared,record_B,multi users,g,26,0,0
+OxIOD_strict,shared,record_B,pocket,SI,9,0,0
+OxIOD_strict,shared,record_B,pocket,g,9,0,0
+OxIOD_strict,shared,record_B,slow walking,SI,1,0,0
+OxIOD_strict,shared,record_B,slow walking,g,1,0,0
+OxIOD_strict,shared,record_B,trolley,SI,7,0,0
+OxIOD_strict,shared,record_B,trolley,g,7,0,0
+RIDI,exception_10pct,bundle_median,bag,SI,7,0,1
+RIDI,exception_10pct,bundle_median,bag,g,7,0,1
+RIDI,exception_10pct,bundle_median,bag1,SI,5,0,0
+RIDI,exception_10pct,bundle_median,bag1,g,5,0,0
+RIDI,exception_10pct,bundle_median,bag2,SI,4,0,0
+RIDI,exception_10pct,bundle_median,bag2,g,4,0,0
+RIDI,exception_10pct,bundle_median,body,SI,3,0,0
+RIDI,exception_10pct,bundle_median,body,g,3,0,0
+RIDI,exception_10pct,bundle_median,body1,SI,4,0,0
+RIDI,exception_10pct,bundle_median,body1,g,4,0,0
+RIDI,exception_10pct,bundle_median,body2,SI,1,0,0
+RIDI,exception_10pct,bundle_median,body2,g,1,0,0
+RIDI,exception_10pct,bundle_median,handheld,SI,5,0,0
+RIDI,exception_10pct,bundle_median,handheld,g,5,0,0
+RIDI,exception_10pct,bundle_median,handheld1,SI,8,0,0
+RIDI,exception_10pct,bundle_median,handheld1,g,8,0,0
+RIDI,exception_10pct,bundle_median,handheld2,SI,5,0,0
+RIDI,exception_10pct,bundle_median,handheld2,g,5,0,0
+RIDI,exception_10pct,bundle_median,leg,SI,5,0,0
+RIDI,exception_10pct,bundle_median,leg,g,5,0,0
+RIDI,exception_10pct,bundle_median,leg1,SI,4,0,0
+RIDI,exception_10pct,bundle_median,leg1,g,4,0,0
+RIDI,exception_10pct,bundle_median,lopata1,SI,1,0,0
+RIDI,exception_10pct,bundle_median,lopata1,g,1,0,0
+RIDI,exception_10pct,bundle_topgyro3,bag,SI,7,0,1
+RIDI,exception_10pct,bundle_topgyro3,bag,g,7,0,1
+RIDI,exception_10pct,bundle_topgyro3,bag1,SI,5,0,0
+RIDI,exception_10pct,bundle_topgyro3,bag1,g,5,0,0
+RIDI,exception_10pct,bundle_topgyro3,bag2,SI,4,0,0
+RIDI,exception_10pct,bundle_topgyro3,bag2,g,4,0,0
+RIDI,exception_10pct,bundle_topgyro3,body,SI,3,0,0
+RIDI,exception_10pct,bundle_topgyro3,body,g,3,0,0
+RIDI,exception_10pct,bundle_topgyro3,body1,SI,4,0,0
+RIDI,exception_10pct,bundle_topgyro3,body1,g,4,0,0
+RIDI,exception_10pct,bundle_topgyro3,body2,SI,1,0,0
+RIDI,exception_10pct,bundle_topgyro3,body2,g,1,0,0
+RIDI,exception_10pct,bundle_topgyro3,handheld,SI,5,0,0
+RIDI,exception_10pct,bundle_topgyro3,handheld,g,5,0,0
+RIDI,exception_10pct,bundle_topgyro3,handheld1,SI,8,0,0
+RIDI,exception_10pct,bundle_topgyro3,handheld1,g,8,0,0
+RIDI,exception_10pct,bundle_topgyro3,handheld2,SI,5,0,0
+RIDI,exception_10pct,bundle_topgyro3,handheld2,g,5,0,0
+RIDI,exception_10pct,bundle_topgyro3,leg,SI,5,0,0
+RIDI,exception_10pct,bundle_topgyro3,leg,g,5,0,0
+RIDI,exception_10pct,bundle_topgyro3,leg1,SI,4,0,0
+RIDI,exception_10pct,bundle_topgyro3,leg1,g,4,0,0
+RIDI,exception_10pct,bundle_topgyro3,lopata1,SI,1,0,0
+RIDI,exception_10pct,bundle_topgyro3,lopata1,g,1,0,0
+RIDI,exception_10pct,guarded_low_borrow,bag,SI,7,0,0
+RIDI,exception_10pct,guarded_low_borrow,bag,g,7,0,0
+RIDI,exception_10pct,guarded_low_borrow,bag1,SI,5,0,0
+RIDI,exception_10pct,guarded_low_borrow,bag1,g,5,0,0
+RIDI,exception_10pct,guarded_low_borrow,bag2,SI,4,0,0
+RIDI,exception_10pct,guarded_low_borrow,bag2,g,4,0,0
+RIDI,exception_10pct,guarded_low_borrow,body,SI,3,0,0
+RIDI,exception_10pct,guarded_low_borrow,body,g,3,0,0
+RIDI,exception_10pct,guarded_low_borrow,body1,SI,4,0,0
+RIDI,exception_10pct,guarded_low_borrow,body1,g,4,0,0
+RIDI,exception_10pct,guarded_low_borrow,body2,SI,1,0,0
+RIDI,exception_10pct,guarded_low_borrow,body2,g,1,0,0
+RIDI,exception_10pct,guarded_low_borrow,handheld,SI,5,0,0
+RIDI,exception_10pct,guarded_low_borrow,handheld,g,5,0,0
+RIDI,exception_10pct,guarded_low_borrow,handheld1,SI,8,0,0
+RIDI,exception_10pct,guarded_low_borrow,handheld1,g,8,0,0
+RIDI,exception_10pct,guarded_low_borrow,handheld2,SI,5,0,0
+RIDI,exception_10pct,guarded_low_borrow,handheld2,g,5,0,0
+RIDI,exception_10pct,guarded_low_borrow,leg,SI,5,0,0
+RIDI,exception_10pct,guarded_low_borrow,leg,g,5,0,0
+RIDI,exception_10pct,guarded_low_borrow,leg1,SI,4,0,0
+RIDI,exception_10pct,guarded_low_borrow,leg1,g,4,0,0
+RIDI,exception_10pct,guarded_low_borrow,lopata1,SI,1,0,0
+RIDI,exception_10pct,guarded_low_borrow,lopata1,g,1,0,0
+RIDI,exception_10pct,low_motion_borrow,bag,SI,7,0,0
+RIDI,exception_10pct,low_motion_borrow,bag,g,7,0,0
+RIDI,exception_10pct,low_motion_borrow,bag1,SI,5,0,0
+RIDI,exception_10pct,low_motion_borrow,bag1,g,5,0,0
+RIDI,exception_10pct,low_motion_borrow,bag2,SI,4,0,0
+RIDI,exception_10pct,low_motion_borrow,bag2,g,4,0,0
+RIDI,exception_10pct,low_motion_borrow,body,SI,3,0,0
+RIDI,exception_10pct,low_motion_borrow,body,g,3,0,0
+RIDI,exception_10pct,low_motion_borrow,body1,SI,4,0,0
+RIDI,exception_10pct,low_motion_borrow,body1,g,4,0,0
+RIDI,exception_10pct,low_motion_borrow,body2,SI,1,0,0
+RIDI,exception_10pct,low_motion_borrow,body2,g,1,0,0
+RIDI,exception_10pct,low_motion_borrow,handheld,SI,5,0,0
+RIDI,exception_10pct,low_motion_borrow,handheld,g,5,0,0
+RIDI,exception_10pct,low_motion_borrow,handheld1,SI,8,0,0
+RIDI,exception_10pct,low_motion_borrow,handheld1,g,8,0,0
+RIDI,exception_10pct,low_motion_borrow,handheld2,SI,5,0,0
+RIDI,exception_10pct,low_motion_borrow,handheld2,g,5,0,0
+RIDI,exception_10pct,low_motion_borrow,leg,SI,5,0,0
+RIDI,exception_10pct,low_motion_borrow,leg,g,5,0,0
+RIDI,exception_10pct,low_motion_borrow,leg1,SI,4,0,0
+RIDI,exception_10pct,low_motion_borrow,leg1,g,4,0,0
+RIDI,exception_10pct,low_motion_borrow,lopata1,SI,1,0,0
+RIDI,exception_10pct,low_motion_borrow,lopata1,g,1,0,0
+RIDI,exception_10pct,low_motion_defer,bag,SI,7,0,0
+RIDI,exception_10pct,low_motion_defer,bag,g,7,0,0
+RIDI,exception_10pct,low_motion_defer,bag1,SI,5,0,0
+RIDI,exception_10pct,low_motion_defer,bag1,g,5,0,0
+RIDI,exception_10pct,low_motion_defer,bag2,SI,4,0,0
+RIDI,exception_10pct,low_motion_defer,bag2,g,4,0,0
+RIDI,exception_10pct,low_motion_defer,body,SI,3,0,0
+RIDI,exception_10pct,low_motion_defer,body,g,3,0,0
+RIDI,exception_10pct,low_motion_defer,body1,SI,4,0,0
+RIDI,exception_10pct,low_motion_defer,body1,g,4,0,0
+RIDI,exception_10pct,low_motion_defer,body2,SI,1,0,0
+RIDI,exception_10pct,low_motion_defer,body2,g,1,0,0
+RIDI,exception_10pct,low_motion_defer,handheld,SI,5,0,0
+RIDI,exception_10pct,low_motion_defer,handheld,g,5,0,0
+RIDI,exception_10pct,low_motion_defer,handheld1,SI,8,0,0
+RIDI,exception_10pct,low_motion_defer,handheld1,g,8,0,0
+RIDI,exception_10pct,low_motion_defer,handheld2,SI,5,0,0
+RIDI,exception_10pct,low_motion_defer,handheld2,g,5,0,0
+RIDI,exception_10pct,low_motion_defer,leg,SI,5,0,0
+RIDI,exception_10pct,low_motion_defer,leg,g,5,0,0
+RIDI,exception_10pct,low_motion_defer,leg1,SI,4,0,0
+RIDI,exception_10pct,low_motion_defer,leg1,g,4,0,0
+RIDI,exception_10pct,low_motion_defer,lopata1,SI,1,0,0
+RIDI,exception_10pct,low_motion_defer,lopata1,g,1,0,0
+RIDI,exception_10pct,record_A,bag,SI,7,0,0
+RIDI,exception_10pct,record_A,bag,g,7,0,0
+RIDI,exception_10pct,record_A,bag1,SI,5,0,0
+RIDI,exception_10pct,record_A,bag1,g,5,0,0
+RIDI,exception_10pct,record_A,bag2,SI,4,0,0
+RIDI,exception_10pct,record_A,bag2,g,4,0,0
+RIDI,exception_10pct,record_A,body,SI,3,0,0
+RIDI,exception_10pct,record_A,body,g,3,0,0
+RIDI,exception_10pct,record_A,body1,SI,4,0,0
+RIDI,exception_10pct,record_A,body1,g,4,0,0
+RIDI,exception_10pct,record_A,body2,SI,1,0,0
+RIDI,exception_10pct,record_A,body2,g,1,0,0
+RIDI,exception_10pct,record_A,handheld,SI,5,0,0
+RIDI,exception_10pct,record_A,handheld,g,5,0,0
+RIDI,exception_10pct,record_A,handheld1,SI,8,0,0
+RIDI,exception_10pct,record_A,handheld1,g,8,0,0
+RIDI,exception_10pct,record_A,handheld2,SI,5,0,0
+RIDI,exception_10pct,record_A,handheld2,g,5,0,0
+RIDI,exception_10pct,record_A,leg,SI,5,0,0
+RIDI,exception_10pct,record_A,leg,g,5,0,0
+RIDI,exception_10pct,record_A,leg1,SI,4,0,0
+RIDI,exception_10pct,record_A,leg1,g,4,0,0
+RIDI,exception_10pct,record_A,lopata1,SI,1,0,0
+RIDI,exception_10pct,record_A,lopata1,g,1,0,0
+RIDI,exception_10pct,record_B,bag,SI,7,0,0
+RIDI,exception_10pct,record_B,bag,g,7,0,0
+RIDI,exception_10pct,record_B,bag1,SI,5,0,0
+RIDI,exception_10pct,record_B,bag1,g,5,0,0
+RIDI,exception_10pct,record_B,bag2,SI,4,0,0
+RIDI,exception_10pct,record_B,bag2,g,4,0,0
+RIDI,exception_10pct,record_B,body,SI,3,0,0
+RIDI,exception_10pct,record_B,body,g,3,0,0
+RIDI,exception_10pct,record_B,body1,SI,4,0,0
+RIDI,exception_10pct,record_B,body1,g,4,0,0
+RIDI,exception_10pct,record_B,body2,SI,1,0,0
+RIDI,exception_10pct,record_B,body2,g,1,0,0
+RIDI,exception_10pct,record_B,handheld,SI,5,0,0
+RIDI,exception_10pct,record_B,handheld,g,5,0,0
+RIDI,exception_10pct,record_B,handheld1,SI,8,0,0
+RIDI,exception_10pct,record_B,handheld1,g,8,0,0
+RIDI,exception_10pct,record_B,handheld2,SI,5,0,0
+RIDI,exception_10pct,record_B,handheld2,g,5,0,0
+RIDI,exception_10pct,record_B,leg,SI,5,0,0
+RIDI,exception_10pct,record_B,leg,g,5,0,0
+RIDI,exception_10pct,record_B,leg1,SI,4,0,0
+RIDI,exception_10pct,record_B,leg1,g,4,0,0
+RIDI,exception_10pct,record_B,lopata1,SI,1,0,0
+RIDI,exception_10pct,record_B,lopata1,g,1,0,0
+RIDI,exception_25pct,bundle_median,bag,SI,7,0,0
+RIDI,exception_25pct,bundle_median,bag,g,7,0,0
+RIDI,exception_25pct,bundle_median,bag1,SI,5,0,1
+RIDI,exception_25pct,bundle_median,bag1,g,5,0,1
+RIDI,exception_25pct,bundle_median,bag2,SI,4,0,0
+RIDI,exception_25pct,bundle_median,bag2,g,4,0,0
+RIDI,exception_25pct,bundle_median,body,SI,3,0,0
+RIDI,exception_25pct,bundle_median,body,g,3,0,0
+RIDI,exception_25pct,bundle_median,body1,SI,4,0,0
+RIDI,exception_25pct,bundle_median,body1,g,4,0,0
+RIDI,exception_25pct,bundle_median,body2,SI,1,0,0
+RIDI,exception_25pct,bundle_median,body2,g,1,0,0
+RIDI,exception_25pct,bundle_median,handheld,SI,5,0,0
+RIDI,exception_25pct,bundle_median,handheld,g,5,0,0
+RIDI,exception_25pct,bundle_median,handheld1,SI,8,0,0
+RIDI,exception_25pct,bundle_median,handheld1,g,8,0,0
+RIDI,exception_25pct,bundle_median,handheld2,SI,5,0,0
+RIDI,exception_25pct,bundle_median,handheld2,g,5,0,0
+RIDI,exception_25pct,bundle_median,leg,SI,5,0,1
+RIDI,exception_25pct,bundle_median,leg,g,5,0,1
+RIDI,exception_25pct,bundle_median,leg1,SI,4,0,0
+RIDI,exception_25pct,bundle_median,leg1,g,4,0,0
+RIDI,exception_25pct,bundle_median,lopata1,SI,1,0,0
+RIDI,exception_25pct,bundle_median,lopata1,g,1,0,0
+RIDI,exception_25pct,bundle_topgyro3,bag,SI,7,0,0
+RIDI,exception_25pct,bundle_topgyro3,bag,g,7,0,0
+RIDI,exception_25pct,bundle_topgyro3,bag1,SI,5,0,1
+RIDI,exception_25pct,bundle_topgyro3,bag1,g,5,0,1
+RIDI,exception_25pct,bundle_topgyro3,bag2,SI,4,0,0
+RIDI,exception_25pct,bundle_topgyro3,bag2,g,4,0,0
+RIDI,exception_25pct,bundle_topgyro3,body,SI,3,0,0
+RIDI,exception_25pct,bundle_topgyro3,body,g,3,0,0
+RIDI,exception_25pct,bundle_topgyro3,body1,SI,4,0,0
+RIDI,exception_25pct,bundle_topgyro3,body1,g,4,0,0
+RIDI,exception_25pct,bundle_topgyro3,body2,SI,1,0,0
+RIDI,exception_25pct,bundle_topgyro3,body2,g,1,0,0
+RIDI,exception_25pct,bundle_topgyro3,handheld,SI,5,0,0
+RIDI,exception_25pct,bundle_topgyro3,handheld,g,5,0,0
+RIDI,exception_25pct,bundle_topgyro3,handheld1,SI,8,0,0
+RIDI,exception_25pct,bundle_topgyro3,handheld1,g,8,0,0
+RIDI,exception_25pct,bundle_topgyro3,handheld2,SI,5,0,0
+RIDI,exception_25pct,bundle_topgyro3,handheld2,g,5,0,0
+RIDI,exception_25pct,bundle_topgyro3,leg,SI,5,0,1
+RIDI,exception_25pct,bundle_topgyro3,leg,g,5,0,1
+RIDI,exception_25pct,bundle_topgyro3,leg1,SI,4,0,0
+RIDI,exception_25pct,bundle_topgyro3,leg1,g,4,0,0
+RIDI,exception_25pct,bundle_topgyro3,lopata1,SI,1,0,0
+RIDI,exception_25pct,bundle_topgyro3,lopata1,g,1,0,0
+RIDI,exception_25pct,guarded_low_borrow,bag,SI,7,0,0
+RIDI,exception_25pct,guarded_low_borrow,bag,g,7,0,0
+RIDI,exception_25pct,guarded_low_borrow,bag1,SI,5,0,0
+RIDI,exception_25pct,guarded_low_borrow,bag1,g,5,0,0
+RIDI,exception_25pct,guarded_low_borrow,bag2,SI,4,0,0
+RIDI,exception_25pct,guarded_low_borrow,bag2,g,4,0,0
+RIDI,exception_25pct,guarded_low_borrow,body,SI,3,0,0
+RIDI,exception_25pct,guarded_low_borrow,body,g,3,0,0
+RIDI,exception_25pct,guarded_low_borrow,body1,SI,4,0,0
+RIDI,exception_25pct,guarded_low_borrow,body1,g,4,0,0
+RIDI,exception_25pct,guarded_low_borrow,body2,SI,1,0,0
+RIDI,exception_25pct,guarded_low_borrow,body2,g,1,0,0
+RIDI,exception_25pct,guarded_low_borrow,handheld,SI,5,0,0
+RIDI,exception_25pct,guarded_low_borrow,handheld,g,5,0,0
+RIDI,exception_25pct,guarded_low_borrow,handheld1,SI,8,0,0
+RIDI,exception_25pct,guarded_low_borrow,handheld1,g,8,0,0
+RIDI,exception_25pct,guarded_low_borrow,handheld2,SI,5,0,0
+RIDI,exception_25pct,guarded_low_borrow,handheld2,g,5,0,0
+RIDI,exception_25pct,guarded_low_borrow,leg,SI,5,0,0
+RIDI,exception_25pct,guarded_low_borrow,leg,g,5,0,0
+RIDI,exception_25pct,guarded_low_borrow,leg1,SI,4,0,0
+RIDI,exception_25pct,guarded_low_borrow,leg1,g,4,0,0
+RIDI,exception_25pct,guarded_low_borrow,lopata1,SI,1,0,0
+RIDI,exception_25pct,guarded_low_borrow,lopata1,g,1,0,0
+RIDI,exception_25pct,low_motion_borrow,bag,SI,7,0,0
+RIDI,exception_25pct,low_motion_borrow,bag,g,7,0,0
+RIDI,exception_25pct,low_motion_borrow,bag1,SI,5,0,0
+RIDI,exception_25pct,low_motion_borrow,bag1,g,5,0,0
+RIDI,exception_25pct,low_motion_borrow,bag2,SI,4,0,0
+RIDI,exception_25pct,low_motion_borrow,bag2,g,4,0,0
+RIDI,exception_25pct,low_motion_borrow,body,SI,3,0,0
+RIDI,exception_25pct,low_motion_borrow,body,g,3,0,0
+RIDI,exception_25pct,low_motion_borrow,body1,SI,4,0,0
+RIDI,exception_25pct,low_motion_borrow,body1,g,4,0,0
+RIDI,exception_25pct,low_motion_borrow,body2,SI,1,0,0
+RIDI,exception_25pct,low_motion_borrow,body2,g,1,0,0
+RIDI,exception_25pct,low_motion_borrow,handheld,SI,5,0,0
+RIDI,exception_25pct,low_motion_borrow,handheld,g,5,0,0
+RIDI,exception_25pct,low_motion_borrow,handheld1,SI,8,0,0
+RIDI,exception_25pct,low_motion_borrow,handheld1,g,8,0,0
+RIDI,exception_25pct,low_motion_borrow,handheld2,SI,5,0,0
+RIDI,exception_25pct,low_motion_borrow,handheld2,g,5,0,0
+RIDI,exception_25pct,low_motion_borrow,leg,SI,5,0,0
+RIDI,exception_25pct,low_motion_borrow,leg,g,5,0,0
+RIDI,exception_25pct,low_motion_borrow,leg1,SI,4,0,0
+RIDI,exception_25pct,low_motion_borrow,leg1,g,4,0,0
+RIDI,exception_25pct,low_motion_borrow,lopata1,SI,1,0,0
+RIDI,exception_25pct,low_motion_borrow,lopata1,g,1,0,0
+RIDI,exception_25pct,low_motion_defer,bag,SI,7,0,0
+RIDI,exception_25pct,low_motion_defer,bag,g,7,0,0
+RIDI,exception_25pct,low_motion_defer,bag1,SI,5,0,0
+RIDI,exception_25pct,low_motion_defer,bag1,g,5,0,0
+RIDI,exception_25pct,low_motion_defer,bag2,SI,4,0,0
+RIDI,exception_25pct,low_motion_defer,bag2,g,4,0,0
+RIDI,exception_25pct,low_motion_defer,body,SI,3,0,0
+RIDI,exception_25pct,low_motion_defer,body,g,3,0,0
+RIDI,exception_25pct,low_motion_defer,body1,SI,4,0,0
+RIDI,exception_25pct,low_motion_defer,body1,g,4,0,0
+RIDI,exception_25pct,low_motion_defer,body2,SI,1,0,0
+RIDI,exception_25pct,low_motion_defer,body2,g,1,0,0
+RIDI,exception_25pct,low_motion_defer,handheld,SI,5,0,0
+RIDI,exception_25pct,low_motion_defer,handheld,g,5,0,0
+RIDI,exception_25pct,low_motion_defer,handheld1,SI,8,0,0
+RIDI,exception_25pct,low_motion_defer,handheld1,g,8,0,0
+RIDI,exception_25pct,low_motion_defer,handheld2,SI,5,0,0
+RIDI,exception_25pct,low_motion_defer,handheld2,g,5,0,0
+RIDI,exception_25pct,low_motion_defer,leg,SI,5,0,0
+RIDI,exception_25pct,low_motion_defer,leg,g,5,0,0
+RIDI,exception_25pct,low_motion_defer,leg1,SI,4,0,0
+RIDI,exception_25pct,low_motion_defer,leg1,g,4,0,0
+RIDI,exception_25pct,low_motion_defer,lopata1,SI,1,0,0
+RIDI,exception_25pct,low_motion_defer,lopata1,g,1,0,0
+RIDI,exception_25pct,record_A,bag,SI,7,0,0
+RIDI,exception_25pct,record_A,bag,g,7,0,0
+RIDI,exception_25pct,record_A,bag1,SI,5,0,0
+RIDI,exception_25pct,record_A,bag1,g,5,0,0
+RIDI,exception_25pct,record_A,bag2,SI,4,0,0
+RIDI,exception_25pct,record_A,bag2,g,4,0,0
+RIDI,exception_25pct,record_A,body,SI,3,0,0
+RIDI,exception_25pct,record_A,body,g,3,0,0
+RIDI,exception_25pct,record_A,body1,SI,4,0,0
+RIDI,exception_25pct,record_A,body1,g,4,0,0
+RIDI,exception_25pct,record_A,body2,SI,1,0,0
+RIDI,exception_25pct,record_A,body2,g,1,0,0
+RIDI,exception_25pct,record_A,handheld,SI,5,0,0
+RIDI,exception_25pct,record_A,handheld,g,5,0,0
+RIDI,exception_25pct,record_A,handheld1,SI,8,0,0
+RIDI,exception_25pct,record_A,handheld1,g,8,0,0
+RIDI,exception_25pct,record_A,handheld2,SI,5,0,0
+RIDI,exception_25pct,record_A,handheld2,g,5,0,0
+RIDI,exception_25pct,record_A,leg,SI,5,0,0
+RIDI,exception_25pct,record_A,leg,g,5,0,0
+RIDI,exception_25pct,record_A,leg1,SI,4,0,0
+RIDI,exception_25pct,record_A,leg1,g,4,0,0
+RIDI,exception_25pct,record_A,lopata1,SI,1,0,0
+RIDI,exception_25pct,record_A,lopata1,g,1,0,0
+RIDI,exception_25pct,record_B,bag,SI,7,0,0
+RIDI,exception_25pct,record_B,bag,g,7,0,0
+RIDI,exception_25pct,record_B,bag1,SI,5,0,0
+RIDI,exception_25pct,record_B,bag1,g,5,0,0
+RIDI,exception_25pct,record_B,bag2,SI,4,0,0
+RIDI,exception_25pct,record_B,bag2,g,4,0,0
+RIDI,exception_25pct,record_B,body,SI,3,0,0
+RIDI,exception_25pct,record_B,body,g,3,0,0
+RIDI,exception_25pct,record_B,body1,SI,4,0,0
+RIDI,exception_25pct,record_B,body1,g,4,0,0
+RIDI,exception_25pct,record_B,body2,SI,1,0,0
+RIDI,exception_25pct,record_B,body2,g,1,0,0
+RIDI,exception_25pct,record_B,handheld,SI,5,0,0
+RIDI,exception_25pct,record_B,handheld,g,5,0,0
+RIDI,exception_25pct,record_B,handheld1,SI,8,0,0
+RIDI,exception_25pct,record_B,handheld1,g,8,0,0
+RIDI,exception_25pct,record_B,handheld2,SI,5,0,0
+RIDI,exception_25pct,record_B,handheld2,g,5,0,0
+RIDI,exception_25pct,record_B,leg,SI,5,0,0
+RIDI,exception_25pct,record_B,leg,g,5,0,0
+RIDI,exception_25pct,record_B,leg1,SI,4,0,0
+RIDI,exception_25pct,record_B,leg1,g,4,0,0
+RIDI,exception_25pct,record_B,lopata1,SI,1,0,0
+RIDI,exception_25pct,record_B,lopata1,g,1,0,0
+RIDI,exception_50pct,bundle_median,bag,SI,7,0,0
+RIDI,exception_50pct,bundle_median,bag,g,7,0,0
+RIDI,exception_50pct,bundle_median,bag1,SI,5,0,1
+RIDI,exception_50pct,bundle_median,bag1,g,5,0,1
+RIDI,exception_50pct,bundle_median,bag2,SI,4,0,0
+RIDI,exception_50pct,bundle_median,bag2,g,4,0,0
+RIDI,exception_50pct,bundle_median,body,SI,3,0,0
+RIDI,exception_50pct,bundle_median,body,g,3,0,0
+RIDI,exception_50pct,bundle_median,body1,SI,4,0,0
+RIDI,exception_50pct,bundle_median,body1,g,4,0,0
+RIDI,exception_50pct,bundle_median,body2,SI,1,0,0
+RIDI,exception_50pct,bundle_median,body2,g,1,0,0
+RIDI,exception_50pct,bundle_median,handheld,SI,5,0,0
+RIDI,exception_50pct,bundle_median,handheld,g,5,0,0
+RIDI,exception_50pct,bundle_median,handheld1,SI,8,0,2
+RIDI,exception_50pct,bundle_median,handheld1,g,8,0,2
+RIDI,exception_50pct,bundle_median,handheld2,SI,5,0,0
+RIDI,exception_50pct,bundle_median,handheld2,g,5,0,0
+RIDI,exception_50pct,bundle_median,leg,SI,5,0,1
+RIDI,exception_50pct,bundle_median,leg,g,5,0,1
+RIDI,exception_50pct,bundle_median,leg1,SI,4,0,1
+RIDI,exception_50pct,bundle_median,leg1,g,4,0,1
+RIDI,exception_50pct,bundle_median,lopata1,SI,1,0,0
+RIDI,exception_50pct,bundle_median,lopata1,g,1,0,0
+RIDI,exception_50pct,bundle_topgyro3,bag,SI,7,0,0
+RIDI,exception_50pct,bundle_topgyro3,bag,g,7,0,0
+RIDI,exception_50pct,bundle_topgyro3,bag1,SI,5,0,1
+RIDI,exception_50pct,bundle_topgyro3,bag1,g,5,0,1
+RIDI,exception_50pct,bundle_topgyro3,bag2,SI,4,0,0
+RIDI,exception_50pct,bundle_topgyro3,bag2,g,4,0,0
+RIDI,exception_50pct,bundle_topgyro3,body,SI,3,0,0
+RIDI,exception_50pct,bundle_topgyro3,body,g,3,0,0
+RIDI,exception_50pct,bundle_topgyro3,body1,SI,4,0,0
+RIDI,exception_50pct,bundle_topgyro3,body1,g,4,0,0
+RIDI,exception_50pct,bundle_topgyro3,body2,SI,1,0,0
+RIDI,exception_50pct,bundle_topgyro3,body2,g,1,0,0
+RIDI,exception_50pct,bundle_topgyro3,handheld,SI,5,0,0
+RIDI,exception_50pct,bundle_topgyro3,handheld,g,5,0,0
+RIDI,exception_50pct,bundle_topgyro3,handheld1,SI,8,0,2
+RIDI,exception_50pct,bundle_topgyro3,handheld1,g,8,0,2
+RIDI,exception_50pct,bundle_topgyro3,handheld2,SI,5,0,0
+RIDI,exception_50pct,bundle_topgyro3,handheld2,g,5,0,0
+RIDI,exception_50pct,bundle_topgyro3,leg,SI,5,0,1
+RIDI,exception_50pct,bundle_topgyro3,leg,g,5,0,1
+RIDI,exception_50pct,bundle_topgyro3,leg1,SI,4,0,1
+RIDI,exception_50pct,bundle_topgyro3,leg1,g,4,0,1
+RIDI,exception_50pct,bundle_topgyro3,lopata1,SI,1,0,0
+RIDI,exception_50pct,bundle_topgyro3,lopata1,g,1,0,0
+RIDI,exception_50pct,guarded_low_borrow,bag,SI,7,0,0
+RIDI,exception_50pct,guarded_low_borrow,bag,g,7,0,0
+RIDI,exception_50pct,guarded_low_borrow,bag1,SI,5,0,0
+RIDI,exception_50pct,guarded_low_borrow,bag1,g,5,0,0
+RIDI,exception_50pct,guarded_low_borrow,bag2,SI,4,0,0
+RIDI,exception_50pct,guarded_low_borrow,bag2,g,4,0,0
+RIDI,exception_50pct,guarded_low_borrow,body,SI,3,0,0
+RIDI,exception_50pct,guarded_low_borrow,body,g,3,0,0
+RIDI,exception_50pct,guarded_low_borrow,body1,SI,4,0,0
+RIDI,exception_50pct,guarded_low_borrow,body1,g,4,0,0
+RIDI,exception_50pct,guarded_low_borrow,body2,SI,1,0,0
+RIDI,exception_50pct,guarded_low_borrow,body2,g,1,0,0
+RIDI,exception_50pct,guarded_low_borrow,handheld,SI,5,0,0
+RIDI,exception_50pct,guarded_low_borrow,handheld,g,5,0,0
+RIDI,exception_50pct,guarded_low_borrow,handheld1,SI,8,0,0
+RIDI,exception_50pct,guarded_low_borrow,handheld1,g,8,0,0
+RIDI,exception_50pct,guarded_low_borrow,handheld2,SI,5,0,0
+RIDI,exception_50pct,guarded_low_borrow,handheld2,g,5,0,0
+RIDI,exception_50pct,guarded_low_borrow,leg,SI,5,0,0
+RIDI,exception_50pct,guarded_low_borrow,leg,g,5,0,0
+RIDI,exception_50pct,guarded_low_borrow,leg1,SI,4,0,0
+RIDI,exception_50pct,guarded_low_borrow,leg1,g,4,0,0
+RIDI,exception_50pct,guarded_low_borrow,lopata1,SI,1,0,0
+RIDI,exception_50pct,guarded_low_borrow,lopata1,g,1,0,0
+RIDI,exception_50pct,low_motion_borrow,bag,SI,7,0,0
+RIDI,exception_50pct,low_motion_borrow,bag,g,7,0,0
+RIDI,exception_50pct,low_motion_borrow,bag1,SI,5,0,0
+RIDI,exception_50pct,low_motion_borrow,bag1,g,5,0,0
+RIDI,exception_50pct,low_motion_borrow,bag2,SI,4,0,0
+RIDI,exception_50pct,low_motion_borrow,bag2,g,4,0,0
+RIDI,exception_50pct,low_motion_borrow,body,SI,3,0,0
+RIDI,exception_50pct,low_motion_borrow,body,g,3,0,0
+RIDI,exception_50pct,low_motion_borrow,body1,SI,4,0,0
+RIDI,exception_50pct,low_motion_borrow,body1,g,4,0,0
+RIDI,exception_50pct,low_motion_borrow,body2,SI,1,0,0
+RIDI,exception_50pct,low_motion_borrow,body2,g,1,0,0
+RIDI,exception_50pct,low_motion_borrow,handheld,SI,5,0,0
+RIDI,exception_50pct,low_motion_borrow,handheld,g,5,0,0
+RIDI,exception_50pct,low_motion_borrow,handheld1,SI,8,0,0
+RIDI,exception_50pct,low_motion_borrow,handheld1,g,8,0,0
+RIDI,exception_50pct,low_motion_borrow,handheld2,SI,5,0,0
+RIDI,exception_50pct,low_motion_borrow,handheld2,g,5,0,0
+RIDI,exception_50pct,low_motion_borrow,leg,SI,5,0,0
+RIDI,exception_50pct,low_motion_borrow,leg,g,5,0,0
+RIDI,exception_50pct,low_motion_borrow,leg1,SI,4,0,0
+RIDI,exception_50pct,low_motion_borrow,leg1,g,4,0,0
+RIDI,exception_50pct,low_motion_borrow,lopata1,SI,1,0,0
+RIDI,exception_50pct,low_motion_borrow,lopata1,g,1,0,0
+RIDI,exception_50pct,low_motion_defer,bag,SI,7,0,0
+RIDI,exception_50pct,low_motion_defer,bag,g,7,0,0
+RIDI,exception_50pct,low_motion_defer,bag1,SI,5,0,0
+RIDI,exception_50pct,low_motion_defer,bag1,g,5,0,0
+RIDI,exception_50pct,low_motion_defer,bag2,SI,4,0,0
+RIDI,exception_50pct,low_motion_defer,bag2,g,4,0,0
+RIDI,exception_50pct,low_motion_defer,body,SI,3,0,0
+RIDI,exception_50pct,low_motion_defer,body,g,3,0,0
+RIDI,exception_50pct,low_motion_defer,body1,SI,4,0,0
+RIDI,exception_50pct,low_motion_defer,body1,g,4,0,0
+RIDI,exception_50pct,low_motion_defer,body2,SI,1,0,0
+RIDI,exception_50pct,low_motion_defer,body2,g,1,0,0
+RIDI,exception_50pct,low_motion_defer,handheld,SI,5,0,0
+RIDI,exception_50pct,low_motion_defer,handheld,g,5,0,0
+RIDI,exception_50pct,low_motion_defer,handheld1,SI,8,0,0
+RIDI,exception_50pct,low_motion_defer,handheld1,g,8,0,0
+RIDI,exception_50pct,low_motion_defer,handheld2,SI,5,0,0
+RIDI,exception_50pct,low_motion_defer,handheld2,g,5,0,0
+RIDI,exception_50pct,low_motion_defer,leg,SI,5,0,0
+RIDI,exception_50pct,low_motion_defer,leg,g,5,0,0
+RIDI,exception_50pct,low_motion_defer,leg1,SI,4,0,0
+RIDI,exception_50pct,low_motion_defer,leg1,g,4,0,0
+RIDI,exception_50pct,low_motion_defer,lopata1,SI,1,0,0
+RIDI,exception_50pct,low_motion_defer,lopata1,g,1,0,0
+RIDI,exception_50pct,record_A,bag,SI,7,0,0
+RIDI,exception_50pct,record_A,bag,g,7,0,0
+RIDI,exception_50pct,record_A,bag1,SI,5,0,0
+RIDI,exception_50pct,record_A,bag1,g,5,0,0
+RIDI,exception_50pct,record_A,bag2,SI,4,0,0
+RIDI,exception_50pct,record_A,bag2,g,4,0,0
+RIDI,exception_50pct,record_A,body,SI,3,0,0
+RIDI,exception_50pct,record_A,body,g,3,0,0
+RIDI,exception_50pct,record_A,body1,SI,4,0,0
+RIDI,exception_50pct,record_A,body1,g,4,0,0
+RIDI,exception_50pct,record_A,body2,SI,1,0,0
+RIDI,exception_50pct,record_A,body2,g,1,0,0
+RIDI,exception_50pct,record_A,handheld,SI,5,0,0
+RIDI,exception_50pct,record_A,handheld,g,5,0,0
+RIDI,exception_50pct,record_A,handheld1,SI,8,0,0
+RIDI,exception_50pct,record_A,handheld1,g,8,0,0
+RIDI,exception_50pct,record_A,handheld2,SI,5,0,0
+RIDI,exception_50pct,record_A,handheld2,g,5,0,0
+RIDI,exception_50pct,record_A,leg,SI,5,0,0
+RIDI,exception_50pct,record_A,leg,g,5,0,0
+RIDI,exception_50pct,record_A,leg1,SI,4,0,0
+RIDI,exception_50pct,record_A,leg1,g,4,0,0
+RIDI,exception_50pct,record_A,lopata1,SI,1,0,0
+RIDI,exception_50pct,record_A,lopata1,g,1,0,0
+RIDI,exception_50pct,record_B,bag,SI,7,0,0
+RIDI,exception_50pct,record_B,bag,g,7,0,0
+RIDI,exception_50pct,record_B,bag1,SI,5,0,0
+RIDI,exception_50pct,record_B,bag1,g,5,0,0
+RIDI,exception_50pct,record_B,bag2,SI,4,0,0
+RIDI,exception_50pct,record_B,bag2,g,4,0,0
+RIDI,exception_50pct,record_B,body,SI,3,0,0
+RIDI,exception_50pct,record_B,body,g,3,0,0
+RIDI,exception_50pct,record_B,body1,SI,4,0,0
+RIDI,exception_50pct,record_B,body1,g,4,0,0
+RIDI,exception_50pct,record_B,body2,SI,1,0,0
+RIDI,exception_50pct,record_B,body2,g,1,0,0
+RIDI,exception_50pct,record_B,handheld,SI,5,0,0
+RIDI,exception_50pct,record_B,handheld,g,5,0,0
+RIDI,exception_50pct,record_B,handheld1,SI,8,0,0
+RIDI,exception_50pct,record_B,handheld1,g,8,0,0
+RIDI,exception_50pct,record_B,handheld2,SI,5,0,0
+RIDI,exception_50pct,record_B,handheld2,g,5,0,0
+RIDI,exception_50pct,record_B,leg,SI,5,0,0
+RIDI,exception_50pct,record_B,leg,g,5,0,0
+RIDI,exception_50pct,record_B,leg1,SI,4,0,0
+RIDI,exception_50pct,record_B,leg1,g,4,0,0
+RIDI,exception_50pct,record_B,lopata1,SI,1,0,0
+RIDI,exception_50pct,record_B,lopata1,g,1,0,0
+RIDI,independent_half,bundle_median,bag,SI,7,0,6
+RIDI,independent_half,bundle_median,bag,g,7,0,4
+RIDI,independent_half,bundle_median,bag1,SI,5,0,1
+RIDI,independent_half,bundle_median,bag1,g,5,0,1
+RIDI,independent_half,bundle_median,bag2,SI,4,0,1
+RIDI,independent_half,bundle_median,bag2,g,4,0,1
+RIDI,independent_half,bundle_median,body,SI,3,0,0
+RIDI,independent_half,bundle_median,body,g,3,0,0
+RIDI,independent_half,bundle_median,body1,SI,4,0,0
+RIDI,independent_half,bundle_median,body1,g,4,0,0
+RIDI,independent_half,bundle_median,body2,SI,1,0,1
+RIDI,independent_half,bundle_median,body2,g,1,0,1
+RIDI,independent_half,bundle_median,handheld,SI,5,0,0
+RIDI,independent_half,bundle_median,handheld,g,5,0,0
+RIDI,independent_half,bundle_median,handheld1,SI,8,0,3
+RIDI,independent_half,bundle_median,handheld1,g,8,0,2
+RIDI,independent_half,bundle_median,handheld2,SI,5,0,4
+RIDI,independent_half,bundle_median,handheld2,g,5,0,3
+RIDI,independent_half,bundle_median,leg,SI,5,0,1
+RIDI,independent_half,bundle_median,leg,g,5,0,1
+RIDI,independent_half,bundle_median,leg1,SI,4,0,3
+RIDI,independent_half,bundle_median,leg1,g,4,0,3
+RIDI,independent_half,bundle_median,lopata1,SI,1,0,0
+RIDI,independent_half,bundle_median,lopata1,g,1,0,0
+RIDI,independent_half,bundle_topgyro3,bag,SI,7,0,4
+RIDI,independent_half,bundle_topgyro3,bag,g,7,0,4
+RIDI,independent_half,bundle_topgyro3,bag1,SI,5,0,1
+RIDI,independent_half,bundle_topgyro3,bag1,g,5,0,1
+RIDI,independent_half,bundle_topgyro3,bag2,SI,4,0,1
+RIDI,independent_half,bundle_topgyro3,bag2,g,4,0,1
+RIDI,independent_half,bundle_topgyro3,body,SI,3,0,0
+RIDI,independent_half,bundle_topgyro3,body,g,3,0,0
+RIDI,independent_half,bundle_topgyro3,body1,SI,4,0,3
+RIDI,independent_half,bundle_topgyro3,body1,g,4,0,3
+RIDI,independent_half,bundle_topgyro3,body2,SI,1,0,0
+RIDI,independent_half,bundle_topgyro3,body2,g,1,0,0
+RIDI,independent_half,bundle_topgyro3,handheld,SI,5,0,0
+RIDI,independent_half,bundle_topgyro3,handheld,g,5,0,0
+RIDI,independent_half,bundle_topgyro3,handheld1,SI,8,0,6
+RIDI,independent_half,bundle_topgyro3,handheld1,g,8,0,6
+RIDI,independent_half,bundle_topgyro3,handheld2,SI,5,0,3
+RIDI,independent_half,bundle_topgyro3,handheld2,g,5,0,3
+RIDI,independent_half,bundle_topgyro3,leg,SI,5,0,1
+RIDI,independent_half,bundle_topgyro3,leg,g,5,0,1
+RIDI,independent_half,bundle_topgyro3,leg1,SI,4,0,1
+RIDI,independent_half,bundle_topgyro3,leg1,g,4,0,1
+RIDI,independent_half,bundle_topgyro3,lopata1,SI,1,0,0
+RIDI,independent_half,bundle_topgyro3,lopata1,g,1,0,0
+RIDI,independent_half,guarded_low_borrow,bag,SI,7,0,0
+RIDI,independent_half,guarded_low_borrow,bag,g,7,0,0
+RIDI,independent_half,guarded_low_borrow,bag1,SI,5,0,0
+RIDI,independent_half,guarded_low_borrow,bag1,g,5,0,0
+RIDI,independent_half,guarded_low_borrow,bag2,SI,4,0,0
+RIDI,independent_half,guarded_low_borrow,bag2,g,4,0,0
+RIDI,independent_half,guarded_low_borrow,body,SI,3,0,0
+RIDI,independent_half,guarded_low_borrow,body,g,3,0,0
+RIDI,independent_half,guarded_low_borrow,body1,SI,4,0,0
+RIDI,independent_half,guarded_low_borrow,body1,g,4,0,0
+RIDI,independent_half,guarded_low_borrow,body2,SI,1,0,0
+RIDI,independent_half,guarded_low_borrow,body2,g,1,0,0
+RIDI,independent_half,guarded_low_borrow,handheld,SI,5,0,0
+RIDI,independent_half,guarded_low_borrow,handheld,g,5,0,0
+RIDI,independent_half,guarded_low_borrow,handheld1,SI,8,0,0
+RIDI,independent_half,guarded_low_borrow,handheld1,g,8,0,0
+RIDI,independent_half,guarded_low_borrow,handheld2,SI,5,0,0
+RIDI,independent_half,guarded_low_borrow,handheld2,g,5,0,0
+RIDI,independent_half,guarded_low_borrow,leg,SI,5,0,0
+RIDI,independent_half,guarded_low_borrow,leg,g,5,0,0
+RIDI,independent_half,guarded_low_borrow,leg1,SI,4,0,0
+RIDI,independent_half,guarded_low_borrow,leg1,g,4,0,0
+RIDI,independent_half,guarded_low_borrow,lopata1,SI,1,0,0
+RIDI,independent_half,guarded_low_borrow,lopata1,g,1,0,0
+RIDI,independent_half,low_motion_borrow,bag,SI,7,0,0
+RIDI,independent_half,low_motion_borrow,bag,g,7,0,0
+RIDI,independent_half,low_motion_borrow,bag1,SI,5,0,0
+RIDI,independent_half,low_motion_borrow,bag1,g,5,0,0
+RIDI,independent_half,low_motion_borrow,bag2,SI,4,0,0
+RIDI,independent_half,low_motion_borrow,bag2,g,4,0,0
+RIDI,independent_half,low_motion_borrow,body,SI,3,0,0
+RIDI,independent_half,low_motion_borrow,body,g,3,0,0
+RIDI,independent_half,low_motion_borrow,body1,SI,4,0,0
+RIDI,independent_half,low_motion_borrow,body1,g,4,0,0
+RIDI,independent_half,low_motion_borrow,body2,SI,1,0,0
+RIDI,independent_half,low_motion_borrow,body2,g,1,0,0
+RIDI,independent_half,low_motion_borrow,handheld,SI,5,0,0
+RIDI,independent_half,low_motion_borrow,handheld,g,5,0,0
+RIDI,independent_half,low_motion_borrow,handheld1,SI,8,0,0
+RIDI,independent_half,low_motion_borrow,handheld1,g,8,0,0
+RIDI,independent_half,low_motion_borrow,handheld2,SI,5,0,0
+RIDI,independent_half,low_motion_borrow,handheld2,g,5,0,0
+RIDI,independent_half,low_motion_borrow,leg,SI,5,0,0
+RIDI,independent_half,low_motion_borrow,leg,g,5,0,0
+RIDI,independent_half,low_motion_borrow,leg1,SI,4,0,0
+RIDI,independent_half,low_motion_borrow,leg1,g,4,0,0
+RIDI,independent_half,low_motion_borrow,lopata1,SI,1,0,0
+RIDI,independent_half,low_motion_borrow,lopata1,g,1,0,0
+RIDI,independent_half,low_motion_defer,bag,SI,7,0,0
+RIDI,independent_half,low_motion_defer,bag,g,7,0,0
+RIDI,independent_half,low_motion_defer,bag1,SI,5,0,0
+RIDI,independent_half,low_motion_defer,bag1,g,5,0,0
+RIDI,independent_half,low_motion_defer,bag2,SI,4,0,0
+RIDI,independent_half,low_motion_defer,bag2,g,4,0,0
+RIDI,independent_half,low_motion_defer,body,SI,3,0,0
+RIDI,independent_half,low_motion_defer,body,g,3,0,0
+RIDI,independent_half,low_motion_defer,body1,SI,4,0,0
+RIDI,independent_half,low_motion_defer,body1,g,4,0,0
+RIDI,independent_half,low_motion_defer,body2,SI,1,0,0
+RIDI,independent_half,low_motion_defer,body2,g,1,0,0
+RIDI,independent_half,low_motion_defer,handheld,SI,5,0,0
+RIDI,independent_half,low_motion_defer,handheld,g,5,0,0
+RIDI,independent_half,low_motion_defer,handheld1,SI,8,0,0
+RIDI,independent_half,low_motion_defer,handheld1,g,8,0,0
+RIDI,independent_half,low_motion_defer,handheld2,SI,5,0,0
+RIDI,independent_half,low_motion_defer,handheld2,g,5,0,0
+RIDI,independent_half,low_motion_defer,leg,SI,5,0,0
+RIDI,independent_half,low_motion_defer,leg,g,5,0,0
+RIDI,independent_half,low_motion_defer,leg1,SI,4,0,0
+RIDI,independent_half,low_motion_defer,leg1,g,4,0,0
+RIDI,independent_half,low_motion_defer,lopata1,SI,1,0,0
+RIDI,independent_half,low_motion_defer,lopata1,g,1,0,0
+RIDI,independent_half,record_A,bag,SI,7,0,0
+RIDI,independent_half,record_A,bag,g,7,0,0
+RIDI,independent_half,record_A,bag1,SI,5,0,0
+RIDI,independent_half,record_A,bag1,g,5,0,0
+RIDI,independent_half,record_A,bag2,SI,4,0,0
+RIDI,independent_half,record_A,bag2,g,4,0,0
+RIDI,independent_half,record_A,body,SI,3,0,0
+RIDI,independent_half,record_A,body,g,3,0,0
+RIDI,independent_half,record_A,body1,SI,4,0,0
+RIDI,independent_half,record_A,body1,g,4,0,0
+RIDI,independent_half,record_A,body2,SI,1,0,0
+RIDI,independent_half,record_A,body2,g,1,0,0
+RIDI,independent_half,record_A,handheld,SI,5,0,0
+RIDI,independent_half,record_A,handheld,g,5,0,0
+RIDI,independent_half,record_A,handheld1,SI,8,0,0
+RIDI,independent_half,record_A,handheld1,g,8,0,0
+RIDI,independent_half,record_A,handheld2,SI,5,0,0
+RIDI,independent_half,record_A,handheld2,g,5,0,0
+RIDI,independent_half,record_A,leg,SI,5,0,0
+RIDI,independent_half,record_A,leg,g,5,0,0
+RIDI,independent_half,record_A,leg1,SI,4,0,0
+RIDI,independent_half,record_A,leg1,g,4,0,0
+RIDI,independent_half,record_A,lopata1,SI,1,0,0
+RIDI,independent_half,record_A,lopata1,g,1,0,0
+RIDI,independent_half,record_B,bag,SI,7,0,0
+RIDI,independent_half,record_B,bag,g,7,0,0
+RIDI,independent_half,record_B,bag1,SI,5,0,0
+RIDI,independent_half,record_B,bag1,g,5,0,0
+RIDI,independent_half,record_B,bag2,SI,4,0,0
+RIDI,independent_half,record_B,bag2,g,4,0,0
+RIDI,independent_half,record_B,body,SI,3,0,0
+RIDI,independent_half,record_B,body,g,3,0,0
+RIDI,independent_half,record_B,body1,SI,4,0,0
+RIDI,independent_half,record_B,body1,g,4,0,0
+RIDI,independent_half,record_B,body2,SI,1,0,0
+RIDI,independent_half,record_B,body2,g,1,0,0
+RIDI,independent_half,record_B,handheld,SI,5,0,0
+RIDI,independent_half,record_B,handheld,g,5,0,0
+RIDI,independent_half,record_B,handheld1,SI,8,0,0
+RIDI,independent_half,record_B,handheld1,g,8,0,0
+RIDI,independent_half,record_B,handheld2,SI,5,0,0
+RIDI,independent_half,record_B,handheld2,g,5,0,0
+RIDI,independent_half,record_B,leg,SI,5,0,0
+RIDI,independent_half,record_B,leg,g,5,0,0
+RIDI,independent_half,record_B,leg1,SI,4,0,0
+RIDI,independent_half,record_B,leg1,g,4,0,0
+RIDI,independent_half,record_B,lopata1,SI,1,0,0
+RIDI,independent_half,record_B,lopata1,g,1,0,0
+RIDI,one_exception,bundle_median,bag,SI,7,0,1
+RIDI,one_exception,bundle_median,bag,g,7,0,1
+RIDI,one_exception,bundle_median,bag1,SI,5,0,1
+RIDI,one_exception,bundle_median,bag1,g,5,0,1
+RIDI,one_exception,bundle_median,bag2,SI,4,0,0
+RIDI,one_exception,bundle_median,bag2,g,4,0,0
+RIDI,one_exception,bundle_median,body,SI,3,0,1
+RIDI,one_exception,bundle_median,body,g,3,0,1
+RIDI,one_exception,bundle_median,body1,SI,4,0,2
+RIDI,one_exception,bundle_median,body1,g,4,0,2
+RIDI,one_exception,bundle_median,body2,SI,1,0,0
+RIDI,one_exception,bundle_median,body2,g,1,0,0
+RIDI,one_exception,bundle_median,handheld,SI,5,0,0
+RIDI,one_exception,bundle_median,handheld,g,5,0,0
+RIDI,one_exception,bundle_median,handheld1,SI,8,0,1
+RIDI,one_exception,bundle_median,handheld1,g,8,0,1
+RIDI,one_exception,bundle_median,handheld2,SI,5,0,2
+RIDI,one_exception,bundle_median,handheld2,g,5,0,2
+RIDI,one_exception,bundle_median,leg,SI,5,0,0
+RIDI,one_exception,bundle_median,leg,g,5,0,0
+RIDI,one_exception,bundle_median,leg1,SI,4,0,1
+RIDI,one_exception,bundle_median,leg1,g,4,0,1
+RIDI,one_exception,bundle_median,lopata1,SI,1,0,0
+RIDI,one_exception,bundle_median,lopata1,g,1,0,0
+RIDI,one_exception,bundle_topgyro3,bag,SI,7,0,1
+RIDI,one_exception,bundle_topgyro3,bag,g,7,0,1
+RIDI,one_exception,bundle_topgyro3,bag1,SI,5,0,1
+RIDI,one_exception,bundle_topgyro3,bag1,g,5,0,1
+RIDI,one_exception,bundle_topgyro3,bag2,SI,4,0,0
+RIDI,one_exception,bundle_topgyro3,bag2,g,4,0,0
+RIDI,one_exception,bundle_topgyro3,body,SI,3,0,1
+RIDI,one_exception,bundle_topgyro3,body,g,3,0,1
+RIDI,one_exception,bundle_topgyro3,body1,SI,4,0,2
+RIDI,one_exception,bundle_topgyro3,body1,g,4,0,2
+RIDI,one_exception,bundle_topgyro3,body2,SI,1,0,0
+RIDI,one_exception,bundle_topgyro3,body2,g,1,0,0
+RIDI,one_exception,bundle_topgyro3,handheld,SI,5,0,0
+RIDI,one_exception,bundle_topgyro3,handheld,g,5,0,0
+RIDI,one_exception,bundle_topgyro3,handheld1,SI,8,0,1
+RIDI,one_exception,bundle_topgyro3,handheld1,g,8,0,1
+RIDI,one_exception,bundle_topgyro3,handheld2,SI,5,0,2
+RIDI,one_exception,bundle_topgyro3,handheld2,g,5,0,2
+RIDI,one_exception,bundle_topgyro3,leg,SI,5,0,0
+RIDI,one_exception,bundle_topgyro3,leg,g,5,0,0
+RIDI,one_exception,bundle_topgyro3,leg1,SI,4,0,1
+RIDI,one_exception,bundle_topgyro3,leg1,g,4,0,1
+RIDI,one_exception,bundle_topgyro3,lopata1,SI,1,0,0
+RIDI,one_exception,bundle_topgyro3,lopata1,g,1,0,0
+RIDI,one_exception,guarded_low_borrow,bag,SI,7,0,0
+RIDI,one_exception,guarded_low_borrow,bag,g,7,0,0
+RIDI,one_exception,guarded_low_borrow,bag1,SI,5,0,0
+RIDI,one_exception,guarded_low_borrow,bag1,g,5,0,0
+RIDI,one_exception,guarded_low_borrow,bag2,SI,4,0,0
+RIDI,one_exception,guarded_low_borrow,bag2,g,4,0,0
+RIDI,one_exception,guarded_low_borrow,body,SI,3,0,0
+RIDI,one_exception,guarded_low_borrow,body,g,3,0,0
+RIDI,one_exception,guarded_low_borrow,body1,SI,4,0,0
+RIDI,one_exception,guarded_low_borrow,body1,g,4,0,0
+RIDI,one_exception,guarded_low_borrow,body2,SI,1,0,0
+RIDI,one_exception,guarded_low_borrow,body2,g,1,0,0
+RIDI,one_exception,guarded_low_borrow,handheld,SI,5,0,0
+RIDI,one_exception,guarded_low_borrow,handheld,g,5,0,0
+RIDI,one_exception,guarded_low_borrow,handheld1,SI,8,0,0
+RIDI,one_exception,guarded_low_borrow,handheld1,g,8,0,0
+RIDI,one_exception,guarded_low_borrow,handheld2,SI,5,0,0
+RIDI,one_exception,guarded_low_borrow,handheld2,g,5,0,0
+RIDI,one_exception,guarded_low_borrow,leg,SI,5,0,0
+RIDI,one_exception,guarded_low_borrow,leg,g,5,0,0
+RIDI,one_exception,guarded_low_borrow,leg1,SI,4,0,0
+RIDI,one_exception,guarded_low_borrow,leg1,g,4,0,0
+RIDI,one_exception,guarded_low_borrow,lopata1,SI,1,0,0
+RIDI,one_exception,guarded_low_borrow,lopata1,g,1,0,0
+RIDI,one_exception,low_motion_borrow,bag,SI,7,0,0
+RIDI,one_exception,low_motion_borrow,bag,g,7,0,0
+RIDI,one_exception,low_motion_borrow,bag1,SI,5,0,0
+RIDI,one_exception,low_motion_borrow,bag1,g,5,0,0
+RIDI,one_exception,low_motion_borrow,bag2,SI,4,0,0
+RIDI,one_exception,low_motion_borrow,bag2,g,4,0,0
+RIDI,one_exception,low_motion_borrow,body,SI,3,0,0
+RIDI,one_exception,low_motion_borrow,body,g,3,0,0
+RIDI,one_exception,low_motion_borrow,body1,SI,4,0,0
+RIDI,one_exception,low_motion_borrow,body1,g,4,0,0
+RIDI,one_exception,low_motion_borrow,body2,SI,1,0,0
+RIDI,one_exception,low_motion_borrow,body2,g,1,0,0
+RIDI,one_exception,low_motion_borrow,handheld,SI,5,0,0
+RIDI,one_exception,low_motion_borrow,handheld,g,5,0,0
+RIDI,one_exception,low_motion_borrow,handheld1,SI,8,0,0
+RIDI,one_exception,low_motion_borrow,handheld1,g,8,0,0
+RIDI,one_exception,low_motion_borrow,handheld2,SI,5,0,0
+RIDI,one_exception,low_motion_borrow,handheld2,g,5,0,0
+RIDI,one_exception,low_motion_borrow,leg,SI,5,0,0
+RIDI,one_exception,low_motion_borrow,leg,g,5,0,0
+RIDI,one_exception,low_motion_borrow,leg1,SI,4,0,0
+RIDI,one_exception,low_motion_borrow,leg1,g,4,0,0
+RIDI,one_exception,low_motion_borrow,lopata1,SI,1,0,0
+RIDI,one_exception,low_motion_borrow,lopata1,g,1,0,0
+RIDI,one_exception,low_motion_defer,bag,SI,7,0,0
+RIDI,one_exception,low_motion_defer,bag,g,7,0,0
+RIDI,one_exception,low_motion_defer,bag1,SI,5,0,0
+RIDI,one_exception,low_motion_defer,bag1,g,5,0,0
+RIDI,one_exception,low_motion_defer,bag2,SI,4,0,0
+RIDI,one_exception,low_motion_defer,bag2,g,4,0,0
+RIDI,one_exception,low_motion_defer,body,SI,3,0,0
+RIDI,one_exception,low_motion_defer,body,g,3,0,0
+RIDI,one_exception,low_motion_defer,body1,SI,4,0,0
+RIDI,one_exception,low_motion_defer,body1,g,4,0,0
+RIDI,one_exception,low_motion_defer,body2,SI,1,0,0
+RIDI,one_exception,low_motion_defer,body2,g,1,0,0
+RIDI,one_exception,low_motion_defer,handheld,SI,5,0,0
+RIDI,one_exception,low_motion_defer,handheld,g,5,0,0
+RIDI,one_exception,low_motion_defer,handheld1,SI,8,0,0
+RIDI,one_exception,low_motion_defer,handheld1,g,8,0,0
+RIDI,one_exception,low_motion_defer,handheld2,SI,5,0,0
+RIDI,one_exception,low_motion_defer,handheld2,g,5,0,0
+RIDI,one_exception,low_motion_defer,leg,SI,5,0,0
+RIDI,one_exception,low_motion_defer,leg,g,5,0,0
+RIDI,one_exception,low_motion_defer,leg1,SI,4,0,0
+RIDI,one_exception,low_motion_defer,leg1,g,4,0,0
+RIDI,one_exception,low_motion_defer,lopata1,SI,1,0,0
+RIDI,one_exception,low_motion_defer,lopata1,g,1,0,0
+RIDI,one_exception,record_A,bag,SI,7,0,0
+RIDI,one_exception,record_A,bag,g,7,0,0
+RIDI,one_exception,record_A,bag1,SI,5,0,0
+RIDI,one_exception,record_A,bag1,g,5,0,0
+RIDI,one_exception,record_A,bag2,SI,4,0,0
+RIDI,one_exception,record_A,bag2,g,4,0,0
+RIDI,one_exception,record_A,body,SI,3,0,0
+RIDI,one_exception,record_A,body,g,3,0,0
+RIDI,one_exception,record_A,body1,SI,4,0,0
+RIDI,one_exception,record_A,body1,g,4,0,0
+RIDI,one_exception,record_A,body2,SI,1,0,0
+RIDI,one_exception,record_A,body2,g,1,0,0
+RIDI,one_exception,record_A,handheld,SI,5,0,0
+RIDI,one_exception,record_A,handheld,g,5,0,0
+RIDI,one_exception,record_A,handheld1,SI,8,0,0
+RIDI,one_exception,record_A,handheld1,g,8,0,0
+RIDI,one_exception,record_A,handheld2,SI,5,0,0
+RIDI,one_exception,record_A,handheld2,g,5,0,0
+RIDI,one_exception,record_A,leg,SI,5,0,0
+RIDI,one_exception,record_A,leg,g,5,0,0
+RIDI,one_exception,record_A,leg1,SI,4,0,0
+RIDI,one_exception,record_A,leg1,g,4,0,0
+RIDI,one_exception,record_A,lopata1,SI,1,0,0
+RIDI,one_exception,record_A,lopata1,g,1,0,0
+RIDI,one_exception,record_B,bag,SI,7,0,0
+RIDI,one_exception,record_B,bag,g,7,0,0
+RIDI,one_exception,record_B,bag1,SI,5,0,0
+RIDI,one_exception,record_B,bag1,g,5,0,0
+RIDI,one_exception,record_B,bag2,SI,4,0,0
+RIDI,one_exception,record_B,bag2,g,4,0,0
+RIDI,one_exception,record_B,body,SI,3,0,0
+RIDI,one_exception,record_B,body,g,3,0,0
+RIDI,one_exception,record_B,body1,SI,4,0,0
+RIDI,one_exception,record_B,body1,g,4,0,0
+RIDI,one_exception,record_B,body2,SI,1,0,0
+RIDI,one_exception,record_B,body2,g,1,0,0
+RIDI,one_exception,record_B,handheld,SI,5,0,0
+RIDI,one_exception,record_B,handheld,g,5,0,0
+RIDI,one_exception,record_B,handheld1,SI,8,0,0
+RIDI,one_exception,record_B,handheld1,g,8,0,0
+RIDI,one_exception,record_B,handheld2,SI,5,0,0
+RIDI,one_exception,record_B,handheld2,g,5,0,0
+RIDI,one_exception,record_B,leg,SI,5,0,0
+RIDI,one_exception,record_B,leg,g,5,0,0
+RIDI,one_exception,record_B,leg1,SI,4,0,0
+RIDI,one_exception,record_B,leg1,g,4,0,0
+RIDI,one_exception,record_B,lopata1,SI,1,0,0
+RIDI,one_exception,record_B,lopata1,g,1,0,0
+RIDI,shared,bundle_median,bag,SI,7,0,0
+RIDI,shared,bundle_median,bag,g,7,0,0
+RIDI,shared,bundle_median,bag1,SI,5,0,0
+RIDI,shared,bundle_median,bag1,g,5,0,0
+RIDI,shared,bundle_median,bag2,SI,4,0,0
+RIDI,shared,bundle_median,bag2,g,4,0,0
+RIDI,shared,bundle_median,body,SI,3,0,0
+RIDI,shared,bundle_median,body,g,3,0,0
+RIDI,shared,bundle_median,body1,SI,4,0,0
+RIDI,shared,bundle_median,body1,g,4,0,0
+RIDI,shared,bundle_median,body2,SI,1,0,0
+RIDI,shared,bundle_median,body2,g,1,0,0
+RIDI,shared,bundle_median,handheld,SI,5,0,0
+RIDI,shared,bundle_median,handheld,g,5,0,0
+RIDI,shared,bundle_median,handheld1,SI,8,0,0
+RIDI,shared,bundle_median,handheld1,g,8,0,0
+RIDI,shared,bundle_median,handheld2,SI,5,0,0
+RIDI,shared,bundle_median,handheld2,g,5,0,0
+RIDI,shared,bundle_median,leg,SI,5,0,0
+RIDI,shared,bundle_median,leg,g,5,0,0
+RIDI,shared,bundle_median,leg1,SI,4,0,0
+RIDI,shared,bundle_median,leg1,g,4,0,0
+RIDI,shared,bundle_median,lopata1,SI,1,0,0
+RIDI,shared,bundle_median,lopata1,g,1,0,0
+RIDI,shared,bundle_topgyro3,bag,SI,7,0,0
+RIDI,shared,bundle_topgyro3,bag,g,7,0,0
+RIDI,shared,bundle_topgyro3,bag1,SI,5,0,0
+RIDI,shared,bundle_topgyro3,bag1,g,5,0,0
+RIDI,shared,bundle_topgyro3,bag2,SI,4,0,0
+RIDI,shared,bundle_topgyro3,bag2,g,4,0,0
+RIDI,shared,bundle_topgyro3,body,SI,3,0,0
+RIDI,shared,bundle_topgyro3,body,g,3,0,0
+RIDI,shared,bundle_topgyro3,body1,SI,4,0,0
+RIDI,shared,bundle_topgyro3,body1,g,4,0,0
+RIDI,shared,bundle_topgyro3,body2,SI,1,0,0
+RIDI,shared,bundle_topgyro3,body2,g,1,0,0
+RIDI,shared,bundle_topgyro3,handheld,SI,5,0,0
+RIDI,shared,bundle_topgyro3,handheld,g,5,0,0
+RIDI,shared,bundle_topgyro3,handheld1,SI,8,0,0
+RIDI,shared,bundle_topgyro3,handheld1,g,8,0,0
+RIDI,shared,bundle_topgyro3,handheld2,SI,5,0,0
+RIDI,shared,bundle_topgyro3,handheld2,g,5,0,0
+RIDI,shared,bundle_topgyro3,leg,SI,5,0,0
+RIDI,shared,bundle_topgyro3,leg,g,5,0,0
+RIDI,shared,bundle_topgyro3,leg1,SI,4,0,0
+RIDI,shared,bundle_topgyro3,leg1,g,4,0,0
+RIDI,shared,bundle_topgyro3,lopata1,SI,1,0,0
+RIDI,shared,bundle_topgyro3,lopata1,g,1,0,0
+RIDI,shared,guarded_low_borrow,bag,SI,7,0,0
+RIDI,shared,guarded_low_borrow,bag,g,7,0,0
+RIDI,shared,guarded_low_borrow,bag1,SI,5,0,0
+RIDI,shared,guarded_low_borrow,bag1,g,5,0,0
+RIDI,shared,guarded_low_borrow,bag2,SI,4,0,0
+RIDI,shared,guarded_low_borrow,bag2,g,4,0,0
+RIDI,shared,guarded_low_borrow,body,SI,3,0,0
+RIDI,shared,guarded_low_borrow,body,g,3,0,0
+RIDI,shared,guarded_low_borrow,body1,SI,4,0,0
+RIDI,shared,guarded_low_borrow,body1,g,4,0,0
+RIDI,shared,guarded_low_borrow,body2,SI,1,0,0
+RIDI,shared,guarded_low_borrow,body2,g,1,0,0
+RIDI,shared,guarded_low_borrow,handheld,SI,5,0,0
+RIDI,shared,guarded_low_borrow,handheld,g,5,0,0
+RIDI,shared,guarded_low_borrow,handheld1,SI,8,0,0
+RIDI,shared,guarded_low_borrow,handheld1,g,8,0,0
+RIDI,shared,guarded_low_borrow,handheld2,SI,5,0,0
+RIDI,shared,guarded_low_borrow,handheld2,g,5,0,0
+RIDI,shared,guarded_low_borrow,leg,SI,5,0,0
+RIDI,shared,guarded_low_borrow,leg,g,5,0,0
+RIDI,shared,guarded_low_borrow,leg1,SI,4,0,0
+RIDI,shared,guarded_low_borrow,leg1,g,4,0,0
+RIDI,shared,guarded_low_borrow,lopata1,SI,1,0,0
+RIDI,shared,guarded_low_borrow,lopata1,g,1,0,0
+RIDI,shared,low_motion_borrow,bag,SI,7,0,0
+RIDI,shared,low_motion_borrow,bag,g,7,0,0
+RIDI,shared,low_motion_borrow,bag1,SI,5,0,0
+RIDI,shared,low_motion_borrow,bag1,g,5,0,0
+RIDI,shared,low_motion_borrow,bag2,SI,4,0,0
+RIDI,shared,low_motion_borrow,bag2,g,4,0,0
+RIDI,shared,low_motion_borrow,body,SI,3,0,0
+RIDI,shared,low_motion_borrow,body,g,3,0,0
+RIDI,shared,low_motion_borrow,body1,SI,4,0,0
+RIDI,shared,low_motion_borrow,body1,g,4,0,0
+RIDI,shared,low_motion_borrow,body2,SI,1,0,0
+RIDI,shared,low_motion_borrow,body2,g,1,0,0
+RIDI,shared,low_motion_borrow,handheld,SI,5,0,0
+RIDI,shared,low_motion_borrow,handheld,g,5,0,0
+RIDI,shared,low_motion_borrow,handheld1,SI,8,0,0
+RIDI,shared,low_motion_borrow,handheld1,g,8,0,0
+RIDI,shared,low_motion_borrow,handheld2,SI,5,0,0
+RIDI,shared,low_motion_borrow,handheld2,g,5,0,0
+RIDI,shared,low_motion_borrow,leg,SI,5,0,0
+RIDI,shared,low_motion_borrow,leg,g,5,0,0
+RIDI,shared,low_motion_borrow,leg1,SI,4,0,0
+RIDI,shared,low_motion_borrow,leg1,g,4,0,0
+RIDI,shared,low_motion_borrow,lopata1,SI,1,0,0
+RIDI,shared,low_motion_borrow,lopata1,g,1,0,0
+RIDI,shared,low_motion_defer,bag,SI,7,0,0
+RIDI,shared,low_motion_defer,bag,g,7,0,0
+RIDI,shared,low_motion_defer,bag1,SI,5,0,0
+RIDI,shared,low_motion_defer,bag1,g,5,0,0
+RIDI,shared,low_motion_defer,bag2,SI,4,0,0
+RIDI,shared,low_motion_defer,bag2,g,4,0,0
+RIDI,shared,low_motion_defer,body,SI,3,0,0
+RIDI,shared,low_motion_defer,body,g,3,0,0
+RIDI,shared,low_motion_defer,body1,SI,4,0,0
+RIDI,shared,low_motion_defer,body1,g,4,0,0
+RIDI,shared,low_motion_defer,body2,SI,1,0,0
+RIDI,shared,low_motion_defer,body2,g,1,0,0
+RIDI,shared,low_motion_defer,handheld,SI,5,0,0
+RIDI,shared,low_motion_defer,handheld,g,5,0,0
+RIDI,shared,low_motion_defer,handheld1,SI,8,0,0
+RIDI,shared,low_motion_defer,handheld1,g,8,0,0
+RIDI,shared,low_motion_defer,handheld2,SI,5,0,0
+RIDI,shared,low_motion_defer,handheld2,g,5,0,0
+RIDI,shared,low_motion_defer,leg,SI,5,0,0
+RIDI,shared,low_motion_defer,leg,g,5,0,0
+RIDI,shared,low_motion_defer,leg1,SI,4,0,0
+RIDI,shared,low_motion_defer,leg1,g,4,0,0
+RIDI,shared,low_motion_defer,lopata1,SI,1,0,0
+RIDI,shared,low_motion_defer,lopata1,g,1,0,0
+RIDI,shared,record_A,bag,SI,7,0,0
+RIDI,shared,record_A,bag,g,7,0,0
+RIDI,shared,record_A,bag1,SI,5,0,0
+RIDI,shared,record_A,bag1,g,5,0,0
+RIDI,shared,record_A,bag2,SI,4,0,0
+RIDI,shared,record_A,bag2,g,4,0,0
+RIDI,shared,record_A,body,SI,3,0,0
+RIDI,shared,record_A,body,g,3,0,0
+RIDI,shared,record_A,body1,SI,4,0,0
+RIDI,shared,record_A,body1,g,4,0,0
+RIDI,shared,record_A,body2,SI,1,0,0
+RIDI,shared,record_A,body2,g,1,0,0
+RIDI,shared,record_A,handheld,SI,5,0,0
+RIDI,shared,record_A,handheld,g,5,0,0
+RIDI,shared,record_A,handheld1,SI,8,0,0
+RIDI,shared,record_A,handheld1,g,8,0,0
+RIDI,shared,record_A,handheld2,SI,5,0,0
+RIDI,shared,record_A,handheld2,g,5,0,0
+RIDI,shared,record_A,leg,SI,5,0,0
+RIDI,shared,record_A,leg,g,5,0,0
+RIDI,shared,record_A,leg1,SI,4,0,0
+RIDI,shared,record_A,leg1,g,4,0,0
+RIDI,shared,record_A,lopata1,SI,1,0,0
+RIDI,shared,record_A,lopata1,g,1,0,0
+RIDI,shared,record_B,bag,SI,7,0,0
+RIDI,shared,record_B,bag,g,7,0,0
+RIDI,shared,record_B,bag1,SI,5,0,0
+RIDI,shared,record_B,bag1,g,5,0,0
+RIDI,shared,record_B,bag2,SI,4,0,0
+RIDI,shared,record_B,bag2,g,4,0,0
+RIDI,shared,record_B,body,SI,3,0,0
+RIDI,shared,record_B,body,g,3,0,0
+RIDI,shared,record_B,body1,SI,4,0,0
+RIDI,shared,record_B,body1,g,4,0,0
+RIDI,shared,record_B,body2,SI,1,0,0
+RIDI,shared,record_B,body2,g,1,0,0
+RIDI,shared,record_B,handheld,SI,5,0,0
+RIDI,shared,record_B,handheld,g,5,0,0
+RIDI,shared,record_B,handheld1,SI,8,0,0
+RIDI,shared,record_B,handheld1,g,8,0,0
+RIDI,shared,record_B,handheld2,SI,5,0,0
+RIDI,shared,record_B,handheld2,g,5,0,0
+RIDI,shared,record_B,leg,SI,5,0,0
+RIDI,shared,record_B,leg,g,5,0,0
+RIDI,shared,record_B,leg1,SI,4,0,0
+RIDI,shared,record_B,leg1,g,4,0,0
+RIDI,shared,record_B,lopata1,SI,1,0,0
+RIDI,shared,record_B,lopata1,g,1,0,0
