@@ -1,0 +1,4 @@
+method,baseline,criterion,first_k,last_k,first_coverage,last_coverage
+paired_ratio,separate_medians,no_added_g_error,1,104,0.009615384615384616,1.0
+paired_ratio,acc_q75,no_added_g_error,1,104,0.009615384615384616,1.0
+separate_medians,acc_q75,no_added_g_error,1,104,0.009615384615384616,1.0

@@ -1,0 +1,3 @@
+record,header_offset,file_bytes,full_rows,verified_rows,full_start_s,full_end_s,all_prefix_values_identical
+1_crutches_phone_indoor,461,11022200,36880,6096,0.0,600.0,True
+60_still_phone_outdoor,4294980763,11383269,36354,6267,0.0,600.0,True

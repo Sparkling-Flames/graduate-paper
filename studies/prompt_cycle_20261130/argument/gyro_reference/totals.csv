@@ -1,0 +1,10 @@
+batch,condition,n_batches,gyro_correct,rms_correct,rescued,lost,gyro_hits,rms_hits,n_windows
+first32,artificial_g,23,23,22,1,0,3592,3585,6732
+first32,native_SI,23,23,23,0,0,3592,3592,6732
+first32,native_g,6,6,6,0,0,645,645,668
+random32,artificial_g,23,23,23,0,0,3602,3602,6871
+random32,native_SI,23,23,16,7,0,3602,3441,6871
+random32,native_g,6,6,6,0,0,630,630,660
+release32,artificial_g,5,5,5,0,0,3922,3922,7533
+release32,native_SI,5,5,3,2,0,3922,3063,7533
+release32,native_g,1,1,1,0,0,767,767,806

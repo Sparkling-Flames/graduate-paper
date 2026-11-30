@@ -1,0 +1,766 @@
+point,method,record,person,device,selected_SI,selected_g,error_SI,error_g
+fixed_threshold,acc_q75,handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor1/raw/imu11.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor1/raw/imu2.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor1/raw/imu3.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor1/raw/imu4.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor1/raw/imu5.csv,,,True,True,False,False
+fixed_threshold,acc_q75,large scale/floor1/raw/imu6.csv,,,True,True,False,False
+fixed_threshold,acc_q75,large scale/floor1/raw/imu9.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu1.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu10.csv,,,True,True,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu11.csv,,,True,True,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu13.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu14.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu15.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu16.csv,,,True,True,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu17.csv,,,True,True,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu18.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu2.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu3.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu4.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu5.csv,,,False,False,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu8.csv,,,True,True,False,False
+fixed_threshold,acc_q75,large scale/floor4/raw/imu9.csv,,,True,True,False,False
+fixed_threshold,acc_q75,multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,False,True,False,False
+fixed_threshold,acc_q75,multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,False,True,False,False
+fixed_threshold,acc_q75,pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,False,True,False,False
+fixed_threshold,acc_q75,pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,False,True,False,False
+fixed_threshold,acc_q75,pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,acc_q75,slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,acc_q75,trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,False,True,False
+fixed_threshold,acc_q75,trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,False,True,False
+fixed_threshold,acc_q75,trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,False,True,False
+fixed_threshold,acc_q75,trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,False,True,False
+fixed_threshold,acc_q75,trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,False,True,False
+fixed_threshold,acc_q75,trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,False,True,False
+fixed_threshold,acc_q75,trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,False,True,False
+fixed_threshold,paired_ratio,handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor1/raw/imu11.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor1/raw/imu2.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor1/raw/imu3.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor1/raw/imu4.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor1/raw/imu5.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor1/raw/imu6.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor1/raw/imu9.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu1.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu10.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu11.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu13.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu14.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu15.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu16.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu17.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu18.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu2.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu3.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu4.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu5.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu8.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,large scale/floor4/raw/imu9.csv,,,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,paired_ratio,trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,paired_ratio,trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,False,True,False
+fixed_threshold,paired_ratio,trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,False,True,False
+fixed_threshold,separate_medians,handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor1/raw/imu11.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor1/raw/imu2.csv,,,False,True,False,False
+fixed_threshold,separate_medians,large scale/floor1/raw/imu3.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor1/raw/imu4.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor1/raw/imu5.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor1/raw/imu6.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor1/raw/imu9.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu1.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu10.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu11.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu13.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu14.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu15.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu16.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu17.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu18.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu2.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu3.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu4.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu5.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu8.csv,,,True,True,False,False
+fixed_threshold,separate_medians,large scale/floor4/raw/imu9.csv,,,True,True,False,False
+fixed_threshold,separate_medians,multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,False,True,False,False
+fixed_threshold,separate_medians,multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+fixed_threshold,separate_medians,slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,False,True,False
+fixed_threshold,separate_medians,trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+fixed_threshold,separate_medians,trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,False,True,False
+fixed_threshold,separate_medians,trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,False,True,False
+forced,acc_q75,handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,acc_q75,handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,large scale/floor1/raw/imu11.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor1/raw/imu2.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor1/raw/imu3.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor1/raw/imu4.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor1/raw/imu5.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor1/raw/imu6.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor1/raw/imu9.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu1.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu10.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu11.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu13.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu14.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu15.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu16.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu17.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu18.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu2.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu3.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu4.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu5.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu8.csv,,,True,True,False,False
+forced,acc_q75,large scale/floor4/raw/imu9.csv,,,True,True,False,False
+forced,acc_q75,multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,acc_q75,slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,acc_q75,trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,acc_q75,trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,acc_q75,trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,acc_q75,trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,acc_q75,trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,acc_q75,trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,acc_q75,trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,paired_ratio,handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,large scale/floor1/raw/imu11.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor1/raw/imu2.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor1/raw/imu3.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor1/raw/imu4.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor1/raw/imu5.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor1/raw/imu6.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor1/raw/imu9.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu1.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu10.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu11.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu13.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu14.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu15.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu16.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu17.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu18.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu2.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu3.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu4.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu5.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu8.csv,,,True,True,False,False
+forced,paired_ratio,large scale/floor4/raw/imu9.csv,,,True,True,False,False
+forced,paired_ratio,multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,paired_ratio,trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,paired_ratio,trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,paired_ratio,trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,paired_ratio,trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,paired_ratio,trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,paired_ratio,trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,paired_ratio,trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,separate_medians,handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,large scale/floor1/raw/imu11.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor1/raw/imu2.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor1/raw/imu3.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor1/raw/imu4.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor1/raw/imu5.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor1/raw/imu6.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor1/raw/imu9.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu1.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu10.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu11.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu13.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu14.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu15.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu16.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu17.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu18.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu2.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu3.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu4.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu5.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu8.csv,,,True,True,False,False
+forced,separate_medians,large scale/floor4/raw/imu9.csv,,,True,True,False,False
+forced,separate_medians,multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,True,True,False,False
+forced,separate_medians,trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,separate_medians,trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,separate_medians,trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,separate_medians,trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,separate_medians,trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,separate_medians,trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,True,True,False
+forced,separate_medians,trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,True,False
+primary_13_of_17,acc_q75,handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,False,True,False,False
+primary_13_of_17,acc_q75,handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,acc_q75,handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,acc_q75,handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,acc_q75,handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,acc_q75,handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,acc_q75,handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor1/raw/imu11.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor1/raw/imu2.csv,,,False,True,False,False
+primary_13_of_17,acc_q75,large scale/floor1/raw/imu3.csv,,,False,False,False,False
+primary_13_of_17,acc_q75,large scale/floor1/raw/imu4.csv,,,False,True,False,False
+primary_13_of_17,acc_q75,large scale/floor1/raw/imu5.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor1/raw/imu6.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor1/raw/imu9.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu1.csv,,,False,False,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu10.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu11.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu13.csv,,,False,False,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu14.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu15.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu16.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu17.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu18.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu2.csv,,,False,False,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu3.csv,,,False,False,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu4.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu5.csv,,,False,False,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu8.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,large scale/floor4/raw/imu9.csv,,,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,acc_q75,multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,False,True,False,False
+primary_13_of_17,acc_q75,multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,False,True,False,False
+primary_13_of_17,acc_q75,pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,False,True,False,False
+primary_13_of_17,acc_q75,pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,False,True,False,False
+primary_13_of_17,acc_q75,pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,acc_q75,slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,acc_q75,trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,acc_q75,trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,acc_q75,trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,acc_q75,trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,acc_q75,trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,acc_q75,trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,acc_q75,trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,paired_ratio,handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor1/raw/imu11.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor1/raw/imu2.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor1/raw/imu3.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor1/raw/imu4.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor1/raw/imu5.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor1/raw/imu6.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor1/raw/imu9.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu1.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu10.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu11.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu13.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu14.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu15.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu16.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu17.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu18.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu2.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu3.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu4.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu5.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu8.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,large scale/floor4/raw/imu9.csv,,,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,paired_ratio,trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,paired_ratio,trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,paired_ratio,trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,separate_medians,handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,False,True,False,False
+primary_13_of_17,separate_medians,handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor1/raw/imu11.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor1/raw/imu2.csv,,,False,True,False,False
+primary_13_of_17,separate_medians,large scale/floor1/raw/imu3.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor1/raw/imu4.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor1/raw/imu5.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor1/raw/imu6.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor1/raw/imu9.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu1.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu10.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu11.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu13.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu14.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu15.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu16.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu17.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu18.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu2.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu3.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu4.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu5.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu8.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,large scale/floor4/raw/imu9.csv,,,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,False,True,False,False
+primary_13_of_17,separate_medians,multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,True,True,False,False
+primary_13_of_17,separate_medians,trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,separate_medians,trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,separate_medians,trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,separate_medians,trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,False,False,False,False
+primary_13_of_17,separate_medians,trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,True,False,True,False
+primary_13_of_17,separate_medians,trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,True,False,True,False

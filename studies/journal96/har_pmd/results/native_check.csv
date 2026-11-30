@@ -1,0 +1,1309 @@
+record,person,device,samples,median_gravity,zero_acc_samples,zero_gyro_samples
+1_crutches_phone_indoor,1,Galaxy S21,5899,9.806639969060209,0,0
+1_crutches_phone_outdoor,1,Galaxy S21,5907,9.806639485011909,0,0
+1_electric_phone_indoor,1,Galaxy S21,5895,9.806649881603818,0,0
+1_electric_phone_outdoor,1,Galaxy S21,5897,9.806645976832952,0,0
+1_manual_phone_indoor,1,Galaxy S21,5889,9.806650123123424,0,0
+1_manual_phone_outdoor,1,Galaxy S21,5880,9.806650134962588,0,0
+1_still_phone_indoor,1,Galaxy S21,5898,9.80664931756066,0,0
+1_still_phone_outdoor,1,Galaxy S21,5902,9.806647476869912,0,0
+1_walker_phone_indoor,1,Galaxy S21,5897,9.806632796623065,0,0
+1_walker_phone_outdoor,1,Galaxy S21,5905,9.806637917972546,0,0
+1_walking_phone_indoor,1,Galaxy S21,5872,9.80664516990732,0,0
+1_walking_phone_outdoor,1,Galaxy S21,5901,9.806629204575497,0,0
+3_crutches_phone_indoor,3,Galaxy Z Flip 3,5700,9.806650163195869,0,0
+3_crutches_phone_outdoor,3,Galaxy Z Flip 3,5666,9.806650177032967,0,0
+3_electric_phone_indoor,3,Galaxy Z Flip 3,5710,9.806650164727479,0,0
+3_electric_phone_outdoor,3,Galaxy Z Flip 3,5659,9.806650175514713,0,0
+3_manual_phone_indoor,3,Galaxy Z Flip 3,5723,9.806650164735375,0,0
+3_manual_phone_outdoor,3,Galaxy Z Flip 3,5639,9.80665016343179,0,0
+3_still_phone_indoor,3,Galaxy Z Flip 3,5703,9.806650164685589,0,0
+3_still_phone_outdoor,3,Galaxy Z Flip 3,5640,9.806650156519744,0,0
+3_walker_phone_indoor,3,Galaxy Z Flip 3,5700,9.806650163337991,0,0
+3_walker_phone_outdoor,3,Galaxy Z Flip 3,5644,9.806650158092182,0,0
+3_walking_phone_indoor,3,Galaxy Z Flip 3,5709,9.806650159385258,0,0
+3_walking_phone_outdoor,3,Galaxy Z Flip 3,5650,9.80665016903539,0,0
+4_crutches_phone_indoor,4,Galaxy S22+,5729,9.806650162272343,0,0
+4_crutches_phone_outdoor,4,Galaxy S22+,5727,9.806650138373586,0,0
+4_electric_phone_indoor,4,Galaxy S22+,5728,9.806650160862132,0,0
+4_electric_phone_outdoor,4,Galaxy S22+,5724,9.806650153343938,0,0
+4_manual_phone_indoor,4,Galaxy S22+,5741,9.806650164553217,0,0
+4_manual_phone_outdoor,4,Galaxy S22+,5725,9.806650171134422,0,0
+4_still_phone_indoor,4,Galaxy S22+,5722,9.8066501504009,0,0
+4_still_phone_outdoor,4,Galaxy S22+,5712,9.806650166267968,0,0
+4_walker_phone_indoor,4,Galaxy S22+,5742,9.806650166064548,0,0
+4_walker_phone_outdoor,4,Galaxy S22+,5718,9.806650155908326,0,0
+4_walking_phone_indoor,4,Galaxy S22+,5739,9.8066501678828,0,0
+4_walking_phone_outdoor,4,Galaxy S22+,5734,9.806650154913708,0,0
+5_crutches_phone_indoor,5,Galaxy Note 9,5627,9.806633536013846,0,0
+5_crutches_phone_outdoor,5,Galaxy Note 9,5680,9.806625311054342,0,0
+5_electric_phone_indoor,5,Galaxy Note 9,5660,9.8066501487176,0,0
+5_electric_phone_outdoor,5,Galaxy Note 9,5668,9.806650159359046,0,0
+5_manual_phone_indoor,5,Galaxy Note 9,5636,9.80664914524428,0,0
+5_manual_phone_outdoor,5,Galaxy Note 9,5662,9.80662651380047,0,0
+5_still_phone_indoor,5,Galaxy Note 9,5646,9.80665013061326,0,0
+5_still_phone_outdoor,5,Galaxy Note 9,5669,9.80665016190972,0,0
+5_walker_phone_indoor,5,Galaxy Note 9,5644,9.806631132220234,0,0
+5_walker_phone_outdoor,5,Galaxy Note 9,5670,9.806633288140018,0,0
+5_walking_phone_indoor,5,Galaxy Note 9,5649,9.80663088558208,0,0
+5_walking_phone_outdoor,5,Galaxy Note 9,5679,9.806631116360522,0,0
+6_crutches_phone_indoor,6,Galaxy Note 9,5698,9.806627971414382,0,0
+6_crutches_phone_outdoor,6,Galaxy Note 9,5735,9.80663856634693,0,0
+6_electric_phone_indoor,6,Galaxy Note 9,5701,9.806649732130465,0,0
+6_electric_phone_outdoor,6,Galaxy Note 9,5694,9.806649927482628,0,0
+6_manual_phone_indoor,6,Galaxy Note 9,5690,9.806650000022962,0,0
+6_manual_phone_outdoor,6,Galaxy Note 9,5704,9.806649846863642,0,0
+6_still_phone_indoor,6,Galaxy Note 9,5673,9.806649684847905,0,0
+6_still_phone_outdoor,6,Galaxy Note 9,5701,9.806649753494968,0,0
+6_walker_phone_indoor,6,Galaxy Note 9,5687,9.80662944942536,0,0
+6_walker_phone_outdoor,6,Galaxy Note 9,5685,9.806636449032057,0,0
+6_walking_phone_indoor,6,Galaxy Note 9,5710,9.806648230577824,0,0
+6_walking_phone_outdoor,6,Galaxy Note 9,5724,9.806648220574031,0,0
+7_crutches_phone_indoor,7,Galaxy S22,5831,9.806635098511517,0,0
+7_crutches_phone_outdoor,7,Galaxy S22,5837,9.80663383511239,0,0
+7_electric_phone_indoor,7,Galaxy S22,5835,9.806649793329585,0,0
+7_electric_phone_outdoor,7,Galaxy S22,5838,9.806649214354898,0,0
+7_manual_phone_indoor,7,Galaxy S22,5831,9.806649922654818,0,0
+7_manual_phone_outdoor,7,Galaxy S22,5836,9.806622187969682,0,0
+7_still_phone_indoor,7,Galaxy S22,5839,9.806649531897257,0,0
+7_still_phone_outdoor,7,Galaxy S22,5834,9.806649631223312,0,0
+7_walker_phone_indoor,7,Galaxy S22,5835,9.806636623171414,0,0
+7_walker_phone_outdoor,7,Galaxy S22,5834,9.80663351890214,0,0
+7_walking_phone_indoor,7,Galaxy S22,5838,9.806649273680927,0,0
+7_walking_phone_outdoor,7,Galaxy S22,5831,9.806634814725358,0,0
+8_crutches_phone_indoor,8,Galaxy Z Flip 3,5707,9.806650157529438,0,0
+8_crutches_phone_outdoor,8,Galaxy Z Flip 3,5673,9.80665016577538,0,0
+8_electric_phone_indoor,8,Galaxy Z Flip 3,5722,9.80665016883875,0,0
+8_electric_phone_outdoor,8,Galaxy Z Flip 3,5689,9.806650164769625,0,0
+8_manual_phone_indoor,8,Galaxy Z Flip 3,5713,9.806650169987352,0,0
+8_manual_phone_outdoor,8,Galaxy Z Flip 3,5672,9.806650157837307,0,0
+8_still_phone_indoor,8,Galaxy Z Flip 3,5707,9.806650132713978,0,0
+8_still_phone_outdoor,8,Galaxy Z Flip 3,5667,9.806650175504997,0,0
+8_walker_phone_indoor,8,Galaxy Z Flip 3,5716,9.806650154565101,0,0
+8_walker_phone_outdoor,8,Galaxy Z Flip 3,5700,9.806650156185714,0,0
+8_walking_phone_indoor,8,Galaxy Z Flip 3,5732,9.806650160368966,0,0
+8_walking_phone_outdoor,8,Galaxy Z Flip 3,5783,9.806650168830027,0,0
+9_crutches_phone_indoor,9,Galaxy A9 Pro,5577,9.806650163340137,0,0
+9_crutches_phone_outdoor,9,Galaxy A9 Pro,5584,9.806650163488882,0,0
+9_electric_phone_indoor,9,Galaxy A9 Pro,5559,9.806650161928255,0,0
+9_electric_phone_outdoor,9,Galaxy A9 Pro,5582,9.806650145295716,0,0
+9_manual_phone_indoor,9,Galaxy A9 Pro,5574,9.806650164035059,0,0
+9_manual_phone_outdoor,9,Galaxy A9 Pro,5572,9.806650162931192,0,0
+9_still_phone_indoor,9,Galaxy A9 Pro,5568,9.80665015107137,0,0
+9_still_phone_outdoor,9,Galaxy A9 Pro,5581,9.80665015818789,0,0
+9_walker_phone_indoor,9,Galaxy A9 Pro,5558,9.806650146420305,0,0
+9_walker_phone_outdoor,9,Galaxy A9 Pro,5582,9.80665016768312,0,0
+9_walking_phone_indoor,9,Galaxy A9 Pro,5557,9.806650167002681,0,0
+9_walking_phone_outdoor,9,Galaxy A9 Pro,5571,9.806650158390186,0,0
+10_crutches_phone_indoor,10,Galaxy S21 Ultra,5827,9.806635620963595,0,0
+10_crutches_phone_outdoor,10,Galaxy S21 Ultra,5837,9.806633994265942,0,0
+10_electric_phone_indoor,10,Galaxy S21 Ultra,5835,9.80664998097503,0,0
+10_electric_phone_outdoor,10,Galaxy S21 Ultra,5816,9.806637091205213,0,0
+10_manual_phone_indoor,10,Galaxy S21 Ultra,5834,9.806649430883587,0,0
+10_manual_phone_outdoor,10,Galaxy S21 Ultra,5837,9.80663795365048,0,0
+10_still_phone_indoor,10,Galaxy S21 Ultra,5838,9.80665017901762,0,0
+10_still_phone_outdoor,10,Galaxy S21 Ultra,5831,9.806649371137524,0,0
+10_walker_phone_indoor,10,Galaxy S21 Ultra,5899,9.806630646688419,0,0
+10_walker_phone_outdoor,10,Galaxy S21 Ultra,5832,9.80663238503874,0,0
+10_walking_phone_indoor,10,Galaxy S21 Ultra,5840,9.806649143429421,0,0
+10_walking_phone_outdoor,10,Galaxy S21 Ultra,5835,9.806629897844827,0,0
+11_crutches_phone_indoor,11,Galaxy A71 5G,5752,9.806650783152346,0,0
+11_crutches_phone_outdoor,11,Galaxy A71 5G,5757,9.806650699127953,0,0
+11_electric_phone_indoor,11,Galaxy A71 5G,5652,9.80665019377486,0,0
+11_electric_phone_outdoor,11,Galaxy A71 5G,5736,9.806651426943874,0,0
+11_manual_phone_indoor,11,Galaxy A71 5G,5652,9.80665161174134,0,0
+11_manual_phone_outdoor,11,Galaxy A71 5G,5745,9.806651516693579,0,0
+11_still_phone_indoor,11,Galaxy A71 5G,5654,9.8066501535429,0,10
+11_still_phone_outdoor,11,Galaxy A71 5G,5743,9.80665052768528,0,3
+11_walker_phone_indoor,11,Galaxy A71 5G,5640,9.806650836463447,0,0
+11_walker_phone_outdoor,11,Galaxy A71 5G,5743,9.806650679888708,0,0
+11_walking_phone_indoor,11,Galaxy A71 5G,5689,9.806650942624536,0,0
+11_walking_phone_outdoor,11,Galaxy A71 5G,5742,9.806650666382323,0,0
+12_crutches_phone_indoor,12,Galaxy S20 Ultra 5G,5868,9.806650156926267,0,0
+12_crutches_phone_outdoor,12,Galaxy S20 Ultra 5G,5846,9.806650155445944,0,0
+12_electric_phone_indoor,12,Galaxy S20 Ultra 5G,5852,9.806650162164285,0,0
+12_electric_phone_outdoor,12,Galaxy S20 Ultra 5G,5814,9.806650155144457,0,0
+12_manual_phone_indoor,12,Galaxy S20 Ultra 5G,5846,9.806650154539225,0,0
+12_manual_phone_outdoor,12,Galaxy S20 Ultra 5G,5817,9.80665013836682,0,0
+12_still_phone_indoor,12,Galaxy S20 Ultra 5G,5847,9.806650173159317,0,0
+12_still_phone_outdoor,12,Galaxy S20 Ultra 5G,5811,9.806650162621942,0,0
+12_walker_phone_indoor,12,Galaxy S20 Ultra 5G,5911,9.806650147751306,0,0
+12_walker_phone_outdoor,12,Galaxy S20 Ultra 5G,5892,9.806650170456773,0,0
+12_walking_phone_indoor,12,Galaxy S20 Ultra 5G,5850,9.80665017418399,0,0
+12_walking_phone_outdoor,12,Galaxy S20 Ultra 5G,5795,9.80665016615254,0,0
+13_crutches_phone_indoor,13,Galaxy S10 5G,5804,9.80663204980942,0,0
+13_crutches_phone_outdoor,13,Galaxy S10 5G,5795,9.806635238875028,0,0
+13_electric_phone_indoor,13,Galaxy S10 5G,5795,9.806645052210518,0,0
+13_electric_phone_outdoor,13,Galaxy S10 5G,5791,9.806648106731394,0,0
+13_manual_phone_indoor,13,Galaxy S10 5G,5794,9.806649543252995,0,0
+13_manual_phone_outdoor,13,Galaxy S10 5G,5795,9.806643462514629,0,0
+13_still_phone_indoor,13,Galaxy S10 5G,5796,9.80664971733563,0,0
+13_still_phone_outdoor,13,Galaxy S10 5G,5786,9.806649999728716,0,0
+13_walker_phone_indoor,13,Galaxy S10 5G,5798,9.806632710605562,0,0
+13_walker_phone_outdoor,13,Galaxy S10 5G,5801,9.806634880519614,0,0
+13_walking_phone_indoor,13,Galaxy S10 5G,5795,9.806632782938847,0,0
+13_walking_phone_outdoor,13,Galaxy S10 5G,5796,9.806633131640442,0,0
+14_crutches_phone_indoor,14,Galaxy S21,5822,9.806629065159242,0,0
+14_crutches_phone_outdoor,14,Galaxy S21,5874,9.806633504191375,0,0
+14_electric_phone_indoor,14,Galaxy S21,5828,9.806627331900295,0,0
+14_electric_phone_outdoor,14,Galaxy S21,5823,9.806626510395967,0,0
+14_manual_phone_indoor,14,Galaxy S21,5831,9.806629720688314,0,0
+14_manual_phone_outdoor,14,Galaxy S21,5826,9.806624352216335,0,0
+14_still_phone_indoor,14,Galaxy S21,5827,9.806633751182712,0,0
+14_still_phone_outdoor,14,Galaxy S21,5833,9.806648855179791,0,0
+14_walker_phone_indoor,14,Galaxy S21,5823,9.806636075260732,0,0
+14_walker_phone_outdoor,14,Galaxy S21,5829,9.80663315342159,0,0
+14_walking_phone_indoor,14,Galaxy S21,5830,9.806649618918163,0,0
+14_walking_phone_outdoor,14,Galaxy S21,5844,9.806632694489629,0,0
+15_crutches_phone_indoor,15,Galaxy S21,5846,9.806640228901927,0,0
+15_crutches_phone_outdoor,15,Galaxy S21,5840,9.806637434254846,0,0
+15_electric_phone_indoor,15,Galaxy S21,5844,9.806647652438794,0,0
+15_electric_phone_outdoor,15,Galaxy S21,5839,9.806646125946417,0,0
+15_manual_phone_indoor,15,Galaxy S21,5847,9.806646957124496,0,0
+15_manual_phone_outdoor,15,Galaxy S21,5840,9.806643574130632,0,0
+15_still_phone_indoor,15,Galaxy S21,5842,9.80664645490397,0,0
+15_still_phone_outdoor,15,Galaxy S21,5839,9.806640359393986,0,0
+15_walker_phone_indoor,15,Galaxy S21,5846,9.806632089673673,0,0
+15_walker_phone_outdoor,15,Galaxy S21,5841,9.806634472308136,0,0
+15_walking_phone_indoor,15,Galaxy S21,5851,9.80663683203742,0,0
+15_walking_phone_outdoor,15,Galaxy S21,5837,9.806633833387405,0,0
+16_crutches_phone_indoor,16,Galaxy S10+,5802,9.80664138451607,0,0
+16_crutches_phone_outdoor,16,Galaxy S10+,5809,9.806633639459289,0,0
+16_electric_phone_indoor,16,Galaxy S10+,5802,9.80664992057988,0,0
+16_electric_phone_outdoor,16,Galaxy S10+,5804,9.806650101386364,0,0
+16_manual_phone_indoor,16,Galaxy S10+,5806,9.806649955025541,0,0
+16_manual_phone_outdoor,16,Galaxy S10+,5808,9.806647805358814,0,0
+16_still_phone_indoor,16,Galaxy S10+,5805,9.806623311666437,0,0
+16_still_phone_outdoor,16,Galaxy S10+,5785,9.806650113273829,0,0
+16_walker_phone_indoor,16,Galaxy S10+,5802,9.806631299379962,0,0
+16_walker_phone_outdoor,16,Galaxy S10+,5798,9.806633577637403,0,0
+16_walking_phone_indoor,16,Galaxy S10+,5787,9.806630813413243,0,0
+16_walking_phone_outdoor,16,Galaxy S10+,5787,9.806634209202022,0,0
+18_crutches_phone_indoor,18,Galaxy Z Flip 3,5681,9.80665016250219,0,0
+18_crutches_phone_outdoor,18,Galaxy Z Flip 3,5750,9.806650171641207,0,0
+18_electric_phone_indoor,18,Galaxy Z Flip 3,5683,9.80665015505264,0,0
+18_electric_phone_outdoor,18,Galaxy Z Flip 3,5740,9.80665015175801,0,0
+18_manual_phone_indoor,18,Galaxy Z Flip 3,5674,9.806650165594856,0,0
+18_manual_phone_outdoor,18,Galaxy Z Flip 3,5741,9.806650174172107,0,0
+18_still_phone_indoor,18,Galaxy Z Flip 3,5677,9.806650152806581,0,0
+18_still_phone_outdoor,18,Galaxy Z Flip 3,5751,9.806650163645616,0,0
+18_walker_phone_indoor,18,Galaxy Z Flip 3,5689,9.806650148966996,0,0
+18_walker_phone_outdoor,18,Galaxy Z Flip 3,5748,9.806650155875289,0,0
+18_walking_phone_indoor,18,Galaxy Z Flip 3,5683,9.806650162243873,0,0
+18_walking_phone_outdoor,18,Galaxy Z Flip 3,5741,9.806650170962644,0,0
+19_crutches_phone_indoor,19,Galaxy A90 5G,5831,9.806650153407881,0,0
+19_crutches_phone_outdoor,19,Galaxy A90 5G,5729,9.806650151699184,0,0
+19_electric_phone_indoor,19,Galaxy A90 5G,5821,9.80665015573711,0,0
+19_electric_phone_outdoor,19,Galaxy A90 5G,5723,9.806650158310285,0,0
+19_manual_phone_indoor,19,Galaxy A90 5G,5827,9.806650151130906,0,0
+19_manual_phone_outdoor,19,Galaxy A90 5G,5717,9.806650165849431,0,0
+19_still_phone_indoor,19,Galaxy A90 5G,5832,9.80665017147425,0,0
+19_still_phone_outdoor,19,Galaxy A90 5G,5716,9.806650151223895,0,0
+19_walker_phone_indoor,19,Galaxy A90 5G,5827,9.80665018075927,0,0
+19_walker_phone_outdoor,19,Galaxy A90 5G,5719,9.80665017088048,0,0
+19_walking_phone_indoor,19,Galaxy A90 5G,5829,9.806650174260872,0,0
+19_walking_phone_outdoor,19,Galaxy A90 5G,5711,9.806650178037254,0,0
+20_crutches_phone_indoor,20,Galaxy A52s,5736,9.806650164352686,0,0
+20_crutches_phone_outdoor,20,Galaxy A52s,5883,9.806650157437659,0,0
+20_electric_phone_indoor,20,Galaxy A52s,5795,9.806650162902123,0,0
+20_electric_phone_outdoor,20,Galaxy A52s,5769,9.806650166845367,0,0
+20_manual_phone_indoor,20,Galaxy A52s,5778,9.806650153609137,0,0
+20_manual_phone_outdoor,20,Galaxy A52s,5779,9.806650169510117,0,0
+20_still_phone_indoor,20,Galaxy A52s,5721,9.80665017433554,0,0
+20_still_phone_outdoor,20,Galaxy A52s,5771,9.80665017401411,0,0
+20_walker_phone_indoor,20,Galaxy A52s,5730,9.806650180647168,0,0
+20_walker_phone_outdoor,20,Galaxy A52s,5772,9.806650175039142,0,0
+20_walking_phone_indoor,20,Galaxy A52s,5736,9.806650163636618,0,0
+20_walking_phone_outdoor,20,Galaxy A52s,5782,9.80665016708799,0,0
+22_crutches_phone_indoor,22,Galaxy A50,5795,9.806651146442176,0,0
+22_crutches_phone_outdoor,22,Galaxy A50,5719,9.806650930637451,0,0
+22_electric_phone_indoor,22,Galaxy A50,5634,9.80665016044825,0,0
+22_electric_phone_outdoor,22,Galaxy A50,5869,9.806651364772357,0,0
+22_manual_phone_indoor,22,Galaxy A50,5645,9.806650194969382,0,0
+22_manual_phone_outdoor,22,Galaxy A50,5871,9.806651423290042,0,0
+22_still_phone_indoor,22,Galaxy A50,5628,9.806650213991624,0,24
+22_still_phone_outdoor,22,Galaxy A50,5695,9.806650180211419,0,0
+22_walker_phone_indoor,22,Galaxy A50,5664,9.806650540836884,0,0
+22_walker_phone_outdoor,22,Galaxy A50,5858,9.806651018106685,0,0
+22_walking_phone_indoor,22,Galaxy A50,5638,9.8066501717425,0,0
+22_walking_phone_outdoor,22,Galaxy A50,5695,9.806650688841565,0,0
+23_crutches_phone_indoor,23,Galaxy S20+,5851,9.806650169670569,0,0
+23_crutches_phone_outdoor,23,Galaxy S20+,5769,9.806650172485815,0,0
+23_electric_phone_indoor,23,Galaxy S20+,5830,9.806650151360401,0,0
+23_electric_phone_outdoor,23,Galaxy S20+,5852,9.806650185422937,0,0
+23_manual_phone_indoor,23,Galaxy S20+,5853,9.80665015412805,0,0
+23_manual_phone_outdoor,23,Galaxy S20+,5852,9.806650151358268,0,0
+23_still_phone_indoor,23,Galaxy S20+,5834,9.80665013815725,0,0
+23_still_phone_outdoor,23,Galaxy S20+,5818,9.80665015661247,0,0
+23_walker_phone_indoor,23,Galaxy S20+,5846,9.806650163626038,0,0
+23_walker_phone_outdoor,23,Galaxy S20+,5853,9.806650155951498,0,0
+23_walking_phone_indoor,23,Galaxy S20+,5827,9.806650159649267,0,0
+23_walking_phone_outdoor,23,Galaxy S20+,5844,9.806650161673666,0,0
+24_crutches_phone_indoor,24,Galaxy S21,5832,9.806631001890292,0,0
+24_crutches_phone_outdoor,24,Galaxy S21,5835,9.806630844956084,0,0
+24_electric_phone_indoor,24,Galaxy S21,5825,9.806649911816534,0,0
+24_electric_phone_outdoor,24,Galaxy S21,5844,9.806648979408617,0,0
+24_manual_phone_indoor,24,Galaxy S21,5833,9.80664986795489,0,0
+24_manual_phone_outdoor,24,Galaxy S21,5841,9.806650103135343,0,0
+24_still_phone_indoor,24,Galaxy S21,5828,9.806628217225928,0,0
+24_still_phone_outdoor,24,Galaxy S21,5835,9.806650149237349,0,0
+24_walker_phone_indoor,24,Galaxy S21,5829,9.806632231896549,0,0
+24_walker_phone_outdoor,24,Galaxy S21,5841,9.806631312375183,0,0
+24_walking_phone_indoor,24,Galaxy S21,5835,9.806631369313209,0,0
+24_walking_phone_outdoor,24,Galaxy S21,5837,9.806626978904317,0,0
+25_crutches_phone_indoor,25,LG V50S ThinQ,5603,9.806650166072462,0,0
+25_crutches_phone_outdoor,25,LG V50S ThinQ,5621,9.806650170064508,0,0
+25_electric_phone_indoor,25,LG V50S ThinQ,5619,9.806650155644402,0,0
+25_electric_phone_outdoor,25,LG V50S ThinQ,5625,9.806650168106843,0,0
+25_manual_phone_indoor,25,LG V50S ThinQ,5608,9.80665016619555,0,0
+25_manual_phone_outdoor,25,LG V50S ThinQ,5635,9.806650156649974,0,0
+25_still_phone_indoor,25,LG V50S ThinQ,5632,9.806650023500755,0,0
+25_still_phone_outdoor,25,LG V50S ThinQ,5633,9.806650156935033,0,0
+25_walker_phone_indoor,25,LG V50S ThinQ,5607,9.80665017407009,0,0
+25_walker_phone_outdoor,25,LG V50S ThinQ,5633,9.806650167053418,0,0
+25_walking_phone_indoor,25,LG V50S ThinQ,5649,9.806650174346846,0,0
+25_walking_phone_outdoor,25,LG V50S ThinQ,5728,9.806650153934285,0,0
+26_crutches_phone_indoor,26,Galaxy Z Flip 3,5685,9.806650175490136,0,0
+26_crutches_phone_outdoor,26,Galaxy Z Flip 3,5755,9.806650161232772,0,0
+26_electric_phone_indoor,26,Galaxy Z Flip 3,5743,9.806650158568825,0,0
+26_electric_phone_outdoor,26,Galaxy Z Flip 3,5744,9.806650161114938,0,0
+26_manual_phone_indoor,26,Galaxy Z Flip 3,5698,9.806650166680173,0,0
+26_manual_phone_outdoor,26,Galaxy Z Flip 3,5751,9.80665017386388,0,0
+26_still_phone_indoor,26,Galaxy Z Flip 3,5696,9.806650158509488,0,0
+26_still_phone_outdoor,26,Galaxy Z Flip 3,5745,9.806650156301288,0,0
+26_walker_phone_indoor,26,Galaxy Z Flip 3,5738,9.806650187742079,0,0
+26_walker_phone_outdoor,26,Galaxy Z Flip 3,5754,9.806650184297721,0,0
+26_walking_phone_indoor,26,Galaxy Z Flip 3,5699,9.806650178420952,0,0
+26_walking_phone_outdoor,26,Galaxy Z Flip 3,5749,9.806650162657855,0,0
+27_crutches_phone_indoor,27,Galaxy Note 9,5708,9.806633628451786,0,0
+27_crutches_phone_outdoor,27,Galaxy Note 9,5732,9.80663480912727,0,0
+27_electric_phone_indoor,27,Galaxy Note 9,5691,9.806650100717178,0,0
+27_electric_phone_outdoor,27,Galaxy Note 9,5717,9.806649588884728,0,0
+27_manual_phone_indoor,27,Galaxy Note 9,5681,9.806622760825132,0,0
+27_manual_phone_outdoor,27,Galaxy Note 9,5725,9.806623189144586,0,0
+27_still_phone_indoor,27,Galaxy Note 9,5688,9.806649855527098,0,0
+27_still_phone_outdoor,27,Galaxy Note 9,5721,9.806650152765789,0,0
+27_walker_phone_indoor,27,Galaxy Note 9,5686,9.806632533199426,0,0
+27_walker_phone_outdoor,27,Galaxy Note 9,5663,9.8066322521805,0,0
+27_walking_phone_indoor,27,Galaxy Note 9,5717,9.806629597420399,0,0
+27_walking_phone_outdoor,27,Galaxy Note 9,5763,9.806630016148922,0,0
+28_crutches_phone_indoor,28,Galaxy Note 10 5G,5779,9.806624901927739,0,0
+28_crutches_phone_outdoor,28,Galaxy Note 10 5G,5769,9.80662961643674,0,0
+28_electric_phone_indoor,28,Galaxy Note 10 5G,5808,9.80664984303948,0,0
+28_electric_phone_outdoor,28,Galaxy Note 10 5G,5771,9.806650122324802,0,0
+28_manual_phone_indoor,28,Galaxy Note 10 5G,5812,9.806650085845758,0,0
+28_manual_phone_outdoor,28,Galaxy Note 10 5G,5812,9.806625932371684,0,0
+28_still_phone_indoor,28,Galaxy Note 10 5G,5817,9.806649592279975,0,0
+28_still_phone_outdoor,28,Galaxy Note 10 5G,5806,9.806623247429606,0,0
+28_walker_phone_indoor,28,Galaxy Note 10 5G,5817,9.806631639564058,0,0
+28_walker_phone_outdoor,28,Galaxy Note 10 5G,5778,9.806631903870112,0,0
+28_walking_phone_indoor,28,Galaxy Note 10 5G,5786,9.806629204585182,0,0
+28_walking_phone_outdoor,28,Galaxy Note 10 5G,5785,9.806627705246042,0,0
+29_crutches_phone_indoor,29,Galaxy S8,5793,9.806629842295143,0,0
+29_electric_phone_indoor,29,Galaxy S8,5802,9.806650020532953,0,0
+29_manual_phone_indoor,29,Galaxy S8,5802,9.806649928556665,0,0
+29_still_phone_indoor,29,Galaxy S8,5787,9.80665019641989,0,0
+29_walker_phone_indoor,29,Galaxy S8,5789,9.806638430555363,0,0
+29_walking_phone_indoor,29,Galaxy S8,5793,9.806631852059786,0,0
+30_crutches_phone_indoor,30,Galaxy Note 9,5683,9.806635358276793,0,0
+30_crutches_phone_outdoor,30,Galaxy Note 9,5683,9.806637605974245,0,0
+30_electric_phone_indoor,30,Galaxy Note 9,5669,9.806647043963835,0,0
+30_electric_phone_outdoor,30,Galaxy Note 9,5676,9.806649613196758,0,0
+30_manual_phone_indoor,30,Galaxy Note 9,5699,9.806649440332881,0,0
+30_manual_phone_outdoor,30,Galaxy Note 9,5670,9.806639742485693,0,0
+30_still_phone_indoor,30,Galaxy Note 9,5668,9.806650177306208,0,0
+30_still_phone_outdoor,30,Galaxy Note 9,5686,9.806647644572386,0,0
+30_walker_phone_indoor,30,Galaxy Note 9,5687,9.806630571879733,0,0
+30_walker_phone_outdoor,30,Galaxy Note 9,5679,9.806632262170174,0,0
+30_walking_phone_indoor,30,Galaxy Note 9,5707,9.80663586623096,0,0
+30_walking_phone_outdoor,30,Galaxy Note 9,5686,9.806634601205062,0,0
+31_crutches_phone_indoor,31,Galaxy S10e,5801,9.806635697963923,0,0
+31_crutches_phone_outdoor,31,Galaxy S10e,5791,9.806632993416185,0,0
+31_electric_phone_indoor,31,Galaxy S10e,5803,9.806649199995224,0,0
+31_electric_phone_outdoor,31,Galaxy S10e,5784,9.806649620318446,0,0
+31_manual_phone_indoor,31,Galaxy S10e,5794,9.806642279090115,0,0
+31_manual_phone_outdoor,31,Galaxy S10e,5800,9.806649753391401,0,0
+31_still_phone_indoor,31,Galaxy S10e,5802,9.806641278010122,0,0
+31_still_phone_outdoor,31,Galaxy S10e,5792,9.806625935987746,0,0
+31_walker_phone_indoor,31,Galaxy S10e,5809,9.806634004682873,0,0
+31_walker_phone_outdoor,31,Galaxy S10e,5793,9.80663332088347,0,0
+31_walking_phone_indoor,31,Galaxy S10e,5799,9.806629889070217,0,0
+31_walking_phone_outdoor,31,Galaxy S10e,5811,9.806628539481977,0,0
+32_crutches_phone_indoor,32,Galaxy A70,5566,9.806650162039542,0,0
+32_crutches_phone_outdoor,32,Galaxy A70,5608,9.80665016942785,0,0
+32_electric_phone_indoor,32,Galaxy A70,5564,9.806650152319332,0,0
+32_electric_phone_outdoor,32,Galaxy A70,5562,9.8066501642229,0,0
+32_manual_phone_indoor,32,Galaxy A70,5577,9.806650151353226,0,0
+32_manual_phone_outdoor,32,Galaxy A70,5570,9.806650145829991,0,0
+32_still_phone_indoor,32,Galaxy A70,5597,9.806650140222557,0,0
+32_still_phone_outdoor,32,Galaxy A70,5604,9.806650143371769,0,0
+32_walker_phone_indoor,32,Galaxy A70,5595,9.806650167030064,0,0
+32_walker_phone_outdoor,32,Galaxy A70,5624,9.806650165968275,0,0
+32_walking_phone_indoor,32,Galaxy A70,5567,9.806650147575034,0,0
+32_walking_phone_outdoor,32,Galaxy A70,5623,9.806650142182455,0,0
+33_crutches_phone_indoor,33,Galaxy S10 5G,5820,9.806633450709288,0,0
+33_crutches_phone_outdoor,33,Galaxy S10 5G,5761,9.806637016559053,0,0
+33_electric_phone_indoor,33,Galaxy S10 5G,5803,9.806643673805128,0,0
+33_electric_phone_outdoor,33,Galaxy S10 5G,5796,9.80664646454596,0,0
+33_manual_phone_indoor,33,Galaxy S10 5G,5804,9.806645419432318,0,0
+33_manual_phone_outdoor,33,Galaxy S10 5G,5747,9.8066227579886,0,0
+33_still_phone_indoor,33,Galaxy S10 5G,5800,9.806644450376812,0,0
+33_still_phone_outdoor,33,Galaxy S10 5G,5750,9.806645194007167,0,0
+33_walker_phone_indoor,33,Galaxy S10 5G,5812,9.806636118020588,0,0
+33_walker_phone_outdoor,33,Galaxy S10 5G,5803,9.8066383259355,0,0
+33_walking_phone_indoor,33,Galaxy S10 5G,5762,9.806631250744356,0,0
+33_walking_phone_outdoor,33,Galaxy S10 5G,5790,9.806638580842549,0,0
+34_crutches_phone_outdoor,34,Galaxy S8+,5828,9.806650163612947,0,0
+34_electric_phone_outdoor,34,Galaxy S8+,5834,9.80665016042419,0,0
+34_manual_phone_outdoor,34,Galaxy S8+,5831,9.806650163538821,0,0
+34_still_phone_outdoor,34,Galaxy S8+,5837,9.806650170908487,0,0
+34_walker_phone_outdoor,34,Galaxy S8+,5836,9.806650146234913,0,0
+34_walking_phone_outdoor,34,Galaxy S8+,5816,9.806650152649901,0,0
+35_crutches_phone_indoor,35,LG V30,5846,9.806631183372179,0,0
+35_crutches_phone_outdoor,35,LG V30,5835,9.806633562766764,0,0
+35_electric_phone_indoor,35,LG V30,5839,9.8066218344834,0,0
+35_electric_phone_outdoor,35,LG V30,5825,9.806626622523318,0,0
+35_manual_phone_indoor,35,LG V30,5837,9.806625161257626,0,0
+35_manual_phone_outdoor,35,LG V30,5829,9.806626136872323,0,0
+35_still_phone_indoor,35,LG V30,5839,9.806623929797318,0,0
+35_still_phone_outdoor,35,LG V30,5825,9.806650163858285,0,0
+35_walker_phone_indoor,35,LG V30,5833,9.80663606475836,0,0
+35_walker_phone_outdoor,35,LG V30,5836,9.806635160551807,0,0
+35_walking_phone_indoor,35,LG V30,5844,9.806632223709649,0,0
+35_walking_phone_outdoor,35,LG V30,5831,9.806632069593885,0,0
+37_crutches_phone_indoor,37,Galaxy S22,5721,9.806650165559077,0,0
+37_crutches_phone_outdoor,37,Galaxy S22,5727,9.806650164630158,0,0
+37_electric_phone_indoor,37,Galaxy S22,5725,9.806650165743491,0,0
+37_electric_phone_outdoor,37,Galaxy S22,5729,9.806650170448773,0,0
+37_manual_phone_indoor,37,Galaxy S22,5724,9.806650163096645,0,0
+37_manual_phone_outdoor,37,Galaxy S22,5726,9.80665014236904,0,0
+37_still_phone_indoor,37,Galaxy S22,5719,9.80665016774295,0,0
+37_still_phone_outdoor,37,Galaxy S22,5718,9.806650154245132,0,0
+37_walker_phone_indoor,37,Galaxy S22,5721,9.806650163054336,0,0
+37_walker_phone_outdoor,37,Galaxy S22,5717,9.806650160974769,0,0
+37_walking_phone_indoor,37,Galaxy S22,5726,9.806650161562207,0,0
+37_walking_phone_outdoor,37,Galaxy S22,5737,9.806650147675525,0,0
+39_crutches_phone_indoor,39,Galaxy Note 10+,5797,9.806632799337804,0,0
+39_crutches_phone_outdoor,39,Galaxy Note 10+,5803,9.806633664212859,0,0
+39_electric_phone_indoor,39,Galaxy Note 10+,5814,9.80665013414127,0,0
+39_electric_phone_outdoor,39,Galaxy Note 10+,5802,9.806644056625395,0,0
+39_manual_phone_indoor,39,Galaxy Note 10+,5806,9.806642516458325,0,0
+39_manual_phone_outdoor,39,Galaxy Note 10+,5797,9.806648075778355,0,0
+39_still_phone_indoor,39,Galaxy Note 10+,5806,9.806650161106333,0,0
+39_still_phone_outdoor,39,Galaxy Note 10+,5829,9.806650109149981,0,0
+39_walker_phone_indoor,39,Galaxy Note 10+,5806,9.806633282658591,0,0
+39_walker_phone_outdoor,39,Galaxy Note 10+,5809,9.806631371092921,0,0
+39_walking_phone_indoor,39,Galaxy Note 10+,5799,9.806630150101528,0,0
+39_walking_phone_outdoor,39,Galaxy Note 10+,5815,9.806646554284228,0,0
+40_crutches_phone_indoor,40,Galaxy S20 FE,5843,9.80665016576758,0,0
+40_crutches_phone_outdoor,40,Galaxy S20 FE,5852,9.806650175695212,0,0
+40_electric_phone_indoor,40,Galaxy S20 FE,5827,9.806650163734055,0,0
+40_electric_phone_outdoor,40,Galaxy S20 FE,5857,9.806650156993475,0,0
+40_manual_phone_indoor,40,Galaxy S20 FE,5825,9.806650164539267,0,0
+40_manual_phone_outdoor,40,Galaxy S20 FE,5849,9.806650151664916,0,0
+40_still_phone_indoor,40,Galaxy S20 FE,5856,9.806650168591801,0,0
+40_still_phone_outdoor,40,Galaxy S20 FE,5843,9.80665015568815,0,0
+40_walker_phone_indoor,40,Galaxy S20 FE,5830,9.806650152047885,0,0
+40_walker_phone_outdoor,40,Galaxy S20 FE,5847,9.806650155452157,0,0
+40_walking_phone_indoor,40,Galaxy S20 FE,5866,9.806650169637901,0,0
+40_walking_phone_outdoor,40,Galaxy S20 FE,5842,9.806650164481653,0,0
+41_crutches_phone_indoor,41,Galaxy A90 5G,5655,9.806650147475525,0,0
+41_crutches_phone_outdoor,41,Galaxy A90 5G,5711,9.806650161928346,0,0
+41_electric_phone_indoor,41,Galaxy A90 5G,5745,9.80665014159412,0,0
+41_electric_phone_outdoor,41,Galaxy A90 5G,5716,9.806650168202466,0,0
+41_manual_phone_indoor,41,Galaxy A90 5G,5736,9.806650168243308,0,0
+41_manual_phone_outdoor,41,Galaxy A90 5G,5708,9.806650173903181,0,0
+41_still_phone_indoor,41,Galaxy A90 5G,5730,9.80665016947874,0,0
+41_still_phone_outdoor,41,Galaxy A90 5G,5720,9.806650173665176,0,0
+41_walker_phone_indoor,41,Galaxy A90 5G,5744,9.806650156903412,0,0
+41_walker_phone_outdoor,41,Galaxy A90 5G,5716,9.80665015246414,0,0
+41_walking_phone_indoor,41,Galaxy A90 5G,5791,9.806650154202888,0,0
+41_walking_phone_outdoor,41,Galaxy A90 5G,5705,9.80665015794399,0,0
+42_crutches_phone_indoor,42,Galaxy S21,5836,9.806635818752234,0,0
+42_crutches_phone_outdoor,42,Galaxy S21,5841,9.806635018231127,0,0
+42_electric_phone_indoor,42,Galaxy S21,5834,9.806647252636767,0,0
+42_electric_phone_outdoor,42,Galaxy S21,5837,9.806630600885253,0,0
+42_manual_phone_indoor,42,Galaxy S21,5835,9.80664994198759,0,0
+42_manual_phone_outdoor,42,Galaxy S21,5839,9.806634073850486,0,0
+42_still_phone_indoor,42,Galaxy S21,5831,9.806649511502728,0,0
+42_still_phone_outdoor,42,Galaxy S21,5837,9.806650142553357,0,0
+42_walker_phone_indoor,42,Galaxy S21,5838,9.806632595316561,0,0
+42_walker_phone_outdoor,42,Galaxy S21,5847,9.806631734793283,0,0
+42_walking_phone_indoor,42,Galaxy S21,5839,9.806649617931425,0,0
+42_walking_phone_outdoor,42,Galaxy S21,5835,9.806632558424063,0,0
+43_crutches_phone_outdoor,43,LG Q9,5569,9.806650160285027,0,0
+44_crutches_phone_indoor,44,Galaxy A50,5706,9.806650943816566,0,0
+44_crutches_phone_outdoor,44,Galaxy A50,5661,9.806650697345848,0,0
+44_electric_phone_indoor,44,Galaxy A50,5673,9.806650197299074,0,0
+44_electric_phone_outdoor,44,Galaxy A50,5651,9.806650171209945,0,0
+44_manual_phone_indoor,44,Galaxy A50,5668,9.806650218629226,0,0
+44_manual_phone_outdoor,44,Galaxy A50,5662,9.806650149177722,0,0
+44_still_phone_indoor,44,Galaxy A50,5698,9.806650186778729,0,0
+44_still_phone_outdoor,44,Galaxy A50,5631,9.806650197175731,0,27
+44_walker_phone_indoor,44,Galaxy A50,5689,9.806650882530977,0,0
+44_walker_phone_outdoor,44,Galaxy A50,5843,9.806650758861174,0,0
+44_walking_phone_indoor,44,Galaxy A50,5711,9.806650967361131,0,0
+44_walking_phone_outdoor,44,Galaxy A50,5731,9.806650992013049,0,0
+45_crutches_phone_indoor,45,Galaxy A80,5651,9.80665016420898,0,0
+45_crutches_phone_outdoor,45,Galaxy A80,5656,9.80665017278276,0,0
+45_electric_phone_indoor,45,Galaxy A80,5680,9.80665017005093,0,0
+45_electric_phone_outdoor,45,Galaxy A80,5644,9.806650169216173,0,0
+45_manual_phone_indoor,45,Galaxy A80,5600,9.806650160754902,0,0
+45_manual_phone_outdoor,45,Galaxy A80,5640,9.806650159986443,0,0
+45_still_phone_indoor,45,Galaxy A80,5613,9.806650153227345,0,0
+45_still_phone_outdoor,45,Galaxy A80,5629,9.806650154383297,0,0
+45_walker_phone_indoor,45,Galaxy A80,5642,9.806650158048512,0,0
+45_walker_phone_outdoor,45,Galaxy A80,5650,9.806650175205593,0,0
+45_walking_phone_indoor,45,Galaxy A80,5636,9.806650178652667,0,0
+45_walking_phone_outdoor,45,Galaxy A80,5630,9.80665015770526,0,0
+46_crutches_phone_indoor,46,Galaxy S22,5707,9.80665015390494,0,0
+46_crutches_phone_outdoor,46,Galaxy S22,5695,9.806650155882142,0,0
+46_electric_phone_indoor,46,Galaxy S22,5716,9.806650138885189,0,0
+46_electric_phone_outdoor,46,Galaxy S22,5705,9.806650165305864,0,0
+46_manual_phone_indoor,46,Galaxy S22,5718,9.806650164953982,0,0
+46_manual_phone_outdoor,46,Galaxy S22,5710,9.806650158578078,0,0
+46_still_phone_indoor,46,Galaxy S22,5711,9.806650158865128,0,0
+46_still_phone_outdoor,46,Galaxy S22,5703,9.806650147927067,0,0
+46_walker_phone_indoor,46,Galaxy S22,5718,9.80665013913292,0,0
+46_walker_phone_outdoor,46,Galaxy S22,5712,9.806650154889752,0,0
+46_walking_phone_indoor,46,Galaxy S22,5714,9.806650171863733,0,0
+46_walking_phone_outdoor,46,Galaxy S22,5687,9.806650154961217,0,0
+47_crutches_phone_indoor,47,Galaxy Note 20 Ultra,5819,9.806650160780706,0,0
+47_crutches_phone_outdoor,47,Galaxy Note 20 Ultra,5826,9.806650140945383,0,0
+47_electric_phone_indoor,47,Galaxy Note 20 Ultra,5842,9.806650159275462,0,0
+47_electric_phone_outdoor,47,Galaxy Note 20 Ultra,5791,9.806650170703122,0,0
+47_manual_phone_indoor,47,Galaxy Note 20 Ultra,5779,9.80665015545396,0,0
+47_manual_phone_outdoor,47,Galaxy Note 20 Ultra,5885,9.806650151723195,0,0
+47_still_phone_indoor,47,Galaxy Note 20 Ultra,5824,9.806650186404536,0,0
+47_still_phone_outdoor,47,Galaxy Note 20 Ultra,5808,9.806650159842851,0,0
+47_walker_phone_indoor,47,Galaxy Note 20 Ultra,5840,9.806650149302634,0,0
+47_walker_phone_outdoor,47,Galaxy Note 20 Ultra,5869,9.806650145992805,0,0
+47_walking_phone_indoor,47,Galaxy Note 20 Ultra,5835,9.806650161133993,0,0
+47_walking_phone_outdoor,47,Galaxy Note 20 Ultra,5845,9.806650158916124,0,0
+48_crutches_phone_indoor,48,Galaxy S20+ 5G,5816,9.80665017151838,0,0
+48_crutches_phone_outdoor,48,Galaxy S20+ 5G,5836,9.806650163818684,0,0
+48_electric_phone_indoor,48,Galaxy S20+ 5G,5847,9.80665015166578,0,0
+48_electric_phone_outdoor,48,Galaxy S20+ 5G,5837,9.806650159533266,0,0
+48_manual_phone_indoor,48,Galaxy S20+ 5G,5841,9.806650172175248,0,0
+48_manual_phone_outdoor,48,Galaxy S20+ 5G,5829,9.80665015632923,0,0
+48_still_phone_indoor,48,Galaxy S20+ 5G,5840,9.8066501597987,0,0
+48_still_phone_outdoor,48,Galaxy S20+ 5G,5838,9.806650157447432,0,0
+48_walker_phone_indoor,48,Galaxy S20+ 5G,5843,9.806650175360751,0,0
+48_walker_phone_outdoor,48,Galaxy S20+ 5G,5838,9.806650149973581,0,0
+48_walking_phone_indoor,48,Galaxy S20+ 5G,5841,9.806650164683246,0,0
+48_walking_phone_outdoor,48,Galaxy S20+ 5G,5810,9.806650156071623,0,0
+49_crutches_phone_indoor,49,Galaxy Note 9,5758,9.80662962228669,0,0
+49_crutches_phone_outdoor,49,Galaxy Note 9,5695,9.806631519494134,0,0
+49_electric_phone_indoor,49,Galaxy Note 9,5652,9.806650117255845,0,0
+49_electric_phone_outdoor,49,Galaxy Note 9,5683,9.806650112985468,0,0
+49_manual_phone_indoor,49,Galaxy Note 9,5655,9.806650044927585,0,0
+49_manual_phone_outdoor,49,Galaxy Note 9,5697,9.806649987196048,0,0
+49_still_phone_indoor,49,Galaxy Note 9,5659,9.80664880512424,0,0
+49_still_phone_outdoor,49,Galaxy Note 9,5687,9.806650079864518,0,0
+49_walker_phone_indoor,49,Galaxy Note 9,5809,9.806631973747294,0,0
+49_walker_phone_outdoor,49,Galaxy Note 9,5727,9.806631406036002,0,0
+49_walking_phone_indoor,49,Galaxy Note 9,5688,9.806631865219963,0,0
+49_walking_phone_outdoor,49,Galaxy Note 9,5691,9.806626592567701,0,0
+51_crutches_phone_indoor,51,Galaxy S9,5673,9.80663556887204,0,0
+51_crutches_phone_outdoor,51,Galaxy S9,5702,9.806635306478197,0,0
+51_electric_phone_indoor,51,Galaxy S9,5675,9.806646677791232,0,0
+51_electric_phone_outdoor,51,Galaxy S9,5696,9.806649870052436,0,0
+51_manual_phone_indoor,51,Galaxy S9,5694,9.806646085511007,0,0
+51_manual_phone_outdoor,51,Galaxy S9,5693,9.806647621891049,0,0
+51_still_phone_indoor,51,Galaxy S9,5678,9.80665016036066,0,0
+51_still_phone_outdoor,51,Galaxy S9,5656,9.806650141200102,0,0
+51_walker_phone_indoor,51,Galaxy S9,5670,9.80663552686642,0,0
+51_walker_phone_outdoor,51,Galaxy S9,5672,9.806630994325996,0,0
+51_walking_phone_indoor,51,Galaxy S9,5716,9.806634164499073,0,0
+51_walking_phone_outdoor,51,Galaxy S9,5729,9.806635234193362,0,0
+52_crutches_phone_indoor,52,Galaxy Note 10+,5820,9.806627276967046,0,0
+52_crutches_phone_outdoor,52,Galaxy Note 10+,5810,9.80663052150473,0,0
+52_electric_phone_indoor,52,Galaxy Note 10+,5818,9.80665012702378,0,0
+52_electric_phone_outdoor,52,Galaxy Note 10+,5812,9.806646471358594,0,0
+52_manual_phone_indoor,52,Galaxy Note 10+,5829,9.806622707551265,0,0
+52_manual_phone_outdoor,52,Galaxy Note 10+,5817,9.80663445413479,0,0
+52_still_phone_indoor,52,Galaxy Note 10+,5812,9.80664989037268,0,0
+52_still_phone_outdoor,52,Galaxy Note 10+,5821,9.80664942613442,0,0
+52_walker_phone_indoor,52,Galaxy Note 10+,5828,9.806633909918862,0,0
+52_walker_phone_outdoor,52,Galaxy Note 10+,5820,9.806634643179388,0,0
+52_walking_phone_indoor,52,Galaxy Note 10+,5814,9.806631907704727,0,0
+52_walking_phone_outdoor,52,Galaxy Note 10+,5806,9.806630303017428,0,0
+53_crutches_phone_indoor,53,Galaxy Note 10 5G,5801,9.806633900388528,0,0
+53_crutches_phone_outdoor,53,Galaxy Note 10 5G,5805,9.806633811183909,0,0
+53_electric_phone_indoor,53,Galaxy Note 10 5G,5794,9.80664975012662,0,0
+53_electric_phone_outdoor,53,Galaxy Note 10 5G,5797,9.806642597671571,0,0
+53_manual_phone_indoor,53,Galaxy Note 10 5G,5808,9.806650157718966,0,0
+53_manual_phone_outdoor,53,Galaxy Note 10 5G,5802,9.806648989917157,0,0
+53_still_phone_indoor,53,Galaxy Note 10 5G,5802,9.806649743370592,0,0
+53_still_phone_outdoor,53,Galaxy Note 10 5G,5812,9.80665016503161,0,0
+53_walker_phone_indoor,53,Galaxy Note 10 5G,5813,9.806636344121948,0,0
+53_walker_phone_outdoor,53,Galaxy Note 10 5G,5803,9.806636876435313,0,0
+53_walking_phone_indoor,53,Galaxy Note 10 5G,5801,9.806633666820618,0,0
+53_walking_phone_outdoor,53,Galaxy Note 10 5G,5794,9.806635015050993,0,0
+54_crutches_phone_indoor,54,Galaxy A42 5G,5672,9.806650175711926,0,0
+54_crutches_phone_outdoor,54,Galaxy A42 5G,5713,9.806650171486623,0,0
+54_electric_phone_indoor,54,Galaxy A42 5G,5670,9.806650164037364,0,0
+54_electric_phone_outdoor,54,Galaxy A42 5G,5712,9.8066501599688,0,0
+54_manual_phone_indoor,54,Galaxy A42 5G,5649,9.80665017608525,0,0
+54_manual_phone_outdoor,54,Galaxy A42 5G,5703,9.806650150355306,0,0
+54_still_phone_indoor,54,Galaxy A42 5G,5653,9.80665017168933,0,0
+54_still_phone_outdoor,54,Galaxy A42 5G,5889,9.806650146721752,0,0
+54_walker_phone_indoor,54,Galaxy A42 5G,5662,9.806650140207896,0,0
+54_walker_phone_outdoor,54,Galaxy A42 5G,5711,9.806650146034187,0,0
+54_walking_phone_indoor,54,Galaxy A42 5G,5720,9.806650156903661,0,0
+54_walking_phone_outdoor,54,Galaxy A42 5G,5798,9.806650161935234,0,0
+55_crutches_phone_indoor,55,Galaxy S20,5882,9.806650155638934,0,0
+55_crutches_phone_outdoor,55,Galaxy S20,5865,9.80665015616546,0,0
+55_electric_phone_indoor,55,Galaxy S20,5879,9.80665015736376,0,0
+55_electric_phone_outdoor,55,Galaxy S20,5866,9.806650157911328,0,0
+55_manual_phone_indoor,55,Galaxy S20,5890,9.806650149786423,0,0
+55_manual_phone_outdoor,55,Galaxy S20,5851,9.80665015674771,0,0
+55_still_phone_indoor,55,Galaxy S20,5888,9.806650183815048,0,0
+55_still_phone_outdoor,55,Galaxy S20,5851,9.806650150969151,0,0
+55_walker_phone_indoor,55,Galaxy S20,5890,9.80665014869254,0,0
+55_walker_phone_outdoor,55,Galaxy S20,5871,9.80665016031511,0,0
+55_walking_phone_indoor,55,Galaxy S20,5891,9.806650152174539,0,0
+55_walking_phone_outdoor,55,Galaxy S20,5835,9.806650161415202,0,0
+56_crutches_phone_indoor,56,Galaxy Note 20 Ultra,5900,9.806650161920825,0,0
+56_crutches_phone_outdoor,56,Galaxy Note 20 Ultra,5870,9.80665016276043,0,0
+56_electric_phone_indoor,56,Galaxy Note 20 Ultra,5803,9.806650152508233,0,0
+56_electric_phone_outdoor,56,Galaxy Note 20 Ultra,5778,9.806650154823238,0,0
+56_manual_phone_indoor,56,Galaxy Note 20 Ultra,5805,9.806650160708289,0,0
+56_manual_phone_outdoor,56,Galaxy Note 20 Ultra,5866,9.806650170645346,0,0
+56_still_phone_indoor,56,Galaxy Note 20 Ultra,5770,9.806650167601973,0,0
+56_still_phone_outdoor,56,Galaxy Note 20 Ultra,5806,9.806650161046834,0,0
+56_walker_phone_indoor,56,Galaxy Note 20 Ultra,5897,9.806650153532168,0,0
+56_walker_phone_outdoor,56,Galaxy Note 20 Ultra,5815,9.806650158220108,0,0
+56_walking_phone_indoor,56,Galaxy Note 20 Ultra,5895,9.806650159127624,0,0
+56_walking_phone_outdoor,56,Galaxy Note 20 Ultra,5851,9.806650153877774,0,0
+57_crutches_phone_indoor,57,Galaxy S10 5G,5883,9.806633404060593,0,0
+57_crutches_phone_outdoor,57,Galaxy S10 5G,5793,9.806635688051891,0,0
+57_electric_phone_indoor,57,Galaxy S10 5G,5795,9.806649441461794,0,0
+57_electric_phone_outdoor,57,Galaxy S10 5G,5807,9.80664947214518,0,0
+57_manual_phone_indoor,57,Galaxy S10 5G,5787,9.8066430291489,0,0
+57_manual_phone_outdoor,57,Galaxy S10 5G,5792,9.80662929905946,0,0
+57_still_phone_indoor,57,Galaxy S10 5G,5786,9.8066498367809,0,0
+57_still_phone_outdoor,57,Galaxy S10 5G,5788,9.806650106649823,0,0
+57_walker_phone_indoor,57,Galaxy S10 5G,5807,9.806634562023769,0,0
+57_walker_phone_outdoor,57,Galaxy S10 5G,5790,9.80663510991624,0,0
+57_walking_phone_indoor,57,Galaxy S10 5G,5782,9.806639537105951,0,0
+57_walking_phone_outdoor,57,Galaxy S10 5G,5787,9.806634885463792,0,0
+58_crutches_phone_indoor,58,Galaxy S20,5858,9.806650175428162,0,0
+58_crutches_phone_outdoor,58,Galaxy S20,5878,9.806650163166266,0,0
+58_electric_phone_indoor,58,Galaxy S20,5818,9.806650157259352,0,0
+58_electric_phone_outdoor,58,Galaxy S20,5796,9.806650151967531,0,0
+58_manual_phone_indoor,58,Galaxy S20,5785,9.806650158772138,0,0
+58_manual_phone_outdoor,58,Galaxy S20,5796,9.806650152942321,0,0
+58_still_phone_indoor,58,Galaxy S20,5805,9.806650148224533,0,0
+58_still_phone_outdoor,58,Galaxy S20,5793,9.806650161614535,0,0
+58_walker_phone_indoor,58,Galaxy S20,5822,9.80665015573157,0,0
+58_walker_phone_outdoor,58,Galaxy S20,5847,9.80665018162856,0,0
+58_walking_phone_indoor,58,Galaxy S20,5804,9.806650159874948,0,0
+58_walking_phone_outdoor,58,Galaxy S20,5797,9.806650143782786,0,0
+59_crutches_phone_indoor,59,Galaxy S21+,5898,9.806632317329719,0,0
+59_crutches_phone_outdoor,59,Galaxy S21+,5875,9.806635657695997,0,0
+59_electric_phone_indoor,59,Galaxy S21+,5890,9.806625109108175,0,0
+59_electric_phone_outdoor,59,Galaxy S21+,5821,9.806622395972,0,0
+59_manual_phone_indoor,59,Galaxy S21+,5871,9.80662355813804,0,0
+59_manual_phone_outdoor,59,Galaxy S21+,5895,9.806623308758322,0,0
+59_still_phone_indoor,59,Galaxy S21+,5829,9.80664874872607,0,0
+59_still_phone_outdoor,59,Galaxy S21+,5810,9.80665006873395,0,0
+59_walker_phone_indoor,59,Galaxy S21+,5778,9.806634552146116,0,0
+59_walker_phone_outdoor,59,Galaxy S21+,5895,9.806635521310115,0,0
+59_walking_phone_indoor,59,Galaxy S21+,5841,9.806636497415317,0,0
+59_walking_phone_outdoor,59,Galaxy S21+,5887,9.80663082349859,0,0
+60_crutches_phone_indoor,60,Galaxy S10+,5821,9.806632013913326,0,0
+60_crutches_phone_outdoor,60,Galaxy S10+,5817,9.806629985191377,0,0
+60_electric_phone_indoor,60,Galaxy S10+,5819,9.806648129942435,0,0
+60_electric_phone_outdoor,60,Galaxy S10+,5882,9.806634775434961,0,0
+60_manual_phone_indoor,60,Galaxy S10+,5820,9.806623736136833,0,0
+60_manual_phone_outdoor,60,Galaxy S10+,5890,9.806632894964064,0,0
+60_still_phone_indoor,60,Galaxy S10+,5825,9.806650091676355,0,0
+60_still_phone_outdoor,60,Galaxy S10+,5814,9.806650166148373,0,0
+60_walker_phone_indoor,60,Galaxy S10+,5824,9.806629928574516,0,0
+60_walker_phone_outdoor,60,Galaxy S10+,5854,9.806638096481901,0,0
+60_walking_phone_indoor,60,Galaxy S10+,5817,9.806632858361226,0,0
+60_walking_phone_outdoor,60,Galaxy S10+,5888,9.806632411406067,0,0
+61_crutches_phone_indoor,61,Galaxy S20,5862,9.806650169016748,0,0
+61_crutches_phone_outdoor,61,Galaxy S20,5861,9.806650162414655,0,0
+61_electric_phone_indoor,61,Galaxy S20,5817,9.806650163192174,0,0
+61_electric_phone_outdoor,61,Galaxy S20,5855,9.80665015017007,0,0
+61_manual_phone_indoor,61,Galaxy S20,5851,9.806650176502012,0,0
+61_manual_phone_outdoor,61,Galaxy S20,5850,9.806650168886666,0,0
+61_still_phone_indoor,61,Galaxy S20,5859,9.806650280657554,0,0
+61_still_phone_outdoor,61,Galaxy S20,5847,9.80665016991835,0,0
+61_walker_phone_indoor,61,Galaxy S20,5850,9.80665018234058,0,0
+61_walker_phone_outdoor,61,Galaxy S20,5858,9.806650165742123,0,0
+61_walking_phone_indoor,61,Galaxy S20,5861,9.806650158278737,0,0
+61_walking_phone_outdoor,61,Galaxy S20,5852,9.806650172665075,0,0
+62_crutches_phone_indoor,62,Galaxy S22,5838,9.806627436186906,0,0
+62_crutches_phone_outdoor,62,Galaxy S22,5743,9.806650173050402,0,0
+62_electric_phone_indoor,62,Galaxy S22,5831,9.806641528933158,0,0
+62_electric_phone_outdoor,62,Galaxy S22,5737,9.80665017331955,0,0
+62_manual_phone_indoor,62,Galaxy S22,5829,9.806625319605926,0,0
+62_manual_phone_outdoor,62,Galaxy S22,5738,9.806650175595738,0,0
+62_still_phone_indoor,62,Galaxy S22,5830,9.806648927553242,0,0
+62_still_phone_outdoor,62,Galaxy S22,5723,9.80665018578009,0,0
+62_walker_phone_indoor,62,Galaxy S22,5642,9.806634813752513,0,0
+62_walker_phone_outdoor,62,Galaxy S22,5739,9.806650161243018,0,0
+62_walking_phone_indoor,62,Galaxy S22,5828,9.806626343467656,0,0
+62_walking_phone_outdoor,62,Galaxy S22,5744,9.80665015980036,0,0
+63_crutches_phone_indoor,63,Galaxy Note 10+,5818,9.806635391583947,0,0
+63_crutches_phone_outdoor,63,Galaxy Note 10+,5803,9.806634681681636,0,0
+63_electric_phone_indoor,63,Galaxy Note 10+,5820,9.806642825126524,0,0
+63_electric_phone_outdoor,63,Galaxy Note 10+,5810,9.80664796808994,0,0
+63_manual_phone_indoor,63,Galaxy Note 10+,5820,9.80662457156135,0,0
+63_manual_phone_outdoor,63,Galaxy Note 10+,5795,9.806622510960501,0,0
+63_still_phone_indoor,63,Galaxy Note 10+,5826,9.806650053424935,0,0
+63_still_phone_outdoor,63,Galaxy Note 10+,5818,9.80665014117929,0,0
+63_walker_phone_indoor,63,Galaxy Note 10+,5820,9.80663052520831,0,0
+63_walker_phone_outdoor,63,Galaxy Note 10+,5781,9.806632506682387,0,0
+63_walking_phone_indoor,63,Galaxy Note 10+,5798,9.806633272032098,0,6
+63_walking_phone_outdoor,63,Galaxy Note 10+,5781,9.806634041176592,0,0
+64_crutches_phone_indoor,64,Galaxy S21+,5863,9.806632440667217,0,0
+64_crutches_phone_outdoor,64,Galaxy S21+,5719,9.806650155457227,0,0
+64_electric_phone_indoor,64,Galaxy S21+,5831,9.80662467557373,0,0
+64_electric_phone_outdoor,64,Galaxy S21+,5726,9.80665014809329,0,0
+64_manual_phone_indoor,64,Galaxy S21+,5838,9.806623465453406,0,0
+64_manual_phone_outdoor,64,Galaxy S21+,5721,9.806650168364927,0,0
+64_still_phone_indoor,64,Galaxy S21+,5822,9.806622453823817,0,0
+64_still_phone_outdoor,64,Galaxy S21+,5722,9.806650165655324,0,0
+64_walker_phone_indoor,64,Galaxy S21+,5886,9.806632718360927,0,0
+64_walker_phone_outdoor,64,Galaxy S21+,5730,9.80665014974828,0,0
+64_walking_phone_indoor,64,Galaxy S21+,5827,9.80663201920886,0,0
+64_walking_phone_outdoor,64,Galaxy S21+,5732,9.806650170320538,0,0
+65_crutches_phone_indoor,65,Galaxy S10 5G,5801,9.806629120346733,0,2
+65_crutches_phone_outdoor,65,Galaxy S10 5G,5726,9.80665015967056,0,0
+65_electric_phone_indoor,65,Galaxy S10 5G,5801,9.806649129392712,0,0
+65_electric_phone_outdoor,65,Galaxy S10 5G,5735,9.806650164363615,0,0
+65_manual_phone_indoor,65,Galaxy S10 5G,5797,9.806622911218032,0,0
+65_manual_phone_outdoor,65,Galaxy S10 5G,5740,9.806650155979918,0,0
+65_still_phone_indoor,65,Galaxy S10 5G,5796,9.806650053132056,0,0
+65_still_phone_outdoor,65,Galaxy S10 5G,5722,9.806650159170268,0,0
+65_walker_phone_indoor,65,Galaxy S10 5G,5800,9.806630510273171,0,0
+65_walker_phone_outdoor,65,Galaxy S10 5G,5732,9.806650167246438,0,0
+65_walking_phone_indoor,65,Galaxy S10 5G,5813,9.806637053959161,0,0
+65_walking_phone_outdoor,65,Galaxy S10 5G,5733,9.806650175726624,0,0
+66_crutches_phone_indoor,66,LG Q9,5711,9.806650143706456,0,0
+66_crutches_phone_outdoor,66,LG Q9,5703,9.80665016145373,0,0
+66_electric_phone_indoor,66,LG Q9,5723,9.806650167852863,0,0
+66_electric_phone_outdoor,66,LG Q9,5678,9.806650155916977,0,0
+66_manual_phone_indoor,66,LG Q9,5670,9.806650156320668,0,0
+66_manual_phone_outdoor,66,LG Q9,5698,9.806650151237566,0,0
+66_still_phone_indoor,66,LG Q9,5680,9.806650146582566,0,0
+66_still_phone_outdoor,66,LG Q9,5685,9.806650163170044,0,0
+66_walker_phone_indoor,66,LG Q9,5686,9.80665015038704,0,0
+66_walker_phone_outdoor,66,LG Q9,5713,9.806650167785538,0,0
+66_walking_phone_indoor,66,LG Q9,5703,9.806650176326839,0,0
+66_walking_phone_outdoor,66,LG Q9,5691,9.806650173236422,0,0
+67_crutches_phone_indoor,67,Galaxy S20+,5724,9.806650162562516,0,0
+67_crutches_phone_outdoor,67,Galaxy S20+,5729,9.806650173906403,0,0
+67_electric_phone_indoor,67,Galaxy S20+,5726,9.80665017510783,0,0
+67_electric_phone_outdoor,67,Galaxy S20+,5730,9.80665016882161,0,0
+67_manual_phone_indoor,67,Galaxy S20+,5726,9.80665015283078,0,0
+67_manual_phone_outdoor,67,Galaxy S20+,5726,9.806650148592755,0,0
+67_still_phone_indoor,67,Galaxy S20+,5713,9.806650175304679,0,0
+67_still_phone_outdoor,67,Galaxy S20+,5722,9.806650163173614,0,0
+67_walker_phone_indoor,67,Galaxy S20+,5733,9.806650163909131,0,0
+67_walker_phone_outdoor,67,Galaxy S20+,5730,9.80665016246715,0,0
+67_walking_phone_indoor,67,Galaxy S20+,5726,9.806650151865252,0,0
+67_walking_phone_outdoor,67,Galaxy S20+,5736,9.806650167840605,0,0
+68_crutches_phone_indoor,68,Galaxy A71 5G,5784,9.806650655055465,0,0
+68_crutches_phone_outdoor,68,Galaxy A71 5G,5801,9.806650577168796,0,0
+68_electric_phone_indoor,68,Galaxy A71 5G,5774,9.806650339395134,0,0
+68_electric_phone_outdoor,68,Galaxy A71 5G,5787,9.806650185094133,0,0
+68_manual_phone_indoor,68,Galaxy A71 5G,5770,9.80665158189002,0,0
+68_manual_phone_outdoor,68,Galaxy A71 5G,5791,9.806651636633767,0,0
+68_still_phone_indoor,68,Galaxy A71 5G,5774,9.80665016646681,0,1
+68_still_phone_outdoor,68,Galaxy A71 5G,5769,9.806650169371359,0,3
+68_walker_phone_indoor,68,Galaxy A71 5G,5763,9.806650734029004,0,0
+68_walker_phone_outdoor,68,Galaxy A71 5G,5790,9.806650728143207,0,0
+68_walking_phone_indoor,68,Galaxy A71 5G,5789,9.80665054387678,0,0
+68_walking_phone_outdoor,68,Galaxy A71 5G,5812,9.806650615345696,0,0
+69_crutches_phone_indoor,69,Galaxy S21,5836,9.806631980604923,0,0
+69_crutches_phone_outdoor,69,Galaxy S21,5822,9.80663501795381,0,0
+69_electric_phone_indoor,69,Galaxy S21,5827,9.806646260805378,0,0
+69_electric_phone_outdoor,69,Galaxy S21,5814,9.806632618726558,0,0
+69_manual_phone_indoor,69,Galaxy S21,5815,9.806623210244,0,0
+69_manual_phone_outdoor,69,Galaxy S21,5823,9.806621978284959,0,0
+69_still_phone_indoor,69,Galaxy S21,5817,9.806650132882059,0,0
+69_still_phone_outdoor,69,Galaxy S21,5805,9.806650153777655,0,0
+69_walker_phone_indoor,69,Galaxy S21,5822,9.806631970816218,0,0
+69_walker_phone_outdoor,69,Galaxy S21,5820,9.806632815240025,0,0
+69_walking_phone_indoor,69,Galaxy S21,5838,9.80663420691959,0,0
+69_walking_phone_outdoor,69,Galaxy S21,5812,9.80663674836121,0,0
+70_crutches_phone_indoor,70,Galaxy S10 5G,5781,9.806633242444564,0,0
+70_crutches_phone_outdoor,70,Galaxy S10 5G,5754,9.806650149178761,0,0
+70_electric_phone_indoor,70,Galaxy S10 5G,5692,9.806648918126111,0,0
+70_electric_phone_outdoor,70,Galaxy S10 5G,5745,9.806650166898201,0,0
+70_manual_phone_outdoor,70,Galaxy S10 5G,5746,9.806650151523536,0,0
+70_still_phone_indoor,70,Galaxy S10 5G,5700,9.806650005320577,0,0
+70_still_phone_outdoor,70,Galaxy S10 5G,5734,9.80665016262391,0,0
+70_walker_phone_indoor,70,Galaxy S10 5G,5696,9.806635552976307,0,0
+70_walker_phone_outdoor,70,Galaxy S10 5G,5748,9.806650171964616,0,0
+70_walking_phone_indoor,70,Galaxy S10 5G,5689,9.806631576861605,0,0
+70_walking_phone_outdoor,70,Galaxy S10 5G,5738,9.80665015084882,0,0
+71_crutches_phone_indoor,71,Galaxy S10+,5805,9.80663316042945,0,0
+71_crutches_phone_outdoor,71,Galaxy S10+,5804,9.806634567135722,0,0
+71_electric_phone_indoor,71,Galaxy S10+,5806,9.80664962201542,0,0
+71_electric_phone_outdoor,71,Galaxy S10+,5807,9.806647078661811,0,0
+71_manual_phone_indoor,71,Galaxy S10+,5815,9.806623899331823,0,0
+71_manual_phone_outdoor,71,Galaxy S10+,5814,9.806624192616528,0,0
+71_still_phone_indoor,71,Galaxy S10+,5801,9.806649941731848,0,0
+71_still_phone_outdoor,71,Galaxy S10+,5819,9.806650003354797,0,0
+71_walker_phone_indoor,71,Galaxy S10+,5816,9.806632266938049,0,0
+71_walker_phone_outdoor,71,Galaxy S10+,5803,9.80663290717827,0,0
+71_walking_phone_indoor,71,Galaxy S10+,5794,9.806627229793243,0,0
+71_walking_phone_outdoor,71,Galaxy S10+,5828,9.806631607041913,0,0
+72_crutches_phone_indoor,72,Galaxy S10,5820,9.806629679080194,0,0
+72_crutches_phone_outdoor,72,Galaxy S10,5886,9.806631646099378,0,0
+72_electric_phone_indoor,72,Galaxy S10,5813,9.806649716984083,0,10
+72_electric_phone_outdoor,72,Galaxy S10,5830,9.80664913147191,0,0
+72_manual_phone_indoor,72,Galaxy S10,5813,9.80662434435533,0,0
+72_manual_phone_outdoor,72,Galaxy S10,5825,9.806625247303902,0,0
+72_still_phone_indoor,72,Galaxy S10,5810,9.806649547379555,0,0
+72_still_phone_outdoor,72,Galaxy S10,5825,9.806650136778062,0,0
+72_walker_phone_indoor,72,Galaxy S10,5826,9.806629107325808,0,11
+72_walker_phone_outdoor,72,Galaxy S10,5843,9.806635124544922,0,0
+72_walking_phone_indoor,72,Galaxy S10,5817,9.806646940157167,0,0
+72_walking_phone_outdoor,72,Galaxy S10,5817,9.806630489016108,0,0
+73_crutches_phone_indoor,73,Galaxy S8,5716,9.80665017110687,0,0
+73_crutches_phone_outdoor,73,Galaxy S8,5749,9.8066501766647,0,0
+73_electric_phone_indoor,73,Galaxy S8,5704,9.806650156226189,0,0
+73_electric_phone_outdoor,73,Galaxy S8,5709,9.806650156952317,0,0
+73_manual_phone_indoor,73,Galaxy S8,5709,9.806650149270341,0,0
+73_manual_phone_outdoor,73,Galaxy S8,5714,9.806650154873985,0,0
+73_still_phone_indoor,73,Galaxy S8,5704,9.806650161159975,0,0
+73_still_phone_outdoor,73,Galaxy S8,5790,9.806650166510105,0,0
+73_walker_phone_indoor,73,Galaxy S8,5765,9.806650170461783,0,0
+73_walker_phone_outdoor,73,Galaxy S8,5724,9.806650148811874,0,0
+73_walking_phone_indoor,73,Galaxy S8,5709,9.806650148700683,0,0
+73_walking_phone_outdoor,73,Galaxy S8,5718,9.80665016083213,0,0
+74_crutches_phone_indoor,74,Galaxy Z Flip 3,5721,9.806650160989067,0,0
+74_crutches_phone_outdoor,74,Galaxy Z Flip 3,5773,9.806650162059082,0,0
+74_electric_phone_indoor,74,Galaxy Z Flip 3,5715,9.806650162594853,0,0
+74_electric_phone_outdoor,74,Galaxy Z Flip 3,5762,9.806650165415004,0,0
+74_manual_phone_indoor,74,Galaxy Z Flip 3,5711,9.806650167224143,0,0
+74_manual_phone_outdoor,74,Galaxy Z Flip 3,5766,9.806650174801634,0,0
+74_still_phone_indoor,74,Galaxy Z Flip 3,5723,9.806650156957202,0,0
+74_still_phone_outdoor,74,Galaxy Z Flip 3,5769,9.806650173134344,0,0
+74_walker_phone_indoor,74,Galaxy Z Flip 3,5710,9.806650168061577,0,0
+74_walker_phone_outdoor,74,Galaxy Z Flip 3,5766,9.806650167314489,0,0
+74_walking_phone_indoor,74,Galaxy Z Flip 3,5744,9.806650148484618,0,0
+74_walking_phone_outdoor,74,Galaxy Z Flip 3,5787,9.806650160256666,0,0
+75_crutches_phone_indoor,75,Galaxy S22 Ultra,5734,9.80665015084677,0,0
+75_crutches_phone_outdoor,75,Galaxy S22 Ultra,5739,9.806650167632773,0,0
+75_electric_phone_indoor,75,Galaxy S22 Ultra,5739,9.806650164811995,0,0
+75_electric_phone_outdoor,75,Galaxy S22 Ultra,5729,9.806650157058373,0,0
+75_manual_phone_indoor,75,Galaxy S22 Ultra,5731,9.806650140368388,0,0
+75_manual_phone_outdoor,75,Galaxy S22 Ultra,5721,9.806650141670332,0,0
+75_still_phone_indoor,75,Galaxy S22 Ultra,5733,9.806650255782285,0,0
+75_still_phone_outdoor,75,Galaxy S22 Ultra,5723,9.806650148243321,0,0
+75_walker_phone_indoor,75,Galaxy S22 Ultra,5726,9.806650161711936,0,0
+75_walker_phone_outdoor,75,Galaxy S22 Ultra,5734,9.806650161015373,0,0
+75_walking_phone_indoor,75,Galaxy S22 Ultra,5729,9.80665016221446,0,0
+75_walking_phone_outdoor,75,Galaxy S22 Ultra,5727,9.806650155232282,0,0
+76_crutches_phone_indoor,76,Galaxy S22 Ultra,5696,9.806650143380697,0,0
+76_crutches_phone_outdoor,76,Galaxy S22 Ultra,5710,9.806650175483734,0,0
+76_electric_phone_indoor,76,Galaxy S22 Ultra,5691,9.806650163520905,0,0
+76_electric_phone_outdoor,76,Galaxy S22 Ultra,5726,9.806650163544965,0,0
+76_manual_phone_indoor,76,Galaxy S22 Ultra,5706,9.806650162280445,0,0
+76_manual_phone_outdoor,76,Galaxy S22 Ultra,5696,9.806650161687502,0,0
+76_still_phone_indoor,76,Galaxy S22 Ultra,5689,9.80665016855993,0,0
+76_still_phone_outdoor,76,Galaxy S22 Ultra,5684,9.80665015579767,0,0
+76_walker_phone_indoor,76,Galaxy S22 Ultra,5680,9.80665016791147,0,0
+76_walker_phone_outdoor,76,Galaxy S22 Ultra,5694,9.806650151192084,0,0
+76_walking_phone_indoor,76,Galaxy S22 Ultra,5740,9.806650173061193,0,0
+76_walking_phone_outdoor,76,Galaxy S22 Ultra,5742,9.806650166932542,0,0
+77_crutches_phone_indoor,77,Galaxy S10 5G,5806,9.806634805303652,0,0
+77_crutches_phone_outdoor,77,Galaxy S10 5G,5797,9.806634245190793,0,0
+77_electric_phone_indoor,77,Galaxy S10 5G,5802,9.806649322420775,0,0
+77_electric_phone_outdoor,77,Galaxy S10 5G,5806,9.806650079310842,0,0
+77_manual_phone_indoor,77,Galaxy S10 5G,5804,9.806650148040458,0,0
+77_manual_phone_outdoor,77,Galaxy S10 5G,5809,9.80664987913926,0,0
+77_still_phone_indoor,77,Galaxy S10 5G,5809,9.80665012520001,0,0
+77_still_phone_outdoor,77,Galaxy S10 5G,5813,9.80665012038181,0,0
+77_walker_phone_indoor,77,Galaxy S10 5G,5806,9.806632336420503,0,0
+77_walker_phone_outdoor,77,Galaxy S10 5G,5800,9.806634007300723,0,0
+77_walking_phone_indoor,77,Galaxy S10 5G,5798,9.806627840370105,0,0
+77_walking_phone_outdoor,77,Galaxy S10 5G,5794,9.806633183677521,0,0
+78_crutches_phone_indoor,78,Galaxy A21s,5737,9.8066506713235,0,0
+78_crutches_phone_outdoor,78,Galaxy A21s,5744,9.80665076770352,0,0
+78_electric_phone_indoor,78,Galaxy A21s,5731,9.806650378106221,0,0
+78_electric_phone_outdoor,78,Galaxy A21s,5734,9.8066503860347,0,0
+78_manual_phone_indoor,78,Galaxy A21s,5723,9.806651588779404,0,0
+78_manual_phone_outdoor,78,Galaxy A21s,5732,9.806650233293425,0,0
+78_still_phone_indoor,78,Galaxy A21s,5724,9.806650229908971,0,1
+78_still_phone_outdoor,78,Galaxy A21s,5733,9.806650165973792,0,40
+78_walker_phone_indoor,78,Galaxy A21s,5746,9.806650708480174,0,0
+78_walker_phone_outdoor,78,Galaxy A21s,5731,9.806650916768197,0,0
+78_walking_phone_indoor,78,Galaxy A21s,5745,9.806650785766392,0,0
+78_walking_phone_outdoor,78,Galaxy A21s,5742,9.806650536844463,0,0
+79_crutches_phone_indoor,79,Galaxy S20,5836,9.806650160937128,0,0
+79_crutches_phone_outdoor,79,Galaxy S20,5829,9.80665017430778,0,0
+79_electric_phone_indoor,79,Galaxy S20,5832,9.806650156256357,0,0
+79_electric_phone_outdoor,79,Galaxy S20,5810,9.806650161339668,0,0
+79_manual_phone_indoor,79,Galaxy S20,5821,9.806650173615372,0,0
+79_manual_phone_outdoor,79,Galaxy S20,5818,9.806650159500368,0,0
+79_still_phone_indoor,79,Galaxy S20,5837,9.806650159471058,0,0
+79_still_phone_outdoor,79,Galaxy S20,5812,9.806650143333396,0,0
+79_walker_phone_indoor,79,Galaxy S20,5839,9.806650158132996,0,0
+79_walker_phone_outdoor,79,Galaxy S20,5808,9.806650174865949,0,0
+79_walking_phone_indoor,79,Galaxy S20,5893,9.806650155176174,0,0
+79_walking_phone_outdoor,79,Galaxy S20,5837,9.806650157412195,0,0
+80_crutches_phone_indoor,80,LG Velvet,5797,9.80665016094988,0,0
+80_crutches_phone_outdoor,80,LG Velvet,5699,9.806650158648162,0,0
+80_electric_phone_indoor,80,LG Velvet,5697,9.806650161351559,0,0
+80_electric_phone_outdoor,80,LG Velvet,5699,9.806650168556118,0,0
+80_manual_phone_indoor,80,LG Velvet,5692,9.806650155061945,0,0
+80_manual_phone_outdoor,80,LG Velvet,5682,9.80665016165388,0,0
+80_still_phone_indoor,80,LG Velvet,5676,9.806650169779157,0,0
+80_still_phone_outdoor,80,LG Velvet,5680,9.80665017346799,0,0
+80_walker_phone_indoor,80,LG Velvet,5760,9.806650163518945,0,0
+80_walker_phone_outdoor,80,LG Velvet,5685,9.8066501644288,0,0
+80_walking_phone_indoor,80,LG Velvet,5706,9.806650145189609,0,0
+80_walking_phone_outdoor,80,LG Velvet,5697,9.806650164293682,0,0
+81_crutches_phone_indoor,81,Galaxy S22,5707,9.806650162912176,0,0
+81_crutches_phone_outdoor,81,Galaxy S22,5750,9.806650155726135,0,0
+81_electric_phone_indoor,81,Galaxy S22,5698,9.806650158673108,0,0
+81_electric_phone_outdoor,81,Galaxy S22,5740,9.806650153295422,0,0
+81_manual_phone_indoor,81,Galaxy S22,5707,9.806650157437772,0,0
+81_manual_phone_outdoor,81,Galaxy S22,5712,9.806650165968572,0,0
+81_still_phone_indoor,81,Galaxy S22,5706,9.806650153123531,0,0
+81_still_phone_outdoor,81,Galaxy S22,5709,9.80665016222136,0,0
+81_walker_phone_indoor,81,Galaxy S22,5693,9.806650159195557,0,0
+81_walker_phone_outdoor,81,Galaxy S22,5706,9.806650167651055,0,0
+81_walking_phone_indoor,81,Galaxy S22,5716,9.806650154313944,0,0
+81_walking_phone_outdoor,81,Galaxy S22,5711,9.80665016901224,0,0
+82_crutches_phone_indoor,82,Galaxy S10 5G,5741,9.806650170813443,0,0
+82_crutches_phone_outdoor,82,Galaxy S10 5G,5839,9.806650174872836,0,0
+82_electric_phone_indoor,82,Galaxy S10 5G,5731,9.806650178387057,0,0
+82_electric_phone_outdoor,82,Galaxy S10 5G,5837,9.806650167389598,0,0
+82_manual_phone_indoor,82,Galaxy S10 5G,5737,9.806650153780229,0,0
+82_manual_phone_outdoor,82,Galaxy S10 5G,5845,9.806650152111459,0,0
+82_still_phone_indoor,82,Galaxy S10 5G,5722,9.806650106197749,0,0
+82_still_phone_outdoor,82,Galaxy S10 5G,5841,9.806650151834262,0,0
+82_walker_phone_indoor,82,Galaxy S10 5G,5737,9.806650161747791,0,0
+82_walker_phone_outdoor,82,Galaxy S10 5G,5838,9.806650159860457,0,0
+82_walking_phone_indoor,82,Galaxy S10 5G,5728,9.806650174379783,0,0
+82_walking_phone_outdoor,82,Galaxy S10 5G,5837,9.806650173887181,0,0
+83_crutches_phone_indoor,83,Galaxy S10 5G,5742,9.80665098902348,0,0
+83_crutches_phone_outdoor,83,Galaxy S10 5G,5834,9.80663498751783,0,0
+83_electric_phone_indoor,83,Galaxy S10 5G,5749,9.806650221728914,0,0
+83_electric_phone_outdoor,83,Galaxy S10 5G,5825,9.806646750470838,0,0
+83_manual_phone_indoor,83,Galaxy S10 5G,5737,9.806651596620238,0,0
+83_manual_phone_outdoor,83,Galaxy S10 5G,5822,9.806622979639922,0,0
+83_still_phone_indoor,83,Galaxy S10 5G,5736,9.806650162499528,0,102
+83_still_phone_outdoor,83,Galaxy S10 5G,5815,9.806650159963601,0,0
+83_walker_phone_indoor,83,Galaxy S10 5G,5751,9.80665079873211,0,0
+83_walker_phone_outdoor,83,Galaxy S10 5G,5861,9.806634739239653,0,0
+83_walking_phone_indoor,83,Galaxy S10 5G,5755,9.806650849140556,0,0
+83_walking_phone_outdoor,83,Galaxy S10 5G,5827,9.806629651346638,0,0
+84_crutches_phone_indoor,84,Galaxy S10 5G,5836,9.806637555832346,0,0
+84_crutches_phone_outdoor,84,Galaxy S10 5G,5818,9.806638223450097,0,0
+84_electric_phone_indoor,84,Galaxy S10 5G,5816,9.80664959593763,0,0
+84_electric_phone_outdoor,84,Galaxy S10 5G,5835,9.806649216621054,0,0
+84_manual_phone_indoor,84,Galaxy S10 5G,5815,9.806625193569051,0,0
+84_manual_phone_outdoor,84,Galaxy S10 5G,5821,9.806625654146133,0,0
+84_still_phone_indoor,84,Galaxy S10 5G,5806,9.806650156686585,0,0
+84_still_phone_outdoor,84,Galaxy S10 5G,5826,9.80665017048645,0,0
+84_walker_phone_indoor,84,Galaxy S10 5G,5826,9.806633491758271,0,0
+84_walker_phone_outdoor,84,Galaxy S10 5G,5820,9.806631197926235,0,0
+84_walking_phone_indoor,84,Galaxy S10 5G,5821,9.806639282027609,0,0
+84_walking_phone_outdoor,84,Galaxy S10 5G,5814,9.80663579953901,0,0
+85_crutches_phone_indoor,85,Galaxy S10e,5792,9.806634580017182,0,0
+85_crutches_phone_outdoor,85,Galaxy S10e,5806,9.806629785282382,0,0
+85_electric_phone_indoor,85,Galaxy S10e,5789,9.806648317511248,0,0
+85_electric_phone_outdoor,85,Galaxy S10e,5788,9.80664963610969,0,0
+85_manual_phone_indoor,85,Galaxy S10e,5788,9.806625211335447,0,0
+85_manual_phone_outdoor,85,Galaxy S10e,5774,9.806624919069604,0,0
+85_still_phone_indoor,85,Galaxy S10e,5799,9.806650148323081,0,0
+85_still_phone_outdoor,85,Galaxy S10e,5791,9.806650160421222,0,0
+85_walker_phone_indoor,85,Galaxy S10e,5790,9.80663326687534,0,0
+85_walker_phone_outdoor,85,Galaxy S10e,5854,9.806629686338244,0,0
+85_walking_phone_indoor,85,Galaxy S10e,5734,9.806635665463585,0,0
+85_walking_phone_outdoor,85,Galaxy S10e,5792,9.806636349439689,0,0
+86_crutches_phone_indoor,86,Galaxy S9+,5677,9.80663268604361,0,0
+86_crutches_phone_outdoor,86,Galaxy S9+,5674,9.806632575672431,0,0
+86_electric_phone_indoor,86,Galaxy S9+,5660,9.80664868702247,0,0
+86_electric_phone_outdoor,86,Galaxy S9+,5670,9.806649673117487,0,0
+86_manual_phone_indoor,86,Galaxy S9+,5662,9.80662247576305,0,0
+86_manual_phone_outdoor,86,Galaxy S9+,5687,9.806649921070317,0,0
+86_still_phone_indoor,86,Galaxy S9+,5671,9.806650149836006,0,0
+86_still_phone_outdoor,86,Galaxy S9+,5660,9.806650116545256,0,0
+86_walker_phone_indoor,86,Galaxy S9+,5655,9.806632958133992,0,0
+86_walker_phone_outdoor,86,Galaxy S9+,5686,9.806630891719713,0,0
+86_walking_phone_indoor,86,Galaxy S9+,5700,9.806631180525285,0,0
+86_walking_phone_outdoor,86,Galaxy S9+,5823,9.80663114856204,0,0
+87_crutches_phone_indoor,87,Galaxy S21,5846,9.806632343705456,0,0
+87_crutches_phone_outdoor,87,Galaxy S21,5817,9.806638204043345,0,0
+87_electric_phone_indoor,87,Galaxy S21,5839,9.806649917033589,0,0
+87_electric_phone_outdoor,87,Galaxy S21,5823,9.806648212081152,0,0
+87_manual_phone_indoor,87,Galaxy S21,5837,9.806628017646815,0,0
+87_manual_phone_outdoor,87,Galaxy S21,5823,9.806622483171415,0,0
+87_still_phone_indoor,87,Galaxy S21,5846,9.806650176546015,0,0
+87_still_phone_outdoor,87,Galaxy S21,5825,9.80665010265236,0,0
+87_walker_phone_indoor,87,Galaxy S21,5833,9.806634431308252,0,0
+87_walker_phone_outdoor,87,Galaxy S21,5880,9.806636949452919,0,0
+87_walking_phone_indoor,87,Galaxy S21,5854,9.806631489651531,0,0
+87_walking_phone_outdoor,87,Galaxy S21,5819,9.806638871537599,0,0
+88_crutches_phone_indoor,88,Galaxy S21,5818,9.806634942495446,0,0
+88_crutches_phone_outdoor,88,Galaxy S21,5738,9.806650152716859,0,0
+88_electric_phone_indoor,88,Galaxy S21,5808,9.806624030508443,0,0
+88_electric_phone_outdoor,88,Galaxy S21,5730,9.806650162542283,0,0
+88_manual_phone_indoor,88,Galaxy S21,5809,9.8066498162342,0,0
+88_manual_phone_outdoor,88,Galaxy S21,5742,9.806650163198483,0,0
+88_still_phone_indoor,88,Galaxy S21,5820,9.806649260085525,0,0
+88_still_phone_outdoor,88,Galaxy S21,5731,9.806650150184227,0,0
+88_walker_phone_indoor,88,Galaxy S21,5817,9.806631693095406,0,0
+88_walker_phone_outdoor,88,Galaxy S21,5739,9.806650157628699,0,0
+88_walking_phone_indoor,88,Galaxy S21,5803,9.806629232237224,0,0
+88_walking_phone_outdoor,88,Galaxy S21,5737,9.806650170308497,0,0
+91_crutches_phone_indoor,91,Galaxy S22+ 5G,5738,9.806650164772474,0,0
+91_crutches_phone_outdoor,91,Galaxy S22+ 5G,5739,9.80665017522346,0,0
+91_electric_phone_indoor,91,Galaxy S22+ 5G,5745,9.80665015441197,0,0
+91_electric_phone_outdoor,91,Galaxy S22+ 5G,5740,9.806650155244657,0,0
+91_manual_phone_indoor,91,Galaxy S22+ 5G,5742,9.806650178204428,0,0
+91_manual_phone_outdoor,91,Galaxy S22+ 5G,5739,9.806650155096854,0,0
+91_still_phone_indoor,91,Galaxy S22+ 5G,5738,9.806650169384927,0,0
+91_still_phone_outdoor,91,Galaxy S22+ 5G,5748,9.806650163035668,0,0
+91_walker_phone_indoor,91,Galaxy S22+ 5G,5741,9.806650164571673,0,0
+91_walker_phone_outdoor,91,Galaxy S22+ 5G,5735,9.806650155421186,0,0
+91_walking_phone_indoor,91,Galaxy S22+ 5G,5773,9.806650155683661,0,0
+91_walking_phone_outdoor,91,Galaxy S22+ 5G,5738,9.806650147810672,0,0
+92_crutches_phone_indoor,92,Galaxy S21,5821,9.806631577423147,0,0
+92_crutches_phone_outdoor,92,Galaxy S21,5818,9.806646850264922,0,0
+92_electric_phone_indoor,92,Galaxy S21,5823,9.806649128383459,0,0
+92_electric_phone_outdoor,92,Galaxy S21,5821,9.806648717902219,0,0
+92_manual_phone_indoor,92,Galaxy S21,5821,9.806646277576116,0,0
+92_manual_phone_outdoor,92,Galaxy S21,5816,9.806622495076915,0,0
+92_still_phone_indoor,92,Galaxy S21,5830,9.806650157833255,0,0
+92_still_phone_outdoor,92,Galaxy S21,5818,9.806650083991883,0,0
+92_walker_phone_indoor,92,Galaxy S21,5829,9.806630546594906,0,0
+92_walker_phone_outdoor,92,Galaxy S21,5817,9.806646632505048,0,0
+92_walking_phone_indoor,92,Galaxy S21,5832,9.806630819075112,0,0
+92_walking_phone_outdoor,92,Galaxy S21,5818,9.806633120508254,0,0
+94_crutches_phone_indoor,94,Galaxy S22+ 5G,5730,9.806650166849394,0,0
+94_crutches_phone_outdoor,94,Galaxy S22+ 5G,5739,9.806650152090134,0,0
+94_electric_phone_indoor,94,Galaxy S22+ 5G,5734,9.806650178703624,0,0
+94_electric_phone_outdoor,94,Galaxy S22+ 5G,5730,9.806650150243014,0,0
+94_manual_phone_indoor,94,Galaxy S22+ 5G,5736,9.806650156287237,0,0
+94_manual_phone_outdoor,94,Galaxy S22+ 5G,5737,9.80665016726818,0,0
+94_still_phone_indoor,94,Galaxy S22+ 5G,5737,9.806650146166486,0,0
+94_still_phone_outdoor,94,Galaxy S22+ 5G,5733,9.806650171675887,0,0
+94_walker_phone_indoor,94,Galaxy S22+ 5G,5727,9.806650146035476,0,0
+94_walker_phone_outdoor,94,Galaxy S22+ 5G,5739,9.806650176965942,0,0
+94_walking_phone_indoor,94,Galaxy S22+ 5G,5740,9.80665017305255,0,0
+94_walking_phone_outdoor,94,Galaxy S22+ 5G,5739,9.80665016678714,0,0
+95_crutches_phone_indoor,95,Galaxy S22+ 5G,5736,9.80665016236658,0,0
+95_crutches_phone_outdoor,95,Galaxy S22+ 5G,5745,9.806650172304494,0,0
+95_electric_phone_indoor,95,Galaxy S22+ 5G,5741,9.806650153158321,0,0
+95_electric_phone_outdoor,95,Galaxy S22+ 5G,5739,9.80665016022361,0,0
+95_manual_phone_indoor,95,Galaxy S22+ 5G,5741,9.806650160810344,0,0
+95_manual_phone_outdoor,95,Galaxy S22+ 5G,5739,9.806650171380449,0,0
+95_still_phone_indoor,95,Galaxy S22+ 5G,5732,9.806650189537992,0,0
+95_still_phone_outdoor,95,Galaxy S22+ 5G,5737,9.806650153450947,0,0
+95_walker_phone_indoor,95,Galaxy S22+ 5G,5739,9.806650151985325,0,0
+95_walker_phone_outdoor,95,Galaxy S22+ 5G,5739,9.806650156942611,0,0
+95_walking_phone_indoor,95,Galaxy S22+ 5G,5744,9.806650152665522,0,0
+95_walking_phone_outdoor,95,Galaxy S22+ 5G,5734,9.806650157419927,0,0
+96_crutches_phone_indoor,96,Galaxy S22+ 5G,5754,9.806650157648548,0,0
+96_crutches_phone_outdoor,96,Galaxy S22+ 5G,5713,9.806650163732868,0,0
+96_electric_phone_indoor,96,Galaxy S22+ 5G,5742,9.806650159850486,0,0
+96_electric_phone_outdoor,96,Galaxy S22+ 5G,5728,9.806650169204385,0,0
+96_manual_phone_indoor,96,Galaxy S22+ 5G,5751,9.806650150134496,0,0
+96_manual_phone_outdoor,96,Galaxy S22+ 5G,5724,9.806650154979245,0,0
+96_still_phone_indoor,96,Galaxy S22+ 5G,5748,9.806650168674889,0,0
+96_still_phone_outdoor,96,Galaxy S22+ 5G,5724,9.806650165608694,0,0
+96_walker_phone_indoor,96,Galaxy S22+ 5G,5741,9.806650172992907,0,0
+96_walker_phone_outdoor,96,Galaxy S22+ 5G,5723,9.806650163722374,0,0
+96_walking_phone_indoor,96,Galaxy S22+ 5G,5763,9.806650173172255,0,0
+96_walking_phone_outdoor,96,Galaxy S22+ 5G,5733,9.806650159517346,0,0
+97_crutches_phone_indoor,97,Galaxy S22 Ultra,5731,9.80665016973608,0,0
+97_crutches_phone_outdoor,97,Galaxy S22 Ultra,5744,9.806650161266875,0,0
+97_electric_phone_indoor,97,Galaxy S22 Ultra,5729,9.806650157932742,0,0
+97_electric_phone_outdoor,97,Galaxy S22 Ultra,5737,9.806650160928346,0,0
+97_manual_phone_indoor,97,Galaxy S22 Ultra,5741,9.806650181181181,0,0
+97_manual_phone_outdoor,97,Galaxy S22 Ultra,5747,9.806650154934264,0,0
+97_still_phone_indoor,97,Galaxy S22 Ultra,5724,9.806650150889308,0,0
+97_still_phone_outdoor,97,Galaxy S22 Ultra,5726,9.806650168919406,0,0
+97_walker_phone_indoor,97,Galaxy S22 Ultra,5743,9.806650157972877,0,0
+97_walker_phone_outdoor,97,Galaxy S22 Ultra,5745,9.806650163925822,0,0
+97_walking_phone_indoor,97,Galaxy S22 Ultra,5728,9.806650172850624,0,0
+97_walking_phone_outdoor,97,Galaxy S22 Ultra,5746,9.806650163525113,0,0
+98_crutches_phone_indoor,98,Galaxy Z Flip 3,5806,9.806650173073105,0,0
+98_crutches_phone_outdoor,98,Galaxy Z Flip 3,5705,9.806650160378021,0,0
+98_electric_phone_indoor,98,Galaxy Z Flip 3,5810,9.806650166849368,0,0
+98_electric_phone_outdoor,98,Galaxy Z Flip 3,5750,9.80665016716614,0,0
+98_manual_phone_indoor,98,Galaxy Z Flip 3,5815,9.806650146747396,0,0
+98_manual_phone_outdoor,98,Galaxy Z Flip 3,5806,9.806650152061184,0,0
+98_still_phone_indoor,98,Galaxy Z Flip 3,5824,9.80665015427332,0,0
+98_still_phone_outdoor,98,Galaxy Z Flip 3,5805,9.806650169826774,0,0
+98_walker_phone_indoor,98,Galaxy Z Flip 3,5819,9.806650141360189,0,0
+98_walker_phone_outdoor,98,Galaxy Z Flip 3,5735,9.806650151323,0,0
+98_walking_phone_indoor,98,Galaxy Z Flip 3,5820,9.806650179094163,0,0
+98_walking_phone_outdoor,98,Galaxy Z Flip 3,5741,9.806650160811083,0,0
+99_crutches_phone_indoor,99,Galaxy S22+ 5G,5742,9.806650162777451,0,0
+99_crutches_phone_outdoor,99,Galaxy S22+ 5G,5740,9.806650154544256,0,0
+99_electric_phone_indoor,99,Galaxy S22+ 5G,5735,9.806650168149194,0,0
+99_electric_phone_outdoor,99,Galaxy S22+ 5G,5755,9.80665014853326,0,0
+99_manual_phone_indoor,99,Galaxy S22+ 5G,5741,9.806650171481536,0,0
+99_manual_phone_outdoor,99,Galaxy S22+ 5G,5742,9.806650162616076,0,0
+99_still_phone_indoor,99,Galaxy S22+ 5G,5733,9.806650111036024,0,0
+99_still_phone_outdoor,99,Galaxy S22+ 5G,5741,9.806650160972618,0,0
+99_walker_phone_indoor,99,Galaxy S22+ 5G,5736,9.806650151888057,0,0
+99_walker_phone_outdoor,99,Galaxy S22+ 5G,5745,9.806650157615639,0,0
+99_walking_phone_indoor,99,Galaxy S22+ 5G,5742,9.806650171799571,0,0
+99_walking_phone_outdoor,99,Galaxy S22+ 5G,5742,9.806650141642198,0,0
+100_crutches_phone_indoor,100,Galaxy S10,5812,9.806631851163978,0,0
+100_crutches_phone_outdoor,100,Galaxy S10,5885,9.806632774710566,0,0
+100_electric_phone_indoor,100,Galaxy S10,5797,9.806646884717066,0,0
+100_electric_phone_outdoor,100,Galaxy S10,5811,9.80664928657638,0,0
+100_manual_phone_indoor,100,Galaxy S10,5802,9.806622123199126,0,0
+100_manual_phone_outdoor,100,Galaxy S10,5815,9.80662757909988,0,0
+100_still_phone_indoor,100,Galaxy S10,5792,9.806650160199865,0,0
+100_still_phone_outdoor,100,Galaxy S10,5818,9.806650153786599,0,0
+100_walker_phone_indoor,100,Galaxy S10,5838,9.806633090612905,0,0
+100_walker_phone_outdoor,100,Galaxy S10,5851,9.806632437344936,0,0
+100_walking_phone_indoor,100,Galaxy S10,5798,9.806636144999356,0,0
+100_walking_phone_outdoor,100,Galaxy S10,5800,9.806639027259644,0,0
+101_crutches_phone_indoor,101,Galaxy S20,5876,9.806650158700776,0,0
+101_crutches_phone_outdoor,101,Galaxy S20,5880,9.80665017627227,0,0
+101_electric_phone_indoor,101,Galaxy S20,5887,9.806650163230842,0,0
+101_electric_phone_outdoor,101,Galaxy S20,5874,9.806650145524637,0,0
+101_manual_phone_indoor,101,Galaxy S20,5874,9.806650164455505,0,0
+101_manual_phone_outdoor,101,Galaxy S20,5880,9.806650145091378,0,0
+101_still_phone_indoor,101,Galaxy S20,5881,9.806650142164985,0,0
+101_still_phone_outdoor,101,Galaxy S20,5877,9.806650172812267,0,0
+101_walker_phone_indoor,101,Galaxy S20,5877,9.806650165745014,0,0
+101_walker_phone_outdoor,101,Galaxy S20,5882,9.806650179438627,0,0
+101_walking_phone_indoor,101,Galaxy S20,5874,9.806650164889186,0,0
+101_walking_phone_outdoor,101,Galaxy S20,5883,9.806650164113448,0,0
+102_crutches_phone_indoor,102,Galaxy S10e,5817,9.80663017405585,0,0
+102_crutches_phone_outdoor,102,Galaxy S10e,5813,9.806643370899646,0,0
+102_electric_phone_indoor,102,Galaxy S10e,5805,9.80664975537056,0,0
+102_electric_phone_outdoor,102,Galaxy S10e,5812,9.806634825079957,0,0
+102_manual_phone_indoor,102,Galaxy S10e,5808,9.806626147239587,0,0
+102_manual_phone_outdoor,102,Galaxy S10e,5808,9.806637024486719,0,0
+102_still_phone_indoor,102,Galaxy S10e,5806,9.806650174683522,0,0
+102_still_phone_outdoor,102,Galaxy S10e,5805,9.806648333377709,0,0
+102_walker_phone_indoor,102,Galaxy S10e,5808,9.806633845963685,0,0
+102_walker_phone_outdoor,102,Galaxy S10e,5802,9.806640724697012,0,0
+102_walking_phone_indoor,102,Galaxy S10e,5806,9.806635630153211,0,0
+102_walking_phone_outdoor,102,Galaxy S10e,5807,9.806634913065757,0,0
+103_crutches_phone_indoor,103,Galaxy Z Flip 3,5682,9.80665017610611,0,0
+103_crutches_phone_outdoor,103,Galaxy Z Flip 3,5709,9.806650166079999,0,0
+103_electric_phone_indoor,103,Galaxy Z Flip 3,5696,9.806650173081968,0,0
+103_electric_phone_outdoor,103,Galaxy Z Flip 3,5674,9.80665017474972,0,0
+103_manual_phone_indoor,103,Galaxy Z Flip 3,5724,9.806650151374283,0,0
+103_manual_phone_outdoor,103,Galaxy Z Flip 3,5658,9.806650172308217,0,0
+103_still_phone_indoor,103,Galaxy Z Flip 3,5715,9.806650165727863,0,0
+103_still_phone_outdoor,103,Galaxy Z Flip 3,5649,9.806650170618834,0,0
+103_walker_phone_indoor,103,Galaxy Z Flip 3,5715,9.806650146508836,0,0
+103_walker_phone_outdoor,103,Galaxy Z Flip 3,5653,9.80665016749209,0,0
+103_walking_phone_indoor,103,Galaxy Z Flip 3,5724,9.806650161017824,0,0
+103_walking_phone_outdoor,103,Galaxy Z Flip 3,5705,9.806650168204717,0,0
+104_crutches_phone_indoor,104,Galaxy A71 5G,5829,9.806650179372445,0,0
+104_crutches_phone_outdoor,104,Galaxy A71 5G,5838,9.806650172098006,0,0
+104_electric_phone_indoor,104,Galaxy A71 5G,5829,9.806650157761643,0,0
+104_electric_phone_outdoor,104,Galaxy A71 5G,5826,9.806650168640008,0,0
+104_manual_phone_indoor,104,Galaxy A71 5G,5827,9.806650161133009,0,0
+104_manual_phone_outdoor,104,Galaxy A71 5G,5837,9.806650159853852,0,0
+104_still_phone_indoor,104,Galaxy A71 5G,5829,9.806650164687808,0,0
+104_still_phone_outdoor,104,Galaxy A71 5G,5822,9.80665016712041,0,0
+104_walker_phone_indoor,104,Galaxy A71 5G,5826,9.806650168006854,0,0
+104_walker_phone_outdoor,104,Galaxy A71 5G,5838,9.80665017223404,0,0
+104_walking_phone_indoor,104,Galaxy A71 5G,5835,9.806650174264567,0,0
+104_walking_phone_outdoor,104,Galaxy A71 5G,5843,9.806650168513638,0,0
+105_crutches_phone_indoor,105,Galaxy S22,5719,9.806650154692369,0,0
+105_crutches_phone_outdoor,105,Galaxy S22,5721,9.806650155158467,0,0
+105_electric_phone_indoor,105,Galaxy S22,5727,9.8066501618276,0,0
+105_electric_phone_outdoor,105,Galaxy S22,5712,9.806650151465114,0,0
+105_manual_phone_indoor,105,Galaxy S22,5724,9.806650172456287,0,0
+105_manual_phone_outdoor,105,Galaxy S22,5714,9.806650156580277,0,0
+105_still_phone_indoor,105,Galaxy S22,5718,9.80665015672341,0,0
+105_still_phone_outdoor,105,Galaxy S22,5706,9.806650153408729,0,0
+105_walker_phone_indoor,105,Galaxy S22,5731,9.806650163308735,0,0
+105_walker_phone_outdoor,105,Galaxy S22,5706,9.806650153101538,0,0
+105_walking_phone_indoor,105,Galaxy S22,5723,9.80665015568888,0,0
+105_walking_phone_outdoor,105,Galaxy S22,5704,9.806650170576866,0,0
+106_crutches_phone_indoor,106,Galaxy S21,5847,9.806635197984502,0,0
+106_crutches_phone_outdoor,106,Galaxy S21,5840,9.806636429681678,0,0
+106_electric_phone_indoor,106,Galaxy S21,5837,9.806648991817912,0,0
+106_electric_phone_outdoor,106,Galaxy S21,5844,9.806649221720345,0,0
+106_manual_phone_indoor,106,Galaxy S21,5843,9.806624453512415,0,0
+106_manual_phone_outdoor,106,Galaxy S21,5838,9.80662407619613,0,0
+106_still_phone_indoor,106,Galaxy S21,5846,9.806650144284678,0,0
+106_still_phone_outdoor,106,Galaxy S21,5843,9.806650159072081,0,0
+106_walker_phone_indoor,106,Galaxy S21,5844,9.806634486897657,0,0
+106_walker_phone_outdoor,106,Galaxy S21,5840,9.806634902070954,0,0
+106_walking_phone_indoor,106,Galaxy S21,5837,9.806636380276586,0,0
+106_walking_phone_outdoor,106,Galaxy S21,5834,9.806637068782338,0,0
+107_crutches_phone_indoor,107,Galaxy S21 Ultra,5841,9.806636150193073,0,0
+107_crutches_phone_outdoor,107,Galaxy S21 Ultra,5846,9.80663418480487,0,0
+107_electric_phone_indoor,107,Galaxy S21 Ultra,5845,9.806649766426096,0,0
+107_electric_phone_outdoor,107,Galaxy S21 Ultra,5839,9.806649808132608,0,0
+107_manual_phone_indoor,107,Galaxy S21 Ultra,5839,9.806625939563691,0,0
+107_manual_phone_outdoor,107,Galaxy S21 Ultra,5840,9.806624010344517,0,0
+107_still_phone_indoor,107,Galaxy S21 Ultra,5844,9.806650175386434,0,0
+107_still_phone_outdoor,107,Galaxy S21 Ultra,5845,9.806650133714585,0,0
+107_walker_phone_indoor,107,Galaxy S21 Ultra,5842,9.806637149689772,0,0
+107_walker_phone_outdoor,107,Galaxy S21 Ultra,5841,9.806634906414367,0,0
+107_walking_phone_indoor,107,Galaxy S21 Ultra,5847,9.806635806027668,0,0
+107_walking_phone_outdoor,107,Galaxy S21 Ultra,5846,9.806628569535267,0,0
+108_crutches_phone_indoor,108,Galaxy Note 10 5G,5831,9.806635295106682,0,0
+108_crutches_phone_outdoor,108,Galaxy Note 10 5G,5831,9.806634118642064,0,0
+108_electric_phone_indoor,108,Galaxy Note 10 5G,5827,9.806650141235819,0,0
+108_electric_phone_outdoor,108,Galaxy Note 10 5G,5829,9.806648935861485,0,0
+108_manual_phone_indoor,108,Galaxy Note 10 5G,5828,9.806622902990263,0,0
+108_manual_phone_outdoor,108,Galaxy Note 10 5G,5820,9.806623736469092,0,0
+108_still_phone_indoor,108,Galaxy Note 10 5G,5830,9.806650159239313,0,0
+108_still_phone_outdoor,108,Galaxy Note 10 5G,5820,9.806650156041036,0,0
+108_walker_phone_indoor,108,Galaxy Note 10 5G,5830,9.806633128748643,0,0
+108_walker_phone_outdoor,108,Galaxy Note 10 5G,5823,9.806633023190813,0,0
+108_walking_phone_indoor,108,Galaxy Note 10 5G,5832,9.806629997751855,0,0
+108_walking_phone_outdoor,108,Galaxy Note 10 5G,5815,9.806634465981071,0,0
+109_crutches_phone_indoor,109,Galaxy S10+,5810,9.806634829740522,0,0
+109_crutches_phone_outdoor,109,Galaxy S10+,5812,9.806633942835713,0,0
+109_electric_phone_indoor,109,Galaxy S10+,5814,9.80664999620327,0,0
+109_electric_phone_outdoor,109,Galaxy S10+,5813,9.806650063562316,0,0
+109_manual_phone_indoor,109,Galaxy S10+,5813,9.806622669674105,0,0
+109_manual_phone_outdoor,109,Galaxy S10+,5807,9.806623329883433,0,0
+109_still_phone_indoor,109,Galaxy S10+,5818,9.806650175000968,0,0
+109_still_phone_outdoor,109,Galaxy S10+,5794,9.806650161664436,0,0
+109_walker_phone_indoor,109,Galaxy S10+,5806,9.806635588746232,0,0
+109_walker_phone_outdoor,109,Galaxy S10+,5803,9.806634318855188,0,0
+109_walking_phone_indoor,109,Galaxy S10+,5802,9.806636477079495,0,0
+109_walking_phone_outdoor,109,Galaxy S10+,5799,9.806636637132682,0,0
+110_crutches_phone_indoor,110,Galaxy Z Flip 3,5708,9.806650169393748,0,0
+110_crutches_phone_outdoor,110,Galaxy Z Flip 3,5807,9.80665014772078,0,0
+110_electric_phone_indoor,110,Galaxy Z Flip 3,5725,9.806650154443352,0,0
+110_electric_phone_outdoor,110,Galaxy Z Flip 3,5798,9.806650167074164,0,0
+110_manual_phone_indoor,110,Galaxy Z Flip 3,5701,9.806650159579133,0,0
+110_manual_phone_outdoor,110,Galaxy Z Flip 3,5767,9.806650158097188,0,0
+110_still_phone_indoor,110,Galaxy Z Flip 3,5733,9.806650170411064,0,0
+110_still_phone_outdoor,110,Galaxy Z Flip 3,5812,9.80665016539622,0,0
+110_walker_phone_indoor,110,Galaxy Z Flip 3,5719,9.806650169935539,0,0
+110_walker_phone_outdoor,110,Galaxy Z Flip 3,5801,9.806650175430082,0,0
+110_walking_phone_indoor,110,Galaxy Z Flip 3,5729,9.806650153735912,0,0
+110_walking_phone_outdoor,110,Galaxy Z Flip 3,5813,9.806650173007927,0,0
+111_crutches_phone_indoor,111,Galaxy S22+ 5G,5733,9.806650164747797,0,0
+111_crutches_phone_outdoor,111,Galaxy S22+ 5G,5738,9.80665015270949,0,0
+111_electric_phone_indoor,111,Galaxy S22+ 5G,5738,9.806650157530253,0,0
+111_electric_phone_outdoor,111,Galaxy S22+ 5G,5740,9.80665014629277,0,0
+111_manual_phone_indoor,111,Galaxy S22+ 5G,5737,9.80665016049513,0,0
+111_manual_phone_outdoor,111,Galaxy S22+ 5G,5733,9.806650150051091,0,0
+111_still_phone_indoor,111,Galaxy S22+ 5G,5741,9.806650073307658,0,0
+111_still_phone_outdoor,111,Galaxy S22+ 5G,5737,9.806650154522622,0,0
+111_walker_phone_indoor,111,Galaxy S22+ 5G,5745,9.806650166653471,0,0
+111_walker_phone_outdoor,111,Galaxy S22+ 5G,5735,9.806650138333032,0,0
+111_walking_phone_indoor,111,Galaxy S22+ 5G,5731,9.806650165983184,0,0
+111_walking_phone_outdoor,111,Galaxy S22+ 5G,5748,9.806650162933801,0,0
+112_crutches_phone_indoor,112,Galaxy S21,5836,9.806629516747073,0,0
+112_crutches_phone_outdoor,112,Galaxy S21,5838,9.80662988038409,0,0
+112_electric_phone_indoor,112,Galaxy S21,5833,9.806650109064783,0,0
+112_electric_phone_outdoor,112,Galaxy S21,5838,9.806650092815183,0,0
+112_manual_phone_indoor,112,Galaxy S21,5839,9.806649971733691,0,0
+112_manual_phone_outdoor,112,Galaxy S21,5834,9.806649938938891,0,0
+112_still_phone_indoor,112,Galaxy S21,5830,9.80665018860715,0,0
+112_still_phone_outdoor,112,Galaxy S21,5835,9.806649921925349,0,0
+112_walker_phone_indoor,112,Galaxy S21,5900,9.806637887434851,0,0
+112_walker_phone_outdoor,112,Galaxy S21,5834,9.806633849276796,0,0
+112_walking_phone_indoor,112,Galaxy S21,5840,9.806630005066273,0,0
+112_walking_phone_outdoor,112,Galaxy S21,5841,9.806630725973482,0,0
+113_crutches_phone_indoor,113,Galaxy S10 5G,5796,9.806632585796725,0,0
+113_crutches_phone_outdoor,113,Galaxy S10 5G,5802,9.806635144480435,0,0
+113_electric_phone_indoor,113,Galaxy S10 5G,5792,9.806649748478732,0,0
+113_electric_phone_outdoor,113,Galaxy S10 5G,5787,9.806647624092967,0,0
+113_manual_phone_indoor,113,Galaxy S10 5G,5792,9.806630750652747,0,0
+113_manual_phone_outdoor,113,Galaxy S10 5G,5739,9.806630861046006,0,0
+113_still_phone_indoor,113,Galaxy S10 5G,5786,9.806650140613794,0,0
+113_still_phone_outdoor,113,Galaxy S10 5G,5798,9.806650057339079,0,0
+113_walker_phone_indoor,113,Galaxy S10 5G,5794,9.806631933276254,0,0
+113_walker_phone_outdoor,113,Galaxy S10 5G,5835,9.806632456025403,0,0
+113_walking_phone_indoor,113,Galaxy S10 5G,5810,9.80663333860767,0,0
+113_walking_phone_outdoor,113,Galaxy S10 5G,5790,9.806633762060965,0,0
+114_crutches_phone_indoor,114,Galaxy S22+ 5G,5732,9.806650158856518,0,0
+114_crutches_phone_outdoor,114,Galaxy S22+ 5G,5743,9.806650142635558,0,0
+114_electric_phone_indoor,114,Galaxy S22+ 5G,5740,9.806650156419282,0,0
+114_electric_phone_outdoor,114,Galaxy S22+ 5G,5738,9.806650164036107,0,0
+114_manual_phone_indoor,114,Galaxy S22+ 5G,5745,9.80665015328156,0,0
+114_manual_phone_outdoor,114,Galaxy S22+ 5G,5737,9.80665016421962,0,0
+114_still_phone_indoor,114,Galaxy S22+ 5G,5740,9.806650153493194,0,0
+114_still_phone_outdoor,114,Galaxy S22+ 5G,5734,9.806650154823572,0,0
+114_walker_phone_indoor,114,Galaxy S22+ 5G,5736,9.806650164939505,0,0
+114_walker_phone_outdoor,114,Galaxy S22+ 5G,5734,9.806650162593598,0,0
+114_walking_phone_indoor,114,Galaxy S22+ 5G,5770,9.806650165507833,0,0
+114_walking_phone_outdoor,114,Galaxy S22+ 5G,5739,9.806650157442624,0,0
+115_crutches_phone_indoor,115,Galaxy Z Flip 3,5732,9.806650161594991,0,0
+115_crutches_phone_outdoor,115,Galaxy Z Flip 3,5751,9.806650168824843,0,0
+115_electric_phone_indoor,115,Galaxy Z Flip 3,5747,9.80665014743234,0,0
+115_electric_phone_outdoor,115,Galaxy Z Flip 3,5734,9.806650166077318,0,0
+115_manual_phone_indoor,115,Galaxy Z Flip 3,5727,9.80665017314533,0,0
+115_manual_phone_outdoor,115,Galaxy Z Flip 3,5737,9.806650164414517,0,0
+115_still_phone_indoor,115,Galaxy Z Flip 3,5727,9.806650157655273,0,0
+115_still_phone_outdoor,115,Galaxy Z Flip 3,5732,9.806650162089909,0,0
+115_walker_phone_indoor,115,Galaxy Z Flip 3,5726,9.806650160277144,0,0
+115_walker_phone_outdoor,115,Galaxy Z Flip 3,5727,9.806650148755953,0,0
+115_walking_phone_indoor,115,Galaxy Z Flip 3,5733,9.806650158552596,0,0
+115_walking_phone_outdoor,115,Galaxy Z Flip 3,5744,9.806650158899526,0,0
+116_crutches_phone_indoor,116,Galaxy S22+ 5G,5732,9.806650164544685,0,0
+116_crutches_phone_outdoor,116,Galaxy S22+ 5G,5729,9.806650158399036,0,0
+116_electric_phone_indoor,116,Galaxy S22+ 5G,5727,9.806650155271429,0,0
+116_electric_phone_outdoor,116,Galaxy S22+ 5G,5735,9.806650164345807,0,0
+116_manual_phone_indoor,116,Galaxy S22+ 5G,5727,9.806650180815751,0,0
+116_manual_phone_outdoor,116,Galaxy S22+ 5G,5737,9.806650156877266,0,0
+116_still_phone_indoor,116,Galaxy S22+ 5G,5728,9.806650127663344,0,0
+116_still_phone_outdoor,116,Galaxy S22+ 5G,5730,9.80665015712119,0,0
+116_walker_phone_indoor,116,Galaxy S22+ 5G,5729,9.806650168510357,0,0
+116_walker_phone_outdoor,116,Galaxy S22+ 5G,5750,9.806650156478518,0,0
+116_walking_phone_indoor,116,Galaxy S22+ 5G,5769,9.806650169098297,0,0
+116_walking_phone_outdoor,116,Galaxy S22+ 5G,5762,9.806650136606478,0,0
+117_crutches_phone_indoor,117,Galaxy Note 10+,5725,9.806650159912163,0,0
+117_crutches_phone_outdoor,117,Galaxy Note 10+,5735,9.806650154147814,0,0
+117_electric_phone_indoor,117,Galaxy Note 10+,5732,9.806650150452178,0,0
+117_electric_phone_outdoor,117,Galaxy Note 10+,5739,9.8066501720088,0,0
+117_manual_phone_indoor,117,Galaxy Note 10+,5735,9.80665016713929,0,0
+117_manual_phone_outdoor,117,Galaxy Note 10+,5724,9.806650160601638,0,0
+117_still_phone_indoor,117,Galaxy Note 10+,5731,9.80665015097984,0,0
+117_still_phone_outdoor,117,Galaxy Note 10+,5725,9.806650160122224,0,0
+117_walker_phone_indoor,117,Galaxy Note 10+,5726,9.80665015599517,0,0
+117_walker_phone_outdoor,117,Galaxy Note 10+,5736,9.806650168671814,0,0
+117_walking_phone_indoor,117,Galaxy Note 10+,5731,9.806650148151835,0,0
+117_walking_phone_outdoor,117,Galaxy Note 10+,5745,9.806650161134016,0,0
+118_crutches_phone_indoor,118,Galaxy S22+ 5G,5741,9.806650147801484,0,0
+118_crutches_phone_outdoor,118,Galaxy S22+ 5G,5740,9.806650161365404,0,0
+118_electric_phone_indoor,118,Galaxy S22+ 5G,5757,9.806650167372208,0,0
+118_electric_phone_outdoor,118,Galaxy S22+ 5G,5733,9.806650167723618,0,0
+118_manual_phone_indoor,118,Galaxy S22+ 5G,5746,9.806650158855971,0,0
+118_manual_phone_outdoor,118,Galaxy S22+ 5G,5736,9.806650147243172,0,0
+118_still_phone_indoor,118,Galaxy S22+ 5G,5736,9.806650137752815,0,0
+118_still_phone_outdoor,118,Galaxy S22+ 5G,5741,9.806650175128608,0,0
+118_walker_phone_indoor,118,Galaxy S22+ 5G,5746,9.806650153981458,0,0
+118_walker_phone_outdoor,118,Galaxy S22+ 5G,5738,9.80665016313299,0,0
+118_walking_phone_indoor,118,Galaxy S22+ 5G,5744,9.806650160269605,0,0
+118_walking_phone_outdoor,118,Galaxy S22+ 5G,5742,9.806650156434774,0,0
+119_crutches_phone_indoor,119,Galaxy S22+ 5G,5714,9.806650158841094,0,0
+119_crutches_phone_outdoor,119,Galaxy S22+ 5G,5720,9.806650169443948,0,0
+119_electric_phone_indoor,119,Galaxy S22+ 5G,5718,9.806650151540918,0,0
+119_electric_phone_outdoor,119,Galaxy S22+ 5G,5731,9.806650176660481,0,0
+119_manual_phone_indoor,119,Galaxy S22+ 5G,5725,9.806650178088855,0,0
+119_manual_phone_outdoor,119,Galaxy S22+ 5G,5723,9.806650144753815,0,0
+119_still_phone_indoor,119,Galaxy S22+ 5G,5716,9.806650171867798,0,0
+119_still_phone_outdoor,119,Galaxy S22+ 5G,5716,9.80665016438353,0,0
+119_walker_phone_indoor,119,Galaxy S22+ 5G,5716,9.806650156598387,0,0
+119_walker_phone_outdoor,119,Galaxy S22+ 5G,5723,9.806650149700944,0,0
+119_walking_phone_indoor,119,Galaxy S22+ 5G,5716,9.806650161171817,0,0
+119_walking_phone_outdoor,119,Galaxy S22+ 5G,5723,9.806650139186447,0,0
+120_crutches_phone_indoor,120,Galaxy S22+ 5G,5731,9.806650142505704,0,0
+120_crutches_phone_outdoor,120,Galaxy S22+ 5G,5728,9.806650154071301,0,0
+120_electric_phone_indoor,120,Galaxy S22+ 5G,5728,9.806650178621807,0,0
+120_electric_phone_outdoor,120,Galaxy S22+ 5G,5733,9.806650167108613,0,0
+120_manual_phone_indoor,120,Galaxy S22+ 5G,5733,9.806650171222977,0,0
+120_manual_phone_outdoor,120,Galaxy S22+ 5G,5731,9.80665015830812,0,0
+120_still_phone_indoor,120,Galaxy S22+ 5G,5732,9.80665014825891,0,0
+120_still_phone_outdoor,120,Galaxy S22+ 5G,5736,9.806650160789369,0,0
+120_walker_phone_indoor,120,Galaxy S22+ 5G,5733,9.806650160598323,0,0
+120_walker_phone_outdoor,120,Galaxy S22+ 5G,5728,9.806650153869722,0,0
+120_walking_phone_indoor,120,Galaxy S22+ 5G,5734,9.806650169259221,0,0
+120_walking_phone_outdoor,120,Galaxy S22+ 5G,5736,9.806650138492628,0,0

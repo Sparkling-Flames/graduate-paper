@@ -1,0 +1,1021 @@
+record,person,device,encoding,method,policy,choice,auto,right,wrong,stat,source_ref,distance,agree_subgroups,native,low_motion,gyro_log_rms
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.736583597799234,1.3772540103365705,0.6406704125373365,4,False,False,-0.8160165786121603
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.736583597799234,1.3772540103365705,0.6406704125373365,4,False,False,-0.8160165786121603
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7298519623953981,1.492902670087434,0.7630507076920359,4,False,False,-0.8160165786121603
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7298519623953981,1.492902670087434,0.7630507076920359,4,False,False,-0.8160165786121603
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.013135727394004372,0.7328749947954049,0.7460107221894092,4,False,False,-0.8160165786121603
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.013135727394004372,0.7328749947954049,0.7460107221894092,4,False,False,-0.8160165786121603
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5464771291803703,1.3772540103365705,0.6406704125373364,4,True,False,-0.8160165786121603
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5464771291803703,1.3772540103365705,0.6406704125373364,4,True,False,-0.8160165786121603
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5532087645842063,1.492902670087434,0.7630507076920359,4,True,False,-0.8160165786121603
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5532087645842063,1.492902670087434,0.7630507076920359,4,True,False,-0.8160165786121603
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.2961964543736086,0.7328749947954049,0.7460107221894092,4,True,False,-0.8160165786121603
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.2961964543736086,0.7328749947954049,0.7460107221894092,4,True,False,-0.8160165786121603
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7804766594300095,1.3772540103365705,0.5967773509065609,4,False,False,-0.7782558812560298
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7804766594300095,1.3772540103365705,0.5967773509065609,4,False,False,-0.7782558812560298
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7035366010143688,1.492902670087434,0.7893660690730652,4,False,False,-0.7782558812560298
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7035366010143688,1.492902670087434,0.7893660690730652,4,False,False,-0.7782558812560298
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.006862689205023729,0.7328749947954049,0.7397376840004286,4,False,False,-0.7782558812560298
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.006862689205023729,0.7328749947954049,0.7397376840004286,4,False,False,-0.7782558812560298
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.502584067549595,1.3772540103365705,0.596777350906561,4,True,False,-0.7782558812560298
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.502584067549595,1.3772540103365705,0.596777350906561,4,True,False,-0.7782558812560298
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5795241259652355,1.492902670087434,0.7893660690730648,4,True,False,-0.7782558812560298
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5795241259652355,1.492902670087434,0.7893660690730648,4,True,False,-0.7782558812560298
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.289923416184628,0.7328749947954049,0.7397376840004286,4,True,False,-0.7782558812560298
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.289923416184628,0.7328749947954049,0.7397376840004286,4,True,False,-0.7782558812560298
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6456849048957698,1.3772540103365705,0.7315691054408007,4,False,False,-0.8027478471903327
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.6456849048957698,1.3772540103365705,0.7315691054408007,4,False,False,-0.8027478471903327
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7261673995732134,1.492902670087434,0.7667352705142205,3,False,False,-0.8027478471903327
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7261673995732134,1.492902670087434,0.7667352705142205,3,False,False,-0.8027478471903327
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.032615133920748204,0.7328749947954049,0.7654901287161531,3,False,False,-0.8027478471903327
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.032615133920748204,0.7328749947954049,0.7654901287161531,3,False,False,-0.8027478471903327
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.6373758220838344,1.3772540103365705,0.7315691054408004,4,True,False,-0.8027478471903327
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.6373758220838344,1.3772540103365705,0.7315691054408004,4,True,False,-0.8027478471903327
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.556893327406391,1.492902670087434,0.7667352705142205,4,True,False,-0.8027478471903327
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.556893327406391,1.492902670087434,0.7667352705142205,4,True,False,-0.8027478471903327
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.3156758609003525,0.7328749947954049,0.7654901287161531,4,True,False,-0.8027478471903327
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.3156758609003525,0.7328749947954049,0.7654901287161531,4,True,False,-0.8027478471903327
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7800219259495071,1.3772540103365705,0.5972320843870633,4,False,False,-0.8145499075361862
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7800219259495071,1.3772540103365705,0.5972320843870633,4,False,False,-0.8145499075361862
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7748892855743302,1.492902670087434,0.7180133845131037,4,False,False,-0.8145499075361862
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7748892855743302,1.492902670087434,0.7180133845131037,4,False,False,-0.8145499075361862
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.03762411114581845,0.7328749947954049,0.6952508836495864,4,False,False,-0.8145499075361862
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,0.03762411114581845,0.7328749947954049,0.6952508836495864,4,False,False,-0.8145499075361862
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.503038801030097,1.3772540103365705,0.5972320843870631,4,True,False,-0.8145499075361862
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.503038801030097,1.3772540103365705,0.5972320843870631,4,True,False,-0.8145499075361862
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.508171441405274,1.492902670087434,0.7180133845131036,4,True,False,-0.8145499075361862
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.508171441405274,1.492902670087434,0.7180133845131036,4,True,False,-0.8145499075361862
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.2454366158337855,0.7328749947954049,0.6952508836495861,4,True,False,-0.8145499075361862
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.2454366158337855,0.7328749947954049,0.6952508836495861,4,True,False,-0.8145499075361862
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6040134770804828,1.3772540103365705,0.7732405332560877,4,False,False,-0.7398255885047457
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.6040134770804828,1.3772540103365705,0.7732405332560877,4,False,False,-0.7398255885047457
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.6294633130227463,1.492902670087434,0.8634393570646877,4,False,False,-0.7398255885047457
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.6294633130227463,1.492902670087434,0.8634393570646877,4,False,False,-0.7398255885047457
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.0066090719623948,0.7328749947954049,0.7394840667577997,4,False,False,-0.7398255885047457
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.0066090719623948,0.7328749947954049,0.7394840667577997,4,False,False,-0.7398255885047457
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.6790472498991216,1.3772540103365705,0.7732405332560877,4,True,False,-0.7398255885047457
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.6790472498991216,1.3772540103365705,0.7732405332560877,4,True,False,-0.7398255885047457
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.653597413956858,1.492902670087434,0.8634393570646877,4,True,False,-0.7398255885047457
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.653597413956858,1.492902670087434,0.8634393570646877,4,True,False,-0.7398255885047457
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.2896697989419987,0.7328749947954049,0.7394840667577993,4,True,False,-0.7398255885047457
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.2896697989419987,0.7328749947954049,0.7394840667577993,4,True,False,-0.7398255885047457
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7795238884617879,1.3772540103365705,0.5977301218747826,4,False,False,-0.6126725920592004
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7795238884617879,1.3772540103365705,0.5977301218747826,4,False,False,-0.6126725920592004
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7698273487360733,1.492902670087434,0.7230753213513607,4,False,False,-0.6126725920592004
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7698273487360733,1.492902670087434,0.7230753213513607,4,False,False,-0.6126725920592004
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.20313681194055982,0.7328749947954049,0.5297381828548451,4,False,False,-0.6126725920592004
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.20313681194055982,0.7328749947954049,0.5297381828548451,4,False,False,-0.6126725920592004
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5035368385178165,1.3772540103365705,0.5977301218747826,4,True,False,-0.6126725920592004
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5035368385178165,1.3772540103365705,0.5977301218747826,4,True,False,-0.6126725920592004
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5132333782435305,1.492902670087434,0.7230753213513603,4,True,False,-0.6126725920592004
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5132333782435305,1.492902670087434,0.7230753213513603,4,True,False,-0.6126725920592004
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.0799239150390445,0.7328749947954049,0.5297381828548451,4,True,False,-0.6126725920592004
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-2.0799239150390445,0.7328749947954049,0.5297381828548451,4,True,False,-0.6126725920592004
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7597569591486382,1.3772540103365705,0.6174970511879323,4,False,False,-0.5798157073661446
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7597569591486382,1.3772540103365705,0.6174970511879323,4,False,False,-0.5798157073661446
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7465244667065762,1.492902670087434,0.7463782033808577,4,False,False,-0.5798157073661446
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7465244667065762,1.492902670087434,0.7463782033808577,4,False,False,-0.5798157073661446
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.19449296384465695,0.7328749947954049,0.5383820309507479,4,False,False,-0.5798157073661446
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.19449296384465695,0.7328749947954049,0.5383820309507479,4,False,False,-0.5798157073661446
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5233037678309662,1.3772540103365705,0.6174970511879323,4,True,False,-0.5798157073661446
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5233037678309662,1.3772540103365705,0.6174970511879323,4,True,False,-0.5798157073661446
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5365362602730277,1.492902670087434,0.746378203380857,4,True,False,-0.5798157073661446
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5365362602730277,1.492902670087434,0.746378203380857,4,True,False,-0.5798157073661446
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.0885677631349475,0.7328749947954049,0.5383820309507481,4,True,False,-0.5798157073661446
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-2.0885677631349475,0.7328749947954049,0.5383820309507481,4,True,False,-0.5798157073661446
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6865626996351701,1.3772540103365705,0.6906913107014003,4,False,False,-1.1423510921001316
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.6865626996351701,1.3772540103365705,0.6906913107014003,4,False,False,-1.1423510921001316
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.6756827577388471,1.492902670087434,0.8172199123485868,4,False,False,-1.1423510921001316
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.6756827577388471,1.492902670087434,0.8172199123485868,4,False,False,-1.1423510921001316
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,convert,True,False,True,-0.43286671344101335,0.7328749947954049,1.1173190187431863,4,False,False,-1.1423510921001316
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.43286671344101335,0.7328749947954049,1.1173190187431863,4,False,False,-1.1423510921001316
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5964980273444342,1.3772540103365705,0.6906913107014003,4,True,False,-1.1423510921001316
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5964980273444342,1.3772540103365705,0.6906913107014003,4,True,False,-1.1423510921001316
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.6073779692407575,1.492902670087434,0.817219912348587,4,True,False,-1.1423510921001316
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.6073779692407575,1.492902670087434,0.817219912348587,4,True,False,-1.1423510921001316
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.7159274404206175,0.7328749947954049,1.165741708236418,4,True,False,-1.1423510921001316
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.7159274404206175,0.7328749947954049,1.165741708236418,4,True,False,-1.1423510921001316
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.8039243231176048,1.3772540103365705,0.5733296872189657,4,False,False,-1.1040048247269427
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.8039243231176048,1.3772540103365705,0.5733296872189657,4,False,False,-1.1040048247269427
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.8083994645778421,1.492902670087434,0.6845032055095919,4,False,False,-1.1040048247269427
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,0.8083994645778421,1.492902670087434,0.6845032055095919,4,False,False,-1.1040048247269427
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.2453579438080974,0.7328749947954049,0.9782329386035022,4,False,False,-1.1040048247269427
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.2453579438080974,0.7328749947954049,0.9782329386035022,4,False,False,-1.1040048247269427
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.4791364038619998,1.3772540103365705,0.5733296872189659,4,True,False,-1.1040048247269427
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.4791364038619998,1.3772540103365705,0.5733296872189659,4,True,False,-1.1040048247269427
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.4746612624017625,1.492902670087434,0.6845032055095919,4,True,False,-1.1040048247269427
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.4746612624017625,1.492902670087434,0.6845032055095919,4,True,False,-1.1040048247269427
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.528418670787702,0.7328749947954049,0.9782329386035027,4,True,False,-1.1040048247269427
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.528418670787702,0.7328749947954049,0.9782329386035027,4,True,False,-1.1040048247269427
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7693842604499352,1.3772540103365705,0.6078697498866352,4,False,False,-0.9641088460456156
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7693842604499352,1.3772540103365705,0.6078697498866352,4,False,False,-0.9641088460456156
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7804248748908175,1.492902670087434,0.7124777951966165,4,False,False,-0.9641088460456156
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7804248748908175,1.492902670087434,0.7124777951966165,4,False,False,-0.9641088460456156
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.13041621112403928,0.7328749947954049,0.8632912059194442,4,False,False,-0.9641088460456156
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.13041621112403928,0.7328749947954049,0.8632912059194442,4,False,False,-0.9641088460456156
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.513676466529669,1.3772540103365705,0.607869749886635,4,True,False,-0.9641088460456156
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.513676466529669,1.3772540103365705,0.607869749886635,4,True,False,-0.9641088460456156
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5026358520887864,1.492902670087434,0.7124777951966159,4,True,False,-0.9641088460456156
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5026358520887864,1.492902670087434,0.7124777951966159,4,True,False,-0.9641088460456156
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.4134769381036434,0.7328749947954049,0.863291205919444,4,True,False,-0.9641088460456156
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.4134769381036434,0.7328749947954049,0.863291205919444,4,True,False,-0.9641088460456156
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7679033761740719,1.3772540103365705,0.6093506341624986,4,False,False,-0.9407016910264165
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7679033761740719,1.3772540103365705,0.6093506341624986,4,False,False,-0.9407016910264165
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7941007001058247,1.492902670087434,0.6988019699816093,4,False,False,-0.9407016910264165
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7941007001058247,1.492902670087434,0.6988019699816093,4,False,False,-0.9407016910264165
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.07614198987833656,0.7328749947954049,0.8090169846737414,4,False,False,-0.9407016910264165
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.07614198987833656,0.7328749947954049,0.8090169846737414,4,False,False,-0.9407016910264165
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5151573508055325,1.3772540103365705,0.6093506341624986,4,True,False,-0.9407016910264165
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5151573508055325,1.3772540103365705,0.6093506341624986,4,True,False,-0.9407016910264165
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.4889600268737795,1.492902670087434,0.6988019699816093,4,True,False,-0.9407016910264165
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.4889600268737795,1.492902670087434,0.6988019699816093,4,True,False,-0.9407016910264165
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.359202716857941,0.7328749947954049,0.8090169846737414,4,True,False,-0.9407016910264165
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.359202716857941,0.7328749947954049,0.8090169846737414,4,True,False,-0.9407016910264165
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7245925023068434,1.3772540103365705,0.6526615080297271,4,False,False,-0.9280486987795595
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7245925023068434,1.3772540103365705,0.6526615080297271,4,False,False,-0.9280486987795595
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.775237689953717,1.492902670087434,0.7176649801337169,4,False,False,-0.9280486987795595
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.775237689953717,1.492902670087434,0.7176649801337169,4,False,False,-0.9280486987795595
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.08146132474504215,0.7328749947954049,0.814336319540447,4,False,False,-0.9280486987795595
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.08146132474504215,0.7328749947954049,0.814336319540447,4,False,False,-0.9280486987795595
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5584682246727608,1.3772540103365705,0.6526615080297269,4,True,False,-0.9280486987795595
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5584682246727608,1.3772540103365705,0.6526615080297269,4,True,False,-0.9280486987795595
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5078230370258874,1.492902670087434,0.7176649801337169,4,True,False,-0.9280486987795595
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5078230370258874,1.492902670087434,0.7176649801337169,4,True,False,-0.9280486987795595
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.3645220517246464,0.7328749947954049,0.8143363195404469,4,True,False,-0.9280486987795595
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.3645220517246464,0.7328749947954049,0.8143363195404469,4,True,False,-0.9280486987795595
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7104126290826867,1.3772540103365705,0.6668413812538838,4,False,False,-0.8920341932883753
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7104126290826867,1.3772540103365705,0.6668413812538838,4,False,False,-0.8920341932883753
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7615082789165187,1.492902670087434,0.7313943911709152,4,False,False,-0.8920341932883753
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7615082789165187,1.492902670087434,0.7313943911709152,4,False,False,-0.8920341932883753
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.06435953441830783,0.7328749947954049,0.7972345292137126,4,False,False,-0.8920341932883753
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.06435953441830783,0.7328749947954049,0.7972345292137126,4,False,False,-0.8920341932883753
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5726480978969173,1.3772540103365705,0.6668413812538834,4,True,False,-0.8920341932883753
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5726480978969173,1.3772540103365705,0.6668413812538834,4,True,False,-0.8920341932883753
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5215524480630855,1.492902670087434,0.7313943911709151,4,True,False,-0.8920341932883753
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5215524480630855,1.492902670087434,0.7313943911709151,4,True,False,-0.8920341932883753
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.347420261397912,0.7328749947954049,0.7972345292137124,4,True,False,-0.8920341932883753
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.347420261397912,0.7328749947954049,0.7972345292137124,4,True,False,-0.8920341932883753
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6256167579542735,1.3772540103365705,0.751637252382297,4,False,False,-0.7962301497831414
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.6256167579542735,1.3772540103365705,0.751637252382297,4,False,False,-0.7962301497831414
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.6393188643846371,1.492902670087434,0.8535838057027968,4,False,False,-0.7962301497831414
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.6393188643846371,1.492902670087434,0.8535838057027968,4,False,False,-0.7962301497831414
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.08408575093120844,0.7328749947954049,0.8169607457266133,4,False,False,-0.7962301497831414
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.08408575093120844,0.7328749947954049,0.8169607457266133,4,False,False,-0.7962301497831414
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.6574439690253309,1.3772540103365705,0.751637252382297,4,True,False,-0.7962301497831414
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.6574439690253309,1.3772540103365705,0.751637252382297,4,True,False,-0.7962301497831414
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.643741862594967,1.492902670087434,0.8535838057027965,4,True,False,-0.7962301497831414
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.643741862594967,1.492902670087434,0.8535838057027965,4,True,False,-0.7962301497831414
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.367146477910813,0.7328749947954049,0.8169607457266137,4,True,False,-0.7962301497831414
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.367146477910813,0.7328749947954049,0.8169607457266137,4,True,False,-0.7962301497831414
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7469175570240392,1.3772540103365705,0.6303364533125313,4,False,False,-0.7942941334662329
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7469175570240392,1.3772540103365705,0.6303364533125313,4,False,False,-0.7942941334662329
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7657149051453437,1.492902670087434,0.7271877649420903,4,False,False,-0.7942941334662329
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7657149051453437,1.492902670087434,0.7271877649420903,4,False,False,-0.7942941334662329
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.01161226310259551,0.7328749947954049,0.7212627316928093,4,False,False,-0.7942941334662329
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,0.01161226310259551,0.7328749947954049,0.7212627316928093,4,False,False,-0.7942941334662329
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.536143169955565,1.3772540103365705,0.6303364533125313,4,True,False,-0.7942941334662329
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.536143169955565,1.3772540103365705,0.6303364533125313,4,True,False,-0.7942941334662329
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5173458218342604,1.492902670087434,0.7271877649420899,4,True,False,-0.7942941334662329
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5173458218342604,1.492902670087434,0.7271877649420899,4,True,False,-0.7942941334662329
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.2714484638770087,0.7328749947954049,0.7212627316928093,4,True,False,-0.7942941334662329
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.2714484638770087,0.7328749947954049,0.7212627316928093,4,True,False,-0.7942941334662329
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7208010243921535,1.3772540103365705,0.6564529859444169,4,False,False,-0.7953601295928505
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7208010243921535,1.3772540103365705,0.6564529859444169,4,False,False,-0.7953601295928505
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.755432153185264,1.492902670087434,0.7374705169021699,4,False,False,-0.7953601295928505
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.755432153185264,1.492902670087434,0.7374705169021699,4,False,False,-0.7953601295928505
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.016197656702119777,0.7328749947954049,0.716677338093285,4,False,False,-0.7953601295928505
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,0.016197656702119777,0.7328749947954049,0.716677338093285,4,False,False,-0.7953601295928505
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5622597025874507,1.3772540103365705,0.6564529859444166,4,True,False,-0.7953601295928505
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5622597025874507,1.3772540103365705,0.6564529859444166,4,True,False,-0.7953601295928505
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5276285737943402,1.492902670087434,0.73747051690217,4,True,False,-0.7953601295928505
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5276285737943402,1.492902670087434,0.73747051690217,4,True,False,-0.7953601295928505
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.2668630702774846,0.7328749947954049,0.7166773380932852,4,True,False,-0.7953601295928505
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.2668630702774846,0.7328749947954049,0.7166773380932852,4,True,False,-0.7953601295928505
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6093904264687572,1.3772540103365705,0.7678635838678133,4,False,False,-0.6772499540454509
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.6093904264687572,1.3772540103365705,0.7678635838678133,4,False,False,-0.6772499540454509
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.6552218416838671,1.492902670087434,0.8376808284035668,3,False,False,-0.6772499540454509
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.6552218416838671,1.492902670087434,0.8376808284035668,3,False,False,-0.6772499540454509
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.0617242984014266,0.7328749947954049,0.6711506963939783,4,False,False,-0.6772499540454509
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.0617242984014266,0.7328749947954049,0.6711506963939783,4,False,False,-0.6772499540454509
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.6736703005108469,1.3772540103365705,0.767863583867813,4,True,False,-0.6772499540454509
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.6736703005108469,1.3772540103365705,0.767863583867813,4,True,False,-0.6772499540454509
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.6278388852957373,1.492902670087434,0.8376808284035668,4,True,False,-0.6772499540454509
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.6278388852957373,1.492902670087434,0.8376808284035668,4,True,False,-0.6772499540454509
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.221336428578178,0.7328749947954049,0.6711506963939784,4,True,False,-0.6772499540454509
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-2.221336428578178,0.7328749947954049,0.6711506963939784,4,True,False,-0.6772499540454509
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7780138221688324,1.3772540103365705,0.599240188167738,4,False,False,-0.9719702062319331
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7780138221688324,1.3772540103365705,0.599240188167738,4,False,False,-0.9719702062319331
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.8084129807106444,1.492902670087434,0.6844896893767896,4,False,False,-0.9719702062319331
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,0.8084129807106444,1.492902670087434,0.6844896893767896,4,False,False,-0.9719702062319331
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.11871416179229255,0.7328749947954049,0.8515891565876974,4,False,False,-0.9719702062319331
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.11871416179229255,0.7328749947954049,0.8515891565876974,4,False,False,-0.9719702062319331
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.505046904810772,1.3772540103365705,0.5992401881677383,4,True,False,-0.9719702062319331
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.505046904810772,1.3772540103365705,0.5992401881677383,4,True,False,-0.9719702062319331
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.47464774626896,1.492902670087434,0.6844896893767896,4,True,False,-0.9719702062319331
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.47464774626896,1.492902670087434,0.6844896893767896,4,True,False,-0.9719702062319331
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.4017748887718966,0.7328749947954049,0.8515891565876972,4,True,False,-0.9719702062319331
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.4017748887718966,0.7328749947954049,0.8515891565876972,4,True,False,-0.9719702062319331
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6164395136332599,1.3772540103365705,0.7608144967033106,4,False,False,-0.939895809680708
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.6164395136332599,1.3772540103365705,0.7608144967033106,4,False,False,-0.939895809680708
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.6070448217379705,1.492902670087434,0.8858578483494635,4,False,False,-0.939895809680708
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.6070448217379705,1.492902670087434,0.8858578483494635,4,False,False,-0.939895809680708
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.27609239107119943,0.7328749947954049,1.0089673858666042,4,False,False,-0.939895809680708
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.27609239107119943,0.7328749947954049,1.0089673858666042,4,False,False,-0.939895809680708
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.6666212133463447,1.3772540103365705,0.7608144967033108,4,True,False,-0.939895809680708
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.6666212133463447,1.3772540103365705,0.7608144967033108,4,True,False,-0.939895809680708
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.6760159052416335,1.492902670087434,0.8858578483494632,4,True,False,-0.939895809680708
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.6760159052416335,1.492902670087434,0.8858578483494632,4,True,False,-0.939895809680708
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.559153118050804,0.7328749947954049,1.0089673858666046,4,True,False,-0.939895809680708
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.559153118050804,0.7328749947954049,1.0089673858666046,4,True,False,-0.939895809680708
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7756808598370795,1.3772540103365705,0.601573150499491,4,False,False,-0.9614364331475722
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7756808598370795,1.3772540103365705,0.601573150499491,4,False,False,-0.9614364331475722
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.8909380914778509,1.492902670087434,0.6019645786095831,4,False,False,-0.9614364331475722
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,0.8909380914778509,1.492902670087434,0.6019645786095831,4,False,False,-0.9614364331475722
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.025237408589870794,0.7328749947954049,0.7076375862055341,4,False,False,-0.9614364331475722
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,0.025237408589870794,0.7328749947954049,0.7076375862055341,4,False,False,-0.9614364331475722
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5073798671425247,1.3772540103365705,0.6015731504994908,4,True,False,-0.9614364331475722
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5073798671425247,1.3772540103365705,0.6015731504994908,4,True,False,-0.9614364331475722
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.3921226355017533,1.492902670087434,0.6019645786095831,4,True,False,-0.9614364331475722
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.3921226355017533,1.492902670087434,0.6019645786095831,4,True,False,-0.9614364331475722
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.2578233183897334,0.7328749947954049,0.707637586205534,4,True,False,-0.9614364331475722
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.2578233183897334,0.7328749947954049,0.707637586205534,4,True,False,-0.9614364331475722
+large scale/floor1/raw/imu11.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.1108721487770152,1.3772540103365705,0.26638186155955523,4,False,False,-1.2320310389965856
+large scale/floor1/raw/imu11.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.1108721487770152,1.3772540103365705,0.26638186155955523,4,False,False,-1.2320310389965856
+large scale/floor1/raw/imu11.csv,,,SI,separate_medians,forced,keep,True,True,False,1.1012381383323644,1.492902670087434,0.39166453175506954,4,False,False,-1.2320310389965856
+large scale/floor1/raw/imu11.csv,,,SI,separate_medians,selective,keep,True,True,False,1.1012381383323644,1.492902670087434,0.39166453175506954,4,False,False,-1.2320310389965856
+large scale/floor1/raw/imu11.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.04579296034344879,0.7328749947954049,0.7786679551388537,4,False,False,-1.2320310389965856
+large scale/floor1/raw/imu11.csv,,,SI,acc_q75,selective,review,False,False,False,-0.04579296034344879,0.7328749947954049,0.7786679551388537,4,False,False,-1.2320310389965856
+large scale/floor1/raw/imu11.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.1721885782025891,1.3772540103365705,0.26638186155955523,4,True,False,-1.2320310389965856
+large scale/floor1/raw/imu11.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.1721885782025891,1.3772540103365705,0.26638186155955523,4,True,False,-1.2320310389965856
+large scale/floor1/raw/imu11.csv,,,g,separate_medians,forced,convert,True,True,False,-1.1818225886472398,1.492902670087434,0.3916645317550693,4,True,False,-1.2320310389965856
+large scale/floor1/raw/imu11.csv,,,g,separate_medians,selective,convert,True,True,False,-1.1818225886472398,1.492902670087434,0.3916645317550693,4,True,False,-1.2320310389965856
+large scale/floor1/raw/imu11.csv,,,g,acc_q75,forced,convert,True,True,False,-2.328853687323053,0.7328749947954049,0.7786679551388538,4,True,False,-1.2320310389965856
+large scale/floor1/raw/imu11.csv,,,g,acc_q75,selective,review,False,False,False,-2.328853687323053,0.7328749947954049,0.7786679551388538,4,True,False,-1.2320310389965856
+large scale/floor1/raw/imu2.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.0686997157508111,1.3772540103365705,0.30855429458575934,4,False,False,-1.5086298030312228
+large scale/floor1/raw/imu2.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.0686997157508111,1.3772540103365705,0.30855429458575934,4,False,False,-1.5086298030312228
+large scale/floor1/raw/imu2.csv,,,SI,separate_medians,forced,keep,True,True,False,1.3097197940035012,1.492902670087434,0.1831828760839327,3,False,False,-1.5086298030312228
+large scale/floor1/raw/imu2.csv,,,SI,separate_medians,selective,review,False,False,False,1.3097197940035012,1.492902670087434,0.1831828760839327,3,False,False,-1.5086298030312228
+large scale/floor1/raw/imu2.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.09265114521024306,0.7328749947954049,0.825526140005648,3,False,False,-1.5086298030312228
+large scale/floor1/raw/imu2.csv,,,SI,acc_q75,selective,review,False,False,False,-0.09265114521024306,0.7328749947954049,0.825526140005648,3,False,False,-1.5086298030312228
+large scale/floor1/raw/imu2.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.2143610112287933,1.3772540103365705,0.30855429458575934,4,True,False,-1.5086298030312228
+large scale/floor1/raw/imu2.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.2143610112287933,1.3772540103365705,0.30855429458575934,4,True,False,-1.5086298030312228
+large scale/floor1/raw/imu2.csv,,,g,separate_medians,forced,convert,True,True,False,-0.9733409329761029,1.492902670087434,0.18318287608393247,4,True,False,-1.5086298030312228
+large scale/floor1/raw/imu2.csv,,,g,separate_medians,selective,convert,True,True,False,-0.9733409329761029,1.492902670087434,0.18318287608393247,4,True,False,-1.5086298030312228
+large scale/floor1/raw/imu2.csv,,,g,acc_q75,forced,convert,True,True,False,-2.3757118721898474,0.7328749947954049,0.825526140005648,4,True,False,-1.5086298030312228
+large scale/floor1/raw/imu2.csv,,,g,acc_q75,selective,review,False,False,False,-2.3757118721898474,0.7328749947954049,0.825526140005648,4,True,False,-1.5086298030312228
+large scale/floor1/raw/imu3.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.2827706868793145,1.3772540103365705,0.09448332345725596,4,False,False,-1.5567508591797115
+large scale/floor1/raw/imu3.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.2827706868793145,1.3772540103365705,0.09448332345725596,4,False,False,-1.5567508591797115
+large scale/floor1/raw/imu3.csv,,,SI,separate_medians,forced,keep,True,True,False,1.3447240925485082,1.492902670087434,0.14817857753892572,4,False,False,-1.5567508591797115
+large scale/floor1/raw/imu3.csv,,,SI,separate_medians,selective,keep,True,True,False,1.3447240925485082,1.492902670087434,0.14817857753892572,4,False,False,-1.5567508591797115
+large scale/floor1/raw/imu3.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.16219046999463294,0.7328749947954049,0.8950654647900378,4,False,False,-1.5567508591797115
+large scale/floor1/raw/imu3.csv,,,SI,acc_q75,selective,review,False,False,False,-0.16219046999463294,0.7328749947954049,0.8950654647900378,4,False,False,-1.5567508591797115
+large scale/floor1/raw/imu3.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.0002900401002897,1.3772540103365705,0.09448332345725596,4,True,False,-1.5567508591797115
+large scale/floor1/raw/imu3.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.0002900401002897,1.3772540103365705,0.09448332345725596,4,True,False,-1.5567508591797115
+large scale/floor1/raw/imu3.csv,,,g,separate_medians,forced,convert,True,True,False,-0.9383366344310962,1.492902670087434,0.14817857753892572,4,True,False,-1.5567508591797115
+large scale/floor1/raw/imu3.csv,,,g,separate_medians,selective,convert,True,True,False,-0.9383366344310962,1.492902670087434,0.14817857753892572,4,True,False,-1.5567508591797115
+large scale/floor1/raw/imu3.csv,,,g,acc_q75,forced,convert,True,True,False,-2.445251196974237,0.7328749947954049,0.8950654647900378,4,True,False,-1.5567508591797115
+large scale/floor1/raw/imu3.csv,,,g,acc_q75,selective,review,False,False,False,-2.445251196974237,0.7328749947954049,0.8950654647900378,4,True,False,-1.5567508591797115
+large scale/floor1/raw/imu4.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.2906608243256177,1.3772540103365705,0.08659318601095278,4,False,False,-1.5160987361204281
+large scale/floor1/raw/imu4.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.2906608243256177,1.3772540103365705,0.08659318601095278,4,False,False,-1.5160987361204281
+large scale/floor1/raw/imu4.csv,,,SI,separate_medians,forced,keep,True,True,False,1.3454867212696286,1.492902670087434,0.1474159488178053,4,False,False,-1.5160987361204281
+large scale/floor1/raw/imu4.csv,,,SI,separate_medians,selective,keep,True,True,False,1.3454867212696286,1.492902670087434,0.1474159488178053,4,False,False,-1.5160987361204281
+large scale/floor1/raw/imu4.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.11403369805539189,0.7328749947954049,0.8469086928507967,4,False,False,-1.5160987361204281
+large scale/floor1/raw/imu4.csv,,,SI,acc_q75,selective,review,False,False,False,-0.11403369805539189,0.7328749947954049,0.8469086928507967,4,False,False,-1.5160987361204281
+large scale/floor1/raw/imu4.csv,,,g,paired_ratio,forced,convert,True,True,False,-0.9923999026539866,1.3772540103365705,0.08659318601095256,4,True,False,-1.5160987361204281
+large scale/floor1/raw/imu4.csv,,,g,paired_ratio,selective,convert,True,True,False,-0.9923999026539866,1.3772540103365705,0.08659318601095256,4,True,False,-1.5160987361204281
+large scale/floor1/raw/imu4.csv,,,g,separate_medians,forced,convert,True,True,False,-0.9375740057099762,1.492902670087434,0.14741594881780573,4,True,False,-1.5160987361204281
+large scale/floor1/raw/imu4.csv,,,g,separate_medians,selective,convert,True,True,False,-0.9375740057099762,1.492902670087434,0.14741594881780573,4,True,False,-1.5160987361204281
+large scale/floor1/raw/imu4.csv,,,g,acc_q75,forced,convert,True,True,False,-2.397094425034996,0.7328749947954049,0.8469086928507967,4,True,False,-1.5160987361204281
+large scale/floor1/raw/imu4.csv,,,g,acc_q75,selective,review,False,False,False,-2.397094425034996,0.7328749947954049,0.8469086928507967,4,True,False,-1.5160987361204281
+large scale/floor1/raw/imu5.csv,,,SI,paired_ratio,forced,keep,True,True,False,0.9885426082373385,1.3772540103365705,0.38871140209923194,4,False,False,-0.46759596368007694
+large scale/floor1/raw/imu5.csv,,,SI,paired_ratio,selective,keep,True,True,False,0.9885426082373385,1.3772540103365705,0.38871140209923194,4,False,False,-0.46759596368007694
+large scale/floor1/raw/imu5.csv,,,SI,separate_medians,forced,keep,True,True,False,0.9834730526141032,1.492902670087434,0.5094296174733307,4,False,False,-0.46759596368007694
+large scale/floor1/raw/imu5.csv,,,SI,separate_medians,selective,keep,True,True,False,0.9834730526141032,1.492902670087434,0.5094296174733307,4,False,False,-0.46759596368007694
+large scale/floor1/raw/imu5.csv,,,SI,acc_q75,forced,keep,True,True,False,0.5478694736652157,0.7328749947954049,0.1850055211301892,4,False,False,-0.46759596368007694
+large scale/floor1/raw/imu5.csv,,,SI,acc_q75,selective,keep,True,True,False,0.5478694736652157,0.7328749947954049,0.1850055211301892,4,False,False,-0.46759596368007694
+large scale/floor1/raw/imu5.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.2945181187422659,1.3772540103365705,0.38871140209923194,4,True,False,-0.46759596368007694
+large scale/floor1/raw/imu5.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.2945181187422659,1.3772540103365705,0.38871140209923194,4,True,False,-0.46759596368007694
+large scale/floor1/raw/imu5.csv,,,g,separate_medians,forced,convert,True,True,False,-1.299587674365501,1.492902670087434,0.5094296174733306,4,True,False,-0.46759596368007694
+large scale/floor1/raw/imu5.csv,,,g,separate_medians,selective,convert,True,True,False,-1.299587674365501,1.492902670087434,0.5094296174733306,4,True,False,-0.46759596368007694
+large scale/floor1/raw/imu5.csv,,,g,acc_q75,forced,convert,True,True,False,-1.7351912533143887,0.7328749947954049,0.1850055211301891,4,True,False,-0.46759596368007694
+large scale/floor1/raw/imu5.csv,,,g,acc_q75,selective,convert,True,True,False,-1.7351912533143887,0.7328749947954049,0.1850055211301891,4,True,False,-0.46759596368007694
+large scale/floor1/raw/imu6.csv,,,SI,paired_ratio,forced,keep,True,True,False,0.994514787141508,1.3772540103365705,0.3827392231950625,4,False,False,-0.4862138834633113
+large scale/floor1/raw/imu6.csv,,,SI,paired_ratio,selective,keep,True,True,False,0.994514787141508,1.3772540103365705,0.3827392231950625,4,False,False,-0.4862138834633113
+large scale/floor1/raw/imu6.csv,,,SI,separate_medians,forced,keep,True,True,False,0.9986285251553886,1.492902670087434,0.49427414493204536,4,False,False,-0.4862138834633113
+large scale/floor1/raw/imu6.csv,,,SI,separate_medians,selective,keep,True,True,False,0.9986285251553886,1.492902670087434,0.49427414493204536,4,False,False,-0.4862138834633113
+large scale/floor1/raw/imu6.csv,,,SI,acc_q75,forced,keep,True,True,False,0.585851416564983,0.7328749947954049,0.1470235782304219,4,False,False,-0.4862138834633113
+large scale/floor1/raw/imu6.csv,,,SI,acc_q75,selective,keep,True,True,False,0.585851416564983,0.7328749947954049,0.1470235782304219,4,False,False,-0.4862138834633113
+large scale/floor1/raw/imu6.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.2885459398380963,1.3772540103365705,0.3827392231950624,4,True,False,-0.4862138834633113
+large scale/floor1/raw/imu6.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.2885459398380963,1.3772540103365705,0.3827392231950624,4,True,False,-0.4862138834633113
+large scale/floor1/raw/imu6.csv,,,g,separate_medians,forced,convert,True,True,False,-1.2844322018242158,1.492902670087434,0.49427414493204536,4,True,False,-0.4862138834633113
+large scale/floor1/raw/imu6.csv,,,g,separate_medians,selective,convert,True,True,False,-1.2844322018242158,1.492902670087434,0.49427414493204536,4,True,False,-0.4862138834633113
+large scale/floor1/raw/imu6.csv,,,g,acc_q75,forced,convert,True,True,False,-1.697209310414621,0.7328749947954049,0.14702357823042167,4,True,False,-0.4862138834633113
+large scale/floor1/raw/imu6.csv,,,g,acc_q75,selective,convert,True,True,False,-1.697209310414621,0.7328749947954049,0.14702357823042167,4,True,False,-0.4862138834633113
+large scale/floor1/raw/imu9.csv,,,SI,paired_ratio,forced,keep,True,True,False,0.9267790885550882,1.3772540103365705,0.4504749217814823,4,False,False,-1.0373790303282244
+large scale/floor1/raw/imu9.csv,,,SI,paired_ratio,selective,keep,True,True,False,0.9267790885550882,1.3772540103365705,0.4504749217814823,4,False,False,-1.0373790303282244
+large scale/floor1/raw/imu9.csv,,,SI,separate_medians,forced,keep,True,True,False,0.9397451425842575,1.492902670087434,0.5531575275031765,4,False,False,-1.0373790303282244
+large scale/floor1/raw/imu9.csv,,,SI,separate_medians,selective,keep,True,True,False,0.9397451425842575,1.492902670087434,0.5531575275031765,4,False,False,-1.0373790303282244
+large scale/floor1/raw/imu9.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.00378318244264827,0.7328749947954049,0.7366581772380532,4,False,False,-1.0373790303282244
+large scale/floor1/raw/imu9.csv,,,SI,acc_q75,selective,review,False,False,False,-0.00378318244264827,0.7328749947954049,0.7366581772380532,4,False,False,-1.0373790303282244
+large scale/floor1/raw/imu9.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.356281638424516,1.3772540103365705,0.4504749217814821,4,True,False,-1.0373790303282244
+large scale/floor1/raw/imu9.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.356281638424516,1.3772540103365705,0.4504749217814821,4,True,False,-1.0373790303282244
+large scale/floor1/raw/imu9.csv,,,g,separate_medians,forced,convert,True,True,False,-1.3433155843953468,1.492902670087434,0.5531575275031764,4,True,False,-1.0373790303282244
+large scale/floor1/raw/imu9.csv,,,g,separate_medians,selective,convert,True,True,False,-1.3433155843953468,1.492902670087434,0.5531575275031764,4,True,False,-1.0373790303282244
+large scale/floor1/raw/imu9.csv,,,g,acc_q75,forced,convert,True,True,False,-2.2868439094222524,0.7328749947954049,0.7366581772380529,4,True,False,-1.0373790303282244
+large scale/floor1/raw/imu9.csv,,,g,acc_q75,selective,review,False,False,False,-2.2868439094222524,0.7328749947954049,0.7366581772380529,4,True,False,-1.0373790303282244
+large scale/floor4/raw/imu1.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.4487245108335653,1.3772540103365705,0.07147050049699488,4,False,False,-1.7395980101716446
+large scale/floor4/raw/imu1.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.4487245108335653,1.3772540103365705,0.07147050049699488,4,False,False,-1.7395980101716446
+large scale/floor4/raw/imu1.csv,,,SI,separate_medians,forced,keep,True,True,False,1.4256946620294384,1.492902670087434,0.06720800805799554,4,False,False,-1.7395980101716446
+large scale/floor4/raw/imu1.csv,,,SI,separate_medians,selective,keep,True,True,False,1.4256946620294384,1.492902670087434,0.06720800805799554,4,False,False,-1.7395980101716446
+large scale/floor4/raw/imu1.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.24150614649611807,0.7328749947954049,0.9743811412915229,4,False,False,-1.7395980101716446
+large scale/floor4/raw/imu1.csv,,,SI,acc_q75,selective,review,False,False,False,-0.24150614649611807,0.7328749947954049,0.9743811412915229,4,False,False,-1.7395980101716446
+large scale/floor4/raw/imu1.csv,,,g,paired_ratio,forced,convert,True,True,False,-0.8343362161460393,1.3772540103365705,0.07147050049699466,4,True,False,-1.7395980101716446
+large scale/floor4/raw/imu1.csv,,,g,paired_ratio,selective,convert,True,True,False,-0.8343362161460393,1.3772540103365705,0.07147050049699466,4,True,False,-1.7395980101716446
+large scale/floor4/raw/imu1.csv,,,g,separate_medians,forced,convert,True,True,False,-0.8573660649501662,1.492902670087434,0.06720800805799598,4,True,False,-1.7395980101716446
+large scale/floor4/raw/imu1.csv,,,g,separate_medians,selective,convert,True,True,False,-0.8573660649501662,1.492902670087434,0.06720800805799598,4,True,False,-1.7395980101716446
+large scale/floor4/raw/imu1.csv,,,g,acc_q75,forced,convert,True,True,False,-2.524566873475722,0.7328749947954049,0.9743811412915226,4,True,False,-1.7395980101716446
+large scale/floor4/raw/imu1.csv,,,g,acc_q75,selective,review,False,False,False,-2.524566873475722,0.7328749947954049,0.9743811412915226,4,True,False,-1.7395980101716446
+large scale/floor4/raw/imu10.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.0860622105974957,1.3772540103365705,0.2911917997390747,4,False,False,-0.5292389232410337
+large scale/floor4/raw/imu10.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.0860622105974957,1.3772540103365705,0.2911917997390747,4,False,False,-0.5292389232410337
+large scale/floor4/raw/imu10.csv,,,SI,separate_medians,forced,keep,True,True,False,1.099394314460358,1.492902670087434,0.393508355627076,4,False,False,-0.5292389232410337
+large scale/floor4/raw/imu10.csv,,,SI,separate_medians,selective,keep,True,True,False,1.099394314460358,1.492902670087434,0.393508355627076,4,False,False,-0.5292389232410337
+large scale/floor4/raw/imu10.csv,,,SI,acc_q75,forced,keep,True,True,False,0.6262926301893322,0.7328749947954049,0.10658236460607262,4,False,False,-0.5292389232410337
+large scale/floor4/raw/imu10.csv,,,SI,acc_q75,selective,keep,True,True,False,0.6262926301893322,0.7328749947954049,0.10658236460607262,4,False,False,-0.5292389232410337
+large scale/floor4/raw/imu10.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.1969985163821084,1.3772540103365705,0.2911917997390745,4,True,False,-0.5292389232410337
+large scale/floor4/raw/imu10.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.1969985163821084,1.3772540103365705,0.2911917997390745,4,True,False,-0.5292389232410337
+large scale/floor4/raw/imu10.csv,,,g,separate_medians,forced,convert,True,True,False,-1.1836664125192464,1.492902670087434,0.393508355627076,4,True,False,-0.5292389232410337
+large scale/floor4/raw/imu10.csv,,,g,separate_medians,selective,convert,True,True,False,-1.1836664125192464,1.492902670087434,0.393508355627076,4,True,False,-0.5292389232410337
+large scale/floor4/raw/imu10.csv,,,g,acc_q75,forced,convert,True,True,False,-1.6567680967902718,0.7328749947954049,0.1065823646060724,4,True,False,-0.5292389232410337
+large scale/floor4/raw/imu10.csv,,,g,acc_q75,selective,convert,True,True,False,-1.6567680967902718,0.7328749947954049,0.1065823646060724,4,True,False,-0.5292389232410337
+large scale/floor4/raw/imu11.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.1102214894497366,1.3772540103365705,0.2670325208868338,4,False,False,-0.47372883726077897
+large scale/floor4/raw/imu11.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.1102214894497366,1.3772540103365705,0.2670325208868338,4,False,False,-0.47372883726077897
+large scale/floor4/raw/imu11.csv,,,SI,separate_medians,forced,keep,True,True,False,1.0849129974537353,1.492902670087434,0.4079896726336987,4,False,False,-0.47372883726077897
+large scale/floor4/raw/imu11.csv,,,SI,separate_medians,selective,keep,True,True,False,1.0849129974537353,1.492902670087434,0.4079896726336987,4,False,False,-0.47372883726077897
+large scale/floor4/raw/imu11.csv,,,SI,acc_q75,forced,keep,True,True,False,0.6696326666069042,0.7328749947954049,0.06324232818850062,4,False,False,-0.47372883726077897
+large scale/floor4/raw/imu11.csv,,,SI,acc_q75,selective,keep,True,True,False,0.6696326666069042,0.7328749947954049,0.06324232818850062,4,False,False,-0.47372883726077897
+large scale/floor4/raw/imu11.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.1728392375298675,1.3772540103365705,0.2670325208868336,4,True,False,-0.47372883726077897
+large scale/floor4/raw/imu11.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.1728392375298675,1.3772540103365705,0.2670325208868336,4,True,False,-0.47372883726077897
+large scale/floor4/raw/imu11.csv,,,g,separate_medians,forced,convert,True,True,False,-1.1981477295258691,1.492902670087434,0.4079896726336987,4,True,False,-0.47372883726077897
+large scale/floor4/raw/imu11.csv,,,g,separate_medians,selective,convert,True,True,False,-1.1981477295258691,1.492902670087434,0.4079896726336987,4,True,False,-0.47372883726077897
+large scale/floor4/raw/imu11.csv,,,g,acc_q75,forced,convert,True,True,False,-1.6134280603727,0.7328749947954049,0.06324232818850062,4,True,False,-0.47372883726077897
+large scale/floor4/raw/imu11.csv,,,g,acc_q75,selective,convert,True,True,False,-1.6134280603727,0.7328749947954049,0.06324232818850062,4,True,False,-0.47372883726077897
+large scale/floor4/raw/imu13.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.1217074885504947,1.3772540103365705,0.25554652178607573,4,False,False,-1.3014172723753328
+large scale/floor4/raw/imu13.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.1217074885504947,1.3772540103365705,0.25554652178607573,4,False,False,-1.3014172723753328
+large scale/floor4/raw/imu13.csv,,,SI,separate_medians,forced,keep,True,True,False,1.1229364540554028,1.492902670087434,0.36996621603203117,4,False,False,-1.3014172723753328
+large scale/floor4/raw/imu13.csv,,,SI,separate_medians,selective,keep,True,True,False,1.1229364540554028,1.492902670087434,0.36996621603203117,4,False,False,-1.3014172723753328
+large scale/floor4/raw/imu13.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.12161066896393737,0.7328749947954049,0.8544856637593422,4,False,False,-1.3014172723753328
+large scale/floor4/raw/imu13.csv,,,SI,acc_q75,selective,review,False,False,False,-0.12161066896393737,0.7328749947954049,0.8544856637593422,4,False,False,-1.3014172723753328
+large scale/floor4/raw/imu13.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.1613532384291094,1.3772540103365705,0.2555465217860755,4,True,False,-1.3014172723753328
+large scale/floor4/raw/imu13.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.1613532384291094,1.3772540103365705,0.2555465217860755,4,True,False,-1.3014172723753328
+large scale/floor4/raw/imu13.csv,,,g,separate_medians,forced,convert,True,True,False,-1.1601242729242012,1.492902670087434,0.3699662160320307,4,True,False,-1.3014172723753328
+large scale/floor4/raw/imu13.csv,,,g,separate_medians,selective,convert,True,True,False,-1.1601242729242012,1.492902670087434,0.3699662160320307,4,True,False,-1.3014172723753328
+large scale/floor4/raw/imu13.csv,,,g,acc_q75,forced,convert,True,True,False,-2.4046713959435415,0.7328749947954049,0.8544856637593421,4,True,False,-1.3014172723753328
+large scale/floor4/raw/imu13.csv,,,g,acc_q75,selective,review,False,False,False,-2.4046713959435415,0.7328749947954049,0.8544856637593421,4,True,False,-1.3014172723753328
+large scale/floor4/raw/imu14.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.120904573813141,1.3772540103365705,0.25634943652342956,4,False,False,-1.2317907696664765
+large scale/floor4/raw/imu14.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.120904573813141,1.3772540103365705,0.25634943652342956,4,False,False,-1.2317907696664765
+large scale/floor4/raw/imu14.csv,,,SI,separate_medians,forced,keep,True,True,False,1.1060153327292594,1.492902670087434,0.3868873373581745,4,False,False,-1.2317907696664765
+large scale/floor4/raw/imu14.csv,,,SI,separate_medians,selective,keep,True,True,False,1.1060153327292594,1.492902670087434,0.3868873373581745,4,False,False,-1.2317907696664765
+large scale/floor4/raw/imu14.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.07433768880157907,0.7328749947954049,0.807212683596984,4,False,False,-1.2317907696664765
+large scale/floor4/raw/imu14.csv,,,SI,acc_q75,selective,review,False,False,False,-0.07433768880157907,0.7328749947954049,0.807212683596984,4,False,False,-1.2317907696664765
+large scale/floor4/raw/imu14.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.1621561531664635,1.3772540103365705,0.25634943652342956,4,True,False,-1.2317907696664765
+large scale/floor4/raw/imu14.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.1621561531664635,1.3772540103365705,0.25634943652342956,4,True,False,-1.2317907696664765
+large scale/floor4/raw/imu14.csv,,,g,separate_medians,forced,convert,True,True,False,-1.177045394250345,1.492902670087434,0.3868873373581745,4,True,False,-1.2317907696664765
+large scale/floor4/raw/imu14.csv,,,g,separate_medians,selective,convert,True,True,False,-1.177045394250345,1.492902670087434,0.3868873373581745,4,True,False,-1.2317907696664765
+large scale/floor4/raw/imu14.csv,,,g,acc_q75,forced,convert,True,True,False,-2.3573984157811836,0.7328749947954049,0.8072126835969842,4,True,False,-1.2317907696664765
+large scale/floor4/raw/imu14.csv,,,g,acc_q75,selective,review,False,False,False,-2.3573984157811836,0.7328749947954049,0.8072126835969842,4,True,False,-1.2317907696664765
+large scale/floor4/raw/imu15.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.1763577272984098,1.3772540103365705,0.20089628303816065,4,False,False,-1.3548293935468259
+large scale/floor4/raw/imu15.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.1763577272984098,1.3772540103365705,0.20089628303816065,4,False,False,-1.3548293935468259
+large scale/floor4/raw/imu15.csv,,,SI,separate_medians,forced,keep,True,True,False,1.1763936909045714,1.492902670087434,0.3165089791828626,4,False,False,-1.3548293935468259
+large scale/floor4/raw/imu15.csv,,,SI,separate_medians,selective,keep,True,True,False,1.1763936909045714,1.492902670087434,0.3165089791828626,4,False,False,-1.3548293935468259
+large scale/floor4/raw/imu15.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.10523969985678086,0.7328749947954049,0.8381146946521857,4,False,False,-1.3548293935468259
+large scale/floor4/raw/imu15.csv,,,SI,acc_q75,selective,review,False,False,False,-0.10523969985678086,0.7328749947954049,0.8381146946521857,4,False,False,-1.3548293935468259
+large scale/floor4/raw/imu15.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.1067029996811941,1.3772540103365705,0.2008962830381602,4,True,False,-1.3548293935468259
+large scale/floor4/raw/imu15.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.1067029996811941,1.3772540103365705,0.2008962830381602,4,True,False,-1.3548293935468259
+large scale/floor4/raw/imu15.csv,,,g,separate_medians,forced,convert,True,True,False,-1.1066670360750326,1.492902670087434,0.31650897918286214,4,True,False,-1.3548293935468259
+large scale/floor4/raw/imu15.csv,,,g,separate_medians,selective,convert,True,True,False,-1.1066670360750326,1.492902670087434,0.31650897918286214,4,True,False,-1.3548293935468259
+large scale/floor4/raw/imu15.csv,,,g,acc_q75,forced,convert,True,True,False,-2.388300426836385,0.7328749947954049,0.8381146946521856,4,True,False,-1.3548293935468259
+large scale/floor4/raw/imu15.csv,,,g,acc_q75,selective,review,False,False,False,-2.388300426836385,0.7328749947954049,0.8381146946521856,4,True,False,-1.3548293935468259
+large scale/floor4/raw/imu16.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.134692793967385,1.3772540103365705,0.24256121636918548,4,False,False,-1.1619138791289252
+large scale/floor4/raw/imu16.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.134692793967385,1.3772540103365705,0.24256121636918548,4,False,False,-1.1619138791289252
+large scale/floor4/raw/imu16.csv,,,SI,separate_medians,forced,keep,True,True,False,1.162199524828013,1.492902670087434,0.3307031452594209,4,False,False,-1.1619138791289252
+large scale/floor4/raw/imu16.csv,,,SI,separate_medians,selective,keep,True,True,False,1.162199524828013,1.492902670087434,0.3307031452594209,4,False,False,-1.1619138791289252
+large scale/floor4/raw/imu16.csv,,,SI,acc_q75,forced,keep,True,True,False,0.061834535307152994,0.7328749947954049,0.6710404594882519,4,False,False,-1.1619138791289252
+large scale/floor4/raw/imu16.csv,,,SI,acc_q75,selective,keep,True,True,False,0.061834535307152994,0.7328749947954049,0.6710404594882519,4,False,False,-1.1619138791289252
+large scale/floor4/raw/imu16.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.1483679330122194,1.3772540103365705,0.24256121636918548,4,True,False,-1.1619138791289252
+large scale/floor4/raw/imu16.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.1483679330122194,1.3772540103365705,0.24256121636918548,4,True,False,-1.1619138791289252
+large scale/floor4/raw/imu16.csv,,,g,separate_medians,forced,convert,True,True,False,-1.1208612021515916,1.492902670087434,0.3307031452594211,4,True,False,-1.1619138791289252
+large scale/floor4/raw/imu16.csv,,,g,separate_medians,selective,convert,True,True,False,-1.1208612021515916,1.492902670087434,0.3307031452594211,4,True,False,-1.1619138791289252
+large scale/floor4/raw/imu16.csv,,,g,acc_q75,forced,convert,True,True,False,-2.2212261916724514,0.7328749947954049,0.671040459488252,4,True,False,-1.1619138791289252
+large scale/floor4/raw/imu16.csv,,,g,acc_q75,selective,convert,True,True,False,-2.2212261916724514,0.7328749947954049,0.671040459488252,4,True,False,-1.1619138791289252
+large scale/floor4/raw/imu17.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.242831134258454,1.3772540103365705,0.13442287607811654,4,False,False,-1.2664432630331461
+large scale/floor4/raw/imu17.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.242831134258454,1.3772540103365705,0.13442287607811654,4,False,False,-1.2664432630331461
+large scale/floor4/raw/imu17.csv,,,SI,separate_medians,forced,keep,True,True,False,1.228886439941518,1.492902670087434,0.2640162301459159,4,False,False,-1.2664432630331461
+large scale/floor4/raw/imu17.csv,,,SI,separate_medians,selective,keep,True,True,False,1.228886439941518,1.492902670087434,0.2640162301459159,4,False,False,-1.2664432630331461
+large scale/floor4/raw/imu17.csv,,,SI,acc_q75,forced,keep,True,True,False,0.04174056870125625,0.7328749947954049,0.6911344260941485,4,False,False,-1.2664432630331461
+large scale/floor4/raw/imu17.csv,,,SI,acc_q75,selective,keep,True,True,False,0.04174056870125625,0.7328749947954049,0.6911344260941485,4,False,False,-1.2664432630331461
+large scale/floor4/raw/imu17.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.0402295927211505,1.3772540103365705,0.13442287607811654,4,True,False,-1.2664432630331461
+large scale/floor4/raw/imu17.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.0402295927211505,1.3772540103365705,0.13442287607811654,4,True,False,-1.2664432630331461
+large scale/floor4/raw/imu17.csv,,,g,separate_medians,forced,convert,True,True,False,-1.0541742870380864,1.492902670087434,0.2640162301459159,4,True,False,-1.2664432630331461
+large scale/floor4/raw/imu17.csv,,,g,separate_medians,selective,convert,True,True,False,-1.0541742870380864,1.492902670087434,0.2640162301459159,4,True,False,-1.2664432630331461
+large scale/floor4/raw/imu17.csv,,,g,acc_q75,forced,convert,True,True,False,-2.241320158278348,0.7328749947954049,0.6911344260941488,4,True,False,-1.2664432630331461
+large scale/floor4/raw/imu17.csv,,,g,acc_q75,selective,convert,True,True,False,-2.241320158278348,0.7328749947954049,0.6911344260941488,4,True,False,-1.2664432630331461
+large scale/floor4/raw/imu18.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.1516477425678715,1.3772540103365705,0.22560626776869896,4,False,False,-1.206491449537618
+large scale/floor4/raw/imu18.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.1516477425678715,1.3772540103365705,0.22560626776869896,4,False,False,-1.206491449537618
+large scale/floor4/raw/imu18.csv,,,SI,separate_medians,forced,keep,True,True,False,1.1782435361673682,1.492902670087434,0.3146591339200657,4,False,False,-1.206491449537618
+large scale/floor4/raw/imu18.csv,,,SI,separate_medians,selective,keep,True,True,False,1.1782435361673682,1.492902670087434,0.3146591339200657,4,False,False,-1.206491449537618
+large scale/floor4/raw/imu18.csv,,,SI,acc_q75,forced,keep,True,True,False,0.01643015157383036,0.7328749947954049,0.7164448432215745,4,False,False,-1.206491449537618
+large scale/floor4/raw/imu18.csv,,,SI,acc_q75,selective,review,False,False,False,0.01643015157383036,0.7328749947954049,0.7164448432215745,4,False,False,-1.206491449537618
+large scale/floor4/raw/imu18.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.1314129844117327,1.3772540103365705,0.22560626776869874,4,True,False,-1.206491449537618
+large scale/floor4/raw/imu18.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.1314129844117327,1.3772540103365705,0.22560626776869874,4,True,False,-1.206491449537618
+large scale/floor4/raw/imu18.csv,,,g,separate_medians,forced,convert,True,True,False,-1.1048171908122364,1.492902670087434,0.31465913392006595,4,True,False,-1.206491449537618
+large scale/floor4/raw/imu18.csv,,,g,separate_medians,selective,convert,True,True,False,-1.1048171908122364,1.492902670087434,0.31465913392006595,4,True,False,-1.206491449537618
+large scale/floor4/raw/imu18.csv,,,g,acc_q75,forced,convert,True,True,False,-2.266630575405774,0.7328749947954049,0.7164448432215744,4,True,False,-1.206491449537618
+large scale/floor4/raw/imu18.csv,,,g,acc_q75,selective,review,False,False,False,-2.266630575405774,0.7328749947954049,0.7164448432215744,4,True,False,-1.206491449537618
+large scale/floor4/raw/imu2.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.484660782964489,1.3772540103365705,0.10740677262791842,4,False,False,-1.6902924059925166
+large scale/floor4/raw/imu2.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.484660782964489,1.3772540103365705,0.10740677262791842,4,False,False,-1.6902924059925166
+large scale/floor4/raw/imu2.csv,,,SI,separate_medians,forced,keep,True,True,False,1.5103509587268924,1.492902670087434,0.017448288639458465,4,False,False,-1.6902924059925166
+large scale/floor4/raw/imu2.csv,,,SI,separate_medians,selective,keep,True,True,False,1.5103509587268924,1.492902670087434,0.017448288639458465,4,False,False,-1.6902924059925166
+large scale/floor4/raw/imu2.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.12194106062368937,0.7328749947954049,0.8548160554190942,4,False,False,-1.6902924059925166
+large scale/floor4/raw/imu2.csv,,,SI,acc_q75,selective,review,False,False,False,-0.12194106062368937,0.7328749947954049,0.8548160554190942,4,False,False,-1.6902924059925166
+large scale/floor4/raw/imu2.csv,,,g,paired_ratio,forced,convert,True,True,False,-0.7983999440151154,1.3772540103365705,0.10740677262791865,4,True,False,-1.6902924059925166
+large scale/floor4/raw/imu2.csv,,,g,paired_ratio,selective,convert,True,True,False,-0.7983999440151154,1.3772540103365705,0.10740677262791865,4,True,False,-1.6902924059925166
+large scale/floor4/raw/imu2.csv,,,g,separate_medians,forced,convert,True,True,False,-0.7727097682527118,1.492902670087434,0.01744828863945891,4,True,False,-1.6902924059925166
+large scale/floor4/raw/imu2.csv,,,g,separate_medians,selective,convert,True,True,False,-0.7727097682527118,1.492902670087434,0.01744828863945891,4,True,False,-1.6902924059925166
+large scale/floor4/raw/imu2.csv,,,g,acc_q75,forced,convert,True,True,False,-2.4050017876032936,0.7328749947954049,0.8548160554190942,4,True,False,-1.6902924059925166
+large scale/floor4/raw/imu2.csv,,,g,acc_q75,selective,review,False,False,False,-2.4050017876032936,0.7328749947954049,0.8548160554190942,4,True,False,-1.6902924059925166
+large scale/floor4/raw/imu3.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.445035496490397,1.3772540103365705,0.06778148615382662,4,False,False,-1.69742635112725
+large scale/floor4/raw/imu3.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.445035496490397,1.3772540103365705,0.06778148615382662,4,False,False,-1.69742635112725
+large scale/floor4/raw/imu3.csv,,,SI,separate_medians,forced,keep,True,True,False,1.4955174294117983,1.492902670087434,0.0026147593243643907,4,False,False,-1.69742635112725
+large scale/floor4/raw/imu3.csv,,,SI,separate_medians,selective,keep,True,True,False,1.4955174294117983,1.492902670087434,0.0026147593243643907,4,False,False,-1.69742635112725
+large scale/floor4/raw/imu3.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.17082951849006783,0.7328749947954049,0.9037045132854726,4,False,False,-1.69742635112725
+large scale/floor4/raw/imu3.csv,,,SI,acc_q75,selective,review,False,False,False,-0.17082951849006783,0.7328749947954049,0.9037045132854726,4,False,False,-1.69742635112725
+large scale/floor4/raw/imu3.csv,,,g,paired_ratio,forced,convert,True,True,False,-0.8380252304892074,1.3772540103365705,0.06778148615382662,4,True,False,-1.69742635112725
+large scale/floor4/raw/imu3.csv,,,g,paired_ratio,selective,convert,True,True,False,-0.8380252304892074,1.3772540103365705,0.06778148615382662,4,True,False,-1.69742635112725
+large scale/floor4/raw/imu3.csv,,,g,separate_medians,forced,convert,True,True,False,-0.7875432975678058,1.492902670087434,0.0026147593243646128,4,True,False,-1.69742635112725
+large scale/floor4/raw/imu3.csv,,,g,separate_medians,selective,convert,True,True,False,-0.7875432975678058,1.492902670087434,0.0026147593243646128,4,True,False,-1.69742635112725
+large scale/floor4/raw/imu3.csv,,,g,acc_q75,forced,convert,True,True,False,-2.453890245469672,0.7328749947954049,0.9037045132854726,4,True,False,-1.69742635112725
+large scale/floor4/raw/imu3.csv,,,g,acc_q75,selective,review,False,False,False,-2.453890245469672,0.7328749947954049,0.9037045132854726,4,True,False,-1.69742635112725
+large scale/floor4/raw/imu4.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.4934971697864294,1.3772540103365705,0.11624315944985897,4,False,False,-1.6361956656530596
+large scale/floor4/raw/imu4.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.4934971697864294,1.3772540103365705,0.11624315944985897,4,False,False,-1.6361956656530596
+large scale/floor4/raw/imu4.csv,,,SI,separate_medians,forced,keep,True,True,False,1.5019939113431888,1.492902670087434,0.00909124125575489,4,False,False,-1.6361956656530596
+large scale/floor4/raw/imu4.csv,,,SI,separate_medians,selective,keep,True,True,False,1.5019939113431888,1.492902670087434,0.00909124125575489,4,False,False,-1.6361956656530596
+large scale/floor4/raw/imu4.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.08556576747339927,0.7328749947954049,0.8184407622688041,4,False,False,-1.6361956656530596
+large scale/floor4/raw/imu4.csv,,,SI,acc_q75,selective,review,False,False,False,-0.08556576747339927,0.7328749947954049,0.8184407622688041,4,False,False,-1.6361956656530596
+large scale/floor4/raw/imu4.csv,,,g,paired_ratio,forced,convert,True,True,False,-0.7895635571931751,1.3772540103365705,0.11624315944985897,4,True,False,-1.6361956656530596
+large scale/floor4/raw/imu4.csv,,,g,paired_ratio,selective,convert,True,True,False,-0.7895635571931751,1.3772540103365705,0.11624315944985897,4,True,False,-1.6361956656530596
+large scale/floor4/raw/imu4.csv,,,g,separate_medians,forced,convert,True,True,False,-0.7810668156364153,1.492902670087434,0.009091241255755111,4,True,False,-1.6361956656530596
+large scale/floor4/raw/imu4.csv,,,g,separate_medians,selective,convert,True,True,False,-0.7810668156364153,1.492902670087434,0.009091241255755111,4,True,False,-1.6361956656530596
+large scale/floor4/raw/imu4.csv,,,g,acc_q75,forced,convert,True,True,False,-2.3686264944530038,0.7328749947954049,0.8184407622688044,4,True,False,-1.6361956656530596
+large scale/floor4/raw/imu4.csv,,,g,acc_q75,selective,review,False,False,False,-2.3686264944530038,0.7328749947954049,0.8184407622688044,4,True,False,-1.6361956656530596
+large scale/floor4/raw/imu5.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.4093278140676697,1.3772540103365705,0.03207380373109925,4,False,False,-1.6373240030387177
+large scale/floor4/raw/imu5.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.4093278140676697,1.3772540103365705,0.03207380373109925,4,False,False,-1.6373240030387177
+large scale/floor4/raw/imu5.csv,,,SI,separate_medians,forced,keep,True,True,False,1.4384084041470675,1.492902670087434,0.05449426594036644,4,False,False,-1.6373240030387177
+large scale/floor4/raw/imu5.csv,,,SI,separate_medians,selective,keep,True,True,False,1.4384084041470675,1.492902670087434,0.05449426594036644,4,False,False,-1.6373240030387177
+large scale/floor4/raw/imu5.csv,,,SI,acc_q75,forced,keep,True,True,False,-0.14363842706816657,0.7328749947954049,0.8765134218635714,4,False,False,-1.6373240030387177
+large scale/floor4/raw/imu5.csv,,,SI,acc_q75,selective,review,False,False,False,-0.14363842706816657,0.7328749947954049,0.8765134218635714,4,False,False,-1.6373240030387177
+large scale/floor4/raw/imu5.csv,,,g,paired_ratio,forced,convert,True,True,False,-0.8737329129119348,1.3772540103365705,0.032073803731099026,4,True,False,-1.6373240030387177
+large scale/floor4/raw/imu5.csv,,,g,paired_ratio,selective,convert,True,True,False,-0.8737329129119348,1.3772540103365705,0.032073803731099026,4,True,False,-1.6373240030387177
+large scale/floor4/raw/imu5.csv,,,g,separate_medians,forced,convert,True,True,False,-0.8446523228325367,1.492902670087434,0.054494265940366216,4,True,False,-1.6373240030387177
+large scale/floor4/raw/imu5.csv,,,g,separate_medians,selective,convert,True,True,False,-0.8446523228325367,1.492902670087434,0.054494265940366216,4,True,False,-1.6373240030387177
+large scale/floor4/raw/imu5.csv,,,g,acc_q75,forced,convert,True,True,False,-2.4266991540477707,0.7328749947954049,0.8765134218635713,4,True,False,-1.6373240030387177
+large scale/floor4/raw/imu5.csv,,,g,acc_q75,selective,review,False,False,False,-2.4266991540477707,0.7328749947954049,0.8765134218635713,4,True,False,-1.6373240030387177
+large scale/floor4/raw/imu8.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.0799877428686133,1.3772540103365705,0.29726626746795715,4,False,False,-0.5126104662646043
+large scale/floor4/raw/imu8.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.0799877428686133,1.3772540103365705,0.29726626746795715,4,False,False,-0.5126104662646043
+large scale/floor4/raw/imu8.csv,,,SI,separate_medians,forced,keep,True,True,False,1.0648583725772933,1.492902670087434,0.4280442975101406,4,False,False,-0.5126104662646043
+large scale/floor4/raw/imu8.csv,,,SI,separate_medians,selective,keep,True,True,False,1.0648583725772933,1.492902670087434,0.4280442975101406,4,False,False,-0.5126104662646043
+large scale/floor4/raw/imu8.csv,,,SI,acc_q75,forced,keep,True,True,False,0.6475341056813093,0.7328749947954049,0.08534088911409554,4,False,False,-0.5126104662646043
+large scale/floor4/raw/imu8.csv,,,SI,acc_q75,selective,keep,True,True,False,0.6475341056813093,0.7328749947954049,0.08534088911409554,4,False,False,-0.5126104662646043
+large scale/floor4/raw/imu8.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.203072984110991,1.3772540103365705,0.29726626746795715,4,True,False,-0.5126104662646043
+large scale/floor4/raw/imu8.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.203072984110991,1.3772540103365705,0.29726626746795715,4,True,False,-0.5126104662646043
+large scale/floor4/raw/imu8.csv,,,g,separate_medians,forced,convert,True,True,False,-1.2182023544023108,1.492902670087434,0.4280442975101404,4,True,False,-0.5126104662646043
+large scale/floor4/raw/imu8.csv,,,g,separate_medians,selective,convert,True,True,False,-1.2182023544023108,1.492902670087434,0.4280442975101404,4,True,False,-0.5126104662646043
+large scale/floor4/raw/imu8.csv,,,g,acc_q75,forced,convert,True,True,False,-1.6355266212982948,0.7328749947954049,0.08534088911409521,4,True,False,-0.5126104662646043
+large scale/floor4/raw/imu8.csv,,,g,acc_q75,selective,convert,True,True,False,-1.6355266212982948,0.7328749947954049,0.08534088911409521,4,True,False,-0.5126104662646043
+large scale/floor4/raw/imu9.csv,,,SI,paired_ratio,forced,keep,True,True,False,1.1288189963115285,1.3772540103365705,0.24843501402504198,4,False,False,-0.4862752777124044
+large scale/floor4/raw/imu9.csv,,,SI,paired_ratio,selective,keep,True,True,False,1.1288189963115285,1.3772540103365705,0.24843501402504198,4,False,False,-0.4862752777124044
+large scale/floor4/raw/imu9.csv,,,SI,separate_medians,forced,keep,True,True,False,1.1012504265718104,1.492902670087434,0.39165224351562355,4,False,False,-0.4862752777124044
+large scale/floor4/raw/imu9.csv,,,SI,separate_medians,selective,keep,True,True,False,1.1012504265718104,1.492902670087434,0.39165224351562355,4,False,False,-0.4862752777124044
+large scale/floor4/raw/imu9.csv,,,SI,acc_q75,forced,keep,True,True,False,0.6448070982663575,0.7328749947954049,0.08806789652904734,4,False,False,-0.4862752777124044
+large scale/floor4/raw/imu9.csv,,,SI,acc_q75,selective,keep,True,True,False,0.6448070982663575,0.7328749947954049,0.08806789652904734,4,False,False,-0.4862752777124044
+large scale/floor4/raw/imu9.csv,,,g,paired_ratio,forced,convert,True,True,False,-1.1542417306680757,1.3772540103365705,0.24843501402504176,4,True,False,-0.4862752777124044
+large scale/floor4/raw/imu9.csv,,,g,paired_ratio,selective,convert,True,True,False,-1.1542417306680757,1.3772540103365705,0.24843501402504176,4,True,False,-0.4862752777124044
+large scale/floor4/raw/imu9.csv,,,g,separate_medians,forced,convert,True,True,False,-1.181810300407794,1.492902670087434,0.39165224351562333,4,True,False,-0.4862752777124044
+large scale/floor4/raw/imu9.csv,,,g,separate_medians,selective,convert,True,True,False,-1.181810300407794,1.492902670087434,0.39165224351562333,4,True,False,-0.4862752777124044
+large scale/floor4/raw/imu9.csv,,,g,acc_q75,forced,convert,True,True,False,-1.6382536287132468,0.7328749947954049,0.08806789652904712,4,True,False,-0.4862752777124044
+large scale/floor4/raw/imu9.csv,,,g,acc_q75,selective,convert,True,True,False,-1.6382536287132468,0.7328749947954049,0.08806789652904712,4,True,False,-0.4862752777124044
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6595218975458883,1.3772540103365705,0.7177321127906822,4,False,False,-0.7045497566507877
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.6595218975458883,1.3772540103365705,0.7177321127906822,4,False,False,-0.7045497566507877
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.6573312934775664,1.492902670087434,0.8355713766098676,4,False,False,-0.7045497566507877
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.6573312934775664,1.492902670087434,0.8355713766098676,4,False,False,-0.7045497566507877
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.038422494252998055,0.7328749947954049,0.6944525005424068,4,False,False,-0.7045497566507877
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,0.038422494252998055,0.7328749947954049,0.6944525005424068,4,False,False,-0.7045497566507877
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.6235388294337163,1.3772540103365705,0.7177321127906824,4,True,False,-0.7045497566507877
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.6235388294337163,1.3772540103365705,0.7177321127906824,4,True,False,-0.7045497566507877
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.6257294335020382,1.492902670087434,0.8355713766098676,4,True,False,-0.7045497566507877
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.6257294335020382,1.492902670087434,0.8355713766098676,4,True,False,-0.7045497566507877
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.244638232726606,0.7328749947954049,0.6944525005424067,4,True,False,-0.7045497566507877
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.244638232726606,0.7328749947954049,0.6944525005424067,4,True,False,-0.7045497566507877
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6656989185112923,1.3772540103365705,0.7115550918252782,4,False,False,-0.7276327454522387
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.6656989185112923,1.3772540103365705,0.7115550918252782,4,False,False,-0.7276327454522387
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.6858550464382133,1.492902670087434,0.8070476236492207,4,False,False,-0.7276327454522387
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.6858550464382133,1.492902670087434,0.8070476236492207,4,False,False,-0.7276327454522387
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.006185230690448163,0.7328749947954049,0.739060225485853,4,False,False,-0.7276327454522387
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.006185230690448163,0.7328749947954049,0.739060225485853,4,False,False,-0.7276327454522387
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.6173618084683121,1.3772540103365705,0.7115550918252782,4,True,False,-0.7276327454522387
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.6173618084683121,1.3772540103365705,0.7115550918252782,4,True,False,-0.7276327454522387
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.597205680541391,1.492902670087434,0.8070476236492206,4,True,False,-0.7276327454522387
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.597205680541391,1.492902670087434,0.8070476236492206,4,True,False,-0.7276327454522387
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.2892459576700523,0.7328749947954049,0.7390602254858529,4,True,False,-0.7276327454522387
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.2892459576700523,0.7328749947954049,0.7390602254858529,4,True,False,-0.7276327454522387
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6153836545172902,1.3772540103365705,0.7618703558192803,4,False,False,-0.8591657207356891
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.6153836545172902,1.3772540103365705,0.7618703558192803,4,False,False,-0.8591657207356891
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.6172555975226537,1.492902670087434,0.8756470725647802,4,False,False,-0.8591657207356891
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.6172555975226537,1.492902670087434,0.8756470725647802,4,False,False,-0.8591657207356891
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.14447656899665384,0.7328749947954049,0.8773515637920587,4,False,False,-0.8591657207356891
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.14447656899665384,0.7328749947954049,0.8773515637920587,4,False,False,-0.8591657207356891
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.667677072462314,1.3772540103365705,0.7618703558192799,4,True,False,-0.8591657207356891
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.667677072462314,1.3772540103365705,0.7618703558192799,4,True,False,-0.8591657207356891
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.6658051294569505,1.492902670087434,0.8756470725647798,4,True,False,-0.8591657207356891
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.6658051294569505,1.492902670087434,0.8756470725647798,4,True,False,-0.8591657207356891
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.427537295976258,0.7328749947954049,0.8773515637920584,4,True,False,-0.8591657207356891
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.427537295976258,0.7328749947954049,0.8773515637920584,4,True,False,-0.8591657207356891
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.936071347148243,1.3772540103365705,0.44118266318832744,4,False,False,-0.7957837235413718
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.936071347148243,1.3772540103365705,0.44118266318832744,4,False,False,-0.7957837235413718
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.9269243775184737,1.492902670087434,0.5659782925689603,4,False,False,-0.7957837235413718
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,0.9269243775184737,1.492902670087434,0.5659782925689603,4,False,False,-0.7957837235413718
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.1986622567164025,0.7328749947954049,0.5342127380790024,4,False,False,-0.7957837235413718
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.1986622567164025,0.7328749947954049,0.5342127380790024,4,False,False,-0.7957837235413718
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.3469893798313612,1.3772540103365705,0.44118266318832733,4,True,False,-0.7957837235413718
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.3469893798313612,1.3772540103365705,0.44118266318832733,4,True,False,-0.7957837235413718
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.3561363494611305,1.492902670087434,0.56597829256896,4,True,False,-0.7957837235413718
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.3561363494611305,1.492902670087434,0.56597829256896,4,True,False,-0.7957837235413718
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.084398470263202,0.7328749947954049,0.5342127380790025,4,True,False,-0.7957837235413718
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-2.084398470263202,0.7328749947954049,0.5342127380790025,4,True,False,-0.7957837235413718
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.9911581911006782,1.3772540103365705,0.3860958192358923,4,False,False,-0.6457744661018475
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.9911581911006782,1.3772540103365705,0.3860958192358923,4,False,False,-0.6457744661018475
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.9092069554414233,1.492902670087434,0.5836957146460107,4,False,False,-0.6457744661018475
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,0.9092069554414233,1.492902670087434,0.5836957146460107,4,False,False,-0.6457744661018475
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.3511841294593282,0.7328749947954049,0.38169086533607666,4,False,False,-0.6457744661018475
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.3511841294593282,0.7328749947954049,0.38169086533607666,4,False,False,-0.6457744661018475
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.291902535878926,1.3772540103365705,0.3860958192358921,4,True,False,-0.6457744661018475
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.291902535878926,1.3772540103365705,0.3860958192358921,4,True,False,-0.6457744661018475
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.373853771538181,1.492902670087434,0.5836957146460104,4,True,False,-0.6457744661018475
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.373853771538181,1.492902670087434,0.5836957146460104,4,True,False,-0.6457744661018475
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.9318765975202763,0.7328749947954049,0.3816908653360769,4,True,False,-0.6457744661018475
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.9318765975202763,0.7328749947954049,0.3816908653360769,4,True,False,-0.6457744661018475
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.5231675621796759,1.3772540103365705,0.8540864481568946,4,False,False,-0.544462959577422
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.5231675621796759,1.3772540103365705,0.8540864481568946,4,False,False,-0.544462959577422
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.5118520568528102,1.492902670087434,0.9810506132346237,2,False,False,-0.544462959577422
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.5118520568528102,1.492902670087434,0.9810506132346237,2,False,False,-0.544462959577422
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.1463181964302886,0.7328749947954049,0.5865567983651163,4,False,False,-0.544462959577422
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.1463181964302886,0.7328749947954049,0.5865567983651163,4,False,False,-0.544462959577422
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.7598931647999285,1.3772540103365705,0.8540864481568944,4,True,False,-0.544462959577422
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.7598931647999285,1.3772540103365705,0.8540864481568944,4,True,False,-0.544462959577422
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.771208670126794,1.492902670087434,0.9810506132346237,4,True,False,-0.544462959577422
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.771208670126794,1.492902670087434,0.9810506132346237,4,True,False,-0.544462959577422
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.1367425305493155,0.7328749947954049,0.5865567983651161,4,True,False,-0.544462959577422
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-2.1367425305493155,0.7328749947954049,0.5865567983651161,4,True,False,-0.544462959577422
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6336074477832461,1.3772540103365705,0.7436465625533244,4,False,False,-0.7912963150365953
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.6336074477832461,1.3772540103365705,0.7436465625533244,4,False,False,-0.7912963150365953
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.732619051993183,1.492902670087434,0.7602836180942509,4,False,False,-0.7912963150365953
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.732619051993183,1.492902670087434,0.7602836180942509,4,False,False,-0.7912963150365953
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.028506306112921806,0.7328749947954049,0.7613813009083267,4,False,False,-0.7912963150365953
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.028506306112921806,0.7328749947954049,0.7613813009083267,4,False,False,-0.7912963150365953
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.6494532791963583,1.3772540103365705,0.7436465625533244,4,True,False,-0.7912963150365953
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.6494532791963583,1.3772540103365705,0.7436465625533244,4,True,False,-0.7912963150365953
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5504416749864216,1.492902670087434,0.7602836180942512,4,True,False,-0.7912963150365953
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5504416749864216,1.492902670087434,0.7602836180942512,4,True,False,-0.7912963150365953
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.311567033092526,0.7328749947954049,0.7613813009083268,4,True,False,-0.7912963150365953
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.311567033092526,0.7328749947954049,0.7613813009083268,4,True,False,-0.7912963150365953
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.8836713557558611,1.3772540103365705,0.4935826545807094,4,False,False,-0.25186873410175925
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.8836713557558611,1.3772540103365705,0.4935826545807094,4,False,False,-0.25186873410175925
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.8981528244806823,1.492902670087434,0.5947498456067516,4,False,False,-0.25186873410175925
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,0.8981528244806823,1.492902670087434,0.5947498456067516,4,False,False,-0.25186873410175925
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.7100200707976219,0.7328749947954049,0.022854923997782994,4,False,False,-0.25186873410175925
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.7100200707976219,0.7328749947954049,0.022854923997782994,4,False,False,-0.25186873410175925
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.3993893712237433,1.3772540103365705,0.4935826545807096,4,True,False,-0.25186873410175925
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.3993893712237433,1.3772540103365705,0.4935826545807096,4,True,False,-0.25186873410175925
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.384907902498922,1.492902670087434,0.5947498456067515,4,True,False,-0.25186873410175925
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.384907902498922,1.492902670087434,0.5947498456067515,4,True,False,-0.25186873410175925
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.5730406561819825,0.7328749947954049,0.022854923997782883,4,True,False,-0.25186873410175925
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.5730406561819825,0.7328749947954049,0.022854923997782883,4,True,False,-0.25186873410175925
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.8768596575513186,1.3772540103365705,0.5003943527852519,4,False,False,-0.8364551618919202
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.8768596575513186,1.3772540103365705,0.5003943527852519,4,False,False,-0.8364551618919202
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.9043772600229445,1.492902670087434,0.5885254100644894,4,False,False,-0.8364551618919202
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,0.9043772600229445,1.492902670087434,0.5885254100644894,4,False,False,-0.8364551618919202
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.14027737149670905,0.7328749947954049,0.5925976232986958,4,False,False,-0.8364551618919202
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.14027737149670905,0.7328749947954049,0.5925976232986958,4,False,False,-0.8364551618919202
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.4062010694282856,1.3772540103365705,0.5003943527852517,4,True,False,-0.8364551618919202
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.4062010694282856,1.3772540103365705,0.5003943527852517,4,True,False,-0.8364551618919202
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.3786834669566597,1.492902670087434,0.5885254100644892,4,True,False,-0.8364551618919202
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.3786834669566597,1.492902670087434,0.5885254100644892,4,True,False,-0.8364551618919202
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.1427833554828952,0.7328749947954049,0.5925976232986958,4,True,False,-0.8364551618919202
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-2.1427833554828952,0.7328749947954049,0.5925976232986958,4,True,False,-0.8364551618919202
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.8355791695973261,1.3772540103365705,0.5416748407392443,4,False,False,-0.8247313372095362
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.8355791695973261,1.3772540103365705,0.5416748407392443,4,False,False,-0.8247313372095362
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.9071897095831571,1.492902670087434,0.5857129605042768,3,False,False,-0.8247313372095362
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.9071897095831571,1.492902670087434,0.5857129605042768,3,False,False,-0.8247313372095362
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.16031953479092204,0.7328749947954049,0.5725554600044829,3,False,False,-0.8247313372095362
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,0.16031953479092204,0.7328749947954049,0.5725554600044829,3,False,False,-0.8247313372095362
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.4474815573822781,1.3772540103365705,0.541674840739244,4,True,False,-0.8247313372095362
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.4474815573822781,1.3772540103365705,0.541674840739244,4,True,False,-0.8247313372095362
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.3758710173964475,1.492902670087434,0.585712960504277,4,True,False,-0.8247313372095362
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.3758710173964475,1.492902670087434,0.585712960504277,4,True,False,-0.8247313372095362
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.1227411921886823,0.7328749947954049,0.5725554600044829,4,True,False,-0.8247313372095362
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-2.1227411921886823,0.7328749947954049,0.5725554600044829,4,True,False,-0.8247313372095362
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.8247999101630545,1.3772540103365705,0.5524541001735159,4,False,False,-0.7918224161883535
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.8247999101630545,1.3772540103365705,0.5524541001735159,4,False,False,-0.7918224161883535
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.8139537109757257,1.492902670087434,0.6789489591117083,4,False,False,-0.7918224161883535
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,0.8139537109757257,1.492902670087434,0.6789489591117083,4,False,False,-0.7918224161883535
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.09947054377965212,0.7328749947954049,0.6334044510157527,4,False,False,-0.7918224161883535
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.09947054377965212,0.7328749947954049,0.6334044510157527,4,False,False,-0.7918224161883535
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.4582608168165496,1.3772540103365705,0.5524541001735157,4,True,False,-0.7918224161883535
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.4582608168165496,1.3772540103365705,0.5524541001735157,4,True,False,-0.7918224161883535
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.4691070160038786,1.492902670087434,0.6789489591117084,4,True,False,-0.7918224161883535
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.4691070160038786,1.492902670087434,0.6789489591117084,4,True,False,-0.7918224161883535
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.1835901831999522,0.7328749947954049,0.6334044510157528,4,True,False,-0.7918224161883535
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-2.1835901831999522,0.7328749947954049,0.6334044510157528,4,True,False,-0.7918224161883535
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6374252392723594,1.3772540103365705,0.7398287710642111,4,False,False,-0.5534491032776931
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.6374252392723594,1.3772540103365705,0.7398287710642111,4,False,False,-0.5534491032776931
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.6317771388936353,1.492902670087434,0.8611255311937986,4,False,False,-0.5534491032776931
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.6317771388936353,1.492902670087434,0.8611255311937986,4,False,False,-0.5534491032776931
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.13452089974434583,0.7328749947954049,0.5983540950510591,4,False,False,-0.5534491032776931
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.13452089974434583,0.7328749947954049,0.5983540950510591,4,False,False,-0.5534491032776931
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.6456354877072448,1.3772540103365705,0.7398287710642109,4,True,False,-0.5534491032776931
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.6456354877072448,1.3772540103365705,0.7398287710642109,4,True,False,-0.5534491032776931
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.651283588085969,1.492902670087434,0.8611255311937986,4,True,False,-0.5534491032776931
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.651283588085969,1.492902670087434,0.8611255311937986,4,True,False,-0.5534491032776931
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.1485398272352585,0.7328749947954049,0.5983540950510591,4,True,False,-0.5534491032776931
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-2.1485398272352585,0.7328749947954049,0.5983540950510591,4,True,False,-0.5534491032776931
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6904651761666176,1.3772540103365705,0.6867888341699528,4,False,False,-0.5689255315882413
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.6904651761666176,1.3772540103365705,0.6867888341699528,4,False,False,-0.5689255315882413
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7003364055724808,1.492902670087434,0.7925662645149532,4,False,False,-0.5689255315882413
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7003364055724808,1.492902670087434,0.7925662645149532,4,False,False,-0.5689255315882413
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.18748388710229488,0.7328749947954049,0.5453911076931099,4,False,False,-0.5689255315882413
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.18748388710229488,0.7328749947954049,0.5453911076931099,4,False,False,-0.5689255315882413
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5925955508129868,1.3772540103365705,0.6867888341699526,4,True,False,-0.5689255315882413
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5925955508129868,1.3772540103365705,0.6867888341699526,4,True,False,-0.5689255315882413
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5827243214071234,1.492902670087434,0.7925662645149529,4,True,False,-0.5689255315882413
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5827243214071234,1.492902670087434,0.7925662645149529,4,True,False,-0.5689255315882413
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.09557683987731,0.7328749947954049,0.5453911076931104,4,True,False,-0.5689255315882413
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-2.09557683987731,0.7328749947954049,0.5453911076931104,4,True,False,-0.5689255315882413
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.0572244897796539,1.3772540103365705,0.3200295205569166,4,False,False,-0.31603963144592806
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.0572244897796539,1.3772540103365705,0.3200295205569166,4,False,False,-0.31603963144592806
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.0598696487837227,1.492902670087434,0.43303302130371124,4,False,False,-0.31603963144592806
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.0598696487837227,1.492902670087434,0.43303302130371124,4,False,False,-0.31603963144592806
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.7774782540757375,0.7328749947954049,0.0446032592803326,4,False,False,-0.31603963144592806
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.7774782540757375,0.7328749947954049,0.0446032592803326,4,False,False,-0.31603963144592806
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.2258362371999505,1.3772540103365705,0.3200295205569166,4,True,False,-0.31603963144592806
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.2258362371999505,1.3772540103365705,0.3200295205569166,4,True,False,-0.31603963144592806
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.2231910781958817,1.492902670087434,0.43303302130371124,4,True,False,-0.31603963144592806
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.2231910781958817,1.492902670087434,0.43303302130371124,4,True,False,-0.31603963144592806
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.505582472903867,0.7328749947954049,0.04460325928033271,4,True,False,-0.31603963144592806
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.505582472903867,0.7328749947954049,0.04460325928033271,4,True,False,-0.31603963144592806
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.0128484683179446,1.3772540103365705,0.36440554201862585,4,False,False,-0.31632633218859263
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.0128484683179446,1.3772540103365705,0.36440554201862585,4,False,False,-0.31632633218859263
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.010577852011979,1.492902670087434,0.4823248180754549,4,False,False,-0.31632633218859263
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.010577852011979,1.492902670087434,0.4823248180754549,4,False,False,-0.31632633218859263
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.7138877250760165,0.7328749947954049,0.018987269719388356,4,False,False,-0.31632633218859263
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.7138877250760165,0.7328749947954049,0.018987269719388356,4,False,False,-0.31632633218859263
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.2702122586616598,1.3772540103365705,0.36440554201862607,4,True,False,-0.31632633218859263
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.2702122586616598,1.3772540103365705,0.36440554201862607,4,True,False,-0.31632633218859263
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.2724828749676251,1.492902670087434,0.4823248180754547,4,True,False,-0.31632633218859263
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.2724828749676251,1.492902670087434,0.4823248180754547,4,True,False,-0.31632633218859263
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.5691730019035877,0.7328749947954049,0.018987269719388244,4,True,False,-0.31632633218859263
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.5691730019035877,0.7328749947954049,0.018987269719388244,4,True,False,-0.31632633218859263
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6713728942303979,1.3772540103365705,0.7058811161061725,4,False,False,-0.42853881190908766
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.6713728942303979,1.3772540103365705,0.7058811161061725,4,False,False,-0.42853881190908766
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7094332113789388,1.492902670087434,0.7834694587084952,4,False,False,-0.42853881190908766
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7094332113789388,1.492902670087434,0.7834694587084952,4,False,False,-0.42853881190908766
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.32814687075628907,0.7328749947954049,0.4047281240391158,4,False,False,-0.42853881190908766
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.32814687075628907,0.7328749947954049,0.4047281240391158,4,False,False,-0.42853881190908766
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.6116878327492064,1.3772540103365705,0.7058811161061724,4,True,False,-0.42853881190908766
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.6116878327492064,1.3772540103365705,0.7058811161061724,4,True,False,-0.42853881190908766
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5736275156006654,1.492902670087434,0.7834694587084949,4,True,False,-0.42853881190908766
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5736275156006654,1.492902670087434,0.7834694587084949,4,True,False,-0.42853881190908766
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.9549138562233153,0.7328749947954049,0.40472812403911584,4,True,False,-0.42853881190908766
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.9549138562233153,0.7328749947954049,0.40472812403911584,4,True,False,-0.42853881190908766
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7682258621976641,1.3772540103365705,0.6090281481389064,4,False,False,-0.4601022111956203
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7682258621976641,1.3772540103365705,0.6090281481389064,4,False,False,-0.4601022111956203
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7413195769143818,1.492902670087434,0.7515830931730522,4,False,False,-0.4601022111956203
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7413195769143818,1.492902670087434,0.7515830931730522,4,False,False,-0.4601022111956203
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.3763529153966042,0.7328749947954049,0.35652207939880065,4,False,False,-0.4601022111956203
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.3763529153966042,0.7328749947954049,0.35652207939880065,4,False,False,-0.4601022111956203
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.51483486478194,1.3772540103365705,0.6090281481389059,4,True,False,-0.4601022111956203
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.51483486478194,1.3772540103365705,0.6090281481389059,4,True,False,-0.4601022111956203
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5417411500652227,1.492902670087434,0.7515830931730525,4,True,False,-0.4601022111956203
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5417411500652227,1.492902670087434,0.7515830931730525,4,True,False,-0.4601022111956203
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.9067078115830003,0.7328749947954049,0.3565220793988009,4,True,False,-0.4601022111956203
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.9067078115830003,0.7328749947954049,0.3565220793988009,4,True,False,-0.4601022111956203
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.700722849923279,1.3772540103365705,0.6765311604132914,4,False,False,-0.49587127214999327
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.700722849923279,1.3772540103365705,0.6765311604132914,4,False,False,-0.49587127214999327
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.8047721050423509,1.492902670087434,0.6881305650450831,4,False,False,-0.49587127214999327
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,0.8047721050423509,1.492902670087434,0.6881305650450831,4,False,False,-0.49587127214999327
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.33946476796720804,0.7328749947954049,0.3934102268281968,4,False,False,-0.49587127214999327
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.33946476796720804,0.7328749947954049,0.3934102268281968,4,False,False,-0.49587127214999327
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5823378770563252,1.3772540103365705,0.6765311604132913,4,True,False,-0.49587127214999327
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5823378770563252,1.3772540103365705,0.6765311604132913,4,True,False,-0.49587127214999327
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.4782886219372533,1.492902670087434,0.6881305650450829,4,True,False,-0.49587127214999327
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.4782886219372533,1.492902670087434,0.6881305650450829,4,True,False,-0.49587127214999327
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.9435959590123963,0.7328749947954049,0.39341022682819693,4,True,False,-0.49587127214999327
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.9435959590123963,0.7328749947954049,0.39341022682819693,4,True,False,-0.49587127214999327
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.5535187817829549,1.3772540103365705,0.8237352285536156,4,False,False,-0.6099374748480362
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.5535187817829549,1.3772540103365705,0.8237352285536156,4,False,False,-0.6099374748480362
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.5020511486933591,1.492902670087434,0.9908515213940748,4,False,False,-0.6099374748480362
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.5020511486933591,1.492902670087434,0.9908515213940748,4,False,False,-0.6099374748480362
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,-0.04936997507479841,0.7328749947954049,0.7822449698702033,4,False,False,-0.6099374748480362
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.04936997507479841,0.7328749947954049,0.7822449698702033,4,False,False,-0.6099374748480362
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.7295419451966494,1.3772540103365705,0.8237352285536153,4,True,False,-0.6099374748480362
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.7295419451966494,1.3772540103365705,0.8237352285536153,4,True,False,-0.6099374748480362
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.7810095782862456,1.492902670087434,0.9908515213940752,4,True,False,-0.6099374748480362
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.7810095782862456,1.492902670087434,0.9908515213940752,4,True,False,-0.6099374748480362
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.3324307020544026,0.7328749947954049,0.7822449698702032,4,True,False,-0.6099374748480362
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.3324307020544026,0.7328749947954049,0.7822449698702032,4,True,False,-0.6099374748480362
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.8696259664558759,1.3772540103365705,0.5076280438806946,4,False,False,-0.6150010102354277
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.8696259664558759,1.3772540103365705,0.5076280438806946,4,False,False,-0.6150010102354277
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.850149708560419,1.492902670087434,0.6427529615270149,4,False,False,-0.6150010102354277
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,0.850149708560419,1.492902670087434,0.6427529615270149,4,False,False,-0.6150010102354277
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.2764520904940231,0.7328749947954049,0.45642290430138177,4,False,False,-0.6150010102354277
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.2764520904940231,0.7328749947954049,0.45642290430138177,4,False,False,-0.6150010102354277
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.4134347605237285,1.3772540103365705,0.5076280438806946,4,True,False,-0.6150010102354277
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.4134347605237285,1.3772540103365705,0.5076280438806946,4,True,False,-0.6150010102354277
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.4329110184191853,1.492902670087434,0.6427529615270151,4,True,False,-0.6150010102354277
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.4329110184191853,1.492902670087434,0.6427529615270151,4,True,False,-0.6150010102354277
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.006608636485581,0.7328749947954049,0.45642290430138166,4,True,False,-0.6150010102354277
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-2.006608636485581,0.7328749947954049,0.45642290430138166,4,True,False,-0.6150010102354277
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.724271072405559,1.3772540103365705,0.6529829379310115,4,False,False,-0.7515106680758595
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.724271072405559,1.3772540103365705,0.6529829379310115,4,False,False,-0.7515106680758595
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7896319195283813,1.492902670087434,0.7032707505590526,4,False,False,-0.7515106680758595
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7896319195283813,1.492902670087434,0.7032707505590526,4,False,False,-0.7515106680758595
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.06212574375718957,0.7328749947954049,0.6707492510382153,4,False,False,-0.7515106680758595
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.06212574375718957,0.7328749947954049,0.6707492510382153,4,False,False,-0.7515106680758595
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5587896545740456,1.3772540103365705,0.6529829379310117,4,True,False,-0.7515106680758595
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5587896545740456,1.3772540103365705,0.6529829379310117,4,True,False,-0.7515106680758595
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.4934288074512225,1.492902670087434,0.7032707505590521,4,True,False,-0.7515106680758595
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.4934288074512225,1.492902670087434,0.7032707505590521,4,True,False,-0.7515106680758595
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.220934983222415,0.7328749947954049,0.6707492510382154,4,True,False,-0.7515106680758595
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-2.220934983222415,0.7328749947954049,0.6707492510382154,4,True,False,-0.7515106680758595
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.6140261587421814,1.3772540103365705,0.7632278515943891,4,False,False,-0.65245915621078
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.6140261587421814,1.3772540103365705,0.7632278515943891,4,False,False,-0.65245915621078
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.611785932950312,1.492902670087434,0.8811167371371219,4,False,False,-0.65245915621078
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.611785932950312,1.492902670087434,0.8811167371371219,4,False,False,-0.65245915621078
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.02062389455847541,0.7328749947954049,0.7122511002369294,4,False,False,-0.65245915621078
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,0.02062389455847541,0.7328749947954049,0.7122511002369294,4,False,False,-0.65245915621078
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.6690345682374228,1.3772540103365705,0.7632278515943889,4,True,False,-0.65245915621078
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-1.6690345682374228,1.3772540103365705,0.7632278515943889,4,True,False,-0.65245915621078
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.671274794029292,1.492902670087434,0.8811167371371216,4,True,False,-0.65245915621078
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.671274794029292,1.492902670087434,0.8811167371371216,4,True,False,-0.65245915621078
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.2624368324211286,0.7328749947954049,0.7122511002369292,4,True,False,-0.65245915621078
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.2624368324211286,0.7328749947954049,0.7122511002369292,4,True,False,-0.65245915621078
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.9184919345786278,1.3772540103365705,0.4587620757579427,4,False,False,-0.407934010368468
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.9184919345786278,1.3772540103365705,0.4587620757579427,4,False,False,-0.407934010368468
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.9109481005853346,1.492902670087434,0.5819545695020993,4,False,False,-0.407934010368468
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,0.9109481005853346,1.492902670087434,0.5819545695020993,4,False,False,-0.407934010368468
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.6089438116883752,0.7328749947954049,0.12393118310702966,4,False,False,-0.407934010368468
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.6089438116883752,0.7328749947954049,0.12393118310702966,4,False,False,-0.407934010368468
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.3645687924009766,1.3772540103365705,0.4587620757579427,4,True,False,-0.407934010368468
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.3645687924009766,1.3772540103365705,0.4587620757579427,4,True,False,-0.407934010368468
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.3721126263942698,1.492902670087434,0.5819545695020993,4,True,False,-0.407934010368468
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.3721126263942698,1.492902670087434,0.5819545695020993,4,True,False,-0.407934010368468
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.6741169152912292,0.7328749947954049,0.12393118310702977,4,True,False,-0.407934010368468
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.6741169152912292,0.7328749947954049,0.12393118310702977,4,True,False,-0.407934010368468
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.9286010063996709,1.3772540103365705,0.44865300393689955,4,False,False,-0.43581525462100107
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.9286010063996709,1.3772540103365705,0.44865300393689955,4,False,False,-0.43581525462100107
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.9301113025690775,1.492902670087434,0.5627913675183565,4,False,False,-0.43581525462100107
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,0.9301113025690775,1.492902670087434,0.5627913675183565,4,False,False,-0.43581525462100107
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.5474710179448479,0.7328749947954049,0.18540397685055698,4,False,False,-0.43581525462100107
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.5474710179448479,0.7328749947954049,0.18540397685055698,4,False,False,-0.43581525462100107
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.3544597205799334,1.3772540103365705,0.44865300393689944,4,True,False,-0.43581525462100107
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.3544597205799334,1.3772540103365705,0.44865300393689944,4,True,False,-0.43581525462100107
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.352949424410527,1.492902670087434,0.5627913675183565,4,True,False,-0.43581525462100107
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.352949424410527,1.492902670087434,0.5627913675183565,4,True,False,-0.43581525462100107
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.7355897090347565,0.7328749947954049,0.18540397685055687,4,True,False,-0.43581525462100107
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.7355897090347565,0.7328749947954049,0.18540397685055687,4,True,False,-0.43581525462100107
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.0205389706020325,1.3772540103365705,0.356715039734538,4,False,False,-0.5977200757914108
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.0205389706020325,1.3772540103365705,0.356715039734538,4,False,False,-0.5977200757914108
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.0499115219531554,1.492902670087434,0.44299114813427853,4,False,False,-0.5977200757914108
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.0499115219531554,1.492902670087434,0.44299114813427853,4,False,False,-0.5977200757914108
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.4972677164195024,0.7328749947954049,0.23560727837590245,4,False,False,-0.5977200757914108
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.4972677164195024,0.7328749947954049,0.23560727837590245,4,False,False,-0.5977200757914108
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.262521756377572,1.3772540103365705,0.3567150397345378,4,True,False,-0.5977200757914108
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.262521756377572,1.3772540103365705,0.3567150397345378,4,True,False,-0.5977200757914108
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.233149205026449,1.492902670087434,0.4429911481342783,4,True,False,-0.5977200757914108
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.233149205026449,1.492902670087434,0.4429911481342783,4,True,False,-0.5977200757914108
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.7857930105601016,0.7328749947954049,0.23560727837590223,4,True,False,-0.5977200757914108
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.7857930105601016,0.7328749947954049,0.23560727837590223,4,True,False,-0.5977200757914108
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.0788570538490945,1.3772540103365705,0.298396956487476,4,False,False,-0.5891881553797031
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.0788570538490945,1.3772540103365705,0.298396956487476,4,False,False,-0.5891881553797031
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.0430568014135027,1.492902670087434,0.4498458686739313,4,False,False,-0.5891881553797031
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.0430568014135027,1.492902670087434,0.4498458686739313,4,False,False,-0.5891881553797031
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.48855194426581716,0.7328749947954049,0.2443230505295877,4,False,False,-0.5891881553797031
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.48855194426581716,0.7328749947954049,0.2443230505295877,4,False,False,-0.5891881553797031
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.2042036731305097,1.3772540103365705,0.2983969564874758,4,True,False,-0.5891881553797031
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.2042036731305097,1.3772540103365705,0.2983969564874758,4,True,False,-0.5891881553797031
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.2400039255661015,1.492902670087434,0.44984586867393084,4,True,False,-0.5891881553797031
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.2400039255661015,1.492902670087434,0.44984586867393084,4,True,False,-0.5891881553797031
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.794508782713787,0.7328749947954049,0.2443230505295877,4,True,False,-0.5891881553797031
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.794508782713787,0.7328749947954049,0.2443230505295877,4,True,False,-0.5891881553797031
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.1273651531926998,1.3772540103365705,0.24988885714387066,4,False,False,-0.5081773517432753
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.1273651531926998,1.3772540103365705,0.24988885714387066,4,False,False,-0.5081773517432753
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.1659786054546615,1.492902670087434,0.32692406463277246,4,False,False,-0.5081773517432753
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.1659786054546615,1.492902670087434,0.32692406463277246,4,False,False,-0.5081773517432753
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.7047207980455988,0.7328749947954049,0.028154196749806015,3,False,False,-0.5081773517432753
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,0.7047207980455988,0.7328749947954049,0.028154196749806015,3,False,False,-0.5081773517432753
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.1556955737869044,1.3772540103365705,0.24988885714387044,4,True,False,-0.5081773517432753
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.1556955737869044,1.3772540103365705,0.24988885714387044,4,True,False,-0.5081773517432753
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.117082121524943,1.492902670087434,0.32692406463277246,4,True,False,-0.5081773517432753
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.117082121524943,1.492902670087434,0.32692406463277246,4,True,False,-0.5081773517432753
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.5783399289340054,0.7328749947954049,0.028154196749806015,4,True,False,-0.5081773517432753
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.5783399289340054,0.7328749947954049,0.028154196749806015,4,True,False,-0.5081773517432753
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.255605372974949,1.3772540103365705,0.12164863736162146,4,False,False,-0.5041071445361737
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.255605372974949,1.3772540103365705,0.12164863736162146,4,False,False,-0.5041071445361737
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.251759483867032,1.492902670087434,0.24114318622040187,4,False,False,-0.5041071445361737
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.251759483867032,1.492902670087434,0.24114318622040187,4,False,False,-0.5041071445361737
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.7947251733631806,0.7328749947954049,0.06185017856777575,4,False,False,-0.5041071445361737
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.7947251733631806,0.7328749947954049,0.06185017856777575,4,False,False,-0.5041071445361737
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.0274553540046552,1.3772540103365705,0.12164863736162124,4,True,False,-0.5041071445361737
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.0274553540046552,1.3772540103365705,0.12164863736162124,4,True,False,-0.5041071445361737
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.031301243112572,1.492902670087434,0.24114318622040187,4,True,False,-0.5041071445361737
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.031301243112572,1.492902670087434,0.24114318622040187,4,True,False,-0.5041071445361737
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.4883355536164236,0.7328749947954049,0.06185017856777586,4,True,False,-0.5041071445361737
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.4883355536164236,0.7328749947954049,0.06185017856777586,4,True,False,-0.5041071445361737
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.206785634315119,1.3772540103365705,0.17046837602145137,4,False,False,-0.48447255083569196
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.206785634315119,1.3772540103365705,0.17046837602145137,4,False,False,-0.48447255083569196
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.2158132249696123,1.492902670087434,0.27708944511782163,4,False,False,-0.48447255083569196
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.2158132249696123,1.492902670087434,0.27708944511782163,4,False,False,-0.48447255083569196
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.7718927681193168,0.7328749947954049,0.039017773323911986,4,False,False,-0.48447255083569196
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.7718927681193168,0.7328749947954049,0.039017773323911986,4,False,False,-0.48447255083569196
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.0762750926644848,1.3772540103365705,0.17046837602145093,4,True,False,-0.48447255083569196
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.0762750926644848,1.3772540103365705,0.17046837602145093,4,True,False,-0.48447255083569196
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.0672475020099919,1.492902670087434,0.2770894451178214,4,True,False,-0.48447255083569196
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.0672475020099919,1.492902670087434,0.2770894451178214,4,True,False,-0.48447255083569196
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.5111679588602873,0.7328749947954049,0.03901777332391232,4,True,False,-0.48447255083569196
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.5111679588602873,0.7328749947954049,0.03901777332391232,4,True,False,-0.48447255083569196
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.1022192232609833,1.3772540103365705,0.27503478707558715,4,False,False,-0.4823561658282063
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.1022192232609833,1.3772540103365705,0.27503478707558715,4,False,False,-0.4823561658282063
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.0988455641810468,1.492902670087434,0.3940571059063871,4,False,False,-0.4823561658282063
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.0988455641810468,1.492902670087434,0.3940571059063871,4,False,False,-0.4823561658282063
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.6530493400582861,0.7328749947954049,0.07982565473711878,4,False,False,-0.4823561658282063
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.6530493400582861,0.7328749947954049,0.07982565473711878,4,False,False,-0.4823561658282063
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.180841503718621,1.3772540103365705,0.27503478707558715,4,True,False,-0.4823561658282063
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.180841503718621,1.3772540103365705,0.27503478707558715,4,True,False,-0.4823561658282063
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.1842151627985575,1.492902670087434,0.3940571059063869,4,True,False,-0.4823561658282063
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.1842151627985575,1.492902670087434,0.3940571059063869,4,True,False,-0.4823561658282063
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.6300113869213182,0.7328749947954049,0.07982565473711878,4,True,False,-0.4823561658282063
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.6300113869213182,0.7328749947954049,0.07982565473711878,4,True,False,-0.4823561658282063
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.0999890193540254,1.3772540103365705,0.2772649909825451,4,False,False,-0.5261836077111551
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.0999890193540254,1.3772540103365705,0.2772649909825451,4,False,False,-0.5261836077111551
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.1000803637230012,1.492902670087434,0.3928223063644327,4,False,False,-0.5261836077111551
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.1000803637230012,1.492902670087434,0.3928223063644327,4,False,False,-0.5261836077111551
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.5999825577924546,0.7328749947954049,0.13289243700295028,4,False,False,-0.5261836077111551
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.5999825577924546,0.7328749947954049,0.13289243700295028,4,False,False,-0.5261836077111551
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.183071707625579,1.3772540103365705,0.2772649909825451,4,True,False,-0.5261836077111551
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.183071707625579,1.3772540103365705,0.2772649909825451,4,True,False,-0.5261836077111551
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.1829803632566034,1.492902670087434,0.39282230636443316,4,True,False,-0.5261836077111551
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.1829803632566034,1.492902670087434,0.39282230636443316,4,True,False,-0.5261836077111551
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.6830781691871497,0.7328749947954049,0.13289243700295028,4,True,False,-0.5261836077111551
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.6830781691871497,0.7328749947954049,0.13289243700295028,4,True,False,-0.5261836077111551
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.1242181703483678,1.3772540103365705,0.25303583998820267,4,False,False,-0.6094466596870721
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.1242181703483678,1.3772540103365705,0.25303583998820267,4,False,False,-0.6094466596870721
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.1695184149253928,1.492902670087434,0.32338425516204117,4,False,False,-0.6094466596870721
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.1695184149253928,1.492902670087434,0.32338425516204117,4,False,False,-0.6094466596870721
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.625521290652005,0.7328749947954049,0.10735370414339984,3,False,False,-0.6094466596870721
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,0.625521290652005,0.7328749947954049,0.10735370414339984,3,False,False,-0.6094466596870721
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.1588425566312366,1.3772540103365705,0.25303583998820267,4,True,False,-0.6094466596870721
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.1588425566312366,1.3772540103365705,0.25303583998820267,4,True,False,-0.6094466596870721
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.1135423120542116,1.492902670087434,0.32338425516204117,4,True,False,-0.6094466596870721
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.1135423120542116,1.492902670087434,0.32338425516204117,4,True,False,-0.6094466596870721
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.6575394363275993,0.7328749947954049,0.10735370414339984,4,True,False,-0.6094466596870721
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.6575394363275993,0.7328749947954049,0.10735370414339984,4,True,False,-0.6094466596870721
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.177178125430371,1.3772540103365705,0.20007588490619943,4,False,False,-0.5431548299154912
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.177178125430371,1.3772540103365705,0.20007588490619943,4,False,False,-0.5431548299154912
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.1471794760045344,1.492902670087434,0.34572319408289953,4,False,False,-0.5431548299154912
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.1471794760045344,1.492902670087434,0.34572319408289953,4,False,False,-0.5431548299154912
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.6625457204816493,0.7328749947954049,0.07032927431375557,4,False,False,-0.5431548299154912
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.6625457204816493,0.7328749947954049,0.07032927431375557,4,False,False,-0.5431548299154912
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.1058826015492333,1.3772540103365705,0.20007588490619943,4,True,False,-0.5431548299154912
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.1058826015492333,1.3772540103365705,0.20007588490619943,4,True,False,-0.5431548299154912
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.13588125097507,1.492902670087434,0.34572319408289953,4,True,False,-0.5431548299154912
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.13588125097507,1.492902670087434,0.34572319408289953,4,True,False,-0.5431548299154912
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.620515006497955,0.7328749947954049,0.07032927431375535,4,True,False,-0.5431548299154912
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.620515006497955,0.7328749947954049,0.07032927431375535,4,True,False,-0.5431548299154912
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.158672098701448,1.3772540103365705,0.21858191163512242,4,False,False,-0.5469133726304402
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.158672098701448,1.3772540103365705,0.21858191163512242,4,False,False,-0.5469133726304402
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.1476849370192168,1.492902670087434,0.3452177330682171,4,False,False,-0.5469133726304402
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.1476849370192168,1.492902670087434,0.3452177330682171,4,False,False,-0.5469133726304402
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.708433347879901,0.7328749947954049,0.02444164691550388,3,False,False,-0.5469133726304402
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,0.708433347879901,0.7328749947954049,0.02444164691550388,3,False,False,-0.5469133726304402
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.1243886282781563,1.3772540103365705,0.21858191163512242,4,True,False,-0.5469133726304402
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.1243886282781563,1.3772540103365705,0.21858191163512242,4,True,False,-0.5469133726304402
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.1353757899603871,1.492902670087434,0.3452177330682167,4,True,False,-0.5469133726304402
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.1353757899603871,1.492902670087434,0.3452177330682167,4,True,False,-0.5469133726304402
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.5746273790997032,0.7328749947954049,0.024441646915503767,4,True,False,-0.5469133726304402
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.5746273790997032,0.7328749947954049,0.024441646915503767,4,True,False,-0.5469133726304402
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,1.1077589891353505,1.3772540103365705,0.26949502120121993,4,False,False,-0.4352993628758325
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,1.1077589891353505,1.3772540103365705,0.26949502120121993,4,False,False,-0.4352993628758325
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,1.0997461965325828,1.492902670087434,0.39315647355485117,4,False,False,-0.4352993628758325
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,keep,True,True,False,1.0997461965325828,1.492902670087434,0.39315647355485117,4,False,False,-0.4352993628758325
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,keep,True,True,False,0.7120927740092373,0.7328749947954049,0.020782220786167538,4,False,False,-0.4352993628758325
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,keep,True,True,False,0.7120927740092373,0.7328749947954049,0.020782220786167538,4,False,False,-0.4352993628758325
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.175301737844254,1.3772540103365705,0.2694950212012204,4,True,False,-0.4352993628758325
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.175301737844254,1.3772540103365705,0.2694950212012204,4,True,False,-0.4352993628758325
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.1833145304470214,1.492902670087434,0.3931564735548507,4,True,False,-0.4352993628758325
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,g,separate_medians,selective,convert,True,True,False,-1.1833145304470214,1.492902670087434,0.3931564735548507,4,True,False,-0.4352993628758325
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-1.570967952970367,0.7328749947954049,0.02078222078616765,4,True,False,-0.4352993628758325
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,g,acc_q75,selective,convert,True,True,False,-1.570967952970367,0.7328749947954049,0.02078222078616765,4,True,False,-0.4352993628758325
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,keep,True,True,False,0.7159518360635344,1.3772540103365705,0.6613021742730361,4,False,False,-1.334745747817668
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,keep,True,True,False,0.7159518360635344,1.3772540103365705,0.6613021742730361,4,False,False,-1.334745747817668
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,keep,True,True,False,0.7386085311559165,1.492902670087434,0.7542941389315174,4,False,False,-1.334745747817668
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.7386085311559165,1.492902670087434,0.7542941389315174,4,False,False,-1.334745747817668
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,convert,True,False,True,-0.5494623772756986,0.7328749947954049,1.000723354908501,4,False,False,-1.334745747817668
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,review,False,False,False,-0.5494623772756986,0.7328749947954049,1.000723354908501,4,False,False,-1.334745747817668
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-1.5671088909160698,1.3772540103365705,0.6613021742730361,4,True,False,-1.334745747817668
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,convert,True,True,False,-1.5671088909160698,1.3772540103365705,0.6613021742730361,4,True,False,-1.334745747817668
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-1.5444521958236876,1.492902670087434,0.7542941389315172,4,True,False,-1.334745747817668
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-1.5444521958236876,1.492902670087434,0.7542941389315172,4,True,False,-1.334745747817668
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-2.8325231042553027,0.7328749947954049,1.2823373720711033,4,True,False,-1.334745747817668
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-2.8325231042553027,0.7328749947954049,1.2823373720711033,4,True,False,-1.334745747817668
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,convert,True,False,True,0.10192588813137493,1.3772540103365705,1.0077326047744088,2,False,False,-1.5391769681399787
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.10192588813137493,1.3772540103365705,1.0077326047744088,2,False,False,-1.5391769681399787
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,convert,True,False,True,0.004120886154509673,1.492902670087434,0.7942789430466801,3,False,False,-1.5391769681399787
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,0.004120886154509673,1.492902670087434,0.7942789430466801,3,False,False,-1.5391769681399787
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,convert,True,False,True,-1.4094840203014551,0.7328749947954049,0.14070171188274427,4,False,False,-1.5391769681399787
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,convert,True,False,True,-1.4094840203014551,0.7328749947954049,0.14070171188274427,4,False,False,-1.5391769681399787
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-2.1811348388482292,1.3772540103365705,1.2753281222051953,4,True,False,-1.5391769681399787
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-2.1811348388482292,1.3772540103365705,1.2753281222051953,4,True,False,-1.5391769681399787
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-2.2789398408250947,1.492902670087434,1.4887817839329243,4,True,False,-1.5391769681399787
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-2.2789398408250947,1.492902670087434,1.4887817839329243,4,True,False,-1.5391769681399787
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-3.692544747281059,0.7328749947954049,2.1423590150968597,4,True,False,-1.5391769681399787
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-3.692544747281059,0.7328749947954049,2.1423590150968597,4,True,False,-1.5391769681399787
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,convert,True,False,True,-0.09288733401377258,1.3772540103365705,0.8129193826292613,3,False,False,-1.501841940640876
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,-0.09288733401377258,1.3772540103365705,0.8129193826292613,3,False,False,-1.501841940640876
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,convert,True,False,True,-0.12312904488816523,1.492902670087434,0.6670290120040052,4,False,False,-1.501841940640876
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,convert,True,False,True,-0.12312904488816523,1.492902670087434,0.6670290120040052,4,False,False,-1.501841940640876
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,convert,True,False,True,-1.4273283805107606,0.7328749947954049,0.12285735167343903,4,False,False,-1.501841940640876
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,convert,True,False,True,-1.4273283805107606,0.7328749947954049,0.12285735167343903,4,False,False,-1.501841940640876
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-2.3759480609933767,1.3772540103365705,1.4701413443503428,4,True,False,-1.501841940640876
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-2.3759480609933767,1.3772540103365705,1.4701413443503428,4,True,False,-1.501841940640876
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-2.406189771867769,1.492902670087434,1.6160317149755987,4,True,False,-1.501841940640876
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-2.406189771867769,1.492902670087434,1.6160317149755987,4,True,False,-1.501841940640876
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-3.7103891074903648,0.7328749947954049,2.160203375306165,4,True,False,-1.501841940640876
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-3.7103891074903648,0.7328749947954049,2.160203375306165,4,True,False,-1.501841940640876
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,convert,True,False,True,-0.042091239473722286,1.3772540103365705,0.8637154771693116,4,False,False,-1.3708219464505877
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,-0.042091239473722286,1.3772540103365705,0.8637154771693116,4,False,False,-1.3708219464505877
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,convert,True,False,True,-0.06361680837394967,1.492902670087434,0.7265412485182208,4,False,False,-1.3708219464505877
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,-0.06361680837394967,1.492902670087434,0.7265412485182208,4,False,False,-1.3708219464505877
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,convert,True,False,True,-1.268945683851137,0.7328749947954049,0.2812400483330624,4,False,False,-1.3708219464505877
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,convert,True,False,True,-1.268945683851137,0.7328749947954049,0.2812400483330624,4,False,False,-1.3708219464505877
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-2.3251519664533267,1.3772540103365705,1.4193452498102928,4,True,False,-1.3708219464505877
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-2.3251519664533267,1.3772540103365705,1.4193452498102928,4,True,False,-1.3708219464505877
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-2.3466775353535536,1.492902670087434,1.5565194784613832,4,True,False,-1.3708219464505877
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-2.3466775353535536,1.492902670087434,1.5565194784613832,4,True,False,-1.3708219464505877
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-3.5520064108307414,0.7328749947954049,2.001820678646542,4,True,False,-1.3708219464505877
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-3.5520064108307414,0.7328749947954049,2.001820678646542,4,True,False,-1.3708219464505877
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,convert,True,False,True,0.09750129224972837,1.3772540103365705,1.0033080088927622,3,False,False,-1.3765418279817803
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,0.09750129224972837,1.3772540103365705,1.0033080088927622,3,False,False,-1.3765418279817803
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,convert,True,False,True,-0.01942180110577718,1.492902670087434,0.7707362557863933,4,False,False,-1.3765418279817803
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,-0.01942180110577718,1.492902670087434,0.7707362557863933,4,False,False,-1.3765418279817803
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,convert,True,False,True,-1.2089306363675205,0.7328749947954049,0.3412550958166789,4,False,False,-1.3765418279817803
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,convert,True,False,True,-1.2089306363675205,0.7328749947954049,0.3412550958166789,4,False,False,-1.3765418279817803
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-2.1855594347298757,1.3772540103365705,1.2797527180868418,4,True,False,-1.3765418279817803
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-2.1855594347298757,1.3772540103365705,1.2797527180868418,4,True,False,-1.3765418279817803
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-2.3024825280853816,1.492902670087434,1.5123244711932111,4,True,False,-1.3765418279817803
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-2.3024825280853816,1.492902670087434,1.5123244711932111,4,True,False,-1.3765418279817803
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-3.4919913633471245,0.7328749947954049,1.941805631162925,4,True,False,-1.3765418279817803
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-3.4919913633471245,0.7328749947954049,1.941805631162925,4,True,False,-1.3765418279817803
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,convert,True,False,True,-0.04786583845325432,1.3772540103365705,0.8579408781897797,3,False,False,-1.6855922556863008
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,review,False,False,False,-0.04786583845325432,1.3772540103365705,0.8579408781897797,3,False,False,-1.6855922556863008
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,convert,True,False,True,-0.2026092170989502,1.492902670087434,0.5875488397932203,3,False,False,-1.6855922556863008
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,review,False,False,False,-0.2026092170989502,1.492902670087434,0.5875488397932203,3,False,False,-1.6855922556863008
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,convert,True,False,True,-1.724271070710499,0.7328749947954049,0.17408533852629926,4,False,False,-1.6855922556863008
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,convert,True,False,True,-1.724271070710499,0.7328749947954049,0.17408533852629926,4,False,False,-1.6855922556863008
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-2.3309265654328586,1.3772540103365705,1.4251198487898247,3,True,False,-1.6855922556863008
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-2.3309265654328586,1.3772540103365705,1.4251198487898247,3,True,False,-1.6855922556863008
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-2.485669944078555,1.492902670087434,1.6955118871863846,3,True,False,-1.6855922556863008
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-2.485669944078555,1.492902670087434,1.6955118871863846,3,True,False,-1.6855922556863008
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-4.007331797690103,0.7328749947954049,2.4571460655059036,4,True,False,-1.6855922556863008
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-4.007331797690103,0.7328749947954049,2.4571460655059036,4,True,False,-1.6855922556863008
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,convert,True,False,True,-0.3348986619289942,1.3772540103365705,0.5709080547140397,4,False,False,-1.3219656964450177
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,convert,True,False,True,-0.3348986619289942,1.3772540103365705,0.5709080547140397,4,False,False,-1.3219656964450177
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,convert,True,False,True,-0.3560918167153906,1.492902670087434,0.43406624017677986,4,False,False,-1.3219656964450177
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,convert,True,False,True,-0.3560918167153906,1.492902670087434,0.43406624017677986,4,False,False,-1.3219656964450177
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,convert,True,False,True,-1.6183260587914354,0.7328749947954049,0.06814032660723601,4,False,False,-1.3219656964450177
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,convert,True,False,True,-1.6183260587914354,0.7328749947954049,0.06814032660723601,4,False,False,-1.3219656964450177
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-2.6179593889085986,1.3772540103365705,1.7121526722655647,4,True,False,-1.3219656964450177
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-2.6179593889085986,1.3772540103365705,1.7121526722655647,4,True,False,-1.3219656964450177
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-2.639152543694995,1.492902670087434,1.848994486802825,4,True,False,-1.3219656964450177
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-2.639152543694995,1.492902670087434,1.848994486802825,4,True,False,-1.3219656964450177
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-3.90138678577104,0.7328749947954049,2.3512010535868404,4,True,False,-1.3219656964450177
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-3.90138678577104,0.7328749947954049,2.3512010535868404,4,True,False,-1.3219656964450177
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,forced,convert,True,False,True,-0.21747746609971697,1.3772540103365705,0.688329250543317,4,False,False,-1.2918342310086206
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,paired_ratio,selective,convert,True,False,True,-0.21747746609971697,1.3772540103365705,0.688329250543317,4,False,False,-1.2918342310086206
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,forced,convert,True,False,True,-0.33303350979949675,1.492902670087434,0.4571245470926737,4,False,False,-1.2918342310086206
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,separate_medians,selective,convert,True,False,True,-0.33303350979949675,1.492902670087434,0.4571245470926737,4,False,False,-1.2918342310086206
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,forced,convert,True,False,True,-1.5569450680867283,0.7328749947954049,0.00675933590252864,4,False,False,-1.2918342310086206
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,SI,acc_q75,selective,convert,True,False,True,-1.5569450680867283,0.7328749947954049,0.00675933590252864,4,False,False,-1.2918342310086206
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,forced,convert,True,True,False,-2.500538193079321,1.3772540103365705,1.5947314764362872,4,True,False,-1.2918342310086206
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,paired_ratio,selective,review,False,False,False,-2.500538193079321,1.3772540103365705,1.5947314764362872,4,True,False,-1.2918342310086206
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,forced,convert,True,True,False,-2.6160942367791007,1.492902670087434,1.8259361798869307,4,True,False,-1.2918342310086206
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,separate_medians,selective,review,False,False,False,-2.6160942367791007,1.492902670087434,1.8259361798869307,4,True,False,-1.2918342310086206
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,forced,convert,True,True,False,-3.8400057950663324,0.7328749947954049,2.289820062882133,4,True,False,-1.2918342310086206
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,g,acc_q75,selective,review,False,False,False,-3.8400057950663324,0.7328749947954049,2.289820062882133,4,True,False,-1.2918342310086206

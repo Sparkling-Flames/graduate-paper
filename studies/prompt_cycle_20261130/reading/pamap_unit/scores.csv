@@ -1,0 +1,7 @@
+method,groups,native_SI,artificial_g,both
+absolute_BN,27,27,14,14
+gyro_64,27,27,27,27
+ratio,27,27,27,27
+raw_gravity,27,27,27,27
+relative_BN,27,14,26,13
+source_RMS,27,15,27,15

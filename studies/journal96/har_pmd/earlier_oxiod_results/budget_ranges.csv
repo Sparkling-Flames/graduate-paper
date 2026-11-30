@@ -1,0 +1,10 @@
+method,baseline,criterion,first_k,last_k,first_coverage,last_coverage
+paired_ratio,separate_medians,no_added_g_error,1,170,0.0058823529411764705,1.0
+paired_ratio,separate_medians,fewer_errors_no_added_g,58,169,0.3411764705882353,0.9941176470588236
+paired_ratio,separate_medians,fewer_si_errors_no_added_g,58,169,0.3411764705882353,0.9941176470588236
+paired_ratio,acc_q75,no_added_g_error,1,170,0.0058823529411764705,1.0
+paired_ratio,acc_q75,fewer_errors_no_added_g,1,170,0.0058823529411764705,1.0
+paired_ratio,acc_q75,fewer_si_errors_no_added_g,1,170,0.0058823529411764705,1.0
+separate_medians,acc_q75,no_added_g_error,1,170,0.0058823529411764705,1.0
+separate_medians,acc_q75,fewer_errors_no_added_g,1,170,0.0058823529411764705,1.0
+separate_medians,acc_q75,fewer_si_errors_no_added_g,1,170,0.0058823529411764705,1.0

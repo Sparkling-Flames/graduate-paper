@@ -1,0 +1,169 @@
+group,recordings,eligible,immediate,field,after_break,excluded
+1,12,12,12,person,0,0
+2,12,0,0,person,0,12
+3,12,12,12,person,0,0
+4,12,12,12,person,0,0
+5,12,12,3,person,9,0
+6,12,12,9,person,3,0
+7,12,12,12,person,0,0
+8,12,12,12,person,0,0
+9,12,12,8,person,4,0
+10,12,12,12,person,0,0
+11,12,12,12,person,0,0
+12,12,12,12,person,0,0
+13,12,12,12,person,0,0
+14,12,12,12,person,0,0
+15,12,12,12,person,0,0
+16,12,12,12,person,0,0
+17,12,0,0,person,0,12
+18,12,12,12,person,0,0
+19,12,12,12,person,0,0
+20,12,12,12,person,0,0
+21,12,0,0,person,0,12
+22,12,12,10,person,2,0
+23,12,12,12,person,0,0
+24,12,12,12,person,0,0
+25,12,12,11,person,1,0
+26,12,12,12,person,0,0
+27,12,12,12,person,0,0
+28,12,12,12,person,0,0
+29,12,6,6,person,0,6
+30,12,12,8,person,4,0
+31,12,12,12,person,0,0
+32,12,12,12,person,0,0
+33,12,12,11,person,1,0
+34,12,6,6,person,0,6
+35,12,12,12,person,0,0
+36,12,0,0,person,0,12
+37,12,12,12,person,0,0
+38,12,0,0,person,0,12
+39,12,12,12,person,0,0
+40,12,12,12,person,0,0
+41,12,12,12,person,0,0
+42,12,12,12,person,0,0
+43,12,1,0,person,1,11
+44,12,12,12,person,0,0
+45,12,12,12,person,0,0
+46,12,12,12,person,0,0
+47,12,12,9,person,3,0
+48,12,12,12,person,0,0
+49,12,12,9,person,3,0
+50,12,0,0,person,0,12
+51,12,12,9,person,3,0
+52,12,12,12,person,0,0
+53,12,12,12,person,0,0
+54,12,12,12,person,0,0
+55,12,12,12,person,0,0
+56,12,12,12,person,0,0
+57,12,12,10,person,2,0
+58,12,12,12,person,0,0
+59,12,12,11,person,1,0
+60,12,12,12,person,0,0
+61,12,12,12,person,0,0
+62,12,12,12,person,0,0
+63,12,12,12,person,0,0
+64,12,12,12,person,0,0
+65,12,12,12,person,0,0
+66,12,12,12,person,0,0
+67,12,12,12,person,0,0
+68,12,12,12,person,0,0
+69,12,12,11,person,1,0
+70,12,11,5,person,6,1
+71,12,12,11,person,1,0
+72,12,12,12,person,0,0
+73,12,12,12,person,0,0
+74,12,12,12,person,0,0
+75,12,12,12,person,0,0
+76,12,12,12,person,0,0
+77,12,12,12,person,0,0
+78,12,12,12,person,0,0
+79,12,12,12,person,0,0
+80,12,12,12,person,0,0
+81,12,12,12,person,0,0
+82,12,12,12,person,0,0
+83,12,12,12,person,0,0
+84,12,12,12,person,0,0
+85,12,12,12,person,0,0
+86,12,12,9,person,3,0
+87,12,12,12,person,0,0
+88,12,12,12,person,0,0
+89,12,0,0,person,0,12
+90,12,0,0,person,0,12
+91,12,12,12,person,0,0
+92,12,12,12,person,0,0
+93,12,0,0,person,0,12
+94,12,12,12,person,0,0
+95,12,12,12,person,0,0
+96,12,12,12,person,0,0
+97,12,12,12,person,0,0
+98,12,12,12,person,0,0
+99,12,12,12,person,0,0
+100,12,12,12,person,0,0
+101,12,12,12,person,0,0
+102,12,12,12,person,0,0
+103,12,12,12,person,0,0
+104,12,12,12,person,0,0
+105,12,12,12,person,0,0
+106,12,12,12,person,0,0
+107,12,12,12,person,0,0
+108,12,12,12,person,0,0
+109,12,12,12,person,0,0
+110,12,12,12,person,0,0
+111,12,12,12,person,0,0
+112,12,12,12,person,0,0
+113,12,12,12,person,0,0
+114,12,12,12,person,0,0
+115,12,12,12,person,0,0
+116,12,12,12,person,0,0
+117,12,12,12,person,0,0
+118,12,12,12,person,0,0
+119,12,12,12,person,0,0
+120,12,12,12,person,0,0
+Galaxy A21s,12,12,12,device,0,0
+Galaxy A42 5G,12,12,12,device,0,0
+Galaxy A50,24,24,22,device,2,0
+Galaxy A52s,12,12,12,device,0,0
+Galaxy A70,12,12,12,device,0,0
+Galaxy A71 5G,36,36,36,device,0,0
+Galaxy A8,12,0,0,device,0,12
+Galaxy A80,12,12,12,device,0,0
+Galaxy A9 Pro,12,12,8,device,4,0
+Galaxy A90 5G,24,24,24,device,0,0
+Galaxy Note 10 5G,36,36,36,device,0,0
+Galaxy Note 10+,48,48,48,device,0,0
+Galaxy Note 20 Ultra,24,24,21,device,3,0
+Galaxy Note 8,12,0,0,device,0,12
+Galaxy Note 9,60,60,41,device,19,0
+Galaxy S10,24,24,24,device,0,0
+Galaxy S10 5G,120,119,110,device,9,1
+Galaxy S10+,48,48,47,device,1,0
+Galaxy S10e,36,36,36,device,0,0
+Galaxy S20,60,60,60,device,0,0
+Galaxy S20 FE,12,12,12,device,0,0
+Galaxy S20 Ultra 5G,12,12,12,device,0,0
+Galaxy S20+,24,24,24,device,0,0
+Galaxy S20+ 5G,12,12,12,device,0,0
+Galaxy S21,132,132,131,device,1,0
+Galaxy S21 Ultra,24,24,24,device,0,0
+Galaxy S21+,24,24,23,device,1,0
+Galaxy S22,72,72,72,device,0,0
+Galaxy S22 Ultra,36,36,36,device,0,0
+Galaxy S22+,12,12,12,device,0,0
+Galaxy S22+ 5G,132,132,132,device,0,0
+Galaxy S8,48,18,18,device,0,30
+Galaxy S8+,48,6,6,device,0,42
+Galaxy S9,12,12,9,device,3,0
+Galaxy S9+,12,12,9,device,3,0
+Galaxy Z Flip 3,108,108,108,device,0,0
+LG Q9,24,13,12,device,1,11
+LG V30,36,12,12,device,0,24
+LG V50S ThinQ,12,12,11,device,1,0
+LG Velvet,12,12,12,device,0,0
+crutches,240,219,210,activity,9,21
+electric,240,218,211,activity,7,22
+manual,240,217,211,activity,6,23
+still,240,218,208,activity,10,22
+walker,240,218,209,activity,9,22
+walking,240,218,211,activity,7,22
+indoor,720,653,624,environment,29,67
+outdoor,720,655,636,environment,19,65

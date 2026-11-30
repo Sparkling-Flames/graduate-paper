@@ -1,0 +1,17 @@
+domain,source,model,auto,both_auto_right_records,full_si_errors,full_g_errors,unique_recordings
+HAR-PMD,UCI,acc,2000,123,131,824,1308
+HAR-PMD,UCI,dual,2000,711,3,21,1308
+HAR-PMD,all_other_corpora,acc,2000,478,341,255,1308
+HAR-PMD,all_other_corpora,dual,2000,765,1,21,1308
+OxIOD,UCI,acc,130,42,1,15,85
+OxIOD,UCI,dual,130,45,2,0,85
+OxIOD,all_other_corpora,acc,130,48,0,0,85
+OxIOD,all_other_corpora,dual,130,45,0,0,85
+RIDI,UCI,acc,80,31,0,0,52
+RIDI,UCI,dual,80,31,0,0,52
+RIDI,all_other_corpora,acc,80,28,0,0,52
+RIDI,all_other_corpora,dual,80,28,0,0,52
+SHL,UCI,acc,55,0,35,0,36
+SHL,UCI,dual,55,12,11,0,36
+SHL,all_other_corpora,acc,55,0,36,0,36
+SHL,all_other_corpora,dual,55,18,3,0,36

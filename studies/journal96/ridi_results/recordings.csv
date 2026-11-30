@@ -1,0 +1,95 @@
+record,person,device,span_observed_s,status,offset_s,start_time_s,end_exclusive_s
+dan_bag1,dan,,71.800196161,no continuous 96 seconds,,,
+dan_bag2,dan,,73.37664533200001,no continuous 96 seconds,,,
+dan_body1,dan,,64.82950683,no continuous 96 seconds,,,
+dan_body2,dan,,72.31445738400001,no continuous 96 seconds,,,
+dan_body3,dan,,68.51535591700001,no continuous 96 seconds,,,
+dan_handheld1,dan,,69.771009249,no continuous 96 seconds,,,
+dan_handheld2,dan,,71.36063465000001,no continuous 96 seconds,,,
+dan_leg1,dan,,67.40677495700001,no continuous 96 seconds,,,
+dan_leg2,dan,,78.06999830800001,no continuous 96 seconds,,,
+hang_bag_normal1,hang,,142.49050012200001,eligible,0.0,0.0,96.0
+hang_bag_normal2,hang,,141.99144236200002,eligible,0.0,0.0,96.0
+hang_bag_side1,hang,,68.458493192,no continuous 96 seconds,,,
+hang_bag_speed1,hang,,162.744141931,eligible,0.0,0.0,96.0
+hang_bag_speed2,hang,,153.633264204,eligible,0.0,0.0,96.0
+hang_bag_stop1,hang,,111.315163698,eligible,0.0,0.0,96.0
+hang_body_backward1,hang,,92.792347993,no continuous 96 seconds,,,
+hang_body_backward2,hang,,93.984798018,no continuous 96 seconds,,,
+hang_body_backward3,hang,,86.216153385,no continuous 96 seconds,,,
+hang_body_backward4,hang,,96.25792237,eligible,0.0,0.0,96.0
+hang_body_fast1,hang,,54.60846859,no continuous 96 seconds,,,
+hang_body_normal1,hang,,132.691928721,eligible,0.0,0.0,96.0
+hang_body_side1,hang,,81.076796325,no continuous 96 seconds,,,
+hang_body_slow1,hang,,82.65342099200001,no continuous 96 seconds,,,
+hang_body_stop1,hang,,112.683471186,eligible,0.0,0.0,96.0
+hang_body_test1,hang,,73.826082438,no continuous 96 seconds,,,
+hang_handheld_normal1,hang,,143.96036967,eligible,0.0,0.0,96.0
+hang_handheld_side3,hang,,121.04547847600001,eligible,0.0,0.0,96.0
+hang_handheld_side4,hang,,81.710873026,no continuous 96 seconds,,,
+hang_handheld_side_test2,hang,,55.299845466,no continuous 96 seconds,,,
+hang_handheld_speed1,hang,,159.59460509500002,eligible,0.0,0.0,96.0
+hang_handheld_speed2,hang,,165.98325920500002,eligible,0.0,0.0,96.0
+hang_handheld_test1,hang,,144.57953841300002,eligible,0.0,0.0,96.0
+hang_leg_new1,hang,,173.78712507900002,eligible,0.0,0.0,96.0
+hang_leg_new2,hang,,213.40125432800002,eligible,0.0,0.0,96.0
+hao_bag1,hao,,186.37157565200002,eligible,0.0,0.0,96.0
+hao_bag2,hao,,140.152678592,eligible,0.0,0.0,96.0
+hao_body1,hao,,58.673366146000006,no continuous 96 seconds,,,
+hao_body2,hao,,56.412835923,no continuous 96 seconds,,,
+hao_handheld1,hao,,151.12845033600001,eligible,0.0,0.0,96.0
+hao_handheld2,hao,,95.149307221,no continuous 96 seconds,,,
+hao_leg1,hao,,135.531110809,eligible,0.0,0.0,96.0
+hao_leg2,hao,,73.31457451,no continuous 96 seconds,,,
+huayi_bag1,huayi,,90.087429708,no continuous 96 seconds,,,
+huayi_bag2,huayi,,51.420734786000004,no continuous 96 seconds,,,
+huayi_bag_test1,huayi,,70.889920945,no continuous 96 seconds,,,
+huayi_body_test1,huayi,,72.769611946,no continuous 96 seconds,,,
+huayi_handheld1,huayi,,141.642189572,eligible,0.0,0.0,96.0
+huayi_handheld2,huayi,,140.41448236000002,eligible,0.0,0.0,96.0
+huayi_leg_front1,huayi,,141.85169199400002,eligible,0.0,0.0,96.0
+huayi_leg_front2,huayi,,113.454245068,eligible,0.0,0.0,96.0
+huayi_leg_front3,huayi,,132.346112568,eligible,0.0,0.0,96.0
+huayi_lopata1,huayi,,146.125191128,eligible,0.0,0.0,96.0
+ma_bag_low2,ma,,177.69451126700002,eligible,0.0,0.0,96.0
+ma_bag_low3,ma,,100.506466046,eligible,0.0,0.0,96.0
+ma_body1,ma,,69.60361834300001,no continuous 96 seconds,,,
+ma_body2,ma,,73.229924264,no continuous 96 seconds,,,
+ma_handheld1,ma,,183.119689292,eligible,0.0,0.0,96.0
+ma_handheld2,ma,,194.26209263200002,eligible,0.0,0.0,96.0
+ma_handheld3,ma,,75.38665002500001,no continuous 96 seconds,,,
+ruixuan_bag1,ruixuan,,135.18645681200002,eligible,0.0,0.0,96.0
+ruixuan_bag2,ruixuan,,118.54098924600001,eligible,0.0,0.0,96.0
+ruixuan_body1,ruixuan,,165.179740548,eligible,0.0,0.0,96.0
+ruixuan_body2,ruixuan,,71.69340378400001,no continuous 96 seconds,,,
+ruixuan_handheld1,ruixuan,,141.986079786,eligible,0.0,0.0,96.0
+ruixuan_handheld2,ruixuan,,74.08619033400001,no continuous 96 seconds,,,
+ruixuan_leg1,ruixuan,,147.344762312,eligible,0.0,0.0,96.0
+ruixuan_leg2,ruixuan,,77.862493875,no continuous 96 seconds,,,
+shali_bag1,shali,,74.465574312,no continuous 96 seconds,,,
+shali_handheld1,shali,,73.998497144,no continuous 96 seconds,,,
+shali_leg1,shali,,75.187055007,no continuous 96 seconds,,,
+tang_bag1,tang,,131.099284466,eligible,0.0,0.0,96.0
+tang_bag2,tang,,129.051043622,eligible,0.0,0.0,96.0
+tang_body1,tang,,147.969949877,eligible,0.0,0.0,96.0
+tang_body2,tang,,76.089343375,no continuous 96 seconds,,,
+tang_handheld1,tang,,139.963636887,eligible,0.0,0.0,96.0
+tang_handheld2,tang,,135.869853417,eligible,0.0,0.0,96.0
+xiaojing_body1,xiaojing,,162.5431217,eligible,0.0,0.004943848000000001,96.004943848
+xiaojing_body2,xiaojing,,154.56328949000002,eligible,0.0,0.0,96.0
+xiaojing_handheld1,xiaojing,,134.55452513900002,eligible,0.0,0.0,96.0
+xiaojing_handheld2,xiaojing,,64.602620137,no continuous 96 seconds,,,
+xiaojing_leg1,xiaojing,,150.856408319,eligible,0.0,0.0,96.0
+yajie_bag1,yajie,,101.216051479,eligible,0.0,0.0,96.0
+yajie_body1,yajie,,94.30555833400001,no continuous 96 seconds,,,
+yajie_body2,yajie,,53.588248598,no continuous 96 seconds,,,
+yajie_handheld1,yajie,,145.56062743,eligible,0.0,0.0,96.0
+yajie_handheld2,yajie,,121.76928744700001,eligible,0.0,0.0,96.0
+zhicheng_bag1,zhicheng,,133.202253283,eligible,0.0,0.0,96.0
+zhicheng_bag2,zhicheng,,127.215389172,eligible,0.0,0.0,96.0
+zhicheng_body1,zhicheng,,135.031189422,eligible,0.0,0.0,96.0
+zhicheng_body2,zhicheng,,68.540192523,no continuous 96 seconds,,,
+zhicheng_handheld1,zhicheng,,132.126461328,eligible,0.0,0.0,96.0
+zhicheng_handheld2,zhicheng,,154.54575639200002,eligible,0.0,0.0,96.0
+zhicheng_leg1,zhicheng,,147.471541586,eligible,0.0,0.0,96.0
+zhicheng_leg2,zhicheng,,70.471635868,no continuous 96 seconds,,,

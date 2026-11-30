@@ -1,0 +1,15 @@
+pairing,point,k,si_auto,g_auto,si_wrong,g_wrong
+aligned,primary_13_of_17,2000,988,1012,0,25
+aligned,coverage_50,1308,645,663,0,20
+aligned,coverage_60,1570,775,795,0,21
+aligned,coverage_70,1831,904,927,0,24
+aligned,coverage_80,2093,1034,1059,0,25
+aligned,coverage_90,2354,1163,1191,0,30
+aligned,coverage_100,2616,1308,1308,5,53
+shifted,primary_13_of_17,2000,986,1014,0,25
+shifted,coverage_50,1308,643,665,0,19
+shifted,coverage_60,1570,772,798,0,21
+shifted,coverage_70,1831,902,929,0,24
+shifted,coverage_80,2093,1032,1061,0,26
+shifted,coverage_90,2354,1160,1194,0,30
+shifted,coverage_100,2616,1308,1308,5,55

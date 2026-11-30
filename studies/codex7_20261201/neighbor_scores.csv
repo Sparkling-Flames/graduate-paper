@@ -1,0 +1,10 @@
+corpus,method,auto,g,si_wrong,g_wrong
+HAR-PMD,acc_shape,2000,1117,89,867
+HAR-PMD,acc_shape_gyro_level,2000,1029,89,721
+HAR-PMD,gyro_level,2000,991,29,4
+OxIOD,acc_shape,130,63,0,54
+OxIOD,acc_shape_gyro_level,130,53,0,42
+OxIOD,gyro_level,130,64,3,0
+RIDI,acc_shape,80,33,0,2
+RIDI,acc_shape_gyro_level,80,37,0,0
+RIDI,gyro_level,80,40,0,0

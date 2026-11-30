@@ -1,0 +1,158 @@
+path,bytes
+handbag/data1/raw/imu1.csv,9780239
+handbag/data1/raw/imu2.csv,9767511
+handbag/data1/raw/imu3.csv,9941384
+handbag/data1/raw/imu4.csv,7805261
+handbag/data2/raw/imu1.csv,9687471
+handbag/data2/raw/imu2.csv,9741016
+handbag/data2/raw/imu3.csv,6831694
+handbag/data2/raw/imu4.csv,6472335
+handheld/data1/raw/imu1.csv,6100567
+handheld/data1/raw/imu2.csv,3727437
+handheld/data1/raw/imu3.csv,3004536
+handheld/data1/raw/imu4.csv,3458003
+handheld/data1/raw/imu5.csv,5139569
+handheld/data1/raw/imu6.csv,5192368
+handheld/data1/raw/imu7.csv,2256999
+handheld/data2/raw/imu1.csv,5186080
+handheld/data2/raw/imu2.csv,4966015
+handheld/data2/raw/imu3.csv,4792684
+handheld/data3/raw/imu1.csv,4888769
+handheld/data3/raw/imu2.csv,6047202
+handheld/data3/raw/imu3.csv,9674492
+handheld/data3/raw/imu4.csv,8552876
+handheld/data3/raw/imu5.csv,6103151
+handheld/data4/raw/imu1.csv,5047688
+handheld/data4/raw/imu2.csv,5138292
+handheld/data4/raw/imu3.csv,9616747
+handheld/data4/raw/imu4.csv,6962368
+handheld/data4/raw/imu5.csv,5566276
+handheld/data5/raw/imu1.csv,4931792
+handheld/data5/raw/imu2.csv,9458521
+handheld/data5/raw/imu3.csv,8901489
+handheld/data5/raw/imu4.csv,5829283
+large scale/floor1/raw/imu1.csv,2695103
+large scale/floor1/raw/imu10.csv,3068786
+large scale/floor1/raw/imu11.csv,2994826
+large scale/floor1/raw/imu2.csv,3146874
+large scale/floor1/raw/imu3.csv,2872184
+large scale/floor1/raw/imu4.csv,2757355
+large scale/floor1/raw/imu5.csv,2922625
+large scale/floor1/raw/imu6.csv,2829098
+large scale/floor1/raw/imu7.csv,2841949
+large scale/floor1/raw/imu8.csv,3112141
+large scale/floor1/raw/imu9.csv,3238016
+large scale/floor4/raw/imu1.csv,2783504
+large scale/floor4/raw/imu10.csv,3046353
+large scale/floor4/raw/imu11.csv,3243370
+large scale/floor4/raw/imu12.csv,3025665
+large scale/floor4/raw/imu13.csv,3129213
+large scale/floor4/raw/imu14.csv,3244667
+large scale/floor4/raw/imu15.csv,3141365
+large scale/floor4/raw/imu16.csv,3104750
+large scale/floor4/raw/imu17.csv,3089862
+large scale/floor4/raw/imu18.csv,2977225
+large scale/floor4/raw/imu2.csv,2765890
+large scale/floor4/raw/imu3.csv,2834239
+large scale/floor4/raw/imu4.csv,2091085
+large scale/floor4/raw/imu5.csv,2885224
+large scale/floor4/raw/imu6.csv,2854797
+large scale/floor4/raw/imu7.csv,3082588
+large scale/floor4/raw/imu8.csv,2991559
+large scale/floor4/raw/imu9.csv,3128850
+multi devices/iPhone 5/raw/imu1.csv,2652438
+multi devices/iPhone 5/raw/imu2.csv,2434425
+multi devices/iPhone 5/raw/imu3.csv,2400672
+multi devices/iPhone 5/raw/imu4.csv,2013699
+multi devices/iPhone 5/raw/imu5.csv,2771833
+multi devices/iPhone 5/raw/imu6.csv,2657371
+multi devices/iPhone 5/raw/imu7.csv,3131679
+multi devices/iPhone 5/raw/imu8.csv,2936860
+multi devices/iPhone 5/raw/imu9.csv,2946892
+multi devices/iPhone 6/raw/imu1.csv,2846011
+multi devices/iPhone 6/raw/imu2.csv,2893647
+multi devices/iPhone 6/raw/imu3.csv,2881668
+multi devices/iPhone 6/raw/imu4.csv,2589616
+multi devices/iPhone 6/raw/imu5.csv,3090888
+multi devices/iPhone 6/raw/imu6.csv,2992399
+multi devices/iPhone 6/raw/imu7.csv,3273387
+multi devices/iPhone 6/raw/imu8.csv,3297534
+multi devices/iPhone 6/raw/imu9.csv,2957249
+multi devices/nexus 5/raw/imu1.csv,8070173
+multi devices/nexus 5/raw/imu2.csv,7935548
+multi devices/nexus 5/raw/imu3.csv,7894361
+multi devices/nexus 5/raw/imu4.csv,7944110
+multi devices/nexus 5/raw/imu5.csv,7910501
+multi devices/nexus 5/raw/imu6.csv,7936704
+multi devices/nexus 5/raw/imu7.csv,2433698
+multi devices/nexus 5/raw/imu8.csv,2536152
+multi users/user2/raw/imu1.csv,4935626
+multi users/user2/raw/imu2.csv,5662137
+multi users/user2/raw/imu3.csv,6153459
+multi users/user2/raw/imu7.csv,6194679
+multi users/user2/raw/imu8.csv,7437009
+multi users/user2/raw/imu9.csv,4538790
+multi users/user3/raw/imu1.csv,6074896
+multi users/user3/raw/imu2.csv,5105778
+multi users/user3/raw/imu3.csv,5764428
+multi users/user3/raw/imu4.csv,7431048
+multi users/user3/raw/imu5.csv,5996028
+multi users/user3/raw/imu6.csv,4695018
+multi users/user4/raw/imu1.csv,6096656
+multi users/user4/raw/imu2.csv,5212578
+multi users/user4/raw/imu3.csv,4821394
+multi users/user4/raw/imu4.csv,4424125
+multi users/user4/raw/imu5.csv,6114767
+multi users/user4/raw/imu6.csv,4951556
+multi users/user4/raw/imu7.csv,5054921
+multi users/user4/raw/imu8.csv,7739359
+multi users/user4/raw/imu9.csv,7259738
+multi users/user5/raw/imu1.csv,4645886
+multi users/user5/raw/imu10.csv,6936883
+multi users/user5/raw/imu2.csv,4830133
+multi users/user5/raw/imu3.csv,3988410
+multi users/user5/raw/imu4.csv,6438295
+multi users/user5/raw/imu5.csv,4702931
+multi users/user5/raw/imu6.csv,5575170
+multi users/user5/raw/imu7.csv,3608901
+multi users/user5/raw/imu8.csv,6760647
+multi users/user5/raw/imu9.csv,4750400
+pocket/data1/raw/imu1.csv,5568974
+pocket/data1/raw/imu2.csv,7442642
+pocket/data1/raw/imu3.csv,8374621
+pocket/data1/raw/imu4.csv,8049531
+pocket/data1/raw/imu5.csv,4059316
+pocket/data2/raw/imu1.csv,10605340
+pocket/data2/raw/imu2.csv,9149397
+pocket/data2/raw/imu3.csv,10236242
+pocket/data2/raw/imu4.csv,10888283
+pocket/data2/raw/imu5.csv,7719612
+pocket/data2/raw/imu6.csv,10156117
+running/data1/raw/imu1.csv,10961554
+running/data1/raw/imu2.csv,9912654
+running/data1/raw/imu3.csv,9480748
+running/data1/raw/imu4.csv,9661592
+running/data1/raw/imu5.csv,9889566
+running/data1/raw/imu6.csv,4853349
+running/data1/raw/imu7.csv,4854211
+slow walking/data1/raw/imu1.csv,9765601
+slow walking/data1/raw/imu2.csv,9643376
+slow walking/data1/raw/imu3.csv,9846594
+slow walking/data1/raw/imu4.csv,9475870
+slow walking/data1/raw/imu5.csv,9710740
+slow walking/data1/raw/imu6.csv,9643462
+slow walking/data1/raw/imu7.csv,4969373
+slow walking/data1/raw/imu8.csv,4850354
+trolley/data1/raw/imu1.csv,7044775
+trolley/data1/raw/imu2.csv,4863069
+trolley/data1/raw/imu3.csv,5611242
+trolley/data1/raw/imu4.csv,9377951
+trolley/data1/raw/imu5.csv,9592787
+trolley/data1/raw/imu6.csv,9194834
+trolley/data1/raw/imu7.csv,4295301
+trolley/data2/raw/imu1.csv,2750842
+trolley/data2/raw/imu2.csv,2947022
+trolley/data2/raw/imu3.csv,2835388
+trolley/data2/raw/imu4.csv,2554999
+trolley/data2/raw/imu5.csv,3441122
+trolley/data2/raw/imu6.csv,3367093

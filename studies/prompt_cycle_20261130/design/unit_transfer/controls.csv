@@ -1,0 +1,7 @@
+model,source_test_n,source_accuracy_percent,paper_percent,head_width
+diet_resnetse5_uci,690,95.79710144927536,95.9,6
+tfc_cnnpff_uci,690,96.23188405797102,96.2,6
+tfc_imutransformer_uci,690,92.31884057971016,92.3,6
+tfc_rnn_uci,690,94.92753623188406,94.9,6
+tfc_ts2vec_uci,690,96.08695652173913,96.1,6
+tfc_tstcc_uci,690,94.34782608695652,94.3,6

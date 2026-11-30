@@ -1,0 +1,13 @@
+start_group,method,encoding,batches,automatic,wrong
+after_break,acc_q75,SI,51,30,6
+after_break,acc_q75,g,51,24,0
+after_break,paired_ratio,SI,51,38,2
+after_break,paired_ratio,g,51,36,0
+after_break,separate_medians,SI,51,24,3
+after_break,separate_medians,g,51,22,0
+first_segment,acc_q75,SI,34,13,1
+first_segment,acc_q75,g,34,16,0
+first_segment,paired_ratio,SI,34,28,0
+first_segment,paired_ratio,g,34,28,0
+first_segment,separate_medians,SI,34,25,0
+first_segment,separate_medians,g,34,26,0

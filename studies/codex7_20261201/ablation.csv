@@ -1,0 +1,17 @@
+target,control,auto,si_wrong,g_wrong
+HAR-PMD,acc_level,2000,268,52
+HAR-PMD,gyro_only_control,2000,973,27
+HAR-PMD,ratio_only,2000,0,42
+HAR-PMD,two_levels_and_ratio,2000,0,1
+OxIOD,acc_level,130,7,0
+OxIOD,gyro_only_control,130,65,0
+OxIOD,ratio_only,130,1,0
+OxIOD,two_levels_and_ratio,130,0,0
+RIDI,acc_level,80,0,0
+RIDI,gyro_only_control,80,40,0
+RIDI,ratio_only,80,0,0
+RIDI,two_levels_and_ratio,80,0,0
+SHL,acc_level,55,19,0
+SHL,gyro_only_control,55,28,0
+SHL,ratio_only,55,1,7
+SHL,two_levels_and_ratio,55,4,0

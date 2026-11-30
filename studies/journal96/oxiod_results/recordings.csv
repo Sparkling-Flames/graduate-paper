@@ -1,0 +1,150 @@
+record,person,device,offset_s,start_time_s,end_exclusive_s,span_observed_s,status
+handbag/data1/raw/imu1.csv,user1,iPhone 7 Plus,43.1800000667572,43.1800000667572,139.1800000667572,174.14999985694885,eligible
+handbag/data1/raw/imu2.csv,user1,iPhone 7 Plus,118.99000000953674,118.99000000953674,214.99000000953674,108.00999999046326,eligible
+handbag/data1/raw/imu3.csv,user1,iPhone 7 Plus,0.0,0.0,96.0,180.12000012397766,eligible
+handbag/data1/raw/imu4.csv,user1,iPhone 7 Plus,182.9800000190735,182.9800000190735,278.9800000190735,162.25999999046326,eligible
+handbag/data2/raw/imu1.csv,user1,iPhone 7 Plus,55.64999985694885,55.64999985694885,151.64999985694885,272.3400001525879,eligible
+handbag/data2/raw/imu2.csv,user1,iPhone 7 Plus,100.58999991416931,100.58999991416931,196.5899999141693,160.9100000858307,eligible
+handbag/data2/raw/imu3.csv,user1,iPhone 7 Plus,,,,0.0,no continuous 96 seconds
+handbag/data2/raw/imu4.csv,user1,iPhone 7 Plus,65.80999994277954,65.80999994277954,161.80999994277954,100.0,eligible
+handheld/data1/raw/imu1.csv,user1,iPhone 7 Plus,19.180000066757202,19.180000066757202,115.1800000667572,131.5899999141693,eligible
+handheld/data1/raw/imu2.csv,user1,iPhone 7 Plus,21.77999997138977,21.77999997138977,117.77999997138977,122.09999990463257,eligible
+handheld/data1/raw/imu3.csv,user1,iPhone 7 Plus,91.5699999332428,91.5699999332428,187.5699999332428,96.9300000667572,eligible
+handheld/data1/raw/imu4.csv,user1,iPhone 7 Plus,,,,64.5,no continuous 96 seconds
+handheld/data1/raw/imu5.csv,user1,iPhone 7 Plus,,,,66.39000010490417,no continuous 96 seconds
+handheld/data1/raw/imu6.csv,user1,iPhone 7 Plus,196.6600000858307,196.6600000858307,292.6600000858307,128.71000003814697,eligible
+handheld/data1/raw/imu7.csv,user1,iPhone 7 Plus,0.0,0.0,96.0,140.9800000190735,eligible
+handheld/data2/raw/imu1.csv,user1,iPhone 7 Plus,,,,92.05999994277954,no continuous 96 seconds
+handheld/data2/raw/imu2.csv,user1,iPhone 7 Plus,56.580000162124634,56.580000162124634,152.58000016212463,108.1399998664856,eligible
+handheld/data2/raw/imu3.csv,user1,iPhone 7 Plus,,,,67.92000007629395,no continuous 96 seconds
+handheld/data3/raw/imu1.csv,user1,iPhone 7 Plus,202.1599998474121,202.1599998474121,298.1599998474121,104.20000004768372,eligible
+handheld/data3/raw/imu2.csv,user1,iPhone 7 Plus,93.67000007629395,93.67000007629395,189.67000007629395,97.53999996185303,eligible
+handheld/data3/raw/imu3.csv,user1,iPhone 7 Plus,314.41999983787537,314.41999983787537,410.41999983787537,106.67000007629395,eligible
+handheld/data3/raw/imu4.csv,user1,iPhone 7 Plus,134.59999990463257,134.59999990463257,230.59999990463257,179.46000003814697,eligible
+handheld/data3/raw/imu5.csv,user1,iPhone 7 Plus,,,,87.50999999046326,no continuous 96 seconds
+handheld/data4/raw/imu1.csv,user1,iPhone 7 Plus,86.98000001907349,86.98000001907349,182.9800000190735,138.00999999046326,eligible
+handheld/data4/raw/imu2.csv,user1,iPhone 7 Plus,,,,72.85999989509583,no continuous 96 seconds
+handheld/data4/raw/imu3.csv,user1,iPhone 7 Plus,,,,60.90999984741211,no continuous 96 seconds
+handheld/data4/raw/imu4.csv,user1,iPhone 7 Plus,,,,71.69000005722046,no continuous 96 seconds
+handheld/data4/raw/imu5.csv,user1,iPhone 7 Plus,,,,80.0,no continuous 96 seconds
+handheld/data5/raw/imu1.csv,user1,iPhone 7 Plus,81.0699999332428,81.0699999332428,177.0699999332428,100.80999994277954,eligible
+handheld/data5/raw/imu2.csv,user1,iPhone 7 Plus,,,,74.0,no continuous 96 seconds
+handheld/data5/raw/imu3.csv,user1,iPhone 7 Plus,,,,69.5699999332428,no continuous 96 seconds
+handheld/data5/raw/imu4.csv,user1,iPhone 7 Plus,1.4199998378753662,1.4199998378753662,97.41999983787537,117.6800000667572,eligible
+large scale/floor1/raw/imu1.csv,,,,,,70.7505750656128,no continuous 96 seconds
+large scale/floor1/raw/imu10.csv,,,,,,68.99656987190247,no continuous 96 seconds
+large scale/floor1/raw/imu11.csv,,,0.0,0.0,96.0,174.58323001861572,eligible
+large scale/floor1/raw/imu2.csv,,,69.87935900688171,69.87935900688171,165.8793590068817,112.47852206230164,eligible
+large scale/floor1/raw/imu3.csv,,,64.33439612388611,64.33439612388611,160.3343961238861,101.87759709358215,eligible
+large scale/floor1/raw/imu4.csv,,,0.0,0.0,96.0,124.0057430267334,eligible
+large scale/floor1/raw/imu5.csv,,,0.0,0.0,96.0,97.5038549900055,eligible
+large scale/floor1/raw/imu6.csv,,,0.0,0.0,96.0,96.25313711166382,eligible
+large scale/floor1/raw/imu7.csv,,,,,,75.49339509010315,no continuous 96 seconds
+large scale/floor1/raw/imu8.csv,,,,,,78.53708004951477,no continuous 96 seconds
+large scale/floor1/raw/imu9.csv,,,0.0,0.0,96.0,119.6992449760437,eligible
+large scale/floor4/raw/imu1.csv,,,0.0,0.0,96.0,161.77644515037537,eligible
+large scale/floor4/raw/imu10.csv,,,0.0,0.0,96.0,144.73966002464294,eligible
+large scale/floor4/raw/imu11.csv,,,78.00058579444885,78.00058579444885,174.00058579444885,111.77046322822571,eligible
+large scale/floor4/raw/imu12.csv,,,,,,84.43653202056885,no continuous 96 seconds
+large scale/floor4/raw/imu13.csv,,,0.0,0.0,96.0,179.357439994812,eligible
+large scale/floor4/raw/imu14.csv,,,0.0,0.0,96.0,179.01290106773376,eligible
+large scale/floor4/raw/imu15.csv,,,0.0,0.0,96.0,183.67644810676575,eligible
+large scale/floor4/raw/imu16.csv,,,0.0,0.0,96.0,181.41396808624268,eligible
+large scale/floor4/raw/imu17.csv,,,0.0,0.0,96.0,124.00494289398193,eligible
+large scale/floor4/raw/imu18.csv,,,0.0,0.0,96.0,137.99895405769348,eligible
+large scale/floor4/raw/imu2.csv,,,0.0,0.0,96.0,143.06311011314392,eligible
+large scale/floor4/raw/imu3.csv,,,0.0,0.0,96.0,164.17147707939148,eligible
+large scale/floor4/raw/imu4.csv,,,0.0,0.0,96.0,119.9957869052887,eligible
+large scale/floor4/raw/imu5.csv,,,0.0,0.0,96.0,166.8696551322937,eligible
+large scale/floor4/raw/imu6.csv,,,,,,95.90573811531067,no continuous 96 seconds
+large scale/floor4/raw/imu7.csv,,,,,,88.98006200790405,no continuous 96 seconds
+large scale/floor4/raw/imu8.csv,,,0.0,0.0,96.0,115.99385499954224,eligible
+large scale/floor4/raw/imu9.csv,,,46.48106789588928,46.48106789588928,142.48106789588928,136.60229301452637,eligible
+multi devices/iPhone 5/raw/imu1.csv,,iPhone 5,,,,22.009999990463257,no continuous 96 seconds
+multi devices/iPhone 5/raw/imu2.csv,,iPhone 5,,,,17.730000019073486,no continuous 96 seconds
+multi devices/iPhone 5/raw/imu3.csv,,iPhone 5,,,,23.83999991416931,no continuous 96 seconds
+multi devices/iPhone 5/raw/imu4.csv,,iPhone 5,,,,26.110000133514404,no continuous 96 seconds
+multi devices/iPhone 5/raw/imu5.csv,,iPhone 5,,,,17.90000009536743,no continuous 96 seconds
+multi devices/iPhone 5/raw/imu6.csv,,iPhone 5,,,,20.81000018119812,no continuous 96 seconds
+multi devices/iPhone 5/raw/imu7.csv,,iPhone 5,,,,19.140000104904175,no continuous 96 seconds
+multi devices/iPhone 5/raw/imu8.csv,,iPhone 5,,,,17.009999990463257,no continuous 96 seconds
+multi devices/iPhone 5/raw/imu9.csv,,iPhone 5,,,,17.59000015258789,no continuous 96 seconds
+multi devices/iPhone 6/raw/imu1.csv,,iPhone 6,,,,3.7300000190734863,no continuous 96 seconds
+multi devices/iPhone 6/raw/imu2.csv,,iPhone 6,,,,5.050000190734863,no continuous 96 seconds
+multi devices/iPhone 6/raw/imu3.csv,,iPhone 6,,,,5.620000123977661,no continuous 96 seconds
+multi devices/iPhone 6/raw/imu4.csv,,iPhone 6,,,,5.4100000858306885,no continuous 96 seconds
+multi devices/iPhone 6/raw/imu5.csv,,iPhone 6,,,,5.820000171661377,no continuous 96 seconds
+multi devices/iPhone 6/raw/imu6.csv,,iPhone 6,,,,6.730000019073486,no continuous 96 seconds
+multi devices/iPhone 6/raw/imu7.csv,,iPhone 6,,,,6.140000104904175,no continuous 96 seconds
+multi devices/iPhone 6/raw/imu8.csv,,iPhone 6,,,,5.9599997997283936,no continuous 96 seconds
+multi devices/iPhone 6/raw/imu9.csv,,iPhone 6,,,,3.5199999809265137,no continuous 96 seconds
+multi users/user2/raw/imu1.csv,user2,iPhone 7 Plus,169.05999994277954,169.05999994277954,265.05999994277954,142.2300000190735,eligible
+multi users/user2/raw/imu2.csv,user2,iPhone 7 Plus,97.0699999332428,97.0699999332428,193.0699999332428,113.38000011444092,eligible
+multi users/user2/raw/imu3.csv,user2,iPhone 7 Plus,0.0,0.0,96.0,102.0,eligible
+multi users/user2/raw/imu7.csv,user2,iPhone 7 Plus,0.0,0.0,96.0,193.00999999046326,eligible
+multi users/user2/raw/imu8.csv,user2,iPhone 7 Plus,177.90000009536743,177.90000009536743,273.90000009536743,104.28999996185303,eligible
+multi users/user2/raw/imu9.csv,user2,iPhone 7 Plus,,,,64.32999992370605,no continuous 96 seconds
+multi users/user3/raw/imu1.csv,user3,iPhone 7 Plus,0.0,0.0,96.0,96.41999983787537,eligible
+multi users/user3/raw/imu2.csv,user3,iPhone 7 Plus,155.99000000953674,155.99000000953674,251.99000000953674,113.28999996185303,eligible
+multi users/user3/raw/imu3.csv,user3,iPhone 7 Plus,,,,82.75,no continuous 96 seconds
+multi users/user3/raw/imu4.csv,user3,iPhone 7 Plus,3.3299999237060547,3.3299999237060547,99.32999992370605,119.53000020980835,eligible
+multi users/user3/raw/imu5.csv,user3,iPhone 7 Plus,0.0,0.0,96.0,146.49000000953674,eligible
+multi users/user3/raw/imu6.csv,user3,iPhone 7 Plus,0.0,0.0,96.0,95.99000000953674,eligible
+multi users/user4/raw/imu1.csv,user4,iPhone 7 Plus,0.0,0.0,96.0,125.40000009536743,eligible
+multi users/user4/raw/imu2.csv,user4,iPhone 7 Plus,88.69999980926514,88.69999980926514,184.69999980926514,141.82000017166138,eligible
+multi users/user4/raw/imu3.csv,user4,iPhone 7 Plus,11.690000057220459,11.690000057220459,107.69000005722046,99.97999978065491,eligible
+multi users/user4/raw/imu4.csv,user4,iPhone 7 Plus,170.53999996185303,170.53999996185303,266.539999961853,106.5,eligible
+multi users/user4/raw/imu5.csv,user4,iPhone 7 Plus,70.83000016212463,70.83000016212463,166.83000016212463,112.67999982833862,eligible
+multi users/user4/raw/imu6.csv,user4,iPhone 7 Plus,,,,84.57000017166138,no continuous 96 seconds
+multi users/user4/raw/imu7.csv,user4,iPhone 7 Plus,0.0,0.0,96.0,148.1600000858307,eligible
+multi users/user4/raw/imu8.csv,user4,iPhone 7 Plus,191.62000012397766,191.62000012397766,287.62000012397766,126.91999983787537,eligible
+multi users/user4/raw/imu9.csv,user4,iPhone 7 Plus,2.140000104904175,2.140000104904175,98.14000010490417,217.3399999141693,eligible
+multi users/user5/raw/imu1.csv,user5,iPhone 7 Plus,0.0,0.0,96.0,152.24000000953674,eligible
+multi users/user5/raw/imu10.csv,user5,iPhone 7 Plus,6.4700000286102295,6.4700000286102295,102.47000002861023,100.51999998092651,eligible
+multi users/user5/raw/imu2.csv,user5,iPhone 7 Plus,163.5199999809265,163.5199999809265,259.5199999809265,141.57999992370605,eligible
+multi users/user5/raw/imu3.csv,user5,iPhone 7 Plus,122.98000001907349,122.98000001907349,218.9800000190735,98.04999995231628,eligible
+multi users/user5/raw/imu4.csv,user5,iPhone 7 Plus,0.0,0.0,96.0,107.37999987602234,eligible
+multi users/user5/raw/imu5.csv,user5,iPhone 7 Plus,,,,0.0,no continuous 96 seconds
+multi users/user5/raw/imu6.csv,user5,iPhone 7 Plus,152.49000000953674,152.49000000953674,248.49000000953674,101.5,eligible
+multi users/user5/raw/imu7.csv,user5,iPhone 7 Plus,,,,65.66000008583069,no continuous 96 seconds
+multi users/user5/raw/imu8.csv,user5,iPhone 7 Plus,299.41999983787537,299.41999983787537,395.41999983787537,112.95000004768372,eligible
+multi users/user5/raw/imu9.csv,user5,iPhone 7 Plus,33.02999997138977,33.02999997138977,129.02999997138977,241.75,eligible
+pocket/data1/raw/imu1.csv,user1,iPhone 7 Plus,,,,60.77999997138977,no continuous 96 seconds
+pocket/data1/raw/imu2.csv,user1,iPhone 7 Plus,0.0,0.0,96.0,211.44999980926514,eligible
+pocket/data1/raw/imu3.csv,user1,iPhone 7 Plus,151.96000003814697,151.96000003814697,247.96000003814697,144.02999997138977,eligible
+pocket/data1/raw/imu4.csv,user1,iPhone 7 Plus,80.33000016212463,80.33000016212463,176.33000016212463,144.30999994277954,eligible
+pocket/data1/raw/imu5.csv,user1,iPhone 7 Plus,,,,91.67000007629395,no continuous 96 seconds
+pocket/data2/raw/imu1.csv,user1,iPhone 7 Plus,62.97000002861023,62.97000002861023,158.97000002861023,98.94000005722046,eligible
+pocket/data2/raw/imu2.csv,user1,iPhone 7 Plus,45.61999988555908,45.61999988555908,141.61999988555908,107.6800000667572,eligible
+pocket/data2/raw/imu3.csv,user1,iPhone 7 Plus,0.0,0.0,96.0,164.4300000667572,eligible
+pocket/data2/raw/imu4.csv,user1,iPhone 7 Plus,359.97000002861023,359.97000002861023,455.97000002861023,127.00999999046326,eligible
+pocket/data2/raw/imu5.csv,user1,iPhone 7 Plus,0.0,0.0,96.0,121.85999989509583,eligible
+pocket/data2/raw/imu6.csv,user1,iPhone 7 Plus,493.24000000953674,493.24000000953674,589.2400000095367,123.71000003814697,eligible
+running/data1/raw/imu1.csv,user1,iPhone 7 Plus,,,,48.66000008583069,no continuous 96 seconds
+running/data1/raw/imu2.csv,user1,iPhone 7 Plus,,,,49.25,no continuous 96 seconds
+running/data1/raw/imu3.csv,user1,iPhone 7 Plus,,,,40.80999994277954,no continuous 96 seconds
+running/data1/raw/imu4.csv,user1,iPhone 7 Plus,,,,44.24000000953674,no continuous 96 seconds
+running/data1/raw/imu5.csv,user1,iPhone 7 Plus,,,,74.77999997138977,no continuous 96 seconds
+running/data1/raw/imu6.csv,user1,iPhone 7 Plus,,,,42.30999994277954,no continuous 96 seconds
+running/data1/raw/imu7.csv,user1,iPhone 7 Plus,,,,28.579999923706055,no continuous 96 seconds
+slow walking/data1/raw/imu1.csv,user1,iPhone 7 Plus,,,,64.41999983787537,no continuous 96 seconds
+slow walking/data1/raw/imu2.csv,user1,iPhone 7 Plus,,,,93.40999984741211,no continuous 96 seconds
+slow walking/data1/raw/imu3.csv,user1,iPhone 7 Plus,,,,58.230000019073486,no continuous 96 seconds
+slow walking/data1/raw/imu4.csv,user1,iPhone 7 Plus,,,,53.170000076293945,no continuous 96 seconds
+slow walking/data1/raw/imu5.csv,user1,iPhone 7 Plus,,,,28.430000066757202,no continuous 96 seconds
+slow walking/data1/raw/imu6.csv,user1,iPhone 7 Plus,,,,70.01999998092651,no continuous 96 seconds
+slow walking/data1/raw/imu7.csv,user1,iPhone 7 Plus,,,,60.62000012397766,no continuous 96 seconds
+slow walking/data1/raw/imu8.csv,user1,iPhone 7 Plus,0.0,0.0,96.0,100.45000004768372,eligible
+trolley/data1/raw/imu1.csv,user1,iPhone 7 Plus,191.99000000953674,191.99000000953674,287.99000000953674,153.30999994277954,eligible
+trolley/data1/raw/imu2.csv,user1,iPhone 7 Plus,,,,80.0,no continuous 96 seconds
+trolley/data1/raw/imu3.csv,user1,iPhone 7 Plus,,,,82.09999990463257,no continuous 96 seconds
+trolley/data1/raw/imu4.csv,user1,iPhone 7 Plus,110.55999994277954,110.55999994277954,206.55999994277954,133.9300000667572,eligible
+trolley/data1/raw/imu5.csv,user1,iPhone 7 Plus,,,,93.05000019073486,no continuous 96 seconds
+trolley/data1/raw/imu6.csv,user1,iPhone 7 Plus,155.99000000953674,155.99000000953674,251.99000000953674,120.00999999046326,eligible
+trolley/data1/raw/imu7.csv,user1,iPhone 7 Plus,110.57000017166138,110.57000017166138,206.57000017166138,117.52999997138977,eligible
+trolley/data2/raw/imu1.csv,user1,iPhone 7 Plus,0.0,0.0,96.0,101.23000001907349,eligible
+trolley/data2/raw/imu2.csv,user1,iPhone 7 Plus,,,,95.64000010490417,no continuous 96 seconds
+trolley/data2/raw/imu3.csv,user1,iPhone 7 Plus,51.72000002861023,51.72000002861023,147.72000002861023,129.02999997138977,eligible
+trolley/data2/raw/imu4.csv,user1,iPhone 7 Plus,15.72000002861023,15.72000002861023,111.72000002861023,125.3199999332428,eligible
+trolley/data2/raw/imu5.csv,user1,iPhone 7 Plus,,,,59.16000008583069,no continuous 96 seconds
+trolley/data2/raw/imu6.csv,user1,iPhone 7 Plus,,,,77.99000000953674,no continuous 96 seconds

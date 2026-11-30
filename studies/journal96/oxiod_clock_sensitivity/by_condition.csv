@@ -1,0 +1,13 @@
+condition,method,encoding,batches,automatic,wrong
+other,acc_q75,SI,134,45,0
+other,acc_q75,g,134,62,0
+other,paired_ratio,SI,134,102,0
+other,paired_ratio,g,134,103,0
+other,separate_medians,SI,134,76,0
+other,separate_medians,g,134,80,0
+trolley,acc_q75,SI,13,13,13
+trolley,acc_q75,g,13,0,0
+trolley,paired_ratio,SI,13,0,0
+trolley,paired_ratio,g,13,0,0
+trolley,separate_medians,SI,13,0,0
+trolley,separate_medians,g,13,0,0

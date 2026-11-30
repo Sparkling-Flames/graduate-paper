@@ -1,0 +1,7 @@
+start_group,method,encoding,batches,automatic,wrong
+first_segment,acc_q75,SI,52,46,0
+first_segment,acc_q75,g,52,46,0
+first_segment,paired_ratio,SI,52,52,0
+first_segment,paired_ratio,g,52,52,0
+first_segment,separate_medians,SI,52,50,0
+first_segment,separate_medians,g,52,50,0

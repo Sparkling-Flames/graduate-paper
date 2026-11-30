@@ -1,0 +1,256 @@
+record,method,both_auto,both_right
+handbag/data1/raw/imu1.csv,acc_q75,False,False
+handbag/data1/raw/imu1.csv,paired_ratio,True,True
+handbag/data1/raw/imu1.csv,separate_medians,False,False
+handbag/data1/raw/imu2.csv,acc_q75,False,False
+handbag/data1/raw/imu2.csv,paired_ratio,True,True
+handbag/data1/raw/imu2.csv,separate_medians,False,False
+handbag/data1/raw/imu3.csv,acc_q75,False,False
+handbag/data1/raw/imu3.csv,paired_ratio,False,False
+handbag/data1/raw/imu3.csv,separate_medians,False,False
+handbag/data1/raw/imu4.csv,acc_q75,False,False
+handbag/data1/raw/imu4.csv,paired_ratio,True,True
+handbag/data1/raw/imu4.csv,separate_medians,False,False
+handbag/data2/raw/imu1.csv,acc_q75,False,False
+handbag/data2/raw/imu1.csv,paired_ratio,False,False
+handbag/data2/raw/imu1.csv,separate_medians,False,False
+handbag/data2/raw/imu2.csv,acc_q75,True,True
+handbag/data2/raw/imu2.csv,paired_ratio,True,True
+handbag/data2/raw/imu2.csv,separate_medians,False,False
+handbag/data2/raw/imu4.csv,acc_q75,True,True
+handbag/data2/raw/imu4.csv,paired_ratio,True,True
+handbag/data2/raw/imu4.csv,separate_medians,False,False
+handheld/data1/raw/imu1.csv,acc_q75,False,False
+handheld/data1/raw/imu1.csv,paired_ratio,True,True
+handheld/data1/raw/imu1.csv,separate_medians,False,False
+handheld/data1/raw/imu2.csv,acc_q75,False,False
+handheld/data1/raw/imu2.csv,paired_ratio,True,True
+handheld/data1/raw/imu2.csv,separate_medians,True,True
+handheld/data1/raw/imu3.csv,acc_q75,False,False
+handheld/data1/raw/imu3.csv,paired_ratio,True,True
+handheld/data1/raw/imu3.csv,separate_medians,False,False
+handheld/data1/raw/imu6.csv,acc_q75,False,False
+handheld/data1/raw/imu6.csv,paired_ratio,True,True
+handheld/data1/raw/imu6.csv,separate_medians,False,False
+handheld/data1/raw/imu7.csv,acc_q75,False,False
+handheld/data1/raw/imu7.csv,paired_ratio,True,True
+handheld/data1/raw/imu7.csv,separate_medians,False,False
+handheld/data2/raw/imu2.csv,acc_q75,False,False
+handheld/data2/raw/imu2.csv,paired_ratio,True,True
+handheld/data2/raw/imu2.csv,separate_medians,False,False
+handheld/data3/raw/imu1.csv,acc_q75,False,False
+handheld/data3/raw/imu1.csv,paired_ratio,False,False
+handheld/data3/raw/imu1.csv,separate_medians,False,False
+handheld/data3/raw/imu2.csv,acc_q75,False,False
+handheld/data3/raw/imu2.csv,paired_ratio,True,True
+handheld/data3/raw/imu2.csv,separate_medians,False,False
+handheld/data3/raw/imu3.csv,acc_q75,False,False
+handheld/data3/raw/imu3.csv,paired_ratio,True,True
+handheld/data3/raw/imu3.csv,separate_medians,False,False
+handheld/data3/raw/imu4.csv,acc_q75,True,True
+handheld/data3/raw/imu4.csv,paired_ratio,False,False
+handheld/data3/raw/imu4.csv,separate_medians,False,False
+handheld/data4/raw/imu1.csv,acc_q75,False,False
+handheld/data4/raw/imu1.csv,paired_ratio,True,True
+handheld/data4/raw/imu1.csv,separate_medians,True,True
+handheld/data5/raw/imu1.csv,acc_q75,False,False
+handheld/data5/raw/imu1.csv,paired_ratio,False,False
+handheld/data5/raw/imu1.csv,separate_medians,False,False
+handheld/data5/raw/imu4.csv,acc_q75,False,False
+handheld/data5/raw/imu4.csv,paired_ratio,True,True
+handheld/data5/raw/imu4.csv,separate_medians,True,True
+large scale/floor1/raw/imu11.csv,acc_q75,False,False
+large scale/floor1/raw/imu11.csv,paired_ratio,True,True
+large scale/floor1/raw/imu11.csv,separate_medians,True,True
+large scale/floor1/raw/imu2.csv,acc_q75,False,False
+large scale/floor1/raw/imu2.csv,paired_ratio,True,True
+large scale/floor1/raw/imu2.csv,separate_medians,False,False
+large scale/floor1/raw/imu3.csv,acc_q75,False,False
+large scale/floor1/raw/imu3.csv,paired_ratio,True,True
+large scale/floor1/raw/imu3.csv,separate_medians,True,True
+large scale/floor1/raw/imu4.csv,acc_q75,False,False
+large scale/floor1/raw/imu4.csv,paired_ratio,True,True
+large scale/floor1/raw/imu4.csv,separate_medians,True,True
+large scale/floor1/raw/imu5.csv,acc_q75,True,True
+large scale/floor1/raw/imu5.csv,paired_ratio,True,True
+large scale/floor1/raw/imu5.csv,separate_medians,True,True
+large scale/floor1/raw/imu6.csv,acc_q75,True,True
+large scale/floor1/raw/imu6.csv,paired_ratio,True,True
+large scale/floor1/raw/imu6.csv,separate_medians,True,True
+large scale/floor1/raw/imu9.csv,acc_q75,False,False
+large scale/floor1/raw/imu9.csv,paired_ratio,True,True
+large scale/floor1/raw/imu9.csv,separate_medians,True,True
+large scale/floor4/raw/imu1.csv,acc_q75,False,False
+large scale/floor4/raw/imu1.csv,paired_ratio,True,True
+large scale/floor4/raw/imu1.csv,separate_medians,True,True
+large scale/floor4/raw/imu10.csv,acc_q75,True,True
+large scale/floor4/raw/imu10.csv,paired_ratio,True,True
+large scale/floor4/raw/imu10.csv,separate_medians,True,True
+large scale/floor4/raw/imu11.csv,acc_q75,True,True
+large scale/floor4/raw/imu11.csv,paired_ratio,True,True
+large scale/floor4/raw/imu11.csv,separate_medians,True,True
+large scale/floor4/raw/imu13.csv,acc_q75,False,False
+large scale/floor4/raw/imu13.csv,paired_ratio,True,True
+large scale/floor4/raw/imu13.csv,separate_medians,True,True
+large scale/floor4/raw/imu14.csv,acc_q75,False,False
+large scale/floor4/raw/imu14.csv,paired_ratio,True,True
+large scale/floor4/raw/imu14.csv,separate_medians,True,True
+large scale/floor4/raw/imu15.csv,acc_q75,False,False
+large scale/floor4/raw/imu15.csv,paired_ratio,True,True
+large scale/floor4/raw/imu15.csv,separate_medians,True,True
+large scale/floor4/raw/imu16.csv,acc_q75,True,True
+large scale/floor4/raw/imu16.csv,paired_ratio,True,True
+large scale/floor4/raw/imu16.csv,separate_medians,True,True
+large scale/floor4/raw/imu17.csv,acc_q75,True,True
+large scale/floor4/raw/imu17.csv,paired_ratio,True,True
+large scale/floor4/raw/imu17.csv,separate_medians,True,True
+large scale/floor4/raw/imu18.csv,acc_q75,False,False
+large scale/floor4/raw/imu18.csv,paired_ratio,True,True
+large scale/floor4/raw/imu18.csv,separate_medians,True,True
+large scale/floor4/raw/imu2.csv,acc_q75,False,False
+large scale/floor4/raw/imu2.csv,paired_ratio,True,True
+large scale/floor4/raw/imu2.csv,separate_medians,True,True
+large scale/floor4/raw/imu3.csv,acc_q75,False,False
+large scale/floor4/raw/imu3.csv,paired_ratio,True,True
+large scale/floor4/raw/imu3.csv,separate_medians,True,True
+large scale/floor4/raw/imu4.csv,acc_q75,False,False
+large scale/floor4/raw/imu4.csv,paired_ratio,True,True
+large scale/floor4/raw/imu4.csv,separate_medians,True,True
+large scale/floor4/raw/imu5.csv,acc_q75,False,False
+large scale/floor4/raw/imu5.csv,paired_ratio,True,True
+large scale/floor4/raw/imu5.csv,separate_medians,True,True
+large scale/floor4/raw/imu8.csv,acc_q75,True,True
+large scale/floor4/raw/imu8.csv,paired_ratio,True,True
+large scale/floor4/raw/imu8.csv,separate_medians,True,True
+large scale/floor4/raw/imu9.csv,acc_q75,True,True
+large scale/floor4/raw/imu9.csv,paired_ratio,True,True
+large scale/floor4/raw/imu9.csv,separate_medians,True,True
+multi users/user2/raw/imu1.csv,acc_q75,False,False
+multi users/user2/raw/imu1.csv,paired_ratio,False,False
+multi users/user2/raw/imu1.csv,separate_medians,False,False
+multi users/user2/raw/imu2.csv,acc_q75,False,False
+multi users/user2/raw/imu2.csv,paired_ratio,False,False
+multi users/user2/raw/imu2.csv,separate_medians,False,False
+multi users/user2/raw/imu3.csv,acc_q75,False,False
+multi users/user2/raw/imu3.csv,paired_ratio,False,False
+multi users/user2/raw/imu3.csv,separate_medians,False,False
+multi users/user2/raw/imu7.csv,acc_q75,True,True
+multi users/user2/raw/imu7.csv,paired_ratio,True,True
+multi users/user2/raw/imu7.csv,separate_medians,True,True
+multi users/user2/raw/imu8.csv,acc_q75,True,True
+multi users/user2/raw/imu8.csv,paired_ratio,True,True
+multi users/user2/raw/imu8.csv,separate_medians,True,True
+multi users/user3/raw/imu1.csv,acc_q75,True,True
+multi users/user3/raw/imu1.csv,paired_ratio,False,False
+multi users/user3/raw/imu1.csv,separate_medians,False,False
+multi users/user3/raw/imu2.csv,acc_q75,False,False
+multi users/user3/raw/imu2.csv,paired_ratio,False,False
+multi users/user3/raw/imu2.csv,separate_medians,False,False
+multi users/user3/raw/imu4.csv,acc_q75,True,True
+multi users/user3/raw/imu4.csv,paired_ratio,True,True
+multi users/user3/raw/imu4.csv,separate_medians,True,True
+multi users/user3/raw/imu5.csv,acc_q75,True,True
+multi users/user3/raw/imu5.csv,paired_ratio,True,True
+multi users/user3/raw/imu5.csv,separate_medians,True,True
+multi users/user3/raw/imu6.csv,acc_q75,False,False
+multi users/user3/raw/imu6.csv,paired_ratio,True,True
+multi users/user3/raw/imu6.csv,separate_medians,False,False
+multi users/user4/raw/imu1.csv,acc_q75,True,True
+multi users/user4/raw/imu1.csv,paired_ratio,True,True
+multi users/user4/raw/imu1.csv,separate_medians,True,True
+multi users/user4/raw/imu2.csv,acc_q75,True,True
+multi users/user4/raw/imu2.csv,paired_ratio,False,False
+multi users/user4/raw/imu2.csv,separate_medians,False,False
+multi users/user4/raw/imu3.csv,acc_q75,True,True
+multi users/user4/raw/imu3.csv,paired_ratio,True,True
+multi users/user4/raw/imu3.csv,separate_medians,False,False
+multi users/user4/raw/imu4.csv,acc_q75,True,True
+multi users/user4/raw/imu4.csv,paired_ratio,True,True
+multi users/user4/raw/imu4.csv,separate_medians,True,True
+multi users/user4/raw/imu5.csv,acc_q75,True,True
+multi users/user4/raw/imu5.csv,paired_ratio,True,True
+multi users/user4/raw/imu5.csv,separate_medians,True,True
+multi users/user4/raw/imu7.csv,acc_q75,True,True
+multi users/user4/raw/imu7.csv,paired_ratio,False,False
+multi users/user4/raw/imu7.csv,separate_medians,False,False
+multi users/user4/raw/imu8.csv,acc_q75,True,True
+multi users/user4/raw/imu8.csv,paired_ratio,True,True
+multi users/user4/raw/imu8.csv,separate_medians,False,False
+multi users/user4/raw/imu9.csv,acc_q75,True,True
+multi users/user4/raw/imu9.csv,paired_ratio,True,True
+multi users/user4/raw/imu9.csv,separate_medians,True,True
+multi users/user5/raw/imu1.csv,acc_q75,False,False
+multi users/user5/raw/imu1.csv,paired_ratio,False,False
+multi users/user5/raw/imu1.csv,separate_medians,False,False
+multi users/user5/raw/imu10.csv,acc_q75,True,True
+multi users/user5/raw/imu10.csv,paired_ratio,True,True
+multi users/user5/raw/imu10.csv,separate_medians,True,True
+multi users/user5/raw/imu2.csv,acc_q75,True,True
+multi users/user5/raw/imu2.csv,paired_ratio,True,True
+multi users/user5/raw/imu2.csv,separate_medians,False,False
+multi users/user5/raw/imu3.csv,acc_q75,False,False
+multi users/user5/raw/imu3.csv,paired_ratio,False,False
+multi users/user5/raw/imu3.csv,separate_medians,False,False
+multi users/user5/raw/imu4.csv,acc_q75,True,True
+multi users/user5/raw/imu4.csv,paired_ratio,True,True
+multi users/user5/raw/imu4.csv,separate_medians,True,True
+multi users/user5/raw/imu6.csv,acc_q75,True,True
+multi users/user5/raw/imu6.csv,paired_ratio,True,True
+multi users/user5/raw/imu6.csv,separate_medians,True,True
+multi users/user5/raw/imu8.csv,acc_q75,True,True
+multi users/user5/raw/imu8.csv,paired_ratio,True,True
+multi users/user5/raw/imu8.csv,separate_medians,True,True
+multi users/user5/raw/imu9.csv,acc_q75,True,True
+multi users/user5/raw/imu9.csv,paired_ratio,True,True
+multi users/user5/raw/imu9.csv,separate_medians,True,True
+pocket/data1/raw/imu2.csv,acc_q75,False,False
+pocket/data1/raw/imu2.csv,paired_ratio,True,True
+pocket/data1/raw/imu2.csv,separate_medians,True,True
+pocket/data1/raw/imu3.csv,acc_q75,True,True
+pocket/data1/raw/imu3.csv,paired_ratio,True,True
+pocket/data1/raw/imu3.csv,separate_medians,True,True
+pocket/data1/raw/imu4.csv,acc_q75,True,True
+pocket/data1/raw/imu4.csv,paired_ratio,True,True
+pocket/data1/raw/imu4.csv,separate_medians,True,True
+pocket/data2/raw/imu1.csv,acc_q75,True,True
+pocket/data2/raw/imu1.csv,paired_ratio,True,True
+pocket/data2/raw/imu1.csv,separate_medians,True,True
+pocket/data2/raw/imu2.csv,acc_q75,True,True
+pocket/data2/raw/imu2.csv,paired_ratio,True,True
+pocket/data2/raw/imu2.csv,separate_medians,True,True
+pocket/data2/raw/imu3.csv,acc_q75,False,False
+pocket/data2/raw/imu3.csv,paired_ratio,True,True
+pocket/data2/raw/imu3.csv,separate_medians,True,True
+pocket/data2/raw/imu4.csv,acc_q75,True,True
+pocket/data2/raw/imu4.csv,paired_ratio,True,True
+pocket/data2/raw/imu4.csv,separate_medians,True,True
+pocket/data2/raw/imu5.csv,acc_q75,False,False
+pocket/data2/raw/imu5.csv,paired_ratio,True,True
+pocket/data2/raw/imu5.csv,separate_medians,True,True
+pocket/data2/raw/imu6.csv,acc_q75,True,True
+pocket/data2/raw/imu6.csv,paired_ratio,True,True
+pocket/data2/raw/imu6.csv,separate_medians,True,True
+slow walking/data1/raw/imu8.csv,acc_q75,False,False
+slow walking/data1/raw/imu8.csv,paired_ratio,True,True
+slow walking/data1/raw/imu8.csv,separate_medians,False,False
+trolley/data1/raw/imu1.csv,acc_q75,False,False
+trolley/data1/raw/imu1.csv,paired_ratio,False,False
+trolley/data1/raw/imu1.csv,separate_medians,False,False
+trolley/data1/raw/imu4.csv,acc_q75,False,False
+trolley/data1/raw/imu4.csv,paired_ratio,False,False
+trolley/data1/raw/imu4.csv,separate_medians,False,False
+trolley/data1/raw/imu6.csv,acc_q75,False,False
+trolley/data1/raw/imu6.csv,paired_ratio,False,False
+trolley/data1/raw/imu6.csv,separate_medians,False,False
+trolley/data1/raw/imu7.csv,acc_q75,False,False
+trolley/data1/raw/imu7.csv,paired_ratio,False,False
+trolley/data1/raw/imu7.csv,separate_medians,False,False
+trolley/data2/raw/imu1.csv,acc_q75,False,False
+trolley/data2/raw/imu1.csv,paired_ratio,False,False
+trolley/data2/raw/imu1.csv,separate_medians,False,False
+trolley/data2/raw/imu3.csv,acc_q75,False,False
+trolley/data2/raw/imu3.csv,paired_ratio,False,False
+trolley/data2/raw/imu3.csv,separate_medians,False,False
+trolley/data2/raw/imu4.csv,acc_q75,False,False
+trolley/data2/raw/imu4.csv,paired_ratio,False,False
+trolley/data2/raw/imu4.csv,separate_medians,False,False

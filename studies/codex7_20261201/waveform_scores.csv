@@ -1,0 +1,13 @@
+target,source,sensors,auto,g_auto,si_wrong,g_wrong
+HAR-PMD,UCI,acc,2000,847,80,540
+HAR-PMD,UCI,dual,2000,864,0,1
+HAR-PMD,all_other_corpora,acc,2000,921,217,79
+HAR-PMD,all_other_corpora,dual,2000,906,0,1
+OxIOD,UCI,acc,130,50,0,3
+OxIOD,UCI,dual,130,85,0,0
+OxIOD,all_other_corpora,acc,130,62,0,0
+OxIOD,all_other_corpora,dual,130,73,0,0
+RIDI,UCI,acc,80,40,0,0
+RIDI,UCI,dual,80,46,0,0
+RIDI,all_other_corpora,acc,80,32,0,0
+RIDI,all_other_corpora,dual,80,40,0,0

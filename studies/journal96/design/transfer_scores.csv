@@ -1,0 +1,17 @@
+dataset,scenario,method,windows,persons,macro_recall
+HHAR,other_dataset,count,2278,9,0.2884593502873073
+HHAR,other_dataset,fusion,2278,9,0.6546451580727503
+HHAR,other_dataset,generation,2278,9,0.331519664559303
+HHAR,other_dataset,inertial,2278,9,0.6533473429360318
+HHAR,same_dataset,count,2278,9,0.4408531948958187
+HHAR,same_dataset,fusion,2278,9,0.9058020398823948
+HHAR,same_dataset,generation,2278,9,0.49160560957420846
+HHAR,same_dataset,inertial,2278,9,0.9120886644485893
+WISDM,other_dataset,count,1836,51,0.3333333333333333
+WISDM,other_dataset,fusion,1836,51,0.6312636165577342
+WISDM,other_dataset,generation,1836,51,0.3453159041394335
+WISDM,other_dataset,inertial,1836,51,0.6383442265795207
+WISDM,same_dataset,count,1836,51,0.35239651416122003
+WISDM,same_dataset,fusion,1836,51,0.9128540305010894
+WISDM,same_dataset,generation,1836,51,0.3796296296296296
+WISDM,same_dataset,inertial,1836,51,0.9133986928104575
