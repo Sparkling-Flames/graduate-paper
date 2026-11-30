@@ -35,3 +35,6 @@ SHL 新库的 36 份文件来自 3 人、9 个人日、同日四个位置，全�
 ## 复算入口
 
 从仓库根目录使用 Python，三库分析读取既有公开数据缓存。先运行 [waveform.py](waveform.py) 训练单、双路模型并输出每条决定；[neighbours.py](neighbours.py) 用 UCI 形态近邻替代分类器；[native_queue.py](native_queue.py) 与 [native_review.py](native_review.py) 分别复算原生混合文件的自动判定和查阅优先级。SHL 数据按外库说明提取后，运行 [learned.py](external/learned.py) 复算冻结学习模型，再用 [ablate.py](ablate.py) 复算事后删特征结果。分布匹配、来源内例外排序与断点实验的命令均在对应阶段记录。
+
+## 后续实测
+[HAPT 自动换算到冻结分类器](downstream/README.md)记录 12 段录制、806 个窗口；[MotionSense 核验后时段](downstream/motionsense/README.md)记录单位恢复与识别收益分离的结果。关于能否在真实版本混用时胜过查数据字典，请先读[发布来源与腕表设置实验](release_audit/README.md)。这些是早期实验，真实同一交付内的混转事故仍缺文件级证据。

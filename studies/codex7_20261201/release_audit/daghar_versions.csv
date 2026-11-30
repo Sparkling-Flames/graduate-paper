@@ -1,0 +1,4 @@
+split,same_bytes,bytes_v1,bytes_v2
+train,True,50967658,50967658
+validation,True,5995903,5995903
+test,True,15203821,15203821
