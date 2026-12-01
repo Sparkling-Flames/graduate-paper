@@ -1,0 +1,21 @@
+{
+  "archive_sha256": "3df913b5e5a987d309596350385087737784c9d4b811389536eb3a9bcaf6f1d0",
+  "archive_bytes": 306636009,
+  "source_commit": "7f04fca",
+  "events": 802,
+  "people": {
+    "S1": 194,
+    "S2": 204,
+    "S3": 212,
+    "S4": 192
+  },
+  "fixtures": {
+    "dishwasher": 106,
+    "door1": 72,
+    "door2": 76,
+    "fridge": 256,
+    "lowerdrawer": 112,
+    "middledrawer": 88,
+    "topdrawer": 92
+  }
+}

@@ -1,0 +1,3 @@
+path,endpoint_distance_over_path,signed_area_xy,signed_area_xy_reversed,forward_reverse_pointwise_rms
+one_circle,3.8981782447624055e-17,3.1415719827794746,-3.141571982779475,0.8160886385685479
+symmetric_out_and_back,0.0,0.0,0.0,7.461780385233583e-17

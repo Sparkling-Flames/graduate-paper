@@ -1,0 +1,145 @@
+[
+  {
+    "person": "S07",
+    "video": "S07_Brownie_7150991-1431.avi",
+    "frames": 11370,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 1431,
+    "timestamps": 12801,
+    "consistent": true
+  },
+  {
+    "person": "S08",
+    "video": "S08_Brownie_7150991-935.avi",
+    "frames": 9847,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 935,
+    "timestamps": 10782,
+    "consistent": true
+  },
+  {
+    "person": "S09",
+    "video": "S09_Brownie_7150991-1653.avi",
+    "frames": 14026,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 1653,
+    "timestamps": 15679,
+    "consistent": true
+  },
+  {
+    "person": "S12",
+    "video": "S12_Brownie_7150991-1306.avi",
+    "frames": 15726,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 1306,
+    "timestamps": 17032,
+    "consistent": true
+  },
+  {
+    "person": "S13",
+    "video": "S13_Brownie_7150991-631.avi",
+    "frames": 20510,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 631,
+    "timestamps": 21141,
+    "consistent": true
+  },
+  {
+    "person": "S14",
+    "video": "S14_Brownie_7150991-1526.avi",
+    "frames": 12173,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 1526,
+    "timestamps": 13699,
+    "consistent": true
+  },
+  {
+    "person": "S16",
+    "video": "S16_Brownie_7150991-1431.avi",
+    "frames": 12536,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 1431,
+    "timestamps": 13967,
+    "consistent": true
+  },
+  {
+    "person": "S17",
+    "video": "S17_Brownie_7150991-1231.avi",
+    "frames": 14977,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 1231,
+    "timestamps": 16208,
+    "consistent": true
+  },
+  {
+    "person": "S18",
+    "video": "S18_Brownie_7150991-885.avi",
+    "frames": 13440,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 885,
+    "timestamps": 12219,
+    "consistent": false
+  },
+  {
+    "person": "S19",
+    "video": "S19_Brownie_7150991-848.avi",
+    "frames": 15755,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 848,
+    "timestamps": 16603,
+    "consistent": true
+  },
+  {
+    "person": "S20",
+    "video": "S20_Brownie_7150991-236.avi",
+    "frames": 10921,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 236,
+    "timestamps": 11157,
+    "consistent": true
+  },
+  {
+    "person": "S22",
+    "video": "S22_Brownie_7150991-921.avi",
+    "frames": 17703,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 921,
+    "timestamps": 18624,
+    "consistent": true
+  },
+  {
+    "person": "S24",
+    "video": "S24_Brownie_7150991-483.avi",
+    "frames": 12806,
+    "fps": 30.00030000300003,
+    "width": 800,
+    "height": 600,
+    "initial": 483,
+    "timestamps": 13289,
+    "consistent": true
+  }
+]

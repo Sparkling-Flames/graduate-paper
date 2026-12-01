@@ -1,11 +1,13 @@
-# 移动 IMU 去重力加速度的单位核验与复核
+# 期刊研究：移动 IMU 数据可靠性与相反动作迁移
 
-**期刊研究分支** · 本分支研究公开移动传感数据中的 g 与 m/s² 核验。本科知识蒸馏课题的排期、训练和交付分别见[毕业论文主分支](https://github.com/Sparkling-Flames/graduate-paper/tree/main)和[任务 #112](https://github.com/Sparkling-Flames/graduate-paper/issues/112)。
+**期刊研究分支** · 本分支保留单位核验与相反动作迁移两条独立研究线。本轮相反动作审查从 `7f04fca` 创建独立分支，不修改本科知识蒸馏的训练与交付；本科课题见[毕业论文主分支](https://github.com/Sparkling-Flames/graduate-paper/tree/main)和[任务 #112](https://github.com/Sparkling-Flames/graduate-paper/issues/112)。
 
 ## 实验与文档导航
 
 | 要回答的问题 | 阅读入口 |
 |---|---|
+| 少标注的相反动作生成值得继续吗？原先的失败解释能否复现和推翻？ | [独立审稿、低预算验证与第二厨房](studies/inverse_review_20261202/README.md) |
+| 四条公开传感数据关系的先导结果是什么？ | [原始发现与协议（保留原结论）](studies/journal_discovery_20261202/README.md) |
 | 同一批测试窗中，共享录制会改变单位处理的排名吗？完整多模态模型与普通归一化如何比较？ | [对 Pro 的独立复核与同人同活动配对实验](studies/imu_next/review_20261202/README.md) |
 | 真实导出查完来源后还剩多少文件？已发表的多模态分类器对单位和划分有多敏感？ | [新导出链与 15 类分类重放](studies/imu_next/README.md) |
 | 真实发布中单位在哪里丢失、是否已经影响下游特征？ | [同包双单位、下游特征重放与公开文件核验](studies/imu_intake_audit/README.md) |

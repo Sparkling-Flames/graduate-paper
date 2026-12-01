@@ -1,0 +1,14 @@
+Column: 1 MILLISEC
+Column: 64 InertialMeasurementUnit RLA accX; value = round(original_value / 9.8 * 1000), unit = milli g
+Column: 65 InertialMeasurementUnit RLA accY; value = round(original_value / 9.8 * 1000), unit = milli g
+Column: 66 InertialMeasurementUnit RLA accZ; value = round(original_value / 9.8 * 1000), unit = milli g
+Column: 67 InertialMeasurementUnit RLA gyroX; value = round(original_value * 1000), unit = unknown
+Column: 68 InertialMeasurementUnit RLA gyroY; value = round(original_value * 1000), unit = unknown
+Column: 69 InertialMeasurementUnit RLA gyroZ; value = round(original_value * 1000), unit = unknown
+Column: 90 InertialMeasurementUnit LLA accX; value = round(original_value / 9.8 * 1000), unit = milli g
+Column: 91 InertialMeasurementUnit LLA accY; value = round(original_value / 9.8 * 1000), unit = milli g
+Column: 92 InertialMeasurementUnit LLA accZ; value = round(original_value / 9.8 * 1000), unit = milli g
+Column: 93 InertialMeasurementUnit LLA gyroX; value = round(original_value * 1000), unit = unknown
+Column: 94 InertialMeasurementUnit LLA gyroY; value = round(original_value * 1000), unit = unknown
+Column: 95 InertialMeasurementUnit LLA gyroZ; value = round(original_value * 1000), unit = unknown
+Column: 250 ML_Both_Arms

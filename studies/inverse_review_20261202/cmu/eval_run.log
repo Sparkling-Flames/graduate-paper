@@ -1,0 +1,211 @@
+Coverage by pair, direction, common eligibility:
+pair    truth  common_eligible
+cap     0      False               1
+               True               11
+        1      False               1
+               True               12
+fridge  0      False               1
+               True               12
+        1      False               1
+               True               12
+All boundary-shift eligibility reasons:
+shift  reason
+-0.1   eligible                              47
+       inconsistent_video_timestamp_count     4
+ 0.0   eligible                              47
+       inconsistent_video_timestamp_count     4
+ 0.1   eligible                              47
+       inconsistent_video_timestamp_count     4
+Accepted people: S07,S08,S09,S12,S13,S14,S16,S17,S19,S20,S22,S24
+Primary nominal-boundary results:
+ shift   pair       family  source_direction budget  seed                       method  n  correct  accuracy
+   0.0    cap fixed_budget                 0   half    17                  linear_real 23       13  0.565217
+   0.0    cap fixed_budget                 0   half    17     prototype_real_gyromean6 23       13  0.565217
+   0.0    cap fixed_budget                 0   half    17        prototype_real_mean12 23       12  0.521739
+   0.0    cap fixed_budget                 0   half    17         prototype_real_phase 23       13  0.565217
+   0.0    cap fixed_budget                 0   half    17                tree_physical 23       15  0.652174
+   0.0    cap fixed_budget                 0   half    17                   tree_plain 23       16  0.695652
+   0.0    cap fixed_budget                 0   half    17                    tree_real 23       13  0.565217
+   0.0    cap fixed_budget                 0   half    29                  linear_real 23       13  0.565217
+   0.0    cap fixed_budget                 0   half    29     prototype_real_gyromean6 23       15  0.652174
+   0.0    cap fixed_budget                 0   half    29        prototype_real_mean12 23       10  0.434783
+   0.0    cap fixed_budget                 0   half    29         prototype_real_phase 23       13  0.565217
+   0.0    cap fixed_budget                 0   half    29                tree_physical 23       15  0.652174
+   0.0    cap fixed_budget                 0   half    29                   tree_plain 23       14  0.608696
+   0.0    cap fixed_budget                 0   half    29                    tree_real 23       10  0.434783
+   0.0    cap fixed_budget                 0   half    43                  linear_real 23       14  0.608696
+   0.0    cap fixed_budget                 0   half    43     prototype_real_gyromean6 23       16  0.695652
+   0.0    cap fixed_budget                 0   half    43        prototype_real_mean12 23       13  0.565217
+   0.0    cap fixed_budget                 0   half    43         prototype_real_phase 23       13  0.565217
+   0.0    cap fixed_budget                 0   half    43                tree_physical 23       14  0.608696
+   0.0    cap fixed_budget                 0   half    43                   tree_plain 23       17  0.739130
+   0.0    cap fixed_budget                 0   half    43                    tree_real 23       13  0.565217
+   0.0    cap fixed_budget                 0    two    17                  linear_real 23       14  0.608696
+   0.0    cap fixed_budget                 0    two    17     prototype_real_gyromean6 23       14  0.608696
+   0.0    cap fixed_budget                 0    two    17        prototype_real_mean12 23       12  0.521739
+   0.0    cap fixed_budget                 0    two    17         prototype_real_phase 23       13  0.565217
+   0.0    cap fixed_budget                 0    two    17                tree_physical 23       13  0.565217
+   0.0    cap fixed_budget                 0    two    17                   tree_plain 23       14  0.608696
+   0.0    cap fixed_budget                 0    two    17                    tree_real 23       11  0.478261
+   0.0    cap fixed_budget                 0    two    29                  linear_real 23       15  0.652174
+   0.0    cap fixed_budget                 0    two    29     prototype_real_gyromean6 23       14  0.608696
+   0.0    cap fixed_budget                 0    two    29        prototype_real_mean12 23       10  0.434783
+   0.0    cap fixed_budget                 0    two    29         prototype_real_phase 23       10  0.434783
+   0.0    cap fixed_budget                 0    two    29                tree_physical 23       15  0.652174
+   0.0    cap fixed_budget                 0    two    29                   tree_plain 23       11  0.478261
+   0.0    cap fixed_budget                 0    two    29                    tree_real 23       10  0.434783
+   0.0    cap fixed_budget                 0    two    43                  linear_real 23       14  0.608696
+   0.0    cap fixed_budget                 0    two    43     prototype_real_gyromean6 23       12  0.521739
+   0.0    cap fixed_budget                 0    two    43        prototype_real_mean12 23       13  0.565217
+   0.0    cap fixed_budget                 0    two    43         prototype_real_phase 23       13  0.565217
+   0.0    cap fixed_budget                 0    two    43                tree_physical 23       16  0.695652
+   0.0    cap fixed_budget                 0    two    43                   tree_plain 23       13  0.565217
+   0.0    cap fixed_budget                 0    two    43                    tree_real 23       11  0.478261
+   0.0    cap fixed_budget                 1   half    17                  linear_real 23       15  0.652174
+   0.0    cap fixed_budget                 1   half    17     prototype_real_gyromean6 23       18  0.782609
+   0.0    cap fixed_budget                 1   half    17        prototype_real_mean12 23       10  0.434783
+   0.0    cap fixed_budget                 1   half    17         prototype_real_phase 23       10  0.434783
+   0.0    cap fixed_budget                 1   half    17                tree_physical 23       16  0.695652
+   0.0    cap fixed_budget                 1   half    17                   tree_plain 23       19  0.826087
+   0.0    cap fixed_budget                 1   half    17                    tree_real 23        9  0.391304
+   0.0    cap fixed_budget                 1   half    29                  linear_real 23       14  0.608696
+   0.0    cap fixed_budget                 1   half    29     prototype_real_gyromean6 23       15  0.652174
+   0.0    cap fixed_budget                 1   half    29        prototype_real_mean12 23       11  0.478261
+   0.0    cap fixed_budget                 1   half    29         prototype_real_phase 23       13  0.565217
+   0.0    cap fixed_budget                 1   half    29                tree_physical 23       16  0.695652
+   0.0    cap fixed_budget                 1   half    29                   tree_plain 23       18  0.782609
+   0.0    cap fixed_budget                 1   half    29                    tree_real 23       13  0.565217
+   0.0    cap fixed_budget                 1   half    43                  linear_real 23       15  0.652174
+   0.0    cap fixed_budget                 1   half    43     prototype_real_gyromean6 23       13  0.565217
+   0.0    cap fixed_budget                 1   half    43        prototype_real_mean12 23       12  0.521739
+   0.0    cap fixed_budget                 1   half    43         prototype_real_phase 23       14  0.608696
+   0.0    cap fixed_budget                 1   half    43                tree_physical 23       15  0.652174
+   0.0    cap fixed_budget                 1   half    43                   tree_plain 23       11  0.478261
+   0.0    cap fixed_budget                 1   half    43                    tree_real 23       13  0.565217
+   0.0    cap fixed_budget                 1    two    17                  linear_real 23       16  0.695652
+   0.0    cap fixed_budget                 1    two    17     prototype_real_gyromean6 23       16  0.695652
+   0.0    cap fixed_budget                 1    two    17        prototype_real_mean12 23       11  0.478261
+   0.0    cap fixed_budget                 1    two    17         prototype_real_phase 23       12  0.521739
+   0.0    cap fixed_budget                 1    two    17                tree_physical 23       17  0.739130
+   0.0    cap fixed_budget                 1    two    17                   tree_plain 23       15  0.652174
+   0.0    cap fixed_budget                 1    two    17                    tree_real 23       12  0.521739
+   0.0    cap fixed_budget                 1    two    29                  linear_real 23       14  0.608696
+   0.0    cap fixed_budget                 1    two    29     prototype_real_gyromean6 23       15  0.652174
+   0.0    cap fixed_budget                 1    two    29        prototype_real_mean12 23       13  0.565217
+   0.0    cap fixed_budget                 1    two    29         prototype_real_phase 23       14  0.608696
+   0.0    cap fixed_budget                 1    two    29                tree_physical 23       17  0.739130
+   0.0    cap fixed_budget                 1    two    29                   tree_plain 23       12  0.521739
+   0.0    cap fixed_budget                 1    two    29                    tree_real 23       13  0.565217
+   0.0    cap fixed_budget                 1    two    43                  linear_real 23       15  0.652174
+   0.0    cap fixed_budget                 1    two    43     prototype_real_gyromean6 23       15  0.652174
+   0.0    cap fixed_budget                 1    two    43        prototype_real_mean12 23        9  0.391304
+   0.0    cap fixed_budget                 1    two    43         prototype_real_phase 23       11  0.478261
+   0.0    cap fixed_budget                 1    two    43                tree_physical 23       17  0.739130
+   0.0    cap fixed_budget                 1    two    43                   tree_plain 23       14  0.608696
+   0.0    cap fixed_budget                 1    two    43                    tree_real 23       13  0.565217
+   0.0    cap    full_real                -1   full    17                         tree 23       14  0.608696
+   0.0    cap  source_only                 0   zero    17 prototype_physical_gyromean6 23       13  0.565217
+   0.0    cap  source_only                 0   zero    17    prototype_physical_mean12 23       13  0.565217
+   0.0    cap  source_only                 0   zero    17                tree_physical 23       14  0.608696
+   0.0    cap  source_only                 0   zero    17                   tree_plain 23       10  0.434783
+   0.0    cap  source_only                 0   zero    17               tree_sign_only 23       15  0.652174
+   0.0    cap  source_only                 1   zero    17 prototype_physical_gyromean6 23       15  0.652174
+   0.0    cap  source_only                 1   zero    17    prototype_physical_mean12 23       15  0.652174
+   0.0    cap  source_only                 1   zero    17                tree_physical 23       16  0.695652
+   0.0    cap  source_only                 1   zero    17                   tree_plain 23       15  0.652174
+   0.0    cap  source_only                 1   zero    17               tree_sign_only 23       18  0.782609
+   0.0 fridge fixed_budget                 0   half    17                  linear_real 24       23  0.958333
+   0.0 fridge fixed_budget                 0   half    17     prototype_real_gyromean6 24       23  0.958333
+   0.0 fridge fixed_budget                 0   half    17        prototype_real_mean12 24       20  0.833333
+   0.0 fridge fixed_budget                 0   half    17         prototype_real_phase 24       21  0.875000
+   0.0 fridge fixed_budget                 0   half    17                tree_physical 24       21  0.875000
+   0.0 fridge fixed_budget                 0   half    17                   tree_plain 24       18  0.750000
+   0.0 fridge fixed_budget                 0   half    17                    tree_real 24       21  0.875000
+   0.0 fridge fixed_budget                 0   half    29                  linear_real 24       21  0.875000
+   0.0 fridge fixed_budget                 0   half    29     prototype_real_gyromean6 24       23  0.958333
+   0.0 fridge fixed_budget                 0   half    29        prototype_real_mean12 24       19  0.791667
+   0.0 fridge fixed_budget                 0   half    29         prototype_real_phase 24       20  0.833333
+   0.0 fridge fixed_budget                 0   half    29                tree_physical 24       21  0.875000
+   0.0 fridge fixed_budget                 0   half    29                   tree_plain 24       15  0.625000
+   0.0 fridge fixed_budget                 0   half    29                    tree_real 24       20  0.833333
+   0.0 fridge fixed_budget                 0   half    43                  linear_real 24       19  0.791667
+   0.0 fridge fixed_budget                 0   half    43     prototype_real_gyromean6 24       22  0.916667
+   0.0 fridge fixed_budget                 0   half    43        prototype_real_mean12 24       18  0.750000
+   0.0 fridge fixed_budget                 0   half    43         prototype_real_phase 24       18  0.750000
+   0.0 fridge fixed_budget                 0   half    43                tree_physical 24       22  0.916667
+   0.0 fridge fixed_budget                 0   half    43                   tree_plain 24       20  0.833333
+   0.0 fridge fixed_budget                 0   half    43                    tree_real 24       21  0.875000
+   0.0 fridge fixed_budget                 0    two    17                  linear_real 24       23  0.958333
+   0.0 fridge fixed_budget                 0    two    17     prototype_real_gyromean6 24       23  0.958333
+   0.0 fridge fixed_budget                 0    two    17        prototype_real_mean12 24       20  0.833333
+   0.0 fridge fixed_budget                 0    two    17         prototype_real_phase 24       20  0.833333
+   0.0 fridge fixed_budget                 0    two    17                tree_physical 24       22  0.916667
+   0.0 fridge fixed_budget                 0    two    17                   tree_plain 24       18  0.750000
+   0.0 fridge fixed_budget                 0    two    17                    tree_real 24       15  0.625000
+   0.0 fridge fixed_budget                 0    two    29                  linear_real 24       19  0.791667
+   0.0 fridge fixed_budget                 0    two    29     prototype_real_gyromean6 24       22  0.916667
+   0.0 fridge fixed_budget                 0    two    29        prototype_real_mean12 24       16  0.666667
+   0.0 fridge fixed_budget                 0    two    29         prototype_real_phase 24       16  0.666667
+   0.0 fridge fixed_budget                 0    two    29                tree_physical 24       22  0.916667
+   0.0 fridge fixed_budget                 0    two    29                   tree_plain 24       17  0.708333
+   0.0 fridge fixed_budget                 0    two    29                    tree_real 24       15  0.625000
+   0.0 fridge fixed_budget                 0    two    43                  linear_real 24       20  0.833333
+   0.0 fridge fixed_budget                 0    two    43     prototype_real_gyromean6 24       22  0.916667
+   0.0 fridge fixed_budget                 0    two    43        prototype_real_mean12 24       19  0.791667
+   0.0 fridge fixed_budget                 0    two    43         prototype_real_phase 24       19  0.791667
+   0.0 fridge fixed_budget                 0    two    43                tree_physical 24       22  0.916667
+   0.0 fridge fixed_budget                 0    two    43                   tree_plain 24       16  0.666667
+   0.0 fridge fixed_budget                 0    two    43                    tree_real 24       17  0.708333
+   0.0 fridge fixed_budget                 1   half    17                  linear_real 24       19  0.791667
+   0.0 fridge fixed_budget                 1   half    17     prototype_real_gyromean6 24       23  0.958333
+   0.0 fridge fixed_budget                 1   half    17        prototype_real_mean12 24       18  0.750000
+   0.0 fridge fixed_budget                 1   half    17         prototype_real_phase 24       19  0.791667
+   0.0 fridge fixed_budget                 1   half    17                tree_physical 24       22  0.916667
+   0.0 fridge fixed_budget                 1   half    17                   tree_plain 24       18  0.750000
+   0.0 fridge fixed_budget                 1   half    17                    tree_real 24       20  0.833333
+   0.0 fridge fixed_budget                 1   half    29                  linear_real 24       20  0.833333
+   0.0 fridge fixed_budget                 1   half    29     prototype_real_gyromean6 24       23  0.958333
+   0.0 fridge fixed_budget                 1   half    29        prototype_real_mean12 24       20  0.833333
+   0.0 fridge fixed_budget                 1   half    29         prototype_real_phase 24       20  0.833333
+   0.0 fridge fixed_budget                 1   half    29                tree_physical 24       21  0.875000
+   0.0 fridge fixed_budget                 1   half    29                   tree_plain 24       21  0.875000
+   0.0 fridge fixed_budget                 1   half    29                    tree_real 24       21  0.875000
+   0.0 fridge fixed_budget                 1   half    43                  linear_real 24       23  0.958333
+   0.0 fridge fixed_budget                 1   half    43     prototype_real_gyromean6 24       23  0.958333
+   0.0 fridge fixed_budget                 1   half    43        prototype_real_mean12 24       22  0.916667
+   0.0 fridge fixed_budget                 1   half    43         prototype_real_phase 24       21  0.875000
+   0.0 fridge fixed_budget                 1   half    43                tree_physical 24       22  0.916667
+   0.0 fridge fixed_budget                 1   half    43                   tree_plain 24       17  0.708333
+   0.0 fridge fixed_budget                 1   half    43                    tree_real 24       22  0.916667
+   0.0 fridge fixed_budget                 1    two    17                  linear_real 24       20  0.833333
+   0.0 fridge fixed_budget                 1    two    17     prototype_real_gyromean6 24       23  0.958333
+   0.0 fridge fixed_budget                 1    two    17        prototype_real_mean12 24       22  0.916667
+   0.0 fridge fixed_budget                 1    two    17         prototype_real_phase 24       20  0.833333
+   0.0 fridge fixed_budget                 1    two    17                tree_physical 24       22  0.916667
+   0.0 fridge fixed_budget                 1    two    17                   tree_plain 24       15  0.625000
+   0.0 fridge fixed_budget                 1    two    17                    tree_real 24       11  0.458333
+   0.0 fridge fixed_budget                 1    two    29                  linear_real 24       19  0.791667
+   0.0 fridge fixed_budget                 1    two    29     prototype_real_gyromean6 24       23  0.958333
+   0.0 fridge fixed_budget                 1    two    29        prototype_real_mean12 24       17  0.708333
+   0.0 fridge fixed_budget                 1    two    29         prototype_real_phase 24       17  0.708333
+   0.0 fridge fixed_budget                 1    two    29                tree_physical 24       22  0.916667
+   0.0 fridge fixed_budget                 1    two    29                   tree_plain 24       17  0.708333
+   0.0 fridge fixed_budget                 1    two    29                    tree_real 24       13  0.541667
+   0.0 fridge fixed_budget                 1    two    43                  linear_real 24       21  0.875000
+   0.0 fridge fixed_budget                 1    two    43     prototype_real_gyromean6 24       23  0.958333
+   0.0 fridge fixed_budget                 1    two    43        prototype_real_mean12 24       21  0.875000
+   0.0 fridge fixed_budget                 1    two    43         prototype_real_phase 24       20  0.833333
+   0.0 fridge fixed_budget                 1    two    43                tree_physical 24       21  0.875000
+   0.0 fridge fixed_budget                 1    two    43                   tree_plain 24       18  0.750000
+   0.0 fridge fixed_budget                 1    two    43                    tree_real 24       14  0.583333
+   0.0 fridge    full_real                -1   full    17                         tree 24       22  0.916667
+   0.0 fridge  source_only                 0   zero    17 prototype_physical_gyromean6 24       21  0.875000
+   0.0 fridge  source_only                 0   zero    17    prototype_physical_mean12 24       21  0.875000
+   0.0 fridge  source_only                 0   zero    17                tree_physical 24       19  0.791667
+   0.0 fridge  source_only                 0   zero    17                   tree_plain 24       15  0.625000
+   0.0 fridge  source_only                 0   zero    17               tree_sign_only 24       20  0.833333
+   0.0 fridge  source_only                 1   zero    17 prototype_physical_gyromean6 24       21  0.875000
+   0.0 fridge  source_only                 1   zero    17    prototype_physical_mean12 24       21  0.875000
+   0.0 fridge  source_only                 1   zero    17                tree_physical 24       19  0.791667
+   0.0 fridge  source_only                 1   zero    17                   tree_plain 24       14  0.583333
+   0.0 fridge  source_only                 1   zero    17               tree_sign_only 24       19  0.791667

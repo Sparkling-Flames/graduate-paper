@@ -1,0 +1,2308 @@
+{
+  "baseline_commit": "7f04fca",
+  "date": "2026-12-02",
+  "official_annotations": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/",
+  "official_index": "http://kitchen.cs.cmu.edu/main.php?recipefilter=Brownie",
+  "sessions": [
+    {
+      "person": "S07",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S07_Brownie_3DMGX1.zip",
+          "archive_bytes": 29119980,
+          "name": "2794_01-30_16_30_49-time.txt",
+          "offset": 0,
+          "size": 5829153,
+          "compressed": 5829153,
+          "method": 0,
+          "crc": 1668700586,
+          "sha256": "1d9abdac022e37f6298f0b5cdb9cccd0cec95bbb46f59233898f8464dbd8b160"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S07_Brownie_3DMGX1.zip",
+          "archive_bytes": 29119980,
+          "name": "3337_01-30_16_30_49-time.txt",
+          "offset": 23308255,
+          "size": 5811275,
+          "compressed": 5811275,
+          "method": 0,
+          "crc": 1732798376,
+          "sha256": "488f321f05e24e08f7249b76dbc32586380ef01b8fcc861d79a1abdcbd55a603"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S07_Brownie_Video.zip",
+          "archive_bytes": 110059281,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 106845995,
+          "size": 680148,
+          "compressed": 680148,
+          "method": 0,
+          "crc": 1440304345,
+          "sha256": "117d1d35e85b5fc4394834ee2ba6e55622c2c34a18099935d5f9d0a0a49f953e"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "2794_01-30_16_30_49-time.txt",
+          "offset": 0,
+          "size": 5829153,
+          "compressed": 5829153,
+          "method": 0,
+          "crc": 1668700586
+        },
+        {
+          "name": "2795_01-30_16_30_49-time.txt",
+          "offset": 5829211,
+          "size": 5872199,
+          "compressed": 5872199,
+          "method": 0,
+          "crc": 3805138386
+        },
+        {
+          "name": "2796_01-30_16_30_49-time.txt",
+          "offset": 11701468,
+          "size": 5773659,
+          "compressed": 5773659,
+          "method": 0,
+          "crc": 3318455966
+        },
+        {
+          "name": "3261_01-30_16_30_49-time.txt",
+          "offset": 17475185,
+          "size": 5833012,
+          "compressed": 5833012,
+          "method": 0,
+          "crc": 2638973292
+        },
+        {
+          "name": "3337_01-30_16_30_49-time.txt",
+          "offset": 23308255,
+          "size": 5811275,
+          "compressed": 5811275,
+          "method": 0,
+          "crc": 1732798376
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S07_Brownie_6510211-1103.avi",
+          "offset": 0,
+          "size": 4759318,
+          "compressed": 4759318,
+          "method": 0,
+          "crc": 4278168662
+        },
+        {
+          "name": "S07_Brownie_7150991-1431.avi",
+          "offset": 4759376,
+          "size": 51119684,
+          "compressed": 51119684,
+          "method": 0,
+          "crc": 1102766368
+        },
+        {
+          "name": "S07_Brownie_7151020-1103.avi",
+          "offset": 55879118,
+          "size": 11895730,
+          "compressed": 11895730,
+          "method": 0,
+          "crc": 907111477
+        },
+        {
+          "name": "S07_Brownie_7151062-1103.avi",
+          "offset": 67774906,
+          "size": 23388018,
+          "compressed": 23388018,
+          "method": 0,
+          "crc": 2370918168
+        },
+        {
+          "name": "S07_Brownie_8421130-2374.avi",
+          "offset": 91162982,
+          "size": 15054332,
+          "compressed": 15054332,
+          "method": 0,
+          "crc": 1160827511
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 106217372,
+          "size": 628566,
+          "compressed": 628566,
+          "method": 0,
+          "crc": 3886417513
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 106845995,
+          "size": 680148,
+          "compressed": 680148,
+          "method": 0,
+          "crc": 1440304345
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 107526200,
+          "size": 628548,
+          "compressed": 628548,
+          "method": 0,
+          "crc": 1529900792
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 108154805,
+          "size": 628572,
+          "compressed": 628572,
+          "method": 0,
+          "crc": 4173724639
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 108783434,
+          "size": 1275033,
+          "compressed": 1275033,
+          "method": 0,
+          "crc": 1783094453
+        }
+      ]
+    },
+    {
+      "person": "S08",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S08_Brownie_3DMGX1.zip",
+          "archive_bytes": 25439778,
+          "name": "2794_02-02_11_16_30-time.txt",
+          "offset": 0,
+          "size": 5108569,
+          "compressed": 5108569,
+          "method": 0,
+          "crc": 516480724,
+          "sha256": "6d83e93718d7d99df800ad1e09e46525e9bbbcf426ef502f4d788bbbb4a25dd7"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S08_Brownie_3DMGX1.zip",
+          "archive_bytes": 25439778,
+          "name": "3337_02-02_11_16_30-time.txt",
+          "offset": 20350010,
+          "size": 5089318,
+          "compressed": 5089318,
+          "method": 0,
+          "crc": 3940694476,
+          "sha256": "6535d85fc3339135aa50a68c0857bf8c89d92429c45ba307092767b6489c7f91"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S08_Brownie_Video.zip",
+          "archive_bytes": 109678881,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 107016821,
+          "size": 571122,
+          "compressed": 571122,
+          "method": 0,
+          "crc": 2636407472,
+          "sha256": "136ee0953fc2d6738e4b8cc4337358c99f46bf9f5fa5cec5f0b525a103d2eebe"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "2794_02-02_11_16_30-time.txt",
+          "offset": 0,
+          "size": 5108569,
+          "compressed": 5108569,
+          "method": 0,
+          "crc": 516480724
+        },
+        {
+          "name": "2795_02-02_11_16_30-time.txt",
+          "offset": 5108627,
+          "size": 5125644,
+          "compressed": 5125644,
+          "method": 0,
+          "crc": 2781523284
+        },
+        {
+          "name": "2796_02-02_11_16_30-time.txt",
+          "offset": 10234329,
+          "size": 5030426,
+          "compressed": 5030426,
+          "method": 0,
+          "crc": 2599208924
+        },
+        {
+          "name": "3261_02-02_11_16_30-time.txt",
+          "offset": 15264813,
+          "size": 5085139,
+          "compressed": 5085139,
+          "method": 0,
+          "crc": 3871488
+        },
+        {
+          "name": "3337_02-02_11_16_30-time.txt",
+          "offset": 20350010,
+          "size": 5089318,
+          "compressed": 5089318,
+          "method": 0,
+          "crc": 3940694476
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S08_Brownie_6510211-341.avi",
+          "offset": 0,
+          "size": 4458470,
+          "compressed": 4458470,
+          "method": 0,
+          "crc": 3155916954
+        },
+        {
+          "name": "S08_Brownie_7150991-935.avi",
+          "offset": 4458527,
+          "size": 53031166,
+          "compressed": 53031166,
+          "method": 0,
+          "crc": 378457079
+        },
+        {
+          "name": "S08_Brownie_7151020-341.avi",
+          "offset": 57489750,
+          "size": 11206480,
+          "compressed": 11206480,
+          "method": 0,
+          "crc": 3758310054
+        },
+        {
+          "name": "S08_Brownie_7151062-341.avi",
+          "offset": 68696287,
+          "size": 23422596,
+          "compressed": 23422596,
+          "method": 0,
+          "crc": 639868208
+        },
+        {
+          "name": "S08_Brownie_8421130-1125.avi",
+          "offset": 92118940,
+          "size": 14383268,
+          "compressed": 14383268,
+          "method": 0,
+          "crc": 1521340326
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 106502266,
+          "size": 514498,
+          "compressed": 514498,
+          "method": 0,
+          "crc": 3298452339
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 107016821,
+          "size": 571122,
+          "compressed": 571122,
+          "method": 0,
+          "crc": 2636407472
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 107588000,
+          "size": 514522,
+          "compressed": 514522,
+          "method": 0,
+          "crc": 2693173361
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 108102579,
+          "size": 514704,
+          "compressed": 514704,
+          "method": 0,
+          "crc": 1234482660
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 108617340,
+          "size": 1060731,
+          "compressed": 1060731,
+          "method": 0,
+          "crc": 209975722
+        }
+      ]
+    },
+    {
+      "person": "S09",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S09_Brownie_3DMGX1.zip",
+          "archive_bytes": 36115157,
+          "name": "2794_02-02_16_48_33-time.txt",
+          "offset": 0,
+          "size": 7229781,
+          "compressed": 7229781,
+          "method": 0,
+          "crc": 3069594067,
+          "sha256": "9f4ca22777469a5579d143c3d8293060c57b07c1e040d9b3e72ca2ba358473df"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S09_Brownie_3DMGX1.zip",
+          "archive_bytes": 36115157,
+          "name": "3337_02-02_16_48_33-time.txt",
+          "offset": 28905547,
+          "size": 7209160,
+          "compressed": 7209160,
+          "method": 0,
+          "crc": 2020189174,
+          "sha256": "2ea56bda6adec7a14ecff215e24e6e98eb2a06b85cc1f8c50fe3e0d44ab07222"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S09_Brownie_Video.zip",
+          "archive_bytes": 138628153,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 134925004,
+          "size": 835560,
+          "compressed": 835560,
+          "method": 0,
+          "crc": 245745502,
+          "sha256": "694477aa9ee40465ca036bae472e8485e3c844b70c6a914f1d7de7c43f449344"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "2794_02-02_16_48_33-time.txt",
+          "offset": 0,
+          "size": 7229781,
+          "compressed": 7229781,
+          "method": 0,
+          "crc": 3069594067
+        },
+        {
+          "name": "2795_02-02_16_48_33-time.txt",
+          "offset": 7229839,
+          "size": 7240178,
+          "compressed": 7240178,
+          "method": 0,
+          "crc": 1120138365
+        },
+        {
+          "name": "2796_02-02_16_48_33-time.txt",
+          "offset": 14470075,
+          "size": 7160863,
+          "compressed": 7160863,
+          "method": 0,
+          "crc": 2658472129
+        },
+        {
+          "name": "3261_02-02_16_48_33-time.txt",
+          "offset": 21630996,
+          "size": 7274493,
+          "compressed": 7274493,
+          "method": 0,
+          "crc": 38258698
+        },
+        {
+          "name": "3337_02-02_16_48_33-time.txt",
+          "offset": 28905547,
+          "size": 7209160,
+          "compressed": 7209160,
+          "method": 0,
+          "crc": 2020189174
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S09_Brownie_6510211-0.avi",
+          "offset": 0,
+          "size": 4833638,
+          "compressed": 4833638,
+          "method": 0,
+          "crc": 2664396023
+        },
+        {
+          "name": "S09_Brownie_7150991-1653.avi",
+          "offset": 4833693,
+          "size": 65567966,
+          "compressed": 65567966,
+          "method": 0,
+          "crc": 1838586030
+        },
+        {
+          "name": "S09_Brownie_7151020-0.avi",
+          "offset": 70401717,
+          "size": 12766084,
+          "compressed": 12766084,
+          "method": 0,
+          "crc": 2567383120
+        },
+        {
+          "name": "S09_Brownie_7151062-0.avi",
+          "offset": 83167856,
+          "size": 31175890,
+          "compressed": 31175890,
+          "method": 0,
+          "crc": 1756709596
+        },
+        {
+          "name": "S09_Brownie_8421130-1499.avi",
+          "offset": 114343801,
+          "size": 19918238,
+          "compressed": 19918238,
+          "method": 0,
+          "crc": 1135387466
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 134262097,
+          "size": 662850,
+          "compressed": 662850,
+          "method": 0,
+          "crc": 1174114175
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 134925004,
+          "size": 835560,
+          "compressed": 835560,
+          "method": 0,
+          "crc": 245745502
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 135760621,
+          "size": 662846,
+          "compressed": 662846,
+          "method": 0,
+          "crc": 1237479911
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 136423524,
+          "size": 662862,
+          "compressed": 662862,
+          "method": 0,
+          "crc": 300152290
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 137086443,
+          "size": 1540905,
+          "compressed": 1540905,
+          "method": 0,
+          "crc": 3687575572
+        }
+      ]
+    },
+    {
+      "person": "S12",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S12_Brownie_3DMGX1.zip",
+          "archive_bytes": 10897254,
+          "name": "2794_02-04_11_08_31-time-synch.txt",
+          "offset": 0,
+          "size": 7913024,
+          "compressed": 2346391,
+          "method": 8,
+          "crc": 3237042806,
+          "sha256": "1228f285e3d9107a14586f5f4ae2e04af7c4025c5c3bd924ebd5979cc7c8b43a"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S12_Brownie_3DMGX1.zip",
+          "archive_bytes": 10897254,
+          "name": "3337_02-04_11_08_31-time-synch.txt",
+          "offset": 8311815,
+          "size": 7874064,
+          "compressed": 2584867,
+          "method": 8,
+          "crc": 518357033,
+          "sha256": "328a05d7146ee7d8d30810274b03a713176d267b703f7b65bbd418cf1c0e1cae"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S12_Brownie_Video.zip",
+          "archive_bytes": 140744811,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 140039329,
+          "size": 908622,
+          "compressed": 124529,
+          "method": 8,
+          "crc": 3337889609,
+          "sha256": "a0518567c534b1c81cde5e74d38e6f1de4d29cd9120956957743146451f364a1"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "2794_02-04_11_08_31-time-synch.txt",
+          "offset": 0,
+          "size": 7913024,
+          "compressed": 2346391,
+          "method": 8,
+          "crc": 3237042806
+        },
+        {
+          "name": "2795_02-04_11_08_31-time-synch.txt",
+          "offset": 2346476,
+          "size": 7960225,
+          "compressed": 2030421,
+          "method": 8,
+          "crc": 1130333736
+        },
+        {
+          "name": "2796_02-04_11_08_31-time-synch.txt",
+          "offset": 4376982,
+          "size": 7801985,
+          "compressed": 2001371,
+          "method": 8,
+          "crc": 26778049
+        },
+        {
+          "name": "3261_02-04_11_08_31-time-synch.txt",
+          "offset": 6378438,
+          "size": 7941222,
+          "compressed": 1933292,
+          "method": 8,
+          "crc": 2047626424
+        },
+        {
+          "name": "3337_02-04_11_08_31-time-synch.txt",
+          "offset": 8311815,
+          "size": 7874064,
+          "compressed": 2584867,
+          "method": 8,
+          "crc": 518357033
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S12_Brownie_6510211-537.avi",
+          "offset": 0,
+          "size": 7001438,
+          "compressed": 6672571,
+          "method": 8,
+          "crc": 2529567944
+        },
+        {
+          "name": "S12_Brownie_7150991-1306.avi",
+          "offset": 6672649,
+          "size": 62387436,
+          "compressed": 62205573,
+          "method": 8,
+          "crc": 1847679955
+        },
+        {
+          "name": "S12_Brownie_7151020-537.avi",
+          "offset": 68878301,
+          "size": 16062204,
+          "compressed": 15767885,
+          "method": 8,
+          "crc": 2344504497
+        },
+        {
+          "name": "S12_Brownie_7151062-537.avi",
+          "offset": 84646264,
+          "size": 38905552,
+          "compressed": 38680291,
+          "method": 8,
+          "crc": 1117228582
+        },
+        {
+          "name": "S12_Brownie_8421130-1202.avi",
+          "offset": 123326633,
+          "size": 17213024,
+          "compressed": 16594004,
+          "method": 8,
+          "crc": 2236969103
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 139920716,
+          "size": 864219,
+          "compressed": 118535,
+          "method": 8,
+          "crc": 3465245543
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 140039329,
+          "size": 908622,
+          "compressed": 124529,
+          "method": 8,
+          "crc": 3337889609
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 140163936,
+          "size": 864204,
+          "compressed": 118483,
+          "method": 8,
+          "crc": 3655087167
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 140282497,
+          "size": 864231,
+          "compressed": 118422,
+          "method": 8,
+          "crc": 2408880877
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 140400997,
+          "size": 1744935,
+          "compressed": 241571,
+          "method": 8,
+          "crc": 1141869808
+        },
+        {
+          "name": "AccX.txt",
+          "offset": 140642646,
+          "size": 113567,
+          "compressed": 24409,
+          "method": 8,
+          "crc": 751244892
+        },
+        {
+          "name": "AccY.txt",
+          "offset": 140667114,
+          "size": 120053,
+          "compressed": 29091,
+          "method": 8,
+          "crc": 4110012092
+        },
+        {
+          "name": "AccZ.txt",
+          "offset": 140696264,
+          "size": 118453,
+          "compressed": 26410,
+          "method": 8,
+          "crc": 2009412055
+        },
+        {
+          "name": "Activity.txt",
+          "offset": 140722733,
+          "size": 0,
+          "compressed": 0,
+          "method": 0,
+          "crc": 0
+        },
+        {
+          "name": "Ann.txt",
+          "offset": 140722796,
+          "size": 0,
+          "compressed": 0,
+          "method": 0,
+          "crc": 0
+        },
+        {
+          "name": "Audio.txt",
+          "offset": 140722854,
+          "size": 0,
+          "compressed": 0,
+          "method": 0,
+          "crc": 0
+        },
+        {
+          "name": "Light.txt",
+          "offset": 140722914,
+          "size": 174008,
+          "compressed": 17534,
+          "method": 8,
+          "crc": 1856574483
+        },
+        {
+          "name": "LightHF.txt",
+          "offset": 140740508,
+          "size": 0,
+          "compressed": 0,
+          "method": 0,
+          "crc": 0
+        },
+        {
+          "name": "logfile.txt",
+          "offset": 140740570,
+          "size": 15396,
+          "compressed": 2427,
+          "method": 8,
+          "crc": 2204471763
+        },
+        {
+          "name": "Temp.txt",
+          "offset": 140743059,
+          "size": 0,
+          "compressed": 0,
+          "method": 0,
+          "crc": 0
+        },
+        {
+          "name": "Volts.txt",
+          "offset": 140743118,
+          "size": 0,
+          "compressed": 0,
+          "method": 0,
+          "crc": 0
+        }
+      ]
+    },
+    {
+      "person": "S13",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S13_Brownie_3DMGX1.zip",
+          "archive_bytes": 14498181,
+          "name": "2794_02-06_12_01_26-time-synch.txt",
+          "offset": 3375144,
+          "size": 9964604,
+          "compressed": 3085917,
+          "method": 8,
+          "crc": 2176718044,
+          "sha256": "950e2847b254d1f33dd19740c05b8bd054c517df3652928936e1ef9733237a2c"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S13_Brownie_3DMGX1.zip",
+          "archive_bytes": 14498181,
+          "name": "3337_02-06_12_01_26-time-synch.txt",
+          "offset": 0,
+          "size": 9928938,
+          "compressed": 3375080,
+          "method": 8,
+          "crc": 3094006503,
+          "sha256": "6a604b97a2db4c2dcaa7b9965908fe0d04cbc9a00755d76cf01cec623a6076ac"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S13_Brownie_Video.zip",
+          "archive_bytes": 207401038,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 81668838,
+          "size": 1130508,
+          "compressed": 154142,
+          "method": 8,
+          "crc": 2708102572,
+          "sha256": "2a186cd377d28a3fadc628d1250bf88bc0a1bbfdfdf05de83c11e3ac01c84a77"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "3337_02-06_12_01_26-time-synch.txt",
+          "offset": 0,
+          "size": 9928938,
+          "compressed": 3375080,
+          "method": 8,
+          "crc": 3094006503
+        },
+        {
+          "name": "2794_02-06_12_01_26-time-synch.txt",
+          "offset": 3375144,
+          "size": 9964604,
+          "compressed": 3085917,
+          "method": 8,
+          "crc": 2176718044
+        },
+        {
+          "name": "2795_02-06_12_01_26-time-synch.txt",
+          "offset": 6461125,
+          "size": 9944563,
+          "compressed": 2806118,
+          "method": 8,
+          "crc": 199346256
+        },
+        {
+          "name": "2796_02-06_12_01_26-time-synch.txt",
+          "offset": 9267307,
+          "size": 9819679,
+          "compressed": 2638596,
+          "method": 8,
+          "crc": 3104004065
+        },
+        {
+          "name": "3261_02-06_12_01_26-time-synch.txt",
+          "offset": 11905967,
+          "size": 9969049,
+          "compressed": 2591728,
+          "method": 8,
+          "crc": 691963945
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S13_Brownie_7151062-481.avi",
+          "offset": 0,
+          "size": 54722290,
+          "compressed": 54428028,
+          "method": 8,
+          "crc": 391760985
+        },
+        {
+          "name": "S13_Brownie_8421130-1099.avi",
+          "offset": 54428085,
+          "size": 27882718,
+          "compressed": 27086297,
+          "method": 8,
+          "crc": 544767637
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 81514440,
+          "size": 1131042,
+          "compressed": 154341,
+          "method": 8,
+          "crc": 647354367
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 81668838,
+          "size": 1130508,
+          "compressed": 154142,
+          "method": 8,
+          "crc": 2708102572
+        },
+        {
+          "name": "STime7150996-time-synch.txt",
+          "offset": 81823037,
+          "size": 1130956,
+          "compressed": 154312,
+          "method": 8,
+          "crc": 3492779613
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 81977406,
+          "size": 1131018,
+          "compressed": 154433,
+          "method": 8,
+          "crc": 2640461342
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 82131896,
+          "size": 1131048,
+          "compressed": 154263,
+          "method": 8,
+          "crc": 3671094420
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 82286216,
+          "size": 2273046,
+          "compressed": 311460,
+          "method": 8,
+          "crc": 3766698873
+        },
+        {
+          "name": "S13_Brownie_6510211-481.avi",
+          "offset": 82597733,
+          "size": 11018138,
+          "compressed": 10598281,
+          "method": 8,
+          "crc": 2874648674
+        },
+        {
+          "name": "S13_Brownie_7150991-631.avi",
+          "offset": 93196071,
+          "size": 104195424,
+          "compressed": 103986663,
+          "method": 8,
+          "crc": 2767065039
+        },
+        {
+          "name": "S13_Brownie_7151020-481.avi",
+          "offset": 197182791,
+          "size": 12861078,
+          "compressed": 10217364,
+          "method": 8,
+          "crc": 2703765442
+        }
+      ]
+    },
+    {
+      "person": "S14",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S14_Brownie_3DMGX1.zip",
+          "archive_bytes": 31757921,
+          "name": "2794_02-06_17_10_24-time.txt",
+          "offset": 0,
+          "size": 6352066,
+          "compressed": 6352066,
+          "method": 0,
+          "crc": 3224274493,
+          "sha256": "e9d815a546d81b7448e9c18a4fb115efcbfbfe616e4c102d3f20947c4cb1a4a0"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S14_Brownie_3DMGX1.zip",
+          "archive_bytes": 31757921,
+          "name": "3337_02-06_17_10_24-time.txt",
+          "offset": 25418961,
+          "size": 6338510,
+          "compressed": 6338510,
+          "method": 0,
+          "crc": 116036704,
+          "sha256": "1b37ce23e2e0df1fcf1492371cb15140aaa1a86bf092d3e9bad1439428e62400"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S14_Brownie_Video.zip",
+          "archive_bytes": 115298677,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 111746577,
+          "size": 728640,
+          "compressed": 728640,
+          "method": 0,
+          "crc": 2262679393,
+          "sha256": "369dd071ee67ac12f2ea411cf5deb5a125d2b3bcb7ad9eac9dbebc45abd07380"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "2794_02-06_17_10_24-time.txt",
+          "offset": 0,
+          "size": 6352066,
+          "compressed": 6352066,
+          "method": 0,
+          "crc": 3224274493
+        },
+        {
+          "name": "2795_02-06_17_10_24-time.txt",
+          "offset": 6352124,
+          "size": 6415640,
+          "compressed": 6415640,
+          "method": 0,
+          "crc": 3131995507
+        },
+        {
+          "name": "2796_02-06_17_10_24-time.txt",
+          "offset": 12767822,
+          "size": 6309011,
+          "compressed": 6309011,
+          "method": 0,
+          "crc": 2999776458
+        },
+        {
+          "name": "3261_02-06_17_10_24-time.txt",
+          "offset": 19076891,
+          "size": 6342012,
+          "compressed": 6342012,
+          "method": 0,
+          "crc": 2173346706
+        },
+        {
+          "name": "3337_02-06_17_10_24-time.txt",
+          "offset": 25418961,
+          "size": 6338510,
+          "compressed": 6338510,
+          "method": 0,
+          "crc": 116036704
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S14_Brownie_6510211-1077.avi",
+          "offset": 0,
+          "size": 5391282,
+          "compressed": 5391282,
+          "method": 0,
+          "crc": 2873578303
+        },
+        {
+          "name": "S14_Brownie_7150991-1526.avi",
+          "offset": 5391340,
+          "size": 45240440,
+          "compressed": 45240440,
+          "method": 0,
+          "crc": 3306986370
+        },
+        {
+          "name": "S14_Brownie_7151020-1077.avi",
+          "offset": 50631838,
+          "size": 11830248,
+          "compressed": 11830248,
+          "method": 0,
+          "crc": 3653362622
+        },
+        {
+          "name": "S14_Brownie_7151062-1077.avi",
+          "offset": 62462144,
+          "size": 34076438,
+          "compressed": 34076438,
+          "method": 0,
+          "crc": 2734748441
+        },
+        {
+          "name": "S14_Brownie_8421130-2436.avi",
+          "offset": 96538640,
+          "size": 14508426,
+          "compressed": 14508426,
+          "method": 0,
+          "crc": 828217668
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 111047124,
+          "size": 699396,
+          "compressed": 699396,
+          "method": 0,
+          "crc": 3783434962
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 111746577,
+          "size": 728640,
+          "compressed": 728640,
+          "method": 0,
+          "crc": 2262679393
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 112475274,
+          "size": 699408,
+          "compressed": 699408,
+          "method": 0,
+          "crc": 3672284101
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 113174739,
+          "size": 699549,
+          "compressed": 699549,
+          "method": 0,
+          "crc": 1068012354
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 113874345,
+          "size": 1423518,
+          "compressed": 1423518,
+          "method": 0,
+          "crc": 1131945489
+        }
+      ]
+    },
+    {
+      "person": "S16",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S16_Brownie_3DMGX1.zip",
+          "archive_bytes": 38148435,
+          "name": "2794_02-09_10_38_07-time-synch.txt",
+          "offset": 0,
+          "size": 7672442,
+          "compressed": 7672442,
+          "method": 0,
+          "crc": 3246018874,
+          "sha256": "7fa62e3135f98bcfbd722ca23e02a1922453523829c65e5a324e46dfd0645e00"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S16_Brownie_3DMGX1.zip",
+          "archive_bytes": 38148435,
+          "name": "3337_02-09_10_38_07-time-synch.txt",
+          "offset": 30540649,
+          "size": 7607300,
+          "compressed": 7607300,
+          "method": 0,
+          "crc": 1090501294,
+          "sha256": "788c77581b93f0d8227af7414f4d77c383fa34ca8696adf8f1cd0e1f31526763"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S16_Brownie_Video.zip",
+          "archive_bytes": 132195442,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 128615850,
+          "size": 743112,
+          "compressed": 743112,
+          "method": 0,
+          "crc": 2945347995,
+          "sha256": "03f264a3acad7b8924718a09a07030e0a69541d91c987005bafc14758beba235"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "2794_02-09_10_38_07-time-synch.txt",
+          "offset": 0,
+          "size": 7672442,
+          "compressed": 7672442,
+          "method": 0,
+          "crc": 3246018874
+        },
+        {
+          "name": "2795_02-09_10_38_07-time-synch.txt",
+          "offset": 7672506,
+          "size": 7660157,
+          "compressed": 7660157,
+          "method": 0,
+          "crc": 1950274181
+        },
+        {
+          "name": "2796_02-09_10_38_07-time-synch.txt",
+          "offset": 15332727,
+          "size": 7640057,
+          "compressed": 7640057,
+          "method": 0,
+          "crc": 2822646629
+        },
+        {
+          "name": "3261_02-09_10_38_07-time-synch.txt",
+          "offset": 22972848,
+          "size": 7567737,
+          "compressed": 7567737,
+          "method": 0,
+          "crc": 1731605339
+        },
+        {
+          "name": "3337_02-09_10_38_07-time-synch.txt",
+          "offset": 30540649,
+          "size": 7607300,
+          "compressed": 7607300,
+          "method": 0,
+          "crc": 1090501294
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S16_Brownie_6510211-743.avi",
+          "offset": 0,
+          "size": 5741244,
+          "compressed": 5741244,
+          "method": 0,
+          "crc": 3843101829
+        },
+        {
+          "name": "S16_Brownie_7150991-1431.avi",
+          "offset": 5741301,
+          "size": 57648274,
+          "compressed": 57648274,
+          "method": 0,
+          "crc": 2685097085
+        },
+        {
+          "name": "S16_Brownie_7151020-743.avi",
+          "offset": 63389633,
+          "size": 13340594,
+          "compressed": 13340594,
+          "method": 0,
+          "crc": 1393770475
+        },
+        {
+          "name": "S16_Brownie_7151062-743.avi",
+          "offset": 76730284,
+          "size": 35005878,
+          "compressed": 35005878,
+          "method": 0,
+          "crc": 3250895532
+        },
+        {
+          "name": "S16_Brownie_8421130-1618.avi",
+          "offset": 111736219,
+          "size": 16174828,
+          "compressed": 16174828,
+          "method": 0,
+          "crc": 1995090064
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 127911105,
+          "size": 704688,
+          "compressed": 704688,
+          "method": 0,
+          "crc": 2841093294
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 128615850,
+          "size": 743112,
+          "compressed": 743112,
+          "method": 0,
+          "crc": 2945347995
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 129359019,
+          "size": 704688,
+          "compressed": 704688,
+          "method": 0,
+          "crc": 2841093294
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 130063764,
+          "size": 704703,
+          "compressed": 704703,
+          "method": 0,
+          "crc": 359239663
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 130768524,
+          "size": 1426107,
+          "compressed": 1426107,
+          "method": 0,
+          "crc": 238138282
+        }
+      ]
+    },
+    {
+      "person": "S17",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S17_Brownie_3DMGX1.zip",
+          "archive_bytes": 37173614,
+          "name": "2794_02-09_16_53_14-time-synch.txt",
+          "offset": 0,
+          "size": 7456597,
+          "compressed": 7456597,
+          "method": 0,
+          "crc": 1347059466,
+          "sha256": "a6e91fdb7c13cdd1260d1f3d068c876931de22d420c8470169b4349d71394be1"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S17_Brownie_3DMGX1.zip",
+          "archive_bytes": 37173614,
+          "name": "3337_02-09_16_53_14-time-synch.txt",
+          "offset": 29733706,
+          "size": 7439422,
+          "compressed": 7439422,
+          "method": 0,
+          "crc": 1322272888,
+          "sha256": "3802a4be5788b6cf8f7a75908e18cc0b5d1df1e3f3dafa2a72cbae30e7340aa1"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S17_Brownie_Video.zip",
+          "archive_bytes": 124336422,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 120731506,
+          "size": 864126,
+          "compressed": 864126,
+          "method": 0,
+          "crc": 3871048404,
+          "sha256": "cc1fcbd9cabb0346d2ec39451178e3648c606297eb652fef3126f1fc0a1f5c18"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "2794_02-09_16_53_14-time-synch.txt",
+          "offset": 0,
+          "size": 7456597,
+          "compressed": 7456597,
+          "method": 0,
+          "crc": 1347059466
+        },
+        {
+          "name": "2795_02-09_16_53_14-time-synch.txt",
+          "offset": 7456661,
+          "size": 7447008,
+          "compressed": 7447008,
+          "method": 0,
+          "crc": 1253202541
+        },
+        {
+          "name": "2796_02-09_16_53_14-time-synch.txt",
+          "offset": 14903733,
+          "size": 7377635,
+          "compressed": 7377635,
+          "method": 0,
+          "crc": 2470789822
+        },
+        {
+          "name": "3261_02-09_16_53_14-time-synch.txt",
+          "offset": 22281432,
+          "size": 7452210,
+          "compressed": 7452210,
+          "method": 0,
+          "crc": 2309330453
+        },
+        {
+          "name": "3337_02-09_16_53_14-time-synch.txt",
+          "offset": 29733706,
+          "size": 7439422,
+          "compressed": 7439422,
+          "method": 0,
+          "crc": 1322272888
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S17_Brownie_6510211-907.avi",
+          "offset": 0,
+          "size": 5490412,
+          "compressed": 5490412,
+          "method": 0,
+          "crc": 826128047
+        },
+        {
+          "name": "S17_Brownie_7150991-1231.avi",
+          "offset": 5490469,
+          "size": 59119858,
+          "compressed": 59119858,
+          "method": 0,
+          "crc": 3619554716
+        },
+        {
+          "name": "S17_Brownie_7151020-907.avi",
+          "offset": 64610385,
+          "size": 11645698,
+          "compressed": 11645698,
+          "method": 0,
+          "crc": 3472216246
+        },
+        {
+          "name": "S17_Brownie_7151062-907.avi",
+          "offset": 76256140,
+          "size": 29347422,
+          "compressed": 29347422,
+          "method": 0,
+          "crc": 2645708931
+        },
+        {
+          "name": "S17_Brownie_8421130-1947.avi",
+          "offset": 105603619,
+          "size": 14447114,
+          "compressed": 14447114,
+          "method": 0,
+          "crc": 3955925358
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 120050791,
+          "size": 680658,
+          "compressed": 680658,
+          "method": 0,
+          "crc": 3077804184
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 120731506,
+          "size": 864126,
+          "compressed": 864126,
+          "method": 0,
+          "crc": 3871048404
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 121595689,
+          "size": 680662,
+          "compressed": 680662,
+          "method": 0,
+          "crc": 1615939959
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 122276408,
+          "size": 680673,
+          "compressed": 680673,
+          "method": 0,
+          "crc": 3371872051
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 122957138,
+          "size": 1378473,
+          "compressed": 1378473,
+          "method": 0,
+          "crc": 954140735
+        }
+      ]
+    },
+    {
+      "person": "S18",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S18_Brownie_3DMGX1.zip",
+          "archive_bytes": 28423816,
+          "name": "2794_02-10_12_00_58-time-synch.txt",
+          "offset": 0,
+          "size": 5700905,
+          "compressed": 5700905,
+          "method": 0,
+          "crc": 657144976,
+          "sha256": "0b8a8ef3a6537fd3d6ff0064093fa7870705eeca4f1ea5995b81986b6074175e"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S18_Brownie_3DMGX1.zip",
+          "archive_bytes": 28423816,
+          "name": "3337_02-10_12_00_58-time-synch.txt",
+          "offset": 22739949,
+          "size": 5683381,
+          "compressed": 5683381,
+          "method": 0,
+          "crc": 1731130185,
+          "sha256": "5b41aaf5a7e2bca1de72209ff0bfe62e7d0a1835be9f4fe718796a68a6c5c912"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S18_Brownie_Video.zip",
+          "archive_bytes": 124434173,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 121184597,
+          "size": 648720,
+          "compressed": 648720,
+          "method": 0,
+          "crc": 3513128615,
+          "sha256": "1ef2df464fe1ae4429afb8cb1273b8f07f60f117a7c45ee9c51ae863d3616493"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "2794_02-10_12_00_58-time-synch.txt",
+          "offset": 0,
+          "size": 5700905,
+          "compressed": 5700905,
+          "method": 0,
+          "crc": 657144976
+        },
+        {
+          "name": "2795_02-10_12_00_58-time-synch.txt",
+          "offset": 5700969,
+          "size": 5726967,
+          "compressed": 5726967,
+          "method": 0,
+          "crc": 1173280995
+        },
+        {
+          "name": "2796_02-10_12_00_58-time-synch.txt",
+          "offset": 11428000,
+          "size": 5633425,
+          "compressed": 5633425,
+          "method": 0,
+          "crc": 2617569672
+        },
+        {
+          "name": "3261_02-10_12_00_58-time-synch.txt",
+          "offset": 17061489,
+          "size": 5678396,
+          "compressed": 5678396,
+          "method": 0,
+          "crc": 1739577324
+        },
+        {
+          "name": "3337_02-10_12_00_58-time-synch.txt",
+          "offset": 22739949,
+          "size": 5683381,
+          "compressed": 5683381,
+          "method": 0,
+          "crc": 1731130185
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S18_Brownie_6510211-978.avi",
+          "offset": 0,
+          "size": 6123886,
+          "compressed": 6123886,
+          "method": 0,
+          "crc": 3939328602
+        },
+        {
+          "name": "S18_Brownie_7150991-885.avi",
+          "offset": 6123943,
+          "size": 52995768,
+          "compressed": 52995768,
+          "method": 0,
+          "crc": 1282106801
+        },
+        {
+          "name": "S18_Brownie_7151020-979.avi",
+          "offset": 59119768,
+          "size": 12862868,
+          "compressed": 12862868,
+          "method": 0,
+          "crc": 1089213642
+        },
+        {
+          "name": "S18_Brownie_7151062-979.avi",
+          "offset": 71982693,
+          "size": 34265784,
+          "compressed": 34265784,
+          "method": 0,
+          "crc": 2183742345
+        },
+        {
+          "name": "S18_Brownie_8421130-2166.avi",
+          "offset": 106248534,
+          "size": 14290162,
+          "compressed": 14290162,
+          "method": 0,
+          "crc": 3043854361
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 120538754,
+          "size": 645786,
+          "compressed": 645786,
+          "method": 0,
+          "crc": 3999507661
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 121184597,
+          "size": 648720,
+          "compressed": 648720,
+          "method": 0,
+          "crc": 3513128615
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 121833374,
+          "size": 645717,
+          "compressed": 645717,
+          "method": 0,
+          "crc": 3649269710
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 122479148,
+          "size": 645774,
+          "compressed": 645774,
+          "method": 0,
+          "crc": 2244475032
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 123124979,
+          "size": 1308384,
+          "compressed": 1308384,
+          "method": 0,
+          "crc": 1786396142
+        }
+      ]
+    },
+    {
+      "person": "S19",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S19_Brownie_3DMGX1.zip",
+          "archive_bytes": 38260134,
+          "name": "2794_02-10_16_14_38-time-synch.txt",
+          "offset": 0,
+          "size": 7662933,
+          "compressed": 7662933,
+          "method": 0,
+          "crc": 3737549733,
+          "sha256": "996d94664e713e843bdb85351540f5fce3d3de5d8340baa8561c7d8a3d12cc0d"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S19_Brownie_3DMGX1.zip",
+          "archive_bytes": 38260134,
+          "name": "3337_02-10_16_14_38-time-synch.txt",
+          "offset": 30616375,
+          "size": 7643273,
+          "compressed": 7643273,
+          "method": 0,
+          "crc": 2440001799,
+          "sha256": "eddaf3d3cb71392bb6e078b446700795e46eceddb14ba900311b266c4c5d4b2a"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S19_Brownie_Video.zip",
+          "archive_bytes": 158094650,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 153738650,
+          "size": 885456,
+          "compressed": 885456,
+          "method": 0,
+          "crc": 2995733337,
+          "sha256": "a6d8616f028064e4705bb85264ffd739c403cbe8f0545034775aef60b811b33f"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "2794_02-10_16_14_38-time-synch.txt",
+          "offset": 0,
+          "size": 7662933,
+          "compressed": 7662933,
+          "method": 0,
+          "crc": 3737549733
+        },
+        {
+          "name": "2795_02-10_16_14_38-time-synch.txt",
+          "offset": 7662997,
+          "size": 7753590,
+          "compressed": 7753590,
+          "method": 0,
+          "crc": 87132479
+        },
+        {
+          "name": "2796_02-10_16_14_38-time-synch.txt",
+          "offset": 15416651,
+          "size": 7564633,
+          "compressed": 7564633,
+          "method": 0,
+          "crc": 2321487215
+        },
+        {
+          "name": "3261_02-10_16_14_38-time-synch.txt",
+          "offset": 22981348,
+          "size": 7634963,
+          "compressed": 7634963,
+          "method": 0,
+          "crc": 2737706327
+        },
+        {
+          "name": "3337_02-10_16_14_38-time-synch.txt",
+          "offset": 30616375,
+          "size": 7643273,
+          "compressed": 7643273,
+          "method": 0,
+          "crc": 2440001799
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S19_Brownie_6510211-344.avi",
+          "offset": 0,
+          "size": 8263820,
+          "compressed": 8263820,
+          "method": 0,
+          "crc": 430208812
+        },
+        {
+          "name": "S19_Brownie_7150991-848.avi",
+          "offset": 8263877,
+          "size": 62370222,
+          "compressed": 62370222,
+          "method": 0,
+          "crc": 2076168167
+        },
+        {
+          "name": "S19_Brownie_7151020-344.avi",
+          "offset": 70634156,
+          "size": 17351580,
+          "compressed": 17351580,
+          "method": 0,
+          "crc": 3714927556
+        },
+        {
+          "name": "S19_Brownie_7151062-344.avi",
+          "offset": 87985793,
+          "size": 46536480,
+          "compressed": 46536480,
+          "method": 0,
+          "crc": 2537976949
+        },
+        {
+          "name": "S19_Brownie_8421130-862.avi",
+          "offset": 134522330,
+          "size": 18353664,
+          "compressed": 18353664,
+          "method": 0,
+          "crc": 44113256
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 152876051,
+          "size": 862542,
+          "compressed": 862542,
+          "method": 0,
+          "crc": 1212045109
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 153738650,
+          "size": 885456,
+          "compressed": 885456,
+          "method": 0,
+          "crc": 2995733337
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 154624163,
+          "size": 862534,
+          "compressed": 862534,
+          "method": 0,
+          "crc": 2721716405
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 155486754,
+          "size": 862548,
+          "compressed": 862548,
+          "method": 0,
+          "crc": 3483471603
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 156349359,
+          "size": 1744482,
+          "compressed": 1744482,
+          "method": 0,
+          "crc": 2975367622
+        }
+      ]
+    },
+    {
+      "person": "S20",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S20_Brownie_3DMGX1.zip",
+          "archive_bytes": 26321750,
+          "name": "2794_02-11_12_03_08-time-synch.txt",
+          "offset": 0,
+          "size": 5274641,
+          "compressed": 5274641,
+          "method": 0,
+          "crc": 3051217084,
+          "sha256": "f72fd942e84449ea465cb38e5e63e9af9d1fd309793b1be8e91676063554ea02"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S20_Brownie_3DMGX1.zip",
+          "archive_bytes": 26321750,
+          "name": "3337_02-11_12_03_08-time-synch.txt",
+          "offset": 21065276,
+          "size": 5255988,
+          "compressed": 5255988,
+          "method": 0,
+          "crc": 3641188032,
+          "sha256": "54d039b6ddd3cbcaad27134dbf5039e92d4756528e61f9c2b8222839a1630cac"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S20_Brownie_Video.zip",
+          "archive_bytes": 100257784,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 97283650,
+          "size": 591372,
+          "compressed": 591372,
+          "method": 0,
+          "crc": 2314760012,
+          "sha256": "f6fa022dc6f87decc6ae94c9468e20432c116c77e457919ce31c09d19cb7faf6"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "2794_02-11_12_03_08-time-synch.txt",
+          "offset": 0,
+          "size": 5274641,
+          "compressed": 5274641,
+          "method": 0,
+          "crc": 3051217084
+        },
+        {
+          "name": "2795_02-11_12_03_08-time-synch.txt",
+          "offset": 5274705,
+          "size": 5273070,
+          "compressed": 5273070,
+          "method": 0,
+          "crc": 1190349664
+        },
+        {
+          "name": "2796_02-11_12_03_08-time-synch.txt",
+          "offset": 10547839,
+          "size": 5214431,
+          "compressed": 5214431,
+          "method": 0,
+          "crc": 2889468132
+        },
+        {
+          "name": "3261_02-11_12_03_08-time-synch.txt",
+          "offset": 15762334,
+          "size": 5302878,
+          "compressed": 5302878,
+          "method": 0,
+          "crc": 1866383051
+        },
+        {
+          "name": "3337_02-11_12_03_08-time-synch.txt",
+          "offset": 21065276,
+          "size": 5255988,
+          "compressed": 5255988,
+          "method": 0,
+          "crc": 3641188032
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S20_Brownie_6510211-128.avi",
+          "offset": 0,
+          "size": 4612884,
+          "compressed": 4612884,
+          "method": 0,
+          "crc": 1893886479
+        },
+        {
+          "name": "S20_Brownie_7150991-236.avi",
+          "offset": 4612941,
+          "size": 42304826,
+          "compressed": 42304826,
+          "method": 0,
+          "crc": 1974046884
+        },
+        {
+          "name": "S20_Brownie_7151020-128.avi",
+          "offset": 46917824,
+          "size": 11570292,
+          "compressed": 11570292,
+          "method": 0,
+          "crc": 2164448295
+        },
+        {
+          "name": "S20_Brownie_7151062-128.avi",
+          "offset": 58488173,
+          "size": 24285702,
+          "compressed": 24285702,
+          "method": 0,
+          "crc": 3185493069
+        },
+        {
+          "name": "S20_Brownie_8421130-379.avi",
+          "offset": 82773932,
+          "size": 13916746,
+          "compressed": 13916746,
+          "method": 0,
+          "crc": 3582529273
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 96690735,
+          "size": 592858,
+          "compressed": 592858,
+          "method": 0,
+          "crc": 4254456715
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 97283650,
+          "size": 591372,
+          "compressed": 591372,
+          "method": 0,
+          "crc": 2314760012
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 97875079,
+          "size": 592866,
+          "compressed": 592866,
+          "method": 0,
+          "crc": 4002141204
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 98468002,
+          "size": 592878,
+          "compressed": 592878,
+          "method": 0,
+          "crc": 2425218587
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 99060937,
+          "size": 1196038,
+          "compressed": 1196038,
+          "method": 0,
+          "crc": 3186717024
+        }
+      ]
+    },
+    {
+      "person": "S22",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S22_Brownie_3DMGX1.zip",
+          "archive_bytes": 10331977,
+          "name": "2794_02-12_10_43_11-time-synch.txt",
+          "offset": 0,
+          "size": 8562783,
+          "compressed": 2288578,
+          "method": 8,
+          "crc": 4009897698,
+          "sha256": "e960fdb8387ec84856fada7782c2f25e72271a71e56a76d277abc583cdc2953e"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S22_Brownie_3DMGX1.zip",
+          "archive_bytes": 10331977,
+          "name": "3337_02-12_10_43_11-time-synch.txt",
+          "offset": 7879598,
+          "size": 8553208,
+          "compressed": 2451893,
+          "method": 8,
+          "crc": 1528330617,
+          "sha256": "dc3a02987422335ddc67dbe11c1a887dab48ef9771b2ddc04fea96788460b7c9"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S22_Brownie_Video.zip",
+          "archive_bytes": 180796617,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 180138324,
+          "size": 994590,
+          "compressed": 128989,
+          "method": 8,
+          "crc": 966978818,
+          "sha256": "d055cdff44ca44931519cf506783c3cd231d305ed8b626390b3166367ce72628"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "2794_02-12_10_43_11-time-synch.txt",
+          "offset": 0,
+          "size": 8562783,
+          "compressed": 2288578,
+          "method": 8,
+          "crc": 4009897698
+        },
+        {
+          "name": "2795_02-12_10_43_11-time-synch.txt",
+          "offset": 2288642,
+          "size": 8614776,
+          "compressed": 1996802,
+          "method": 8,
+          "crc": 4127348417
+        },
+        {
+          "name": "2796_02-12_10_43_11-time-synch.txt",
+          "offset": 4285508,
+          "size": 8413233,
+          "compressed": 1792742,
+          "method": 8,
+          "crc": 521811104
+        },
+        {
+          "name": "3261_02-12_10_43_11-time-synch.txt",
+          "offset": 6078314,
+          "size": 8603464,
+          "compressed": 1801220,
+          "method": 8,
+          "crc": 269208334
+        },
+        {
+          "name": "3337_02-12_10_43_11-time-synch.txt",
+          "offset": 7879598,
+          "size": 8553208,
+          "compressed": 2451893,
+          "method": 8,
+          "crc": 1528330617
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S22_Brownie_6510211-578.avi",
+          "offset": 0,
+          "size": 7725142,
+          "compressed": 7333136,
+          "method": 8,
+          "crc": 2810780330
+        },
+        {
+          "name": "S22_Brownie_7150991-921.avi",
+          "offset": 7333193,
+          "size": 76060270,
+          "compressed": 75905009,
+          "method": 8,
+          "crc": 2483300152
+        },
+        {
+          "name": "S22_Brownie_7151020-578.avi",
+          "offset": 83238259,
+          "size": 19561066,
+          "compressed": 19245139,
+          "method": 8,
+          "crc": 729747979
+        },
+        {
+          "name": "S22_Brownie_7151062-578.avi",
+          "offset": 102483455,
+          "size": 53548918,
+          "compressed": 53352531,
+          "method": 8,
+          "crc": 3712876500
+        },
+        {
+          "name": "S22_Brownie_8421130-1387.avi",
+          "offset": 155836043,
+          "size": 24852936,
+          "compressed": 24169376,
+          "method": 8,
+          "crc": 4263720864
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 180005477,
+          "size": 1025826,
+          "compressed": 132790,
+          "method": 8,
+          "crc": 15828800
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 180138324,
+          "size": 994590,
+          "compressed": 128989,
+          "method": 8,
+          "crc": 966978818
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 180267370,
+          "size": 1025871,
+          "compressed": 133161,
+          "method": 8,
+          "crc": 3835418084
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 180400588,
+          "size": 1026072,
+          "compressed": 132765,
+          "method": 8,
+          "crc": 349646387
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 180533410,
+          "size": 2067621,
+          "compressed": 262397,
+          "method": 8,
+          "crc": 3164402839
+        }
+      ]
+    },
+    {
+      "person": "S24",
+      "sources": [
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S24_Brownie_3DMGX1.zip",
+          "archive_bytes": 8703383,
+          "name": "2794_02-13_11_34_28-time.txt",
+          "offset": 0,
+          "size": 6209141,
+          "compressed": 1869683,
+          "method": 8,
+          "crc": 2926937252,
+          "sha256": "f7bf93313d3d25010d7845070c4c49dbbf6aa81b22a7f8797566937163dffec3"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S24_Brownie_3DMGX1.zip",
+          "archive_bytes": 8703383,
+          "name": "3337_02-13_11_34_28-time.txt",
+          "offset": 6599407,
+          "size": 6204833,
+          "compressed": 2103440,
+          "method": 8,
+          "crc": 2524605826,
+          "sha256": "8172eec5093913b87e75574590bef789ff7436c42540d03feda083e351028bdb"
+        },
+        {
+          "url": "http://kitchen.cs.cmu.edu/Main/S24_Brownie_Video.zip",
+          "archive_bytes": 109615720,
+          "name": "STime7150991-time-synch.txt",
+          "offset": 109125592,
+          "size": 706500,
+          "compressed": 97173,
+          "method": 8,
+          "crc": 3517851580,
+          "sha256": "bd7dc2b4f0328630f2afb4a2a4183fe6646fc0a397a33b85f266c745a5687efb"
+        }
+      ],
+      "3DMGX1_inventory": [
+        {
+          "name": "2794_02-13_11_34_28-time.txt",
+          "offset": 0,
+          "size": 6209141,
+          "compressed": 1869683,
+          "method": 8,
+          "crc": 2926937252
+        },
+        {
+          "name": "2795_02-13_11_34_28-time.txt",
+          "offset": 1869762,
+          "size": 6216230,
+          "compressed": 1583306,
+          "method": 8,
+          "crc": 1623687256
+        },
+        {
+          "name": "2796_02-13_11_34_28-time.txt",
+          "offset": 3453147,
+          "size": 6116239,
+          "compressed": 1578259,
+          "method": 8,
+          "crc": 3870998327
+        },
+        {
+          "name": "3261_02-13_11_34_28-time.txt",
+          "offset": 5031485,
+          "size": 6184376,
+          "compressed": 1567843,
+          "method": 8,
+          "crc": 3653404755
+        },
+        {
+          "name": "3337_02-13_11_34_28-time.txt",
+          "offset": 6599407,
+          "size": 6204833,
+          "compressed": 2103440,
+          "method": 8,
+          "crc": 2524605826
+        }
+      ],
+      "Video_inventory": [
+        {
+          "name": "S24_Brownie_6510211-369.avi",
+          "offset": 0,
+          "size": 5055970,
+          "compressed": 4788618,
+          "method": 8,
+          "crc": 2745356563
+        },
+        {
+          "name": "S24_Brownie_7150991-483.avi",
+          "offset": 4788696,
+          "size": 56232914,
+          "compressed": 56091683,
+          "method": 8,
+          "crc": 3460399936
+        },
+        {
+          "name": "S24_Brownie_7151020-369.avi",
+          "offset": 60880457,
+          "size": 12016444,
+          "compressed": 11776685,
+          "method": 8,
+          "crc": 3087397206
+        },
+        {
+          "name": "S24_Brownie_7151062-369.avi",
+          "offset": 72657220,
+          "size": 24375822,
+          "compressed": 24170671,
+          "method": 8,
+          "crc": 1907774323
+        },
+        {
+          "name": "S24_Brownie_8421130-809.avi",
+          "offset": 96827969,
+          "size": 12728800,
+          "compressed": 12200345,
+          "method": 8,
+          "crc": 219226329
+        },
+        {
+          "name": "STime6510211-time-synch.txt",
+          "offset": 109028392,
+          "size": 706161,
+          "compressed": 97122,
+          "method": 8,
+          "crc": 1659000284
+        },
+        {
+          "name": "STime7150991-time-synch.txt",
+          "offset": 109125592,
+          "size": 706500,
+          "compressed": 97173,
+          "method": 8,
+          "crc": 3517851580
+        },
+        {
+          "name": "STime7151020-time-synch.txt",
+          "offset": 109222843,
+          "size": 706146,
+          "compressed": 97252,
+          "method": 8,
+          "crc": 2694503528
+        },
+        {
+          "name": "STime7151062-time-synch.txt",
+          "offset": 109320173,
+          "size": 706173,
+          "compressed": 97140,
+          "method": 8,
+          "crc": 3876074542
+        },
+        {
+          "name": "STime8421130-time-synch.txt",
+          "offset": 109417391,
+          "size": 1421355,
+          "compressed": 197369,
+          "method": 8,
+          "crc": 3600416222
+        }
+      ]
+    }
+  ],
+  "annotations": [
+    {
+      "file": "S06_Brownie.zip",
+      "bytes": 2280,
+      "sha256": "e415a47626493fd20f303be13c345c3f766acec8808b8dc1ade187b27c4f9ad9",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S06_Brownie.zip"
+    },
+    {
+      "file": "S07_Brownie.zip",
+      "bytes": 2379,
+      "sha256": "b22792951f06fb9be9ca616243aab47bad64d70c7e56c93156d7d6263c0d1bbe",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S07_Brownie.zip"
+    },
+    {
+      "file": "S08_Brownie.zip",
+      "bytes": 2271,
+      "sha256": "7129216005a681276a763186fdf83a0c977453500ac78a18bcf63d66e8d97e8c",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S08_Brownie.zip"
+    },
+    {
+      "file": "S09_Brownie.zip",
+      "bytes": 2665,
+      "sha256": "614aa598cefd4417086df56dfeea4f76616e705e53095a408de4cc7f447896cc",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S09_Brownie.zip"
+    },
+    {
+      "file": "S10_Brownie.zip",
+      "bytes": 2553,
+      "sha256": "a0831f7228a03770c27c9446f7a8d2395bf973e8b7e14c0fc039ee12e27e616d",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S10_Brownie.zip"
+    },
+    {
+      "file": "S12_Brownie.zip",
+      "bytes": 2503,
+      "sha256": "8315415c94217f72fe848f05f24ad55cff95a57645a0c16dcfe56f851ee789ea",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S12_Brownie.zip"
+    },
+    {
+      "file": "S13_Brownie.zip",
+      "bytes": 3375,
+      "sha256": "bfcaa0c5911e8441a14fb46fca1475497401755b28ad5a82b25449682f3ee524",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S13_Brownie.zip"
+    },
+    {
+      "file": "S14_Brownie.zip",
+      "bytes": 2023,
+      "sha256": "a19ae2b387b103a310ec1c2adb447a8eed5e7c1e46fff6122adb41ba29c273ba",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S14_Brownie.zip"
+    },
+    {
+      "file": "S16_Brownie.zip",
+      "bytes": 2589,
+      "sha256": "4bdfea2c182b4be840f4cf40d471f76a1e3b9dc7fd83a1187f295cb513787258",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S16_Brownie.zip"
+    },
+    {
+      "file": "S17_Brownie.zip",
+      "bytes": 2379,
+      "sha256": "3b7668191f1c77a1e2b20da574535ce2a7eb985e2bcedad96dbbdb9650520b29",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S17_Brownie.zip"
+    },
+    {
+      "file": "S18_Brownie.zip",
+      "bytes": 2502,
+      "sha256": "2365e7f327d421f5a1b8c68bf8bcc83f853b43e3da015cb3b0351ec817087e8b",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S18_Brownie.zip"
+    },
+    {
+      "file": "S19_Brownie.zip",
+      "bytes": 2529,
+      "sha256": "f1a8a1d3538fa76d12db574fcf2c5ea28fc2f0f55772ed58dfaaba55f61d64ed",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S19_Brownie.zip"
+    },
+    {
+      "file": "S20_Brownie.zip",
+      "bytes": 2358,
+      "sha256": "6e5821a32ebb6be1d9bf7aa3873b0558e055bec0a9f44abb4617665a81bc112d",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S20_Brownie.zip"
+    },
+    {
+      "file": "S22_Brownie.zip",
+      "bytes": 2616,
+      "sha256": "5ed392c22ae46abd894ac96630d555a9939c1758cc2496ea7ee56ee74ced7530",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S22_Brownie.zip"
+    },
+    {
+      "file": "S23_Brownie.zip",
+      "bytes": 2568,
+      "sha256": "83d956606d332d1848e8528cd9488ee0d58df833198d0fc838ab615fdc1fba9e",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S23_Brownie.zip"
+    },
+    {
+      "file": "S24_Brownie.zip",
+      "bytes": 2479,
+      "sha256": "5e9e3f8ae04952052e70d301c1e1f7ff9a0658598698e65e9bc44ba25a3ccd39",
+      "url": "https://www.cs.cmu.edu/~espriggs/cmu-mmac/annotations/files/S24_Brownie.zip"
+    }
+  ]
+}

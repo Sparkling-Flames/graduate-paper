@@ -1,0 +1,14 @@
+{
+  "Skeleton.zip": {
+    "bytes": 14747622,
+    "sha256": "f029ea1d4e4c330b2c61307b6d532b34c3920bcac1f4c22c7827f406e2c7ac00"
+  },
+  "Sample_Code.zip": {
+    "bytes": 142787,
+    "sha256": "e52d17c2e4aeda21aa1b1d9d9c1a1ec95cc76763cbee1966da935dacf45c6301"
+  },
+  "Inertial.zip": {
+    "bytes": 5344156,
+    "sha256": "1900de05775c04626dee30b34638b79dd739d481786f0a788f2fbb00663abea4"
+  }
+}

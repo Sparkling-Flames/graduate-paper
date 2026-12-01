@@ -1,0 +1,80 @@
+Coverage by pair, direction, common eligibility:
+pair    truth  common_eligible
+cap     0      False               1
+               True               11
+        1      False               1
+               True               12
+fridge  0      False               1
+               True               12
+        1      False               1
+               True               12
+All boundary-shift eligibility reasons:
+shift  reason
+-0.1   eligible                              47
+       inconsistent_video_timestamp_count     4
+ 0.0   eligible                              47
+       inconsistent_video_timestamp_count     4
+ 0.1   eligible                              47
+       inconsistent_video_timestamp_count     4
+Accepted people: S07,S08,S09,S12,S13,S14,S16,S17,S19,S20,S22,S24
+Exploratory four-label nominal results:
+ shift   pair  seed                   method  n  correct  accuracy
+   0.0    cap    17              linear_real 23       18  0.782609
+   0.0    cap    17 prototype_real_gyromean6 23       18  0.782609
+   0.0    cap    17    prototype_real_mean12 23       16  0.695652
+   0.0    cap    17     prototype_real_phase 23       18  0.782609
+   0.0    cap    17            tree_physical 23       15  0.652174
+   0.0    cap    17               tree_plain 23       13  0.565217
+   0.0    cap    17                tree_real 23       12  0.521739
+   0.0    cap    29              linear_real 23       11  0.478261
+   0.0    cap    29 prototype_real_gyromean6 23       16  0.695652
+   0.0    cap    29    prototype_real_mean12 23       11  0.478261
+   0.0    cap    29     prototype_real_phase 23       13  0.565217
+   0.0    cap    29            tree_physical 23       15  0.652174
+   0.0    cap    29               tree_plain 23       14  0.608696
+   0.0    cap    29                tree_real 23       12  0.521739
+   0.0    cap    43              linear_real 23       11  0.478261
+   0.0    cap    43 prototype_real_gyromean6 23       15  0.652174
+   0.0    cap    43    prototype_real_mean12 23       10  0.434783
+   0.0    cap    43     prototype_real_phase 23       12  0.521739
+   0.0    cap    43            tree_physical 23       16  0.695652
+   0.0    cap    43               tree_plain 23       12  0.521739
+   0.0    cap    43                tree_real 23       11  0.478261
+   0.0 fridge    17              linear_real 24       18  0.750000
+   0.0 fridge    17 prototype_real_gyromean6 24       23  0.958333
+   0.0 fridge    17    prototype_real_mean12 24       18  0.750000
+   0.0 fridge    17     prototype_real_phase 24       18  0.750000
+   0.0 fridge    17            tree_physical 24       21  0.875000
+   0.0 fridge    17               tree_plain 24       19  0.791667
+   0.0 fridge    17                tree_real 24       21  0.875000
+   0.0 fridge    29              linear_real 24       18  0.750000
+   0.0 fridge    29 prototype_real_gyromean6 24       23  0.958333
+   0.0 fridge    29    prototype_real_mean12 24       18  0.750000
+   0.0 fridge    29     prototype_real_phase 24       19  0.791667
+   0.0 fridge    29            tree_physical 24       18  0.750000
+   0.0 fridge    29               tree_plain 24       15  0.625000
+   0.0 fridge    29                tree_real 24       18  0.750000
+   0.0 fridge    43              linear_real 24       17  0.708333
+   0.0 fridge    43 prototype_real_gyromean6 24       23  0.958333
+   0.0 fridge    43    prototype_real_mean12 24       17  0.708333
+   0.0 fridge    43     prototype_real_phase 24       17  0.708333
+   0.0 fridge    43            tree_physical 24       19  0.791667
+   0.0 fridge    43               tree_plain 24       17  0.708333
+   0.0 fridge    43                tree_real 24       14  0.583333
+Nominal seed ranges:
+                                 min  max
+pair   method
+cap    linear_real                11   18
+       prototype_real_gyromean6   15   18
+       prototype_real_mean12      10   16
+       prototype_real_phase       12   18
+       tree_physical              15   16
+       tree_plain                 12   14
+       tree_real                  11   12
+fridge linear_real                17   18
+       prototype_real_gyromean6   23   23
+       prototype_real_mean12      17   18
+       prototype_real_phase       17   19
+       tree_physical              18   21
+       tree_plain                 15   19
+       tree_real                  14   21

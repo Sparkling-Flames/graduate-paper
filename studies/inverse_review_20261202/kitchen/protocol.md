@@ -1,0 +1,14 @@
+# Independent kitchen audit: fixed before new scores
+
+Source: repository commit `7f04fca`, official UCI OPPORTUNITY archive downloaded anew on 2026-12-02. This is a post-publication-claim audit, not a preregistration of the original study.
+
+1. Re-extract the paired 802-event cohort using the published implementation, redirecting every incidental output to this audit directory. Check official column names and reproduce all four unpaired-training headline counts.
+2. Preserve the original four-person leave-one-out splits, seven known fixtures, three label-order seeds (17, 29, 43), and zero/one/two/half real-close allocations. Same real labels for every method.
+3. Challenge the weak few-shot tree baseline with fixed, untuned alternatives: balanced linear SVM and balanced RBF SVM (C=1), using either the original 192 phase features or 12 antisymmetric direction features. The latter concatenate last-quarter minus first-quarter acceleration (six axes across both arms) and mean angular velocity (six axes). Under ideal physical reversal all 12 change sign. Scale on training data only; no held-person labels used for model or feature selection. Real-only and physically augmented versions of linear SVM, and real-only RBF SVM are evaluated. Original real/physical ExtraTrees serve as reference. These alternatives were selected before examining their test scores; because this responds to known results, all new comparisons remain exploratory.
+4. Save event-level predictions and fold summaries; aggregate by person and fixture, not by treating 802 actions as 802 independent people. Three seeds are repeated label allocations on identical test persons, not three external replications.
+
+Purpose: determine whether correct physical reversal adds information beyond a conventional, appropriately balanced classifier and a much simpler directional summary; do not equate failure of the particular synthetic dataset with failure of all possible inverse-action methods.
+
+## Follow-up after first audit scores
+
+The first audit reproduced the original counts and showed that balanced linear alternatives still trail physical augmentation under the published, approximately 300-label fold budget. A second question is therefore fixed before its new scores: does this persist when the total true labels are genuinely few? Use 4, 8, or 16 true events per fixture per training fold, including exactly 2 true closes. Select the first B opening pairs in the same seeded, person/run-interleaved order and replace the first two by their close counterparts. This gives 28, 56, or 112 actual labels across all seven fixture classifiers in each fold. Compare the same untuned phase ExtraTrees with real/plain/physical data and the same balanced phase linear SVM with real/physical data. No new tuning, models, or test cohort. This is an exploratory budget stress test, not an external confirmation.
