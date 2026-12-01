@@ -1,0 +1,16 @@
+label,sampled_records,sampled_windows,author_test_windows
+Cycling + Exercise,69,276,5615
+Lying + Sleeping,126,504,80085
+Lying + Surfing In Internet,39,156,2411
+Lying + Watching TV,37,148,2263
+Running + Exercise,69,276,1385
+Sitting + In Car,84,336,5528
+Sitting + In Meeting,112,448,4057
+Sitting + Surfing In Internet,85,340,14939
+Sitting + Watch TV,79,316,9461
+Standing + Inside,39,156,1056
+Standing + Outside,40,160,698
+Walking + Indoor,39,156,797
+Walking + Outside,88,352,3451
+Walking + Shopping,42,168,752
+Walking + Talking,88,352,4528

@@ -1,0 +1,10 @@
+split,train_windows,test_windows,train_people,test_people,train_records,test_records,train_classes,test_classes,sibling_in_train
+random_rows,2900,1244,57,57,1019,783,15,15,1176
+group_recordings,2900,1244,57,55,725,311,15,15,0
+official_fold_0,3324,820,45,12,831,205,15,15,0
+official_fold_1,3160,984,46,11,790,246,15,15,0
+official_fold_2,3368,776,46,11,842,194,15,15,0
+official_fold_3,3216,928,45,12,804,232,15,15,0
+official_fold_4,3508,636,46,11,877,159,15,15,0
+to_android,2496,1648,33,24,624,412,15,15,0
+to_iphone,1648,2496,24,33,412,624,15,15,0

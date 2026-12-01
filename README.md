@@ -6,6 +6,7 @@
 
 | 要回答的问题 | 阅读入口 |
 |---|---|
+| 真实导出查完来源后还剩多少文件？已发表的多模态分类器对单位和划分有多敏感？ | [新导出链与 15 类分类重放](studies/imu_next/README.md) |
 | 真实发布中单位在哪里丢失、是否已经影响下游特征？ | [同包双单位、下游特征重放与公开文件核验](studies/imu_intake_audit/README.md) |
 | 去均值与来源借用各自解决什么、组合是否仍有增量？ | [最新交叉验证、反例与研究判断](studies/imu_validation_dec/README.md) |
 | Pro 当时提出了什么、在哪些实验上成立？ | [原版 19 页报告](studies/journal_expansion_20261201/journal_direction_review_20261201.pdf) · [扩展实验归档](studies/journal_expansion_20261201/README.md) · [参考文献](studies/journal_expansion_20261201/REFERENCES.md) |

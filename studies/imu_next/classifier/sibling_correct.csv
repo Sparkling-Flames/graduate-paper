@@ -1,0 +1,13 @@
+sibling_in_train,method,windows,recordings,correct
+False,native,68,17,26
+False,common_g,68,17,25
+False,context_only,68,17,12
+False,native_acc_only,68,17,29
+False,common_g_acc_only,68,17,26
+False,invariant_plus_context,68,17,6
+True,native,1176,766,1132
+True,common_g,1176,766,1105
+True,context_only,1176,766,1176
+True,native_acc_only,1176,766,832
+True,common_g_acc_only,1176,766,842
+True,invariant_plus_context,1176,766,1170
