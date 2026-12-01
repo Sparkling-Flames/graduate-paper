@@ -1,0 +1,5 @@
+cut,method,size,mean
+core,real_gyromean6,256,0.7682291666666666
+core,tree_physical,256,0.8020833333333334
+whole,real_gyromean6,256,0.7630208333333334
+whole,tree_physical,256,0.8190104166666666
