@@ -1,4 +1,4 @@
-# 移动 IMU 去重力加速度的单位核验与复核
+# 移动 IMU 数据复用中的单位传播与核验
 
 **期刊研究分支** · 本分支研究公开移动传感数据中的 g 与 m/s² 核验。本科知识蒸馏课题的排期、训练和交付分别见[毕业论文主分支](https://github.com/Sparkling-Flames/graduate-paper/tree/main)和[任务 #112](https://github.com/Sparkling-Flames/graduate-paper/issues/112)。
 
@@ -6,6 +6,7 @@
 
 | 要回答的问题 | 阅读入口 |
 |---|---|
+| 最新证据经独立复算后还支持哪些贡献？普通归一化与真实时间窗能否改变研究取舍？ | [2026-12-02 审稿式裁决与新原始信号实验](studies/reviewer_audit_20261202/README.md) |
 | 真实导出查完来源后还剩多少文件？已发表的多模态分类器对单位和划分有多敏感？ | [新导出链与 15 类分类重放](studies/imu_next/README.md) |
 | 真实发布中单位在哪里丢失、是否已经影响下游特征？ | [同包双单位、下游特征重放与公开文件核验](studies/imu_intake_audit/README.md) |
 | 去均值与来源借用各自解决什么、组合是否仍有增量？ | [最新交叉验证、反例与研究判断](studies/imu_validation_dec/README.md) |

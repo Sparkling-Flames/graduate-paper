@@ -1,0 +1,70 @@
+[
+  {
+    "dataset": "MoveSmart",
+    "fraction": 1.0,
+    "expected": [
+      13,
+      13,
+      0,
+      0
+    ],
+    "actual": [
+      13,
+      13,
+      0,
+      0
+    ],
+    "passed": true
+  },
+  {
+    "dataset": "MoveSmart",
+    "fraction": 0.7647058823529411,
+    "expected": [
+      10,
+      10,
+      0,
+      0
+    ],
+    "actual": [
+      10,
+      10,
+      0,
+      0
+    ],
+    "passed": true
+  },
+  {
+    "dataset": "ThreePositions",
+    "fraction": 1.0,
+    "expected": [
+      463,
+      341,
+      122,
+      2
+    ],
+    "actual": [
+      463,
+      341,
+      122,
+      2
+    ],
+    "passed": true
+  },
+  {
+    "dataset": "ThreePositions",
+    "fraction": 0.7647058823529411,
+    "expected": [
+      354,
+      287,
+      67,
+      0
+    ],
+    "actual": [
+      354,
+      287,
+      67,
+      0
+    ],
+    "passed": true
+  }
+]

@@ -1,0 +1,7 @@
+platform,status,records,people
+android,eligible,336,23
+android,gap_over_150ms,10,4
+android,less_than_12s,54,7
+android,nonincreasing_clock,12,4
+iphone,eligible,622,33
+iphone,gap_over_150ms,2,2

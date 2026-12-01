@@ -1,0 +1,22 @@
+{
+  "source_commit": "a0b7f45daa7b51e890f826b658fbafd2b90312f6",
+  "archived_metric_rows": 60,
+  "maximum_metric_absolute_difference": 1.1102230246251565e-16,
+  "archived_split_rows": 9,
+  "archived_paired_change_rows": 10,
+  "unique_windows": 4144,
+  "unique_recordings": 1036,
+  "unique_people": 57,
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 20261202,
+  "input_sha256": {
+    "classifier/predictions.csv": "7b5c442b138303bf0c6162799a554f9deb2688f08e5060999c0ceb74f1bd9e4f",
+    "classifier/metrics.csv": "e6fdd481ceebba6afe335859dc35cd50c1220febb90169dd5a1f4ef78b86484a",
+    "classifier/record_support.csv": "9a12867c99345662436f5e21be01d3175c6fbe0b927b42830dc98cce7cad31c1",
+    "classifier/paired_changes.csv": "2c3310019de5ab0da75ddc7f515a625d72ffc6852c9dd6dfe4a19e8f4e86cb1c",
+    "classifier/splits.csv": "91ab4f285bbb94632289c87ee4785574c004cde7d056d66d7ea19d352b331437",
+    "seed_sensitivity.csv": "d0bd4560a26a2f6fd894b2f16bc557c27afc9784bd9edf6906586f9d0f67293d",
+    "calibrated_people.csv": "bdefb70ad15c470d836138dca029324a92a64b95717abcd361069fc29dfa66b4",
+    "calibrated_transfer.csv": "409007483c595f86a5d9b8ffc4346b6de70ac374fd478572f89b939c53446cd3"
+  }
+}
