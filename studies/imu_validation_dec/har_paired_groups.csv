@@ -1,0 +1,10 @@
+level,group,people,records,original,centered,fixed,damaged,people_better,people_tied,people_worse
+people_group,original_216,36,216,10,2,8,0,8,28,0
+people_group,other_people,75,882,39,5,34,0,24,51,0
+people_group,other_records_of_prior_people,35,210,9,4,6,1,6,28,1
+activity,crutches,111,219,1,1,0,0,0,111,0
+activity,electric,110,218,1,0,1,0,1,109,0
+activity,manual,110,217,0,0,0,0,0,110,0
+activity,still,110,218,51,4,47,0,33,77,0
+activity,walker,110,218,5,6,0,1,0,109,1
+activity,walking,110,218,0,0,0,0,0,110,0

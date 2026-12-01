@@ -1,0 +1,17 @@
+view,auto,SI_auto,SI_enlarged,g_missed
+centered,55,27,3,7
+centered,65,35,3,7
+centered,68,36,3,7
+centered,72,36,3,10
+original,55,28,3,7
+original,65,36,3,7
+original,68,36,3,8
+original,72,36,3,11
+tree_acc,55,20,20,0
+tree_acc,65,29,29,0
+tree_acc,68,32,32,0
+tree_acc,72,36,35,0
+tree_dual,55,23,7,0
+tree_dual,65,29,10,0
+tree_dual,68,32,11,0
+tree_dual,72,36,11,0

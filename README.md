@@ -1,35 +1,16 @@
-# 轻量一维卷积网络的人体活动识别与知识蒸馏
+# 移动 IMU 去重力加速度的单位核验与复核
 
-本仓库保存毕业论文的研究代码、实验记录和写作材料。11 月 26 日的实验已经按原目录展开，训练入口和已完成的结果均可直接打开。
+**期刊研究分支** · 本分支研究公开移动传感数据中的 g 与 m/s² 核验。本科知识蒸馏课题的排期、训练和交付分别见[毕业论文主分支](https://github.com/Sparkling-Flames/graduate-paper/tree/main)和[任务 #112](https://github.com/Sparkling-Flames/graduate-paper/issues/112)。
 
-## 从哪里开始
+## 实验与文档导航
 
-| 用途 | 入口 |
-| --- | --- |
-| 查看排期 | [毕业论文十二周进度计划](docs/毕业论文十二周进度计划.pdf) |
-| 比较 UCI HAR 的补充训练数据 | [MotionSense 与 PAMAP2 英文会议简报](docs/MotionSense_and_PAMAP2_comparison.pdf) · [本地数据与下载来源](data/README.md) |
-| 了解已有结果 | [11 月 26 日研究进展](studies/har_cnn_20261126/output/har_cnn_20261126/HAR_1D_CNN_研究进展_20261126.pdf) · [汇总数据](studies/har_cnn_20261126/output/har_cnn_20261126/analysis_summary.json) |
-| 阅读 UCI HAR 训练代码 | [run_cnn.py](studies/har_cnn_20261126/research/round5/cnn_experiments/run_cnn.py) · [实验协议](studies/har_cnn_20261126/research/round5/cnn_experiments/protocol.md) |
-| 阅读 MotionSense 训练代码 | [run_motionsense.py](studies/har_cnn_20261126/research/round5/motionsense_experiments/run_motionsense.py) |
-| 查看依赖、数据准备与复现命令 | [原始复现说明](studies/har_cnn_20261126/README.md) |
-| 开始新实验 | [experiments/](experiments/) |
+| 要回答的问题 | 阅读入口 |
+|---|---|
+| 去均值与来源借用各自解决什么、组合是否仍有增量？ | [最新交叉验证、反例与研究判断](studies/imu_validation_dec/README.md) |
+| Pro 当时提出了什么、在哪些实验上成立？ | [原版 19 页报告](studies/journal_expansion_20261201/journal_direction_review_20261201.pdf) · [扩展实验归档](studies/journal_expansion_20261201/README.md) · [参考文献](studies/journal_expansion_20261201/REFERENCES.md) |
+| 陀螺仪是否优于强加速度单路基线？ | [跨库同模型对照](studies/codex7_20261201/README.md) · [SHL 冻结外验](studies/codex7_20261201/external/README.md) |
+| 能否比查版本多发现真实错误？ | [两份真实发布物与腕表配置核对](studies/codex7_20261201/release_audit/README.md) |
+| 单位决定对后续识别有什么影响？ | [HAPT 六个冻结模型](studies/codex7_20261201/downstream/README.md) · [MotionSense 时段留出](studies/codex7_20261201/downstream/motionsense/README.md) |
+| 原有规则与复核预算怎样设定？ | [早期外库实验](studies/journal96/README.md) · [HAR-PMD 协议与逐项分析](studies/journal96/har_pmd/README.md) |
 
-## 目录约定
-
-- `studies/har_cnn_20261126/` 是既有研究的完整快照。代码、协议、权重、预测和图表保留原有相对路径。已有指标来自开发验证集。
-- `experiments/` 存放后续实验。每项实验的代码直接入库，输出写入该实验自己的目录，以便和历史结果比较。
-- `docs/` 存放进度计划、前期报告与后续论文稿件。`examples/` 存放已有的独立练习脚本。
-- `data/` 存放本机公开数据及其原始下载包。云端数据快照使用 GitHub Releases 附件单独存放；原始 ZIP 由 Git 忽略。下载入口、许可与放置路径见[数据说明](data/README.md)。
-- `archives/` 存放原始交付 ZIP，作为本机备份。Git 中已包含展开的研究快照。
-
-## 查看命令行入口
-
-从复现目录运行，在已安装原始复现说明所列依赖的 Python 环境中执行：
-
-```powershell
-Set-Location .\studies\har_cnn_20261126
-python research/round5/cnn_experiments/run_cnn.py --help
-python research/round5/motionsense_experiments/run_motionsense.py --help
-```
-
-如需重训，在独立工作副本中按原始复现说明操作，以保留历史权重和结果。
+各阶段目录保留当时的协议、代码、结果和决定。比较不同报告的数字时，请先对齐物理录制数、单位编码、自动处理份数和分组方式。多份编码、同日多部位以及同一模型的多个预测窗口均可能来自同一次运动。
