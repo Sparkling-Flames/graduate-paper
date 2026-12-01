@@ -1,0 +1,9 @@
+object,first,second,first_events,second_events,people_with_both,people_in_release
+brownie_bag,open,close,20,0,0,16
+brownie_box,open,close,16,0,0,16
+cap,twist_off,twist_on,15,16,15,16
+cupboard_bottom_right,open,close,1,0,0,16
+cupboard_top_left,open,close,2,1,1,16
+cupboard_top_right,open,close,6,2,1,16
+drawer,open,close,3,0,0,16
+fridge,open,close,16,16,15,16
