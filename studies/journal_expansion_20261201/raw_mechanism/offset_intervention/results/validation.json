@@ -1,0 +1,38 @@
+{
+  "recordings": 216,
+  "people": 36,
+  "devices": 36,
+  "submissions_per_condition": 432,
+  "matched_budget_automatic": 330,
+  "offsets_m_s2": [
+    0.0,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0
+  ],
+  "source_refs": {
+    "original_A": [
+      1.3772540103365705,
+      1.492902670087434,
+      0.7328749947954049
+    ],
+    "window_demean_A": [
+      1.3733642313349705,
+      1.4910555811662767,
+      0.7318877670383864
+    ]
+  },
+  "gyro_cutoff_log": -3.5510526809695064,
+  "max_gyro_abs_delta": 0.0,
+  "max_energy_identity_abs_delta": 1.3072876114961218e-14,
+  "max_recovered_dynamic_abs_delta": 7.105427357601002e-15,
+  "demean_max_stat_delta_from_zero": 1.3322676295501878e-15,
+  "demean_max_distance_delta_from_zero": 1.3322676295501878e-15,
+  "demean_forced_choices_and_budget_membership_invariant": true,
+  "demean_selective_choices_and_membership_invariant": true,
+  "original_A_stat_nondecreasing_for_every_record_and_encoding": true,
+  "all_native_original_A_statistics_reproduced": true,
+  "all_zero_offset_demean_decisions_reproduced": true
+}

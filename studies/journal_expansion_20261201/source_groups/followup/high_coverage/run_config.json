@@ -1,0 +1,36 @@
+{
+  "trials": 100,
+  "seed_start": 917,
+  "scenarios": [
+    "shared",
+    "exception_10pct"
+  ],
+  "methods": [
+    "record_A",
+    "bundle_median",
+    "bundle_topgyro3",
+    "low_motion_borrow",
+    "guarded_low_borrow",
+    "low_motion_defer"
+  ],
+  "points": {
+    "primary_13_of_17": [
+      13,
+      17
+    ],
+    "coverage_90": [
+      90,
+      100
+    ],
+    "coverage_95": [
+      95,
+      100
+    ],
+    "coverage_100": [
+      100,
+      100
+    ]
+  },
+  "prior_budget_rows_matched": 1440,
+  "new_rule_or_training": false
+}

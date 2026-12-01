@@ -1,0 +1,10 @@
+{
+  "url": "https://zenodo.org/api/records/13987073/files/standardized_view.zip/content",
+  "archive_size": 191454525,
+  "member": "standardized_view/UCI/train.csv",
+  "header_offset": 140002084,
+  "compressed_bytes": 8093223,
+  "uncompressed_bytes": 17837376,
+  "crc32": 114801250,
+  "sha256": "88df0b19f7eed0cf268666e94ac7d57e9028249b7b2562fe114a7569642b5aaf"
+}

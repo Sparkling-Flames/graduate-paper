@@ -1,0 +1,359 @@
+[
+  {
+    "test_domain": "RIDI",
+    "method": "LR_ratio",
+    "features": [
+      "ratio"
+    ],
+    "scaler_mean": [
+      -0.05213615662580126
+    ],
+    "scaler_scale": [
+      1.2860841589714407
+    ],
+    "training_rows": 2786,
+    "training_records": 1393,
+    "training_domains": [
+      "HAR-PMD",
+      "OxIOD"
+    ],
+    "train_gyro_log_min": -7.769006537116303,
+    "train_gyro_log_max": 0.9009337113490437,
+    "coef_standardized": [
+      -4.917415263155004
+    ],
+    "intercept": 0.14374716566161652
+  },
+  {
+    "test_domain": "RIDI",
+    "method": "LR_ratio_gyro",
+    "features": [
+      "ratio",
+      "gyro_log_rms"
+    ],
+    "scaler_mean": [
+      -0.05213615662580175,
+      -1.4106721084875202
+    ],
+    "scaler_scale": [
+      1.286084158971441,
+      1.5104783179699912
+    ],
+    "training_rows": 2786,
+    "training_records": 1393,
+    "training_domains": [
+      "HAR-PMD",
+      "OxIOD"
+    ],
+    "train_gyro_log_min": -7.769006537116303,
+    "train_gyro_log_max": 0.9009337113490437,
+    "coef_standardized": [
+      -6.863004754434731,
+      -2.6680348455398057
+    ],
+    "intercept": -0.6555277023295931
+  },
+  {
+    "test_domain": "RIDI",
+    "method": "LDA_ratio_gyro",
+    "features": [
+      "ratio",
+      "gyro_log_rms"
+    ],
+    "scaler_mean": [
+      -0.05213615662580175,
+      -1.4106721084875202
+    ],
+    "scaler_scale": [
+      1.286084158971441,
+      1.5104783179699912
+    ],
+    "training_rows": 2786,
+    "training_records": 1393,
+    "training_domains": [
+      "HAR-PMD",
+      "OxIOD"
+    ],
+    "train_gyro_log_min": -7.769006537116303,
+    "train_gyro_log_max": 0.9009337113490437,
+    "coef_standardized": [
+      -13.362767000074001,
+      -3.7633787629911573
+    ],
+    "intercept": 9.180456126621941e-15,
+    "covariance": [
+      [
+        0.21216339114756694,
+        -0.28163169823635004
+      ],
+      [
+        -0.28163169823635004,
+        1.0000000001000007
+      ]
+    ],
+    "shrinkage": 0.1
+  },
+  {
+    "test_domain": "RIDI",
+    "method": "Tree_ratio_gyro",
+    "features": [
+      "ratio",
+      "gyro_log_rms"
+    ],
+    "scaler_mean": [
+      -0.05213615662580175,
+      -1.4106721084875202
+    ],
+    "scaler_scale": [
+      1.286084158971441,
+      1.5104783179699912
+    ],
+    "training_rows": 2786,
+    "training_records": 1393,
+    "training_domains": [
+      "HAR-PMD",
+      "OxIOD"
+    ],
+    "train_gyro_log_min": -7.769006537116303,
+    "train_gyro_log_max": 0.9009337113490437,
+    "tree_standardized": "|--- ratio <= -0.13\n|   |--- ratio <= -0.22\n|   |   |--- class: 1\n|   |--- ratio >  -0.22\n|   |   |--- gyro_log_rms <= -0.98\n|   |   |   |--- class: 1\n|   |   |--- gyro_log_rms >  -0.98\n|   |   |   |--- class: 0\n|--- ratio >  -0.13\n|   |--- gyro_log_rms <= -2.57\n|   |   |--- ratio <= 1.24\n|   |   |   |--- class: 1\n|   |   |--- ratio >  1.24\n|   |   |   |--- class: 0\n|   |--- gyro_log_rms >  -2.57\n|   |   |--- ratio <= 0.36\n|   |   |   |--- class: 0\n|   |   |--- ratio >  0.36\n|   |   |   |--- class: 0\n"
+  },
+  {
+    "test_domain": "OxIOD",
+    "method": "LR_ratio",
+    "features": [
+      "ratio"
+    ],
+    "scaler_mean": [
+      0.12762501958379605
+    ],
+    "scaler_scale": [
+      1.2526218432990859
+    ],
+    "training_rows": 2720,
+    "training_records": 1360,
+    "training_domains": [
+      "HAR-PMD",
+      "RIDI"
+    ],
+    "train_gyro_log_min": -7.769006537116303,
+    "train_gyro_log_max": 0.9009337113490437,
+    "coef_standardized": [
+      -5.283446043834547
+    ],
+    "intercept": 0.44528138536770995
+  },
+  {
+    "test_domain": "OxIOD",
+    "method": "LR_ratio_gyro",
+    "features": [
+      "ratio",
+      "gyro_log_rms"
+    ],
+    "scaler_mean": [
+      0.12762501958379613,
+      -1.3504765682924098
+    ],
+    "scaler_scale": [
+      1.2526218432990859,
+      1.5511338763457316
+    ],
+    "training_rows": 2720,
+    "training_records": 1360,
+    "training_domains": [
+      "HAR-PMD",
+      "RIDI"
+    ],
+    "train_gyro_log_min": -7.769006537116303,
+    "train_gyro_log_max": 0.9009337113490437,
+    "coef_standardized": [
+      -6.482554583252072,
+      -2.254064904543421
+    ],
+    "intercept": -0.08867328729099047
+  },
+  {
+    "test_domain": "OxIOD",
+    "method": "LDA_ratio_gyro",
+    "features": [
+      "ratio",
+      "gyro_log_rms"
+    ],
+    "scaler_mean": [
+      0.12762501958379613,
+      -1.3504765682924098
+    ],
+    "scaler_scale": [
+      1.2526218432990859,
+      1.5511338763457316
+    ],
+    "training_rows": 2720,
+    "training_records": 1360,
+    "training_domains": [
+      "HAR-PMD",
+      "RIDI"
+    ],
+    "train_gyro_log_min": -7.769006537116303,
+    "train_gyro_log_max": 0.9009337113490437,
+    "coef_standardized": [
+      -18.24952163837621,
+      -4.815813248850682
+    ],
+    "intercept": -2.2405875632200362e-14,
+    "covariance": [
+      [
+        0.16950891644231852,
+        -0.26388709494747936
+      ],
+      [
+        -0.26388709494747936,
+        1.0000000000999998
+      ]
+    ],
+    "shrinkage": 0.1
+  },
+  {
+    "test_domain": "OxIOD",
+    "method": "Tree_ratio_gyro",
+    "features": [
+      "ratio",
+      "gyro_log_rms"
+    ],
+    "scaler_mean": [
+      0.12762501958379613,
+      -1.3504765682924098
+    ],
+    "scaler_scale": [
+      1.2526218432990859,
+      1.5511338763457316
+    ],
+    "training_rows": 2720,
+    "training_records": 1360,
+    "training_domains": [
+      "HAR-PMD",
+      "RIDI"
+    ],
+    "train_gyro_log_min": -7.769006537116303,
+    "train_gyro_log_max": 0.9009337113490437,
+    "tree_standardized": "|--- ratio <= 0.05\n|   |--- ratio <= -0.12\n|   |   |--- gyro_log_rms <= -3.81\n|   |   |   |--- class: 1\n|   |   |--- gyro_log_rms >  -3.81\n|   |   |   |--- class: 1\n|   |--- ratio >  -0.12\n|   |   |--- gyro_log_rms <= -3.63\n|   |   |   |--- class: 1\n|   |   |--- gyro_log_rms >  -3.63\n|   |   |   |--- class: 1\n|--- ratio >  0.05\n|   |--- gyro_log_rms <= -2.61\n|   |   |--- ratio <= 1.13\n|   |   |   |--- class: 1\n|   |   |--- ratio >  1.13\n|   |   |   |--- class: 0\n|   |--- gyro_log_rms >  -2.61\n|   |   |--- ratio <= 0.22\n|   |   |   |--- class: 0\n|   |   |--- ratio >  0.22\n|   |   |   |--- class: 0\n"
+  },
+  {
+    "test_domain": "HAR-PMD",
+    "method": "LR_ratio",
+    "features": [
+      "ratio"
+    ],
+    "scaler_mean": [
+      -0.11529031671257195
+    ],
+    "scaler_scale": [
+      1.1998984362349703
+    ],
+    "training_rows": 274,
+    "training_records": 137,
+    "training_domains": [
+      "OxIOD",
+      "RIDI"
+    ],
+    "train_gyro_log_min": -1.7395980101716446,
+    "train_gyro_log_max": 0.127840242839071,
+    "coef_standardized": [
+      -4.478197904844153
+    ],
+    "intercept": -0.14757387725922236
+  },
+  {
+    "test_domain": "HAR-PMD",
+    "method": "LR_ratio_gyro",
+    "features": [
+      "ratio",
+      "gyro_log_rms"
+    ],
+    "scaler_mean": [
+      -0.11529031671257216,
+      -0.8152966861895634
+    ],
+    "scaler_scale": [
+      1.1998984362349703,
+      0.465933871807914
+    ],
+    "training_rows": 274,
+    "training_records": 137,
+    "training_domains": [
+      "OxIOD",
+      "RIDI"
+    ],
+    "train_gyro_log_min": -1.7395980101716446,
+    "train_gyro_log_max": 0.127840242839071,
+    "coef_standardized": [
+      -4.475943259837629,
+      -0.01841136900732917
+    ],
+    "intercept": -0.15476080552297383
+  },
+  {
+    "test_domain": "HAR-PMD",
+    "method": "LDA_ratio_gyro",
+    "features": [
+      "ratio",
+      "gyro_log_rms"
+    ],
+    "scaler_mean": [
+      -0.11529031671257216,
+      -0.8152966861895634
+    ],
+    "scaler_scale": [
+      1.1998984362349703,
+      0.465933871807914
+    ],
+    "training_rows": 274,
+    "training_records": 137,
+    "training_domains": [
+      "OxIOD",
+      "RIDI"
+    ],
+    "train_gyro_log_min": -1.7395980101716446,
+    "train_gyro_log_max": 0.127840242839071,
+    "coef_standardized": [
+      -20.649799419161923,
+      -1.088815325929825
+    ],
+    "intercept": 1.969645947667391e-15,
+    "covariance": [
+      [
+        0.09492209946162243,
+        -0.052727646595363234
+      ],
+      [
+        -0.052727646595363234,
+        1.0000000001000002
+      ]
+    ],
+    "shrinkage": 0.1
+  },
+  {
+    "test_domain": "HAR-PMD",
+    "method": "Tree_ratio_gyro",
+    "features": [
+      "ratio",
+      "gyro_log_rms"
+    ],
+    "scaler_mean": [
+      -0.11529031671257216,
+      -0.8152966861895634
+    ],
+    "scaler_scale": [
+      1.1998984362349703,
+      0.465933871807914
+    ],
+    "training_rows": 274,
+    "training_records": 137,
+    "training_domains": [
+      "OxIOD",
+      "RIDI"
+    ],
+    "train_gyro_log_min": -1.7395980101716446,
+    "train_gyro_log_max": 0.127840242839071,
+    "tree_standardized": "|--- ratio <= -0.13\n|   |--- ratio <= -0.54\n|   |   |--- class: 1\n|   |--- ratio >  -0.54\n|   |   |--- class: 1\n|--- ratio >  -0.13\n|   |--- class: 0\n"
+  }
+]

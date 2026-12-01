@@ -1,0 +1,34 @@
+ domain                    method  requested_k  automatic  si_wrong  g_wrong  wrong  unmet_slots
+HAR-PMD            LDA_ratio_gyro         2000       2000         0       21     21            0
+HAR-PMD                  LR_ratio         2000       2000         0       45     45            0
+HAR-PMD             LR_ratio_gyro         2000       2000         0       44     44            0
+HAR-PMD    LR_ratio_gyro_low_gate         2000       2000         0        1      1            0
+HAR-PMD           Tree_ratio_gyro         2000       2000         0       83     83            0
+HAR-PMD                   acc_q75         2000       2000       399        6    405            0
+HAR-PMD          acc_q75_low_gate         2000       2000       300        6    306            0
+HAR-PMD              paired_ratio         2000       2000         0       25     25            0
+HAR-PMD     paired_ratio_low_gate         2000       2000         0        0      0            0
+HAR-PMD          separate_medians         2000       2000         0       28     28            0
+HAR-PMD separate_medians_low_gate         2000       2000         1        0      1            0
+  OxIOD            LDA_ratio_gyro          130        130         0        0      0            0
+  OxIOD                  LR_ratio          130        130         0        0      0            0
+  OxIOD             LR_ratio_gyro          130        130         0        0      0            0
+  OxIOD    LR_ratio_gyro_low_gate          130        130         0        0      0            0
+  OxIOD           Tree_ratio_gyro          130        130         5        0      5            0
+  OxIOD                   acc_q75          130        130         7        0      7            0
+  OxIOD          acc_q75_low_gate          130        130         7        0      7            0
+  OxIOD              paired_ratio          130        130         2        0      2            0
+  OxIOD     paired_ratio_low_gate          130        130         2        0      2            0
+  OxIOD          separate_medians          130        130         5        0      5            0
+  OxIOD separate_medians_low_gate          130        130         5        0      5            0
+   RIDI            LDA_ratio_gyro           80         80         0        0      0            0
+   RIDI                  LR_ratio           80         80         0        0      0            0
+   RIDI             LR_ratio_gyro           80         80         0        0      0            0
+   RIDI    LR_ratio_gyro_low_gate           80         80         0        0      0            0
+   RIDI           Tree_ratio_gyro           80         80         0        0      0            0
+   RIDI                   acc_q75           80         80         0        0      0            0
+   RIDI          acc_q75_low_gate           80         80         0        0      0            0
+   RIDI              paired_ratio           80         80         0        0      0            0
+   RIDI     paired_ratio_low_gate           80         80         0        0      0            0
+   RIDI          separate_medians           80         80         0        0      0            0
+   RIDI separate_medians_low_gate           80         80         0        0      0            0

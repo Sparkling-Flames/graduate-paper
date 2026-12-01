@@ -1,0 +1,7 @@
+{
+  "original_summary_rows_preserved": 180,
+  "paired_real_record_scenarios_checked": 9552,
+  "wrong_encoding_verified_rows": 133728,
+  "defer_keeps_predictions": true,
+  "only_low_records_changed_by_borrowing": true
+}

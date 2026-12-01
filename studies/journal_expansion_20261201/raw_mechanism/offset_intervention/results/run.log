@@ -1,0 +1,78 @@
+processed 72/216 recordings
+processed 144/216 recordings
+processed 216/216 recordings
+      estimator  offset_m_s2    policy  total  automatic  si_automatic  g_automatic  wrong  si_wrong  g_wrong  low_motion_wrong  review  coverage  auto_error
+     original_A         0.00 budget330    432        330           164          166      0         0        0                 0     102  0.763889    0.000000
+     original_A         0.00    forced    432        432           216          216      2         1        1                 1       0  1.000000    0.004630
+     original_A         0.00 selective    432        386           192          194      0         0        0                 0      46  0.893519    0.000000
+     original_A         0.01 budget330    432        330           164          166      0         0        0                 0     102  0.763889    0.000000
+     original_A         0.01    forced    432        432           216          216      6         1        5                 5       0  1.000000    0.013889
+     original_A         0.01 selective    432        374           186          188      0         0        0                 0      58  0.865741    0.000000
+     original_A         0.03 budget330    432        330           161          169      7         0        7                 7     102  0.763889    0.021212
+     original_A         0.03    forced    432        432           216          216     17         1       16                16       0  1.000000    0.039352
+     original_A         0.03 selective    432        377           182          195     11         0       11                11      55  0.872685    0.029178
+     original_A         0.10 budget330    432        330           160          170      9         0        9                 9     102  0.763889    0.027273
+     original_A         0.10    forced    432        432           216          216     18         1       17                17       0  1.000000    0.041667
+     original_A         0.10 selective    432        374           180          194     12         0       12                12      58  0.865741    0.032086
+     original_A         0.30 budget330    432        330           164          166      2         0        2                 2     102  0.763889    0.006061
+     original_A         0.30    forced    432        432           216          216     24         0       24                24       0  1.000000    0.055556
+     original_A         0.30 selective    432        345           172          173      2         0        2                 2      87  0.798611    0.005797
+     original_A         1.00 budget330    432        330           160          170     17         0       17                 9     102  0.763889    0.051515
+     original_A         1.00    forced    432        432           216          216     49         0       49                31       0  1.000000    0.113426
+     original_A         1.00 selective    432        253           123          130      7         0        7                 7     179  0.585648    0.027668
+window_demean_A         0.00 budget330    432        330           164          166      0         0        0                 0     102  0.763889    0.000000
+window_demean_A         0.00    forced    432        432           216          216      2         1        1                 1       0  1.000000    0.004630
+window_demean_A         0.00 selective    432        384           191          193      0         0        0                 0      48  0.888889    0.000000
+window_demean_A         0.01 budget330    432        330           164          166      0         0        0                 0     102  0.763889    0.000000
+window_demean_A         0.01    forced    432        432           216          216      2         1        1                 1       0  1.000000    0.004630
+window_demean_A         0.01 selective    432        384           191          193      0         0        0                 0      48  0.888889    0.000000
+window_demean_A         0.03 budget330    432        330           164          166      0         0        0                 0     102  0.763889    0.000000
+window_demean_A         0.03    forced    432        432           216          216      2         1        1                 1       0  1.000000    0.004630
+window_demean_A         0.03 selective    432        384           191          193      0         0        0                 0      48  0.888889    0.000000
+window_demean_A         0.10 budget330    432        330           164          166      0         0        0                 0     102  0.763889    0.000000
+window_demean_A         0.10    forced    432        432           216          216      2         1        1                 1       0  1.000000    0.004630
+window_demean_A         0.10 selective    432        384           191          193      0         0        0                 0      48  0.888889    0.000000
+window_demean_A         0.30 budget330    432        330           164          166      0         0        0                 0     102  0.763889    0.000000
+window_demean_A         0.30    forced    432        432           216          216      2         1        1                 1       0  1.000000    0.004630
+window_demean_A         0.30 selective    432        384           191          193      0         0        0                 0      48  0.888889    0.000000
+window_demean_A         1.00 budget330    432        330           164          166      0         0        0                 0     102  0.763889    0.000000
+window_demean_A         1.00    forced    432        432           216          216      2         1        1                 1       0  1.000000    0.004630
+window_demean_A         1.00 selective    432        384           191          193      0         0        0                 0      48  0.888889    0.000000
+{
+  "recordings": 216,
+  "people": 36,
+  "devices": 36,
+  "submissions_per_condition": 432,
+  "matched_budget_automatic": 330,
+  "offsets_m_s2": [
+    0.0,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0
+  ],
+  "source_refs": {
+    "original_A": [
+      1.3772540103365705,
+      1.492902670087434,
+      0.7328749947954049
+    ],
+    "window_demean_A": [
+      1.3733642313349705,
+      1.4910555811662767,
+      0.7318877670383864
+    ]
+  },
+  "gyro_cutoff_log": -3.5510526809695064,
+  "max_gyro_abs_delta": 0.0,
+  "max_energy_identity_abs_delta": 1.3072876114961218e-14,
+  "max_recovered_dynamic_abs_delta": 7.105427357601002e-15,
+  "demean_max_stat_delta_from_zero": 1.3322676295501878e-15,
+  "demean_max_distance_delta_from_zero": 1.3322676295501878e-15,
+  "demean_forced_choices_and_budget_membership_invariant": true,
+  "demean_selective_choices_and_membership_invariant": true,
+  "original_A_stat_nondecreasing_for_every_record_and_encoding": true,
+  "all_native_original_A_statistics_reproduced": true,
+  "all_zero_offset_demean_decisions_reproduced": true
+}
