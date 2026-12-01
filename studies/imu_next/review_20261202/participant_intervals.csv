@@ -1,0 +1,11 @@
+split,contrast,low,high
+other_record,full_common_g_minus_full_native,0.005888056,0.029257786
+other_record,full_rms_minus_full_common_g,-0.006137644,0.010688160
+sibling,full_common_g_minus_full_native,-0.040276605,-0.026594818
+sibling,full_rms_minus_full_common_g,-0.016282431,-0.008598042
+to_android,full_common_g_minus_full_native,0.020720781,0.038198880
+to_android,full_rms_minus_full_common_g,-0.011740232,0.007854507
+to_iphone,full_common_g_minus_full_native,0.042789378,0.074464298
+to_iphone,full_rms_minus_full_common_g,-0.018209169,-0.000926947
+sibling_minus_other,full_common_g_minus_full_native,-0.063466644,-0.038149011
+sibling_minus_other,full_rms_minus_full_common_g,-0.024685879,-0.004559658

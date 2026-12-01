@@ -1,0 +1,4 @@
+chain,files,homogeneous_features,homogeneous_files,match_official,median_to_official
+divide_once,24,1584,24,24,0.99999630
+divide_twice,24,1584,24,0,0.10197124
+omit,24,1584,24,0,9.80661371
