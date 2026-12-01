@@ -6,6 +6,7 @@
 
 | 要回答的问题 | 阅读入口 |
 |---|---|
+| 真实发布中单位在哪里丢失、是否已经影响下游特征？ | [同包双单位、下游特征重放与公开文件核验](studies/imu_intake_audit/README.md) |
 | 去均值与来源借用各自解决什么、组合是否仍有增量？ | [最新交叉验证、反例与研究判断](studies/imu_validation_dec/README.md) |
 | Pro 当时提出了什么、在哪些实验上成立？ | [原版 19 页报告](studies/journal_expansion_20261201/journal_direction_review_20261201.pdf) · [扩展实验归档](studies/journal_expansion_20261201/README.md) · [参考文献](studies/journal_expansion_20261201/REFERENCES.md) |
 | 陀螺仪是否优于强加速度单路基线？ | [跨库同模型对照](studies/codex7_20261201/README.md) · [SHL 冻结外验](studies/codex7_20261201/external/README.md) |

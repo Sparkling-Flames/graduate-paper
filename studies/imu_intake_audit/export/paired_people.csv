@@ -1,0 +1,3 @@
+scope,files,people,acc_tree_errors,dual_tree_errors,fixed,harmed,both_wrong,both_right,people_with_fixes,max_fixed_in_one_person,people_with_harm,max_harmed_in_one_person,people_better,people_tied,people_worse
+acceleration,341,34,26,2,25,1,1,314,16,4,1,1,16,18,0
+acceleration_and_gyro,165,32,11,1,11,1,0,153,9,2,1,1,9,23,0

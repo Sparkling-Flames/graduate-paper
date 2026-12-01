@@ -1,0 +1,10 @@
+source,channel,windows,exact_windows,max_abs_error
+body_acc_x_test.txt,0,2947,2947,0.0
+body_acc_y_test.txt,1,2947,2947,0.0
+body_acc_z_test.txt,2,2947,2947,0.0
+body_gyro_x_test.txt,3,2947,2947,0.0
+body_gyro_y_test.txt,4,2947,2947,0.0
+body_gyro_z_test.txt,5,2947,2947,0.0
+total_acc_x_test.txt,6,2947,2947,0.0
+total_acc_y_test.txt,7,2947,2947,0.0
+total_acc_z_test.txt,8,2947,2947,0.0
