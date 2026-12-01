@@ -1,0 +1,7 @@
+condition,comparison,low,high
+sibling,common_g_minus_native,-0.01558102063957347,0.00690192602344196
+other_record,common_g_minus_native,-0.017517688587281692,0.004748730264833782
+other_minus_sibling,common_g_minus_native,-0.011583165421771676,0.008114599550004892
+sibling,rms_minus_common_g,-0.016870947184868194,0.00357493633883493
+other_record,rms_minus_common_g,-0.02080524479930856,-0.004233699646853595
+other_minus_sibling,rms_minus_common_g,-0.017177175735462163,0.005408908393382687

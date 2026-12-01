@@ -1,0 +1,23 @@
+{
+  "cache_sha256": "b913eecc7f5df4125688f8174b6087223a34baa0258c1178c5b0bbc1814e41bb",
+  "input_events": 802,
+  "fridge_events": 256,
+  "people": [
+    "S1",
+    "S2",
+    "S3",
+    "S4"
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "real_labels_per_configuration": 4,
+  "output_sha256": {
+    "predictions.csv": "0586610e6ed607e7b5eda8128061bc5a1bd17fc7a96b1bfae83dc4fa89865d00",
+    "label_selections.csv": "315b43e851566843034a10b86e3296555ee9b4defe294d39f01d8900dd6c2bee",
+    "totals.csv": "38665f01891c2467105c5bb128120ce178dfa2e9cacb992b350848e55446abfd",
+    "folds.csv": "eb5a15063c414b318b6cb7016f486419ff8e285c18c0268bead5f51677bcae51"
+  }
+}
