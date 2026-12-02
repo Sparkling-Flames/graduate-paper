@@ -1,0 +1,4982 @@
+[
+  {
+    "split": "train",
+    "clip": "hockey/no1_xvid.avi",
+    "index": 0,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no2_xvid.avi",
+    "index": 1,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no3_xvid.avi",
+    "index": 2,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no4_xvid.avi",
+    "index": 3,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no5_xvid.avi",
+    "index": 4,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no6_xvid.avi",
+    "index": 5,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no7_xvid.avi",
+    "index": 6,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no8_xvid.avi",
+    "index": 7,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no9_xvid.avi",
+    "index": 8,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no10_xvid.avi",
+    "index": 9,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no11_xvid.avi",
+    "index": 10,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no12_xvid.avi",
+    "index": 11,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no13_xvid.avi",
+    "index": 12,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no15_xvid.avi",
+    "index": 14,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no16_xvid.avi",
+    "index": 15,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no17_xvid.avi",
+    "index": 16,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no18_xvid.avi",
+    "index": 17,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no19_xvid.avi",
+    "index": 18,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no20_xvid.avi",
+    "index": 19,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no21_xvid.avi",
+    "index": 20,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no22_xvid.avi",
+    "index": 21,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no23_xvid.avi",
+    "index": 22,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no24_xvid.avi",
+    "index": 23,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no25_xvid.avi",
+    "index": 24,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no26_xvid.avi",
+    "index": 25,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no27_xvid.avi",
+    "index": 26,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no28_xvid.avi",
+    "index": 27,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no29_xvid.avi",
+    "index": 28,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no30_xvid.avi",
+    "index": 29,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no41_xvid.avi",
+    "index": 40,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no42_xvid.avi",
+    "index": 41,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no43_xvid.avi",
+    "index": 42,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no44_xvid.avi",
+    "index": 43,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no45_xvid.avi",
+    "index": 44,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no46_xvid.avi",
+    "index": 45,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no47_xvid.avi",
+    "index": 46,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no48_xvid.avi",
+    "index": 47,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no49_xvid.avi",
+    "index": 48,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no50_xvid.avi",
+    "index": 49,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no51_xvid.avi",
+    "index": 50,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no52_xvid.avi",
+    "index": 51,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no53_xvid.avi",
+    "index": 52,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no54_xvid.avi",
+    "index": 53,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no55_xvid.avi",
+    "index": 54,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no56_xvid.avi",
+    "index": 55,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no57_xvid.avi",
+    "index": 56,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no58_xvid.avi",
+    "index": 57,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no59_xvid.avi",
+    "index": 58,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no60_xvid.avi",
+    "index": 59,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no61_xvid.avi",
+    "index": 60,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no62_xvid.avi",
+    "index": 61,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no63_xvid.avi",
+    "index": 62,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no64_xvid.avi",
+    "index": 63,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no65___xvid.avi",
+    "index": 64,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no66_xvid.avi",
+    "index": 65,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no67_xvid.avi",
+    "index": 66,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no68_xvid.avi",
+    "index": 67,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no69_xvid.avi",
+    "index": 68,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no70_xvid.avi",
+    "index": 69,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no71_xvid.avi",
+    "index": 70,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no72_xvid.avi",
+    "index": 71,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no73_xvid.avi",
+    "index": 72,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no74_xvid.avi",
+    "index": 73,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no75_xvid.avi",
+    "index": 74,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no76_xvid.avi",
+    "index": 75,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no77_xvid.avi",
+    "index": 76,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no78_xvid.avi",
+    "index": 77,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no79_xvid.avi",
+    "index": 78,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no80_xvid.avi",
+    "index": 79,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no81_xvid.avi",
+    "index": 80,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no82_xvid.avi",
+    "index": 81,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no84_xvid.avi",
+    "index": 83,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no85_xvid.avi",
+    "index": 84,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no86_xvid.avi",
+    "index": 85,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no87_xvid.avi",
+    "index": 86,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no88_xvid.avi",
+    "index": 87,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no89_xvid.avi",
+    "index": 88,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no90_xvid.avi",
+    "index": 89,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no91_xvid.avi",
+    "index": 90,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no92_xvid.avi",
+    "index": 91,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no93_xvid.avi",
+    "index": 92,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no94_xvid.avi",
+    "index": 93,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no95_xvid.avi",
+    "index": 94,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no96_xvid.avi",
+    "index": 95,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no97_xvid.avi",
+    "index": 96,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no98_xvid.avi",
+    "index": 97,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no99_xvid.avi",
+    "index": 98,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no100_xvid.avi",
+    "index": 99,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no101_xvid.avi",
+    "index": 100,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no102_xvid.avi",
+    "index": 101,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no103_xvid.avi",
+    "index": 102,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no104_xvid.avi",
+    "index": 103,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no105_xvid.avi",
+    "index": 104,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no107_xvid.avi",
+    "index": 106,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no108_xvid.avi",
+    "index": 107,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no109_xvid.avi",
+    "index": 108,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no110_xvid.avi",
+    "index": 109,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no111_xvid.avi",
+    "index": 110,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no112_xvid.avi",
+    "index": 111,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no113_xvid.avi",
+    "index": 112,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no114_xvid.avi",
+    "index": 113,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no115_xvid.avi",
+    "index": 114,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no116_xvid.avi",
+    "index": 115,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no117_xvid.avi",
+    "index": 116,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no118_xvid.avi",
+    "index": 117,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no119_xvid.avi",
+    "index": 118,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no120_xvid.avi",
+    "index": 119,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no121_xvid.avi",
+    "index": 120,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no122_xvid.avi",
+    "index": 121,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no123_xvid.avi",
+    "index": 122,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no124_xvid.avi",
+    "index": 123,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no125_xvid.avi",
+    "index": 124,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no126_xvid.avi",
+    "index": 125,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no127_xvid.avi",
+    "index": 126,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no128_xvid.avi",
+    "index": 127,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no130_xvid.avi",
+    "index": 129,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no141_xvid.avi",
+    "index": 140,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no142__xvid.avi",
+    "index": 141,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no143_xvid.avi",
+    "index": 142,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no144_xvid.avi",
+    "index": 143,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no145_xvid.avi",
+    "index": 144,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no146_xvid.avi",
+    "index": 145,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no147_xvid.avi",
+    "index": 146,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no148_xvid.avi",
+    "index": 147,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no149_xvid.avi",
+    "index": 148,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no150_xvid.avi",
+    "index": 149,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no151_xvid.avi",
+    "index": 150,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no152_xvid.avi",
+    "index": 151,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no153_xvid.avi",
+    "index": 152,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no154_xvid.avi",
+    "index": 153,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no155_xvid.avi",
+    "index": 154,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no156_xvid.avi",
+    "index": 155,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no157_xvid.avi",
+    "index": 156,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no158_xvid.avi",
+    "index": 157,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no159_xvid.avi",
+    "index": 158,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no160_xvid.avi",
+    "index": 159,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no181_xvid.avi",
+    "index": 180,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no182_xvid.avi",
+    "index": 181,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no183_xvid.avi",
+    "index": 182,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no184_xvid.avi",
+    "index": 183,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no185_xvid.avi",
+    "index": 184,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no186_xvid.avi",
+    "index": 185,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no187_xvid.avi",
+    "index": 186,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no188_xvid.avi",
+    "index": 187,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no189_xvid.avi",
+    "index": 188,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no190_xvid.avi",
+    "index": 189,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no191_xvid.avi",
+    "index": 190,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no192_xvid.avi",
+    "index": 191,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no193_xvid.avi",
+    "index": 192,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no194_xvid.avi",
+    "index": 193,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no195_xvid.avi",
+    "index": 194,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no196_xvid.avi",
+    "index": 195,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no197_xvid.avi",
+    "index": 196,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no198_xvid.avi",
+    "index": 197,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no199_xvid.avi",
+    "index": 198,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no200_xvid.avi",
+    "index": 199,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no201_xvid.avi",
+    "index": 200,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no202_xvid.avi",
+    "index": 201,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no203_xvid.avi",
+    "index": 202,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no204_xvid.avi",
+    "index": 203,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no205_xvid.avi",
+    "index": 204,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no206_xvid.avi",
+    "index": 205,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no207_xvid.avi",
+    "index": 206,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no208_xvid.avi",
+    "index": 207,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no209_xvid.avi",
+    "index": 208,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no210_xvid.avi",
+    "index": 209,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no211_xvid.avi",
+    "index": 210,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no212_xvid.avi",
+    "index": 211,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no213_xvid.avi",
+    "index": 212,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no214_xvid.avi",
+    "index": 213,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no215_xvid.avi",
+    "index": 214,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no216_xvid.avi",
+    "index": 215,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no217_xvid.avi",
+    "index": 216,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no218_xvid.avi",
+    "index": 217,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no219_xvid.avi",
+    "index": 218,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no220_xvid.avi",
+    "index": 219,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no221_xvid.avi",
+    "index": 220,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no222_xvid.avi",
+    "index": 221,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no223_xvid.avi",
+    "index": 222,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no224_xvid.avi",
+    "index": 223,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no225_xvid.avi",
+    "index": 224,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no226_xvid.avi",
+    "index": 225,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no227_xvid.avi",
+    "index": 226,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no228_xvid.avi",
+    "index": 227,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no229_xvid.avi",
+    "index": 228,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no230_xvid.avi",
+    "index": 229,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no231_xvid.avi",
+    "index": 230,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no232_xvid.avi",
+    "index": 231,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no233_xvid.avi",
+    "index": 232,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no234_xvid.avi",
+    "index": 233,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no235_xvid.avi",
+    "index": 234,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no236_xvid.avi",
+    "index": 235,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no237_xvid.avi",
+    "index": 236,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no238mpg_xvid.avi",
+    "index": 237,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no239_xvid.avi",
+    "index": 238,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no240_xvid.avi",
+    "index": 239,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no251_xvid.avi",
+    "index": 250,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no252_xvid.avi",
+    "index": 251,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no253_xvid.avi",
+    "index": 252,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no254_xvid.avi",
+    "index": 253,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no255_xvid.avi",
+    "index": 254,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no256_xvid.avi",
+    "index": 255,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no257_xvid.avi",
+    "index": 256,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no258_xvid.avi",
+    "index": 257,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no259_xvid.avi",
+    "index": 258,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no260_xvid.avi",
+    "index": 259,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no281_xvid.avi",
+    "index": 280,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no282_xvid.avi",
+    "index": 281,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no283_xvid.avi",
+    "index": 282,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no284_xvid.avi",
+    "index": 283,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no285_xvid.avi",
+    "index": 284,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no286_xvid.avi",
+    "index": 285,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no287_xvid.avi",
+    "index": 286,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no288_xvid.avi",
+    "index": 287,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no289_xvid.avi",
+    "index": 288,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no290_xvid.avi",
+    "index": 289,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no291_xvid.avi",
+    "index": 290,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no292_xvid.avi",
+    "index": 291,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no293_xvid.avi",
+    "index": 292,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no294_xvid.avi",
+    "index": 293,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no295_xvid.avi",
+    "index": 294,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no296_xvid.avi",
+    "index": 295,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no297_xvid.avi",
+    "index": 296,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no298_xvid.avi",
+    "index": 297,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no299_xvid.avi",
+    "index": 298,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no300_xvid.avi",
+    "index": 299,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no301_xvid.avi",
+    "index": 300,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no302_xvid.avi",
+    "index": 301,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no303_xvid.avi",
+    "index": 302,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no304_xvid.avi",
+    "index": 303,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no306_xvid.avi",
+    "index": 305,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no307_xvid.avi",
+    "index": 306,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no308_xvid.avi",
+    "index": 307,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no309_xvid.avi",
+    "index": 308,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no310_xvid.avi",
+    "index": 309,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no311_xvid.avi",
+    "index": 310,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no312_xvid.avi",
+    "index": 311,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no313_xvid.avi",
+    "index": 312,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no314_xvid.avi",
+    "index": 313,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no315_xvid.avi",
+    "index": 314,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no316_xvid.avi",
+    "index": 315,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no317_xvid.avi",
+    "index": 316,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no318_xvid.avi",
+    "index": 317,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no319_xvid.avi",
+    "index": 318,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no320_xvid.avi",
+    "index": 319,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no321_xvid.avi",
+    "index": 320,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no322_xvid.avi",
+    "index": 321,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no323_xvid.avi",
+    "index": 322,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no324_xvid.avi",
+    "index": 323,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no325_xvid.avi",
+    "index": 324,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no326_xvid.avi",
+    "index": 325,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no327_xvid.avi",
+    "index": 326,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no328_xvid.avi",
+    "index": 327,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no329_xvid.avi",
+    "index": 328,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no331_xvid.avi",
+    "index": 330,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no332_xvid.avi",
+    "index": 331,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no333_xvid.avi",
+    "index": 332,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no334_xvid.avi",
+    "index": 333,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no335_xvid.avi",
+    "index": 334,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no336_xvid.avi",
+    "index": 335,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no337_xvid.avi",
+    "index": 336,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no338_xvid.avi",
+    "index": 337,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no339_xvid.avi",
+    "index": 338,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no340_xvid.avi",
+    "index": 339,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no341_xvid.avi",
+    "index": 340,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no342_xvid.avi",
+    "index": 341,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no343_xvid.avi",
+    "index": 342,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no344_xvid.avi",
+    "index": 343,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no345_xvid.avi",
+    "index": 344,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no346_xvid.avi",
+    "index": 345,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no347_xvid.avi",
+    "index": 346,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no348_xvid.avi",
+    "index": 347,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no349_xvid.avi",
+    "index": 348,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no350_xvid.avi",
+    "index": 349,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no351_xvid.avi",
+    "index": 350,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no352_xvid.avi",
+    "index": 351,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no353_xvid.avi",
+    "index": 352,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no354_xvid.avi",
+    "index": 353,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no355_xvid.avi",
+    "index": 354,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no356_xvid.avi",
+    "index": 355,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no357_xvid.avi",
+    "index": 356,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no358_xvid.avi",
+    "index": 357,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no359_xvid.avi",
+    "index": 358,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no360_xvid.avi",
+    "index": 359,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no361_xvid.avi",
+    "index": 360,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no362_xvid.avi",
+    "index": 361,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no363_xvid.avi",
+    "index": 362,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no364_xvid.avi",
+    "index": 363,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no365_xvid.avi",
+    "index": 364,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no366_xvid.avi",
+    "index": 365,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no367_xvid.avi",
+    "index": 366,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no368_xvid.avi",
+    "index": 367,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no369_xvid.avi",
+    "index": 368,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no370_xvid.avi",
+    "index": 369,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no371_xvid.avi",
+    "index": 370,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no372_xvid.avi",
+    "index": 371,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no373_xvid.avi",
+    "index": 372,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no374_xvid.avi",
+    "index": 373,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no375_xvid.avi",
+    "index": 374,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no376_xvid.avi",
+    "index": 375,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no377_xvid.avi",
+    "index": 376,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no378_xvid.avi",
+    "index": 377,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no379_xvid.avi",
+    "index": 378,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no380_xvid.avi",
+    "index": 379,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no381_xvid.avi",
+    "index": 380,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no382_xvid.avi",
+    "index": 381,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no383_xvid.avi",
+    "index": 382,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no384_xvid.avi",
+    "index": 383,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no385_xvid.avi",
+    "index": 384,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no386_xvid.avi",
+    "index": 385,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no387_xvid.avi",
+    "index": 386,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no388_xvid.avi",
+    "index": 387,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no389_xvid.avi",
+    "index": 388,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no390_xvid.avi",
+    "index": 389,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no391_xvid.avi",
+    "index": 390,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no392_xvid.avi",
+    "index": 391,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no393_xvid.avi",
+    "index": 392,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no394_xvid.avi",
+    "index": 393,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no395_xvid.avi",
+    "index": 394,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no396_xvid.avi",
+    "index": 395,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no397_xvid.avi",
+    "index": 396,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no398_xvid.avi",
+    "index": 397,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no399_xvid.avi",
+    "index": 398,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no400_xvid.avi",
+    "index": 399,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no401_xvid.avi",
+    "index": 400,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no403_xvid.avi",
+    "index": 402,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no404_xvid.avi",
+    "index": 403,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no405_xvid.avi",
+    "index": 404,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no406_xvid.avi",
+    "index": 405,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no407_xvid.avi",
+    "index": 406,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no408_xvid.avi",
+    "index": 407,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no409_xvid.avi",
+    "index": 408,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no410_xvid.avi",
+    "index": 409,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no411_xvid.avi",
+    "index": 410,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no412_xvid.avi",
+    "index": 411,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no413_xvid.avi",
+    "index": 412,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no414_xvid.avi",
+    "index": 413,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no415_xvid.avi",
+    "index": 414,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no416_xvid.avi",
+    "index": 415,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no417_xvid.avi",
+    "index": 416,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no418_xvid.avi",
+    "index": 417,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no419_xvid.avi",
+    "index": 418,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no420_xvid.avi",
+    "index": 419,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no421_xvid.avi",
+    "index": 420,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no422_xvid.avi",
+    "index": 421,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no423_xvid.avi",
+    "index": 422,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no424_xvid.avi",
+    "index": 423,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no425_xvid.avi",
+    "index": 424,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no426_xvid.avi",
+    "index": 425,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no427_xvid.avi",
+    "index": 426,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no428_xvid.avi",
+    "index": 427,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no429_xvid.avi",
+    "index": 428,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no430_xvid.avi",
+    "index": 429,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no431_xvid.avi",
+    "index": 430,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no432_xvid.avi",
+    "index": 431,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no433_xvid.avi",
+    "index": 432,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no434_xvid.avi",
+    "index": 433,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no435_xvid.avi",
+    "index": 434,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no436_xvid.avi",
+    "index": 435,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no437_xvid.avi",
+    "index": 436,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no438_xvid.avi",
+    "index": 437,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no439_xvid.avi",
+    "index": 438,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no440_xvid.avi",
+    "index": 439,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no441_xvid.avi",
+    "index": 440,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no442_xvid.avi",
+    "index": 441,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no443_xvid.avi",
+    "index": 442,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no444_xvid.avi",
+    "index": 443,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no445_xvid.avi",
+    "index": 444,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no446_xvid.avi",
+    "index": 445,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no447_xvid.avi",
+    "index": 446,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no448_xvid.avi",
+    "index": 447,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no449_xvid.avi",
+    "index": 448,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no450_xvid.avi",
+    "index": 449,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no451_xvid.avi",
+    "index": 450,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no452_xvid.avi",
+    "index": 451,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no453_xvid.avi",
+    "index": 452,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no454_xvid.avi",
+    "index": 453,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no455_xvid.avi",
+    "index": 454,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no456_xvid.avi",
+    "index": 455,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no457_xvid.avi",
+    "index": 456,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no458_xvid.avi",
+    "index": 457,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no459_xvid.avi",
+    "index": 458,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no460_xvid.avi",
+    "index": 459,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no461_xvid.avi",
+    "index": 460,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no462_xvid.avi",
+    "index": 461,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no463_xvid.avi",
+    "index": 462,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no464_xvid.avi",
+    "index": 463,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no465_xvid.avi",
+    "index": 464,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no466_xvid.avi",
+    "index": 465,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no467_xvid.avi",
+    "index": 466,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no468_xvid.avi",
+    "index": 467,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no469_xvid.avi",
+    "index": 468,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no470_xvid.avi",
+    "index": 469,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no471_xvid.avi",
+    "index": 470,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no472_xvid.avi",
+    "index": 471,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no473_xvid.avi",
+    "index": 472,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no474_xvid.avi",
+    "index": 473,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no475_xvid.avi",
+    "index": 474,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no476_xvid.avi",
+    "index": 475,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no477_xvid.avi",
+    "index": 476,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no478_xvid.avi",
+    "index": 477,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no479_xvid.avi",
+    "index": 478,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "hockey/no480_xvid.avi",
+    "index": 479,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no491_xvid.avi",
+    "index": 490,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no492_xvid.avi",
+    "index": 491,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no493_xvid.avi",
+    "index": 492,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no494_xvid.avi",
+    "index": 493,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no495_xvid.avi",
+    "index": 494,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no496_xvid.avi",
+    "index": 495,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no497_xvid.avi",
+    "index": 496,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no498_xvid.avi",
+    "index": 497,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no499_xvid.avi",
+    "index": 498,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/no500_xvid.avi",
+    "index": 499,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi11_xvid.avi",
+    "index": 510,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi12_xvid.avi",
+    "index": 511,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi13_xvid.avi",
+    "index": 512,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi14_xvid.avi",
+    "index": 513,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi15_xvid.avi",
+    "index": 514,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi16_xvid.avi",
+    "index": 515,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi17_xvid.avi",
+    "index": 516,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi18_xvid.avi",
+    "index": 517,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi19_xvid.avi",
+    "index": 518,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi20_xvid.avi",
+    "index": 519,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi31_xvid.avi",
+    "index": 530,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi32_xvid.avi",
+    "index": 531,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi33_xvid.avi",
+    "index": 532,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi34_xvid.avi",
+    "index": 533,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi35_xvid.avi",
+    "index": 534,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi36_xvid.avi",
+    "index": 535,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi37_xvid.avi",
+    "index": 536,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi38_xvid.avi",
+    "index": 537,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi39_xvid.avi",
+    "index": 538,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi40_xvid.avi",
+    "index": 539,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi41_xvid.avi",
+    "index": 540,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi42_xvid.avi",
+    "index": 541,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi43_xvid.avi",
+    "index": 542,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi44_xvid.avi",
+    "index": 543,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi45_xvid.avi",
+    "index": 544,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi46_xvid.avi",
+    "index": 545,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi47_xvid.avi",
+    "index": 546,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi48_xvid.avi",
+    "index": 547,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi49_xvid.avi",
+    "index": 548,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi50_xvid.avi",
+    "index": 549,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi51_xvid.avi",
+    "index": 550,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi52_xvid.avi",
+    "index": 551,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi53_xvid.avi",
+    "index": 552,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi54_xvid.avi",
+    "index": 553,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi55_xvid.avi",
+    "index": 554,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi56_xvid.avi",
+    "index": 555,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi57_xvid.avi",
+    "index": 556,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi58_xvid.avi",
+    "index": 557,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi59_xvid.avi",
+    "index": 558,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi60_xvid.avi",
+    "index": 559,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi61_xvid.avi",
+    "index": 560,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi62_xvid.avi",
+    "index": 561,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi63_xvid.avi",
+    "index": 562,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi64_xvid.avi",
+    "index": 563,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi65_xvid.avi",
+    "index": 564,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi66_xvid.avi",
+    "index": 565,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi67_xvid.avi",
+    "index": 566,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi68_xvid.avi",
+    "index": 567,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi69_xvid.avi",
+    "index": 568,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi70_xvid.avi",
+    "index": 569,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi71_xvid.avi",
+    "index": 570,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi72_xvid.avi",
+    "index": 571,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi73_xvid.avi",
+    "index": 572,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi74_xvid.avi",
+    "index": 573,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi75_xvid.avi",
+    "index": 574,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi76_xvid.avi",
+    "index": 575,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi77_xvid.avi",
+    "index": 576,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi78_xvid.avi",
+    "index": 577,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi79_xvid.avi",
+    "index": 578,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi80_xvid.avi",
+    "index": 579,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi81_xvid.avi",
+    "index": 580,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi82_xvid.avi",
+    "index": 581,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi83_xvid.avi",
+    "index": 582,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi84_xvid.avi",
+    "index": 583,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi85_xvid.avi",
+    "index": 584,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi86_xvid.avi",
+    "index": 585,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi87_xvid.avi",
+    "index": 586,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi88_xvid.avi",
+    "index": 587,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi89_xvid.avi",
+    "index": 588,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi90_xvid.avi",
+    "index": 589,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi91_xvid.avi",
+    "index": 590,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi92_xvid.avi",
+    "index": 591,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi93_xvid.avi",
+    "index": 592,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi94_xvid.avi",
+    "index": 593,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi95_xvid.avi",
+    "index": 594,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi96_xvid.avi",
+    "index": 595,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi97_xvid.avi",
+    "index": 596,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi98_xvid.avi",
+    "index": 597,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi99_xvid.avi",
+    "index": 598,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi100_xvid.avi",
+    "index": 599,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi111_xvid.avi",
+    "index": 610,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi112_xvid.avi",
+    "index": 611,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi113_xvid.avi",
+    "index": 612,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi114_xvid.avi",
+    "index": 613,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi115_xvid.avi",
+    "index": 614,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi116_xvid.avi",
+    "index": 615,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi117_xvid.avi",
+    "index": 616,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi118_xvid.avi",
+    "index": 617,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi119_xvid.avi",
+    "index": 618,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi120_xvid.avi",
+    "index": 619,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi121_xvid.avi",
+    "index": 620,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi122_xvid.avi",
+    "index": 621,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi123_xvid.avi",
+    "index": 622,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi124_xvid.avi",
+    "index": 623,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi125_xvid.avi",
+    "index": 624,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi126_xvid.avi",
+    "index": 625,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi127_xvid.avi",
+    "index": 626,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi128_xvid.avi",
+    "index": 627,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi129_xvid.avi",
+    "index": 628,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi130_xvid.avi",
+    "index": 629,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi141_xvid.avi",
+    "index": 640,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi142_xvid.avi",
+    "index": 641,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi143_xvid.avi",
+    "index": 642,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi144_xvid.avi",
+    "index": 643,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi145_xvid.avi",
+    "index": 644,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi146_xvid.avi",
+    "index": 645,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi147_xvid.avi",
+    "index": 646,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi148_xvid.avi",
+    "index": 647,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi149_xvid.avi",
+    "index": 648,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi150_xvid.avi",
+    "index": 649,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi151_xvid.avi",
+    "index": 650,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi152_xvid.avi",
+    "index": 651,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi153_xvid.avi",
+    "index": 652,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi154_xvid.avi",
+    "index": 653,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi155_xvid.avi",
+    "index": 654,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi156_xvid.avi",
+    "index": 655,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi157_xvid.avi",
+    "index": 656,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi158_xvid.avi",
+    "index": 657,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi159_xvid.avi",
+    "index": 658,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi160_xvid.avi",
+    "index": 659,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi161_xvid.avi",
+    "index": 660,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi162_xvid.avi",
+    "index": 661,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi163_xvid.avi",
+    "index": 662,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi164_xvid.avi",
+    "index": 663,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi165_xvid.avi",
+    "index": 664,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi166_xvid.avi",
+    "index": 665,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi167_xvid.avi",
+    "index": 666,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi168_xvid.avi",
+    "index": 667,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi169_xvid.avi",
+    "index": 668,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi170_xvid.avi",
+    "index": 669,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi171_xvid.avi",
+    "index": 670,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi172_xvid.avi",
+    "index": 671,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi173_xvid.avi",
+    "index": 672,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi174_xvid.avi",
+    "index": 673,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi175_xvid.avi",
+    "index": 674,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi176_xvid.avi",
+    "index": 675,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi177_xvid.avi",
+    "index": 676,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi178_xvid.avi",
+    "index": 677,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi179_xvid.avi",
+    "index": 678,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi180_xvid.avi",
+    "index": 679,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi181_xvid.avi",
+    "index": 680,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi182_xvid.avi",
+    "index": 681,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi183_xvid.avi",
+    "index": 682,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi184_xvid.avi",
+    "index": 683,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi185_xvid.avi",
+    "index": 684,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi186_xvid.avi",
+    "index": 685,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi187_xvid.avi",
+    "index": 686,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi188_xvid.avi",
+    "index": 687,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi189_xvid.avi",
+    "index": 688,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi190_xvid.avi",
+    "index": 689,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi191_xvid.avi",
+    "index": 690,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi192_xvid.avi",
+    "index": 691,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi193_xvid.avi",
+    "index": 692,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi194_xvid.avi",
+    "index": 693,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi195_xvid.avi",
+    "index": 694,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi196_xvid.avi",
+    "index": 695,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi197_xvid.avi",
+    "index": 696,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi198_xvid.avi",
+    "index": 697,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi199_xvid.avi",
+    "index": 698,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi200_xvid.avi",
+    "index": 699,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi201_xvid.avi",
+    "index": 700,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi202_xvid.avi",
+    "index": 701,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi203_xvid.avi",
+    "index": 702,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi204_xvid.avi",
+    "index": 703,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi205_xvid.avi",
+    "index": 704,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi206_xvid.avi",
+    "index": 705,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi207_xvid.avi",
+    "index": 706,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi208_xvid.avi",
+    "index": 707,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi209_xvid.avi",
+    "index": 708,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi210_xvid.avi",
+    "index": 709,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi211_xvid.avi",
+    "index": 710,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi212_xvid.avi",
+    "index": 711,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi213_xvid.avi",
+    "index": 712,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi214_xvid.avi",
+    "index": 713,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi215_xvid.avi",
+    "index": 714,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi216_xvid.avi",
+    "index": 715,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi217_xvid.avi",
+    "index": 716,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi218_xvid.avi",
+    "index": 717,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi219_xvid.avi",
+    "index": 718,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi220_xvid.avi",
+    "index": 719,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi221_xvid.avi",
+    "index": 720,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi222_xvid.avi",
+    "index": 721,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi223_xvid.avi",
+    "index": 722,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi224_xvid.avi",
+    "index": 723,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi225_xvid.avi",
+    "index": 724,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi226_xvid.avi",
+    "index": 725,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi227_xvid.avi",
+    "index": 726,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi228_xvid.avi",
+    "index": 727,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi229_xvid.avi",
+    "index": 728,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi230_xvid.avi",
+    "index": 729,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi231_xvid.avi",
+    "index": 730,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi232_xvid.avi",
+    "index": 731,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi233_xvid.avi",
+    "index": 732,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi234_xvid.avi",
+    "index": 733,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi235_xvid.avi",
+    "index": 734,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi236_xvid.avi",
+    "index": 735,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi237_xvid.avi",
+    "index": 736,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi238_xvid.avi",
+    "index": 737,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi239_xvid.avi",
+    "index": 738,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi240_xvid.avi",
+    "index": 739,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi241_xvid.avi",
+    "index": 740,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi242_xvid.avi",
+    "index": 741,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi243_xvid.avi",
+    "index": 742,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi244_xvid.avi",
+    "index": 743,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi245_xvid.avi",
+    "index": 744,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi246_xvid.avi",
+    "index": 745,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi247_xvid.avi",
+    "index": 746,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi248_xvid.avi",
+    "index": 747,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi249_xvid.avi",
+    "index": 748,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi250_xvid.avi",
+    "index": 749,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi251_xvid.avi",
+    "index": 750,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi252_xvid.avi",
+    "index": 751,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi253_xvid.avi",
+    "index": 752,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi254_xvid.avi",
+    "index": 753,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi255_xvid.avi",
+    "index": 754,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi256_xvid.avi",
+    "index": 755,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi257_xvid.avi",
+    "index": 756,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi258_xvid.avi",
+    "index": 757,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi259_xvid.avi",
+    "index": 758,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi260_xvid.avi",
+    "index": 759,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi261_xvid.avi",
+    "index": 760,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi262_xvid.avi",
+    "index": 761,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi263_xvid.avi",
+    "index": 762,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi264_xvid.avi",
+    "index": 763,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi265_xvid.avi",
+    "index": 764,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi266_xvid.avi",
+    "index": 765,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi267_xvid.avi",
+    "index": 766,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi268_xvid.avi",
+    "index": 767,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi269_xvid.avi",
+    "index": 768,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi270_xvid.avi",
+    "index": 769,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi271_xvid.avi",
+    "index": 770,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi272_xvid.avi",
+    "index": 771,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi273_xvid.avi",
+    "index": 772,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi274_xvid.avi",
+    "index": 773,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi275_xvid.avi",
+    "index": 774,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi276_xvid.avi",
+    "index": 775,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi277_xvid.avi",
+    "index": 776,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi278_xvid.avi",
+    "index": 777,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi279_xvid.avi",
+    "index": 778,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi280_xvid.avi",
+    "index": 779,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi281_xvid.avi",
+    "index": 780,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi282_xvid.avi",
+    "index": 781,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi283_xvid.avi",
+    "index": 782,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi284_xvid.avi",
+    "index": 783,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi285_xvid.avi",
+    "index": 784,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi286_xvid.avi",
+    "index": 785,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi287_xvid.avi",
+    "index": 786,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi288_xvid.avi",
+    "index": 787,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi289_xvid.avi",
+    "index": 788,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi290_xvid.avi",
+    "index": 789,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi291_xvid.avi",
+    "index": 790,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi292_xvid.avi",
+    "index": 791,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi293_xvid.avi",
+    "index": 792,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi294_xvid.avi",
+    "index": 793,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi295_xvid.avi",
+    "index": 794,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi296_xvid.avi",
+    "index": 795,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi297_xvid.avi",
+    "index": 796,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi298_xvid.avi",
+    "index": 797,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi299_xvid.avi",
+    "index": 798,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi300_xvid.avi",
+    "index": 799,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi301_xvid.avi",
+    "index": 800,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi302_xvid.avi",
+    "index": 801,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi303_xvid.avi",
+    "index": 802,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi304_xvid.avi",
+    "index": 803,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi305_xvid.avi",
+    "index": 804,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi306_xvid.avi",
+    "index": 805,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi307_xvid.avi",
+    "index": 806,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi308_xvid.avi",
+    "index": 807,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi309_xvid.avi",
+    "index": 808,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi310_xvid.avi",
+    "index": 809,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi311_xvid.avi",
+    "index": 810,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi312_xvid.avi",
+    "index": 811,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi313_xvid.avi",
+    "index": 812,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi314_xvid.avi",
+    "index": 813,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi315_xvid.avi",
+    "index": 814,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi316_xvid.avi",
+    "index": 815,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi317_xvid.avi",
+    "index": 816,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi318_xvid.avi",
+    "index": 817,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi319_xvid.avi",
+    "index": 818,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi320_xvid.avi",
+    "index": 819,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi321_xvid.avi",
+    "index": 820,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi322_xvid.avi",
+    "index": 821,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi323_xvid.avi",
+    "index": 822,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi324_xvid.avi",
+    "index": 823,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi325_xvid.avi",
+    "index": 824,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi326_xvid.avi",
+    "index": 825,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi327_xvid.avi",
+    "index": 826,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi328_xvid.avi",
+    "index": 827,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi329_xvid.avi",
+    "index": 828,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi330_xvid.avi",
+    "index": 829,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi341_xvid.avi",
+    "index": 840,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi342_xvid.avi",
+    "index": 841,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi343_xvid.avi",
+    "index": 842,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi344_xvid.avi",
+    "index": 843,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi345_xvid.avi",
+    "index": 844,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi346_xvid.avi",
+    "index": 845,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi347_xvid.avi",
+    "index": 846,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi348_xvid.avi",
+    "index": 847,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi349_xvid.avi",
+    "index": 848,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi350_xvid.avi",
+    "index": 849,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi351_xvid.avi",
+    "index": 850,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi352_xvid.avi",
+    "index": 851,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi353_xvid.avi",
+    "index": 852,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi354_xvid.avi",
+    "index": 853,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi355_xvid.avi",
+    "index": 854,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi356_xvid.avi",
+    "index": 855,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi357_xvid.avi",
+    "index": 856,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi358_xvid.avi",
+    "index": 857,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi359_xvid.avi",
+    "index": 858,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi360_xvid.avi",
+    "index": 859,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi361_xvid.avi",
+    "index": 860,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi362_xvid.avi",
+    "index": 861,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi363_xvid.avi",
+    "index": 862,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi364_xvid.avi",
+    "index": 863,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi365_xvid.avi",
+    "index": 864,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi366_xvid.avi",
+    "index": 865,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi367_xvid.avi",
+    "index": 866,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi368_xvid.avi",
+    "index": 867,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi369_xvid.avi",
+    "index": 868,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi370_xvid.avi",
+    "index": 869,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi371_xvid.avi",
+    "index": 870,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi372_xvid.avi",
+    "index": 871,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi373_xvid.avi",
+    "index": 872,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi374_xvid.avi",
+    "index": 873,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi375_xvid.avi",
+    "index": 874,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi376_xvid.avi",
+    "index": 875,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi377_xvid.avi",
+    "index": 876,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi378_xvid.avi",
+    "index": 877,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi379_xvid.avi",
+    "index": 878,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi380_xvid.avi",
+    "index": 879,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi381_xvid.avi",
+    "index": 880,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi382_xvid.avi",
+    "index": 881,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi383_xvid.avi",
+    "index": 882,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi384_xvid.avi",
+    "index": 883,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi385_xvid.avi",
+    "index": 884,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi386_xvid.avi",
+    "index": 885,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi387_xvid.avi",
+    "index": 886,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi388_xvid.avi",
+    "index": 887,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi389_xvid.avi",
+    "index": 888,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi390_xvid.avi",
+    "index": 889,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi391_xvid.avi",
+    "index": 890,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi392_xvid.avi",
+    "index": 891,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi393_xvid.avi",
+    "index": 892,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi394_xvid.avi",
+    "index": 893,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi395_xvid.avi",
+    "index": 894,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi396_xvid.avi",
+    "index": 895,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi397_xvid.avi",
+    "index": 896,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi398_xvid.avi",
+    "index": 897,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi399_xvid.avi",
+    "index": 898,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi400_xvid.avi",
+    "index": 899,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi401_xvid.avi",
+    "index": 900,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi402_xvid.avi",
+    "index": 901,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi403_xvid.avi",
+    "index": 902,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi404_xvid.avi",
+    "index": 903,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi405_xvid.avi",
+    "index": 904,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi408_xvid.avi",
+    "index": 907,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi409_xvid.avi",
+    "index": 908,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi410_xvid.avi",
+    "index": 909,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi421_xvid.avi",
+    "index": 920,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi422_xvid.avi",
+    "index": 921,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi423_xvid.avi",
+    "index": 922,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi424_xvid.avi",
+    "index": 923,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi425_xvid.avi",
+    "index": 924,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi426_xvid.avi",
+    "index": 925,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi427_xvid.avi",
+    "index": 926,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi428_xvid.avi",
+    "index": 927,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi429_xvid.avi",
+    "index": 928,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi430_xvid.avi",
+    "index": 929,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi431_xvid.avi",
+    "index": 930,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi432_xvid.avi",
+    "index": 931,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi433_xvid.avi",
+    "index": 932,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi434_xvid.avi",
+    "index": 933,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi435_xvid.avi",
+    "index": 934,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi436_xvid.avi",
+    "index": 935,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi437_xvid.avi",
+    "index": 936,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi438_xvid.avi",
+    "index": 937,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi439_xvid.avi",
+    "index": 938,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi440_xvid.avi",
+    "index": 939,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi441_xvid.avi",
+    "index": 940,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi442_xvid.avi",
+    "index": 941,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi443_xvid.avi",
+    "index": 942,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi444_xvid.avi",
+    "index": 943,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi445_xvid.avi",
+    "index": 944,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi447_xvid.avi",
+    "index": 946,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi448_xvid.avi",
+    "index": 947,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi449_xvid.avi",
+    "index": 948,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi450_xvid.avi",
+    "index": 949,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi471_xvid.avi",
+    "index": 970,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi472_xvid.avi",
+    "index": 971,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi473_xvid.avi",
+    "index": 972,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi474_xvid.avi",
+    "index": 973,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi475_xvid.avi",
+    "index": 974,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi476_xvid.avi",
+    "index": 975,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi477_xvid.avi",
+    "index": 976,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi478_xvid.avi",
+    "index": 977,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi479_xvid.avi",
+    "index": 978,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi480_xvid.avi",
+    "index": 979,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi481_xvid.avi",
+    "index": 980,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi482_xvid.avi",
+    "index": 981,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi483_xvid.avi",
+    "index": 982,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi484_xvid.avi",
+    "index": 983,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi485_xvid.avi",
+    "index": 984,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi486_xvid.avi",
+    "index": 985,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi487_xvid.avi",
+    "index": 986,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi488_xvid.avi",
+    "index": 987,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi489_xvid.avi",
+    "index": 988,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "hockey/fi490_xvid.avi",
+    "index": 989,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi491_xvid.avi",
+    "index": 990,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi492_xvid.avi",
+    "index": 991,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi493_xvid.avi",
+    "index": 992,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi494_xvid.avi",
+    "index": 993,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi495_xvid.avi",
+    "index": 994,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi496_xvid.avi",
+    "index": 995,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi497_xvid.avi",
+    "index": 996,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi498_xvid.avi",
+    "index": 997,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi499_xvid.avi",
+    "index": 998,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "hockey/fi500_xvid.avi",
+    "index": 999,
+    "label": 1
+  }
+]

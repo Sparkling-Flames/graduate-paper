@@ -1,0 +1,10 @@
+{
+  "run": "w8_ls_20261121",
+  "method": "ls",
+  "seed": 20261121,
+  "width": 8,
+  "epochs": 160,
+  "selected_epoch": 104,
+  "val_macro_f1": 0.9382069713306002,
+  "completed_utc": "2026-12-01T11:20:31.086390+00:00"
+}

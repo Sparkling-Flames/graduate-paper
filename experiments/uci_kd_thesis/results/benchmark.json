@@ -1,0 +1,12 @@
+{
+  "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+  "os": "Windows-10-10.0.26300-SP0",
+  "torch": "2.7.1+cpu",
+  "threads": 2,
+  "interop_threads": 1,
+  "warmup": 200,
+  "repetitions": 2000,
+  "batch": 1,
+  "dtype": "float32",
+  "measured_utc": "2026-12-01T11:24:12.423810+00:00"
+}

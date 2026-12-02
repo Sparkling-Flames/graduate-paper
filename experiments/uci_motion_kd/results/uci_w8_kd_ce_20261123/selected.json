@@ -1,0 +1,9 @@
+{
+  "name": "uci_w8_kd_ce_20261123",
+  "arm": "uci",
+  "method": "kd_ce",
+  "seed": 20261123,
+  "width": 8,
+  "epoch": 66,
+  "val_f1": 0.9273314747548053
+}

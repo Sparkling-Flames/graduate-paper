@@ -1,0 +1,9 @@
+{
+  "name": "joint_w8_ce_20261123",
+  "arm": "joint",
+  "method": "ce",
+  "seed": 20261123,
+  "width": 8,
+  "epoch": 80,
+  "val_f1": 0.9271126968027803
+}

@@ -1,0 +1,9 @@
+{
+  "name": "joint_w8_kd_ce_20261121",
+  "arm": "joint",
+  "method": "kd_ce",
+  "seed": 20261121,
+  "width": 8,
+  "epoch": 44,
+  "val_f1": 0.8973924459800777
+}

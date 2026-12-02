@@ -1,0 +1,10 @@
+{
+  "run": "w8_ce_20261121",
+  "method": "ce",
+  "seed": 20261121,
+  "width": 8,
+  "epochs": 160,
+  "selected_epoch": 56,
+  "val_macro_f1": 0.9309451528794167,
+  "completed_utc": "2026-12-01T11:20:01.978607+00:00"
+}

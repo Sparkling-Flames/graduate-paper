@@ -31,6 +31,10 @@ gh release download datasets-v1 --repo Sparkling-Flames/graduate-paper --pattern
 
 11 月 26 日 UCI CNN 实验使用快照中的训练缓存。MotionSense 使用独立的数据准备流程，见[原始复现说明](../studies/har_cnn_20261126/README.md)。
 
+## 视频蒸馏先导数据
+
+`data/video_har/` 单独保留公开短视频包与本机解码缓存。冰球库的 `hockey.zip` 已完整下载，含 1,000 条视频，下载地址中项目名拼作 `hockey-fight-vidoes`。RLVS 发布包的两套目录对应相同的 2,000 个视频，本地的 `rlvs.zip.part` 和 `rlvs_directory.bin` 支持续传。12 月 2 日的实验使用从完整成员中预先选定的 1,328 条，两个类别各 664 条。取得全包后也可按保存的编号复现本轮。每个视频来源各自划分和评分。[RLVS 下载页](https://www.kaggle.com/datasets/mohamedmustafa/real-life-violence-situations-dataset) · [Hockey Fight 下载页](https://www.kaggle.com/datasets/yassershrief/hockey-fight-vidoes) · [视频实验与复现命令](../experiments/video_kd_pilot/README.md)
+
 ## UCI HAR 的两套候选补充数据
 
 | 本地文件 | 数据内容 | 官方来源 |

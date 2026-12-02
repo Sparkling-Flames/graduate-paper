@@ -1,0 +1,11 @@
+{
+  "run": "w8_feature_20261122",
+  "seed": 20261122,
+  "method": "feature",
+  "width": 8,
+  "epochs": 160,
+  "selected_epoch": 12,
+  "val_macro_f1": 0.9274132173455979,
+  "teacher_feature_mean_square": 18.104328155517578,
+  "completed_utc": "2026-12-01T16:38:39.369350+00:00"
+}

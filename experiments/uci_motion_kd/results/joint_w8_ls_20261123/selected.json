@@ -1,0 +1,9 @@
+{
+  "name": "joint_w8_ls_20261123",
+  "arm": "joint",
+  "method": "ls",
+  "seed": 20261123,
+  "width": 8,
+  "epoch": 63,
+  "val_f1": 0.9276451708831337
+}
