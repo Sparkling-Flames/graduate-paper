@@ -1,0 +1,24 @@
+{
+  "repository_head": "5fb32c4f0a755146ff0dedc12738dcefa375ed22",
+  "scope": "Committed result arithmetic and source-code audit; no raw-data retraining",
+  "oracle_warning": "Post-hoc target-score oracle, not independent deployment regret",
+  "scipy_version": "1.17.0",
+  "source_sha256": {
+    "review_20261202/paired_scores.csv": "d8e2cd8ec1cedfb22bfd11bc4d932ed89104f88eaed36e709e4d0e0d16e18b65",
+    "review_20261202/review.py": "2c48b1acc6feac4b82de210ce57412421d46a4ae6528bf3cb2b50331565e7b62",
+    "learner_context_20261202/scores.csv": "7461415ed334f0e667d93074609b2657e94e7a90eae429d37d2cb4184c78abc9",
+    "learner_context_20261202/summary.csv": "83a1bce412ce5777fe60252e9288c2cf39fafd3e169d475f1c8bb42a97724549",
+    "audio_windows_20261202/scores.csv": "e6094cbb418af6e0f55000cf8a8e958e557732514c03b78d13a098762b149eff",
+    "audio_windows_20261202/cells.csv": "d209f2241d2d45a02e62a3805b7f847d7aa1baba1d10f863cd1d307e2abf82c5",
+    "audio_location_20261202/scores.csv": "94b30b4b70dcf096492c81d08d2099f1f28522fe9333b3af006e167f030c577e",
+    "audio_location_20261202/cells.csv": "6539fe8b1a5da48d590a4f90188751542f6385301069e15d0ba1d90634598707",
+    "exposure_curve_20261202/scores.csv": "38732acf0df8e8e266e3c91a7f2ebbb056caf4ff7817b7094b2f8672e94de3ce",
+    "exposure_curve_20261202/summary.csv": "dda17469bee796f330b961233cd002151ae7785e573d2188f95f42db5c69ebe3"
+  },
+  "additional_effects_pp": {
+    "separate_aligned_common_g_new_record_minus_whole_pp": -0.3259487236362091,
+    "separate_aligned_common_g_same_minus_other_pp": 22.35507843622571,
+    "separate_average_new_g_minus_repeat_pp": 2.34195988845174,
+    "separate_average_new_g_minus_whole_pp": -0.4557895984305631
+  }
+}

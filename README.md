@@ -1,6 +1,10 @@
-# 期刊研究：移动 IMU 数据可靠性与相反动作迁移
+# 期刊研究｜多模态活动识别中的预处理评价
 
-**期刊研究分支** · 本分支保留单位核验与相反动作迁移两条独立研究线。本轮相反动作审查从 `7f04fca` 创建独立分支，不修改本科知识蒸馏的训练与交付；本科课题见[毕业论文主分支](https://github.com/Sparkling-Flames/graduate-paper/tree/main)和[任务 #112](https://github.com/Sparkling-Flames/graduate-paper/issues/112)。
+**训练时听过的声音，会给两种加速度处理各加多少分？** 在 ExtraSensory 的 55 人、1,236 个相同测试窗上，8 树模型中，复用训练音频使保留发布尺度与统一 g 的宏 F1 分别提高 33.38 和 26.44 个百分点。两种处理都受益，加分差距改变了排名。按平台标准化的 SVM 中，两种处理各提高 5.89 点，排名保持不变。[历轮实验复盘与逐类结果](studies/cross_study_brainstorm_20261202/reassessment_20261203/README.md)
+
+同一研究还检查了只换算 Android 训练数据对 iPhone 预测的影响、SHL 相邻 Wi-Fi 更新能否互换，以及按不同验证方式选出的处理在第三次录制上相差多少。[实验索引](studies/deep_review_20261202/INDEX.md) · [期刊研究框架](studies/imu_next/paper_outline_zh.md)
+
+单位核验给主线提供物理参照。少标注的相反动作迁移有独立的研究问题与实验。知识蒸馏材料见[毕业论文主分支](https://github.com/Sparkling-Flames/graduate-paper/tree/main)和[任务 #112](https://github.com/Sparkling-Flames/graduate-paper/issues/112)。
 
 ## 实验与文档导航
 

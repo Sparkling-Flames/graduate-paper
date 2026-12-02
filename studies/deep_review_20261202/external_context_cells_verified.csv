@@ -1,0 +1,15 @@
+transform,recipe,acc_same,context_same,f1_pct
+common_g,local,False,False,84.70948416328733
+common_g,local,True,True,87.70287348826716
+common_g,prefix,False,False,84.73725123356706
+common_g,prefix,False,True,91.16039836516143
+common_g,prefix,True,False,85.97350286215655
+common_g,prefix,True,True,93.25572757820912
+context_only,prefix,False,False,61.5331886536026
+context_only,prefix,True,True,100.0
+mixed,local,False,False,81.83760422963408
+mixed,local,True,True,85.88919924910908
+mixed,prefix,False,False,82.420387735211
+mixed,prefix,False,True,91.88771763329893
+mixed,prefix,True,False,83.07988230001455
+mixed,prefix,True,True,93.58926994585137

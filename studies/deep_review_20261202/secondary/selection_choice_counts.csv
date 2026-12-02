@@ -1,0 +1,10 @@
+corpus,fixture,prototype,tie,tree
+CMU-MMAC,cap,16,15,24
+CMU-MMAC,fridge,18,29,8
+OPPORTUNITY,dishwasher,2,1,3
+OPPORTUNITY,door1,3,3,0
+OPPORTUNITY,door2,3,3,0
+OPPORTUNITY,fridge,2,1,3
+OPPORTUNITY,lowerdrawer,1,2,3
+OPPORTUNITY,middledrawer,1,3,2
+OPPORTUNITY,topdrawer,0,1,5

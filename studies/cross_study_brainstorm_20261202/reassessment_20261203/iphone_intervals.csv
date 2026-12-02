@@ -1,0 +1,7 @@
+model,same_recording_audio,gain_pp,low_pp,high_pp
+extra8,reference,-3.833663,-4.746844,-3.149722
+extra8,unused_mean,4.401918,3.382522,5.316728
+extra8,reference_minus_unused,-8.235581,-9.029865,-7.517904
+extra128,reference,-4.080617,-5.757330,-2.826748
+extra128,unused_mean,2.005404,0.874310,3.162630
+extra128,reference_minus_unused,-6.086021,-7.598420,-5.019267

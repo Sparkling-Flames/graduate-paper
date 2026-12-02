@@ -1,0 +1,7 @@
+fold,validation,choice,inner_windows,outer_windows
+0,same,native,1108,831
+0,other,rms,1108,831
+1,same,native,1108,831
+1,other,common_g,1108,831
+2,same,native,1108,831
+2,other,common_g,1108,831

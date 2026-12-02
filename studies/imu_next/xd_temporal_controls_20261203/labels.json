@@ -1,0 +1,25 @@
+[
+  {
+    "source": "City.of.God.2002",
+    "train_id": "City.of.God.2002__#01-54-15_01-56-20_label_B2-B6-0",
+    "test_id": "City.of.God.2002__#01-52-20_01-54-32_label_B2-0-0",
+    "test_positive_frame_bounds": [
+      24,
+      54,
+      585,
+      611,
+      2892,
+      3167
+    ],
+    "small_mirror_test_audio_shape": [
+      198,
+      128
+    ]
+  },
+  {
+    "source": "Taken.3.2014",
+    "train_id": "Taken.3.2014__#01-21-19_01-24-00_label_B2-0-0",
+    "test_id": "Taken.3.2014__#01-20-10_01-21-30_label_A",
+    "test_positive_frame_bounds": []
+  }
+]

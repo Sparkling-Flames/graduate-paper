@@ -1,0 +1,241 @@
+{
+  "repo": "/workspace/scratch/29d2c47d35d9/graduate-review",
+  "commit": "5fb32c4f0a755146ff0dedc12738dcefa375ed22",
+  "cycles": [
+    {
+      "offset": "distant",
+      "windows": 1077,
+      "people": 8,
+      "event_weighted": 0.8885793871866295,
+      "person_equal": 0.8622563689007448,
+      "person_min": 0.5576923076923077,
+      "person_max": 0.9818181818181818
+    },
+    {
+      "offset": "half",
+      "windows": 1077,
+      "people": 8,
+      "event_weighted": 0.8672237697307336,
+      "person_equal": 0.869809512545763,
+      "person_min": 0.697986577181208,
+      "person_max": 0.9634146341463414
+    },
+    {
+      "offset": "one",
+      "windows": 1077,
+      "people": 8,
+      "event_weighted": 0.575208913649025,
+      "person_equal": 0.5706234773027521,
+      "person_min": 0.4807692307692308,
+      "person_max": 0.6448598130841121
+    },
+    {
+      "offset": "one_and_half",
+      "windows": 1077,
+      "people": 8,
+      "event_weighted": 0.8774373259052924,
+      "person_equal": 0.8822019138309516,
+      "person_min": 0.7516778523489933,
+      "person_max": 0.9439252336448598
+    }
+  ],
+  "donors": [
+    {
+      "corpus": "CMU-MMAC",
+      "fixture": "cap",
+      "method": "real_gyromean6",
+      "real_events": 23,
+      "people": 12,
+      "accuracy_events": 0.5798858146684234,
+      "accuracy_people": 0.5799663299663299,
+      "prediction_flip": 0.4080222515005124,
+      "invariant_events": 0,
+      "invariant_correct": 0,
+      "invariant_wrong": 0,
+      "events_majority_correct": 14,
+      "allocations_min": 45,
+      "allocations_max": 55
+    },
+    {
+      "corpus": "CMU-MMAC",
+      "fixture": "cap",
+      "method": "tree_physical",
+      "real_events": 23,
+      "people": 12,
+      "accuracy_events": 0.6281949934123845,
+      "accuracy_people": 0.6345959595959596,
+      "prediction_flip": 0.4112428634167764,
+      "invariant_events": 0,
+      "invariant_correct": 0,
+      "invariant_wrong": 0,
+      "events_majority_correct": 17,
+      "allocations_min": 45,
+      "allocations_max": 55
+    },
+    {
+      "corpus": "CMU-MMAC",
+      "fixture": "fridge",
+      "method": "real_gyromean6",
+      "real_events": 24,
+      "people": 11,
+      "accuracy_events": 0.9250000000000002,
+      "accuracy_people": 0.9222222222222222,
+      "prediction_flip": 0.05925925925925926,
+      "invariant_events": 15,
+      "invariant_correct": 14,
+      "invariant_wrong": 1,
+      "events_majority_correct": 23,
+      "allocations_min": 45,
+      "allocations_max": 45
+    },
+    {
+      "corpus": "CMU-MMAC",
+      "fixture": "fridge",
+      "method": "tree_physical",
+      "real_events": 24,
+      "people": 11,
+      "accuracy_events": 0.8351851851851851,
+      "accuracy_people": 0.8333333333333333,
+      "prediction_flip": 0.11877104377104376,
+      "invariant_events": 11,
+      "invariant_correct": 9,
+      "invariant_wrong": 2,
+      "events_majority_correct": 21,
+      "allocations_min": 45,
+      "allocations_max": 45
+    }
+  ],
+  "stairs": {
+    "first_window_counts": [
+      {
+        "model": "ankle",
+        "activity": 12,
+        "predicted_class": 2,
+        "count": 4
+      },
+      {
+        "model": "ankle",
+        "activity": 12,
+        "predicted_class": 3,
+        "count": 8
+      },
+      {
+        "model": "ankle",
+        "activity": 12,
+        "predicted_class": 17,
+        "count": 2
+      },
+      {
+        "model": "ankle",
+        "activity": 13,
+        "predicted_class": 2,
+        "count": 3
+      },
+      {
+        "model": "ankle",
+        "activity": 13,
+        "predicted_class": 3,
+        "count": 8
+      },
+      {
+        "model": "ankle",
+        "activity": 13,
+        "predicted_class": 17,
+        "count": 3
+      },
+      {
+        "model": "prediction",
+        "activity": 12,
+        "predicted_class": 2,
+        "count": 4
+      },
+      {
+        "model": "prediction",
+        "activity": 12,
+        "predicted_class": 3,
+        "count": 8
+      },
+      {
+        "model": "prediction",
+        "activity": 12,
+        "predicted_class": 17,
+        "count": 2
+      },
+      {
+        "model": "prediction",
+        "activity": 13,
+        "predicted_class": 2,
+        "count": 3
+      },
+      {
+        "model": "prediction",
+        "activity": 13,
+        "predicted_class": 3,
+        "count": 9
+      },
+      {
+        "model": "prediction",
+        "activity": 13,
+        "predicted_class": 17,
+        "count": 2
+      }
+    ],
+    "by_order": [
+      {
+        "order": 1,
+        "correct": 0,
+        "ankle_correct": 0,
+        "windows": 28,
+        "people": 7,
+        "accuracy": 0.0
+      },
+      {
+        "order": 2,
+        "correct": 23,
+        "ankle_correct": 23,
+        "windows": 28,
+        "people": 7,
+        "accuracy": 0.8214285714285714
+      },
+      {
+        "order": 3,
+        "correct": 26,
+        "ankle_correct": 24,
+        "windows": 28,
+        "people": 7,
+        "accuracy": 0.9285714285714286
+      },
+      {
+        "order": 4,
+        "correct": 28,
+        "ankle_correct": 27,
+        "windows": 28,
+        "people": 7,
+        "accuracy": 1.0
+      },
+      {
+        "order": 5,
+        "correct": 27,
+        "ankle_correct": 27,
+        "windows": 28,
+        "people": 7,
+        "accuracy": 0.9642857142857143
+      }
+    ],
+    "interior10": [
+      {
+        "activity": 12,
+        "fused_correct": 172,
+        "ankle_correct": 179,
+        "windows": 182
+      },
+      {
+        "activity": 13,
+        "fused_correct": 137,
+        "ankle_correct": 136,
+        "windows": 139
+      }
+    ]
+  },
+  "limits": "Saved predictions only. No raw-signal extraction, model refit, new cohort, or confirmatory independent test."
+}

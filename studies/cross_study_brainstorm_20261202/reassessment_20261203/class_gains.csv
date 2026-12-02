@@ -1,0 +1,121 @@
+model,training_source,class,windows,original_reference_minus_unused_pp,common_g_reference_minus_unused_pp,common_minus_original_context_gain_pp
+extra8,same,Cycling + Exercise,84,29.252167,20.501943,-8.750224
+extra8,same,Lying + Sleeping,152,19.451816,17.717670,-1.734146
+extra8,same,Lying + Surfing In Internet,48,29.401322,23.607788,-5.793534
+extra8,same,Lying + Watching TV,36,45.185834,39.013986,-6.171848
+extra8,same,Running + Exercise,80,15.683652,10.824685,-4.858967
+extra8,same,Sitting + In Car,104,23.971006,17.535778,-6.435229
+extra8,same,Sitting + In Meeting,148,24.484360,19.912373,-4.571987
+extra8,same,Sitting + Surfing In Internet,100,44.357180,38.148272,-6.208908
+extra8,same,Sitting + Watch TV,104,35.634990,32.273846,-3.361144
+extra8,same,Standing + Inside,48,45.635382,36.060014,-9.575368
+extra8,same,Standing + Outside,48,38.653887,27.958829,-10.695057
+extra8,same,Walking + Indoor,40,44.678939,35.027205,-9.651734
+extra8,same,Walking + Outside,104,26.657558,18.851191,-7.806367
+extra8,same,Walking + Shopping,48,37.837453,27.452504,-10.384949
+extra8,same,Walking + Talking,92,39.763908,31.718649,-8.045260
+extra8,other,Cycling + Exercise,84,-0.403250,0.114683,0.517933
+extra8,other,Lying + Sleeping,152,0.612087,0.545177,-0.066910
+extra8,other,Lying + Surfing In Internet,48,1.442546,1.385282,-0.057265
+extra8,other,Lying + Watching TV,36,1.617006,1.537145,-0.079860
+extra8,other,Running + Exercise,80,0.973369,0.225807,-0.747562
+extra8,other,Sitting + In Car,104,-0.848634,-0.127300,0.721334
+extra8,other,Sitting + In Meeting,148,0.472621,-0.535952,-1.008573
+extra8,other,Sitting + Surfing In Internet,100,-0.496089,-0.590642,-0.094553
+extra8,other,Sitting + Watch TV,104,0.018320,0.025194,0.006874
+extra8,other,Standing + Inside,48,2.354104,2.016399,-0.337706
+extra8,other,Standing + Outside,48,-0.697342,1.983188,2.680530
+extra8,other,Walking + Indoor,40,-0.028776,-0.091633,-0.062858
+extra8,other,Walking + Outside,104,0.519092,0.579283,0.060191
+extra8,other,Walking + Shopping,48,-0.687477,-0.696970,-0.009492
+extra8,other,Walking + Talking,92,0.148309,0.388098,0.239789
+extra128,same,Cycling + Exercise,84,17.583800,12.100031,-5.483769
+extra128,same,Lying + Sleeping,152,13.283588,12.125713,-1.157875
+extra128,same,Lying + Surfing In Internet,48,14.602433,13.273734,-1.328699
+extra128,same,Lying + Watching TV,36,34.658578,25.883257,-8.775320
+extra128,same,Running + Exercise,80,9.490597,7.506826,-1.983771
+extra128,same,Sitting + In Car,104,20.224489,16.360598,-3.863892
+extra128,same,Sitting + In Meeting,148,17.827544,14.654054,-3.173490
+extra128,same,Sitting + Surfing In Internet,100,31.065468,25.019695,-6.045773
+extra128,same,Sitting + Watch TV,104,18.966547,14.711639,-4.254908
+extra128,same,Standing + Inside,48,32.959948,26.246302,-6.713646
+extra128,same,Standing + Outside,48,25.413981,20.931335,-4.482646
+extra128,same,Walking + Indoor,40,44.575152,37.967617,-6.607535
+extra128,same,Walking + Outside,104,18.715077,13.866245,-4.848832
+extra128,same,Walking + Shopping,48,28.861872,23.125016,-5.736856
+extra128,same,Walking + Talking,92,33.975756,28.257452,-5.718304
+extra128,other,Cycling + Exercise,84,0.016665,0.331369,0.314703
+extra128,other,Lying + Sleeping,152,0.727665,0.486155,-0.241509
+extra128,other,Lying + Surfing In Internet,48,0.978152,0.012791,-0.965362
+extra128,other,Lying + Watching TV,36,0.477841,0.395961,-0.081881
+extra128,other,Running + Exercise,80,0.744323,0.849679,0.105356
+extra128,other,Sitting + In Car,104,0.041796,-0.050291,-0.092087
+extra128,other,Sitting + In Meeting,148,-0.338161,-0.106826,0.231336
+extra128,other,Sitting + Surfing In Internet,100,1.048823,1.429457,0.380634
+extra128,other,Sitting + Watch TV,104,0.883250,-0.699801,-1.583051
+extra128,other,Standing + Inside,48,3.107909,2.379554,-0.728356
+extra128,other,Standing + Outside,48,0.114796,-0.099483,-0.214278
+extra128,other,Walking + Indoor,40,-0.018523,0.556471,0.574994
+extra128,other,Walking + Outside,104,0.061951,-0.027440,-0.089391
+extra128,other,Walking + Shopping,48,0.551470,1.142931,0.591461
+extra128,other,Walking + Talking,92,-0.732545,0.090027,0.822572
+rbf,same,Cycling + Exercise,84,5.519520,6.106044,0.586524
+rbf,same,Lying + Sleeping,152,0.313211,2.010994,1.697783
+rbf,same,Lying + Surfing In Internet,48,5.767467,3.910222,-1.857245
+rbf,same,Lying + Watching TV,36,12.542918,7.007899,-5.535018
+rbf,same,Running + Exercise,80,3.017471,0.874996,-2.142475
+rbf,same,Sitting + In Car,104,4.929478,4.779935,-0.149543
+rbf,same,Sitting + In Meeting,148,3.853540,4.418346,0.564806
+rbf,same,Sitting + Surfing In Internet,100,3.123341,3.734013,0.610672
+rbf,same,Sitting + Watch TV,104,8.159293,7.982638,-0.176656
+rbf,same,Standing + Inside,48,12.723393,14.888518,2.165125
+rbf,same,Standing + Outside,48,10.651641,5.828271,-4.823370
+rbf,same,Walking + Indoor,40,15.021707,8.719672,-6.302036
+rbf,same,Walking + Outside,104,5.752257,6.067027,0.314770
+rbf,same,Walking + Shopping,48,5.901633,3.890603,-2.011030
+rbf,same,Walking + Talking,92,10.236943,3.231611,-7.005332
+rbf,other,Cycling + Exercise,84,2.779780,-0.153957,-2.933737
+rbf,other,Lying + Sleeping,152,0.137638,0.439201,0.301562
+rbf,other,Lying + Surfing In Internet,48,2.063172,0.937936,-1.125236
+rbf,other,Lying + Watching TV,36,1.283863,-1.219860,-2.503724
+rbf,other,Running + Exercise,80,0.060600,0.111834,0.051234
+rbf,other,Sitting + In Car,104,0.559556,2.370169,1.810614
+rbf,other,Sitting + In Meeting,148,-0.816547,0.057428,0.873975
+rbf,other,Sitting + Surfing In Internet,100,2.189960,0.816519,-1.373442
+rbf,other,Sitting + Watch TV,104,0.520455,3.729197,3.208742
+rbf,other,Standing + Inside,48,-0.398197,0.256700,0.654897
+rbf,other,Standing + Outside,48,0.641601,-1.284634,-1.926236
+rbf,other,Walking + Indoor,40,-0.765468,0.729652,1.495120
+rbf,other,Walking + Outside,104,1.020432,0.081159,-0.939273
+rbf,other,Walking + Shopping,48,-0.442230,3.292879,3.735108
+rbf,other,Walking + Talking,92,-1.427989,0.197192,1.625180
+rbf_by_platform,same,Cycling + Exercise,84,6.189187,6.189187,0.000000
+rbf_by_platform,same,Lying + Sleeping,152,0.834426,0.834426,0.000000
+rbf_by_platform,same,Lying + Surfing In Internet,48,2.359120,2.359120,0.000000
+rbf_by_platform,same,Lying + Watching TV,36,12.194043,12.194043,0.000000
+rbf_by_platform,same,Running + Exercise,80,2.777398,2.777398,0.000000
+rbf_by_platform,same,Sitting + In Car,104,5.264457,5.264457,0.000000
+rbf_by_platform,same,Sitting + In Meeting,148,2.995531,2.995531,0.000000
+rbf_by_platform,same,Sitting + Surfing In Internet,100,2.519341,2.519341,0.000000
+rbf_by_platform,same,Sitting + Watch TV,104,9.052080,9.052080,0.000000
+rbf_by_platform,same,Standing + Inside,48,14.231493,14.231493,0.000000
+rbf_by_platform,same,Standing + Outside,48,7.309099,7.309099,0.000000
+rbf_by_platform,same,Walking + Indoor,40,8.300284,8.300284,0.000000
+rbf_by_platform,same,Walking + Outside,104,4.688333,4.688333,0.000000
+rbf_by_platform,same,Walking + Shopping,48,5.298291,5.298291,0.000000
+rbf_by_platform,same,Walking + Talking,92,4.303087,4.303087,0.000000
+rbf_by_platform,other,Cycling + Exercise,84,-0.632645,-0.632645,0.000000
+rbf_by_platform,other,Lying + Sleeping,152,0.280530,0.280530,0.000000
+rbf_by_platform,other,Lying + Surfing In Internet,48,1.871968,1.871968,0.000000
+rbf_by_platform,other,Lying + Watching TV,36,1.110831,1.110831,0.000000
+rbf_by_platform,other,Running + Exercise,80,-0.069576,-0.069576,0.000000
+rbf_by_platform,other,Sitting + In Car,104,1.496538,1.496538,0.000000
+rbf_by_platform,other,Sitting + In Meeting,148,-1.521552,-1.521552,0.000000
+rbf_by_platform,other,Sitting + Surfing In Internet,100,-0.757859,-0.757859,0.000000
+rbf_by_platform,other,Sitting + Watch TV,104,3.618151,3.618151,0.000000
+rbf_by_platform,other,Standing + Inside,48,1.841837,1.841837,0.000000
+rbf_by_platform,other,Standing + Outside,48,-0.705222,-0.705222,0.000000
+rbf_by_platform,other,Walking + Indoor,40,0.514601,0.514601,0.000000
+rbf_by_platform,other,Walking + Outside,104,-0.201442,-0.201442,0.000000
+rbf_by_platform,other,Walking + Shopping,48,1.251700,1.251700,0.000000
+rbf_by_platform,other,Walking + Talking,92,-1.291083,-1.291083,0.000000

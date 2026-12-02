@@ -1,0 +1,11 @@
+{
+  "evidence": "archived_predictions_recomputed_without_retraining",
+  "source_commit": "5fb32c4f0a755146ff0dedc12738dcefa375ed22",
+  "natural_project_test_rows": 331419,
+  "natural_project_gain_full_pp": 2.2301075074150845,
+  "natural_project_gain_dedup_pp": 2.3073511174676185,
+  "natural_project_change_in_gain_pp": 0.077243610052534,
+  "natural_project_rank_reversal": false,
+  "external_control_test_rows": 536,
+  "external_control_interpretation": "Independent acquisition, researcher-imposed context replication and unit-source composition."
+}

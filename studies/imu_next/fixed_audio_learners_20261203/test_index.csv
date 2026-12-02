@@ -1,0 +1,1237 @@
+window,record,pair,person,slot,platform,class_id,label
+0,0,0,0,0,iphone,1,Lying + Sleeping
+1,0,0,0,2,iphone,1,Lying + Sleeping
+2,1,0,0,0,iphone,1,Lying + Sleeping
+3,1,0,0,2,iphone,1,Lying + Sleeping
+4,2,1,0,0,iphone,6,Sitting + In Meeting
+5,2,1,0,2,iphone,6,Sitting + In Meeting
+6,3,1,0,0,iphone,6,Sitting + In Meeting
+7,3,1,0,2,iphone,6,Sitting + In Meeting
+8,4,2,0,1,iphone,13,Walking + Shopping
+9,4,2,0,2,iphone,13,Walking + Shopping
+10,5,2,0,1,iphone,13,Walking + Shopping
+11,5,2,0,2,iphone,13,Walking + Shopping
+12,6,3,1,0,iphone,0,Cycling + Exercise
+13,6,3,1,1,iphone,0,Cycling + Exercise
+14,7,3,1,0,iphone,0,Cycling + Exercise
+15,7,3,1,1,iphone,0,Cycling + Exercise
+16,8,4,1,0,iphone,1,Lying + Sleeping
+17,8,4,1,1,iphone,1,Lying + Sleeping
+18,9,4,1,0,iphone,1,Lying + Sleeping
+19,9,4,1,1,iphone,1,Lying + Sleeping
+20,10,5,1,0,iphone,2,Lying + Surfing In Internet
+21,10,5,1,2,iphone,2,Lying + Surfing In Internet
+22,11,5,1,0,iphone,2,Lying + Surfing In Internet
+23,11,5,1,2,iphone,2,Lying + Surfing In Internet
+24,12,6,1,1,iphone,4,Running + Exercise
+25,12,6,1,2,iphone,4,Running + Exercise
+26,13,6,1,1,iphone,4,Running + Exercise
+27,13,6,1,2,iphone,4,Running + Exercise
+28,14,7,1,0,iphone,5,Sitting + In Car
+29,14,7,1,2,iphone,5,Sitting + In Car
+30,15,7,1,0,iphone,5,Sitting + In Car
+31,15,7,1,2,iphone,5,Sitting + In Car
+32,16,8,1,1,iphone,6,Sitting + In Meeting
+33,16,8,1,2,iphone,6,Sitting + In Meeting
+34,17,8,1,1,iphone,6,Sitting + In Meeting
+35,17,8,1,2,iphone,6,Sitting + In Meeting
+36,18,9,1,1,iphone,12,Walking + Outside
+37,18,9,1,2,iphone,12,Walking + Outside
+38,19,9,1,1,iphone,12,Walking + Outside
+39,19,9,1,2,iphone,12,Walking + Outside
+40,20,10,2,0,iphone,1,Lying + Sleeping
+41,20,10,2,1,iphone,1,Lying + Sleeping
+42,21,10,2,0,iphone,1,Lying + Sleeping
+43,21,10,2,1,iphone,1,Lying + Sleeping
+44,22,11,2,0,iphone,4,Running + Exercise
+45,22,11,2,2,iphone,4,Running + Exercise
+46,23,11,2,0,iphone,4,Running + Exercise
+47,23,11,2,2,iphone,4,Running + Exercise
+48,24,12,2,0,iphone,9,Standing + Inside
+49,24,12,2,2,iphone,9,Standing + Inside
+50,25,12,2,0,iphone,9,Standing + Inside
+51,25,12,2,2,iphone,9,Standing + Inside
+52,26,13,2,0,iphone,12,Walking + Outside
+53,26,13,2,1,iphone,12,Walking + Outside
+54,27,13,2,0,iphone,12,Walking + Outside
+55,27,13,2,1,iphone,12,Walking + Outside
+56,28,14,2,0,iphone,14,Walking + Talking
+57,28,14,2,1,iphone,14,Walking + Talking
+58,29,14,2,0,iphone,14,Walking + Talking
+59,29,14,2,1,iphone,14,Walking + Talking
+60,30,15,3,0,android,0,Cycling + Exercise
+61,30,15,3,2,android,0,Cycling + Exercise
+62,31,15,3,0,android,0,Cycling + Exercise
+63,31,15,3,2,android,0,Cycling + Exercise
+64,32,16,3,0,android,4,Running + Exercise
+65,32,16,3,2,android,4,Running + Exercise
+66,33,16,3,0,android,4,Running + Exercise
+67,33,16,3,2,android,4,Running + Exercise
+68,34,17,3,0,android,6,Sitting + In Meeting
+69,34,17,3,1,android,6,Sitting + In Meeting
+70,35,17,3,0,android,6,Sitting + In Meeting
+71,35,17,3,1,android,6,Sitting + In Meeting
+72,36,18,3,0,android,8,Sitting + Watch TV
+73,36,18,3,2,android,8,Sitting + Watch TV
+74,37,18,3,0,android,8,Sitting + Watch TV
+75,37,18,3,2,android,8,Sitting + Watch TV
+76,38,19,3,0,android,12,Walking + Outside
+77,38,19,3,1,android,12,Walking + Outside
+78,39,19,3,0,android,12,Walking + Outside
+79,39,19,3,1,android,12,Walking + Outside
+80,40,20,4,1,android,12,Walking + Outside
+81,40,20,4,2,android,12,Walking + Outside
+82,41,20,4,1,android,12,Walking + Outside
+83,41,20,4,2,android,12,Walking + Outside
+84,42,21,4,0,android,14,Walking + Talking
+85,42,21,4,2,android,14,Walking + Talking
+86,43,21,4,0,android,14,Walking + Talking
+87,43,21,4,2,android,14,Walking + Talking
+88,44,22,5,0,android,2,Lying + Surfing In Internet
+89,44,22,5,2,android,2,Lying + Surfing In Internet
+90,45,22,5,0,android,2,Lying + Surfing In Internet
+91,45,22,5,2,android,2,Lying + Surfing In Internet
+92,46,23,5,0,android,3,Lying + Watching TV
+93,46,23,5,1,android,3,Lying + Watching TV
+94,47,23,5,0,android,3,Lying + Watching TV
+95,47,23,5,1,android,3,Lying + Watching TV
+96,48,24,5,1,android,5,Sitting + In Car
+97,48,24,5,2,android,5,Sitting + In Car
+98,49,24,5,1,android,5,Sitting + In Car
+99,49,24,5,2,android,5,Sitting + In Car
+100,50,25,5,1,android,6,Sitting + In Meeting
+101,50,25,5,2,android,6,Sitting + In Meeting
+102,51,25,5,1,android,6,Sitting + In Meeting
+103,51,25,5,2,android,6,Sitting + In Meeting
+104,52,26,5,1,android,7,Sitting + Surfing In Internet
+105,52,26,5,2,android,7,Sitting + Surfing In Internet
+106,53,26,5,1,android,7,Sitting + Surfing In Internet
+107,53,26,5,2,android,7,Sitting + Surfing In Internet
+108,54,27,5,0,android,8,Sitting + Watch TV
+109,54,27,5,2,android,8,Sitting + Watch TV
+110,55,27,5,0,android,8,Sitting + Watch TV
+111,55,27,5,2,android,8,Sitting + Watch TV
+112,56,28,5,0,android,12,Walking + Outside
+113,56,28,5,1,android,12,Walking + Outside
+114,57,28,5,0,android,12,Walking + Outside
+115,57,28,5,1,android,12,Walking + Outside
+116,58,29,5,0,android,14,Walking + Talking
+117,58,29,5,1,android,14,Walking + Talking
+118,59,29,5,0,android,14,Walking + Talking
+119,59,29,5,1,android,14,Walking + Talking
+120,60,30,6,0,iphone,0,Cycling + Exercise
+121,60,30,6,1,iphone,0,Cycling + Exercise
+122,61,30,6,0,iphone,0,Cycling + Exercise
+123,61,30,6,1,iphone,0,Cycling + Exercise
+124,62,31,6,1,iphone,1,Lying + Sleeping
+125,62,31,6,2,iphone,1,Lying + Sleeping
+126,63,31,6,1,iphone,1,Lying + Sleeping
+127,63,31,6,2,iphone,1,Lying + Sleeping
+128,64,32,6,0,iphone,2,Lying + Surfing In Internet
+129,64,32,6,1,iphone,2,Lying + Surfing In Internet
+130,65,32,6,0,iphone,2,Lying + Surfing In Internet
+131,65,32,6,1,iphone,2,Lying + Surfing In Internet
+132,66,33,6,0,iphone,3,Lying + Watching TV
+133,66,33,6,1,iphone,3,Lying + Watching TV
+134,67,33,6,0,iphone,3,Lying + Watching TV
+135,67,33,6,1,iphone,3,Lying + Watching TV
+136,68,34,6,0,iphone,5,Sitting + In Car
+137,68,34,6,2,iphone,5,Sitting + In Car
+138,69,34,6,0,iphone,5,Sitting + In Car
+139,69,34,6,2,iphone,5,Sitting + In Car
+140,70,35,6,0,iphone,6,Sitting + In Meeting
+141,70,35,6,1,iphone,6,Sitting + In Meeting
+142,71,35,6,0,iphone,6,Sitting + In Meeting
+143,71,35,6,1,iphone,6,Sitting + In Meeting
+144,72,36,6,0,iphone,7,Sitting + Surfing In Internet
+145,72,36,6,2,iphone,7,Sitting + Surfing In Internet
+146,73,36,6,0,iphone,7,Sitting + Surfing In Internet
+147,73,36,6,2,iphone,7,Sitting + Surfing In Internet
+148,74,37,6,0,iphone,9,Standing + Inside
+149,74,37,6,1,iphone,9,Standing + Inside
+150,75,37,6,0,iphone,9,Standing + Inside
+151,75,37,6,1,iphone,9,Standing + Inside
+152,76,38,6,0,iphone,12,Walking + Outside
+153,76,38,6,2,iphone,12,Walking + Outside
+154,77,38,6,0,iphone,12,Walking + Outside
+155,77,38,6,2,iphone,12,Walking + Outside
+156,78,39,6,0,iphone,13,Walking + Shopping
+157,78,39,6,1,iphone,13,Walking + Shopping
+158,79,39,6,0,iphone,13,Walking + Shopping
+159,79,39,6,1,iphone,13,Walking + Shopping
+160,80,40,7,0,iphone,1,Lying + Sleeping
+161,80,40,7,1,iphone,1,Lying + Sleeping
+162,81,40,7,0,iphone,1,Lying + Sleeping
+163,81,40,7,1,iphone,1,Lying + Sleeping
+164,82,41,7,0,iphone,5,Sitting + In Car
+165,82,41,7,1,iphone,5,Sitting + In Car
+166,83,41,7,0,iphone,5,Sitting + In Car
+167,83,41,7,1,iphone,5,Sitting + In Car
+168,84,42,7,0,iphone,7,Sitting + Surfing In Internet
+169,84,42,7,2,iphone,7,Sitting + Surfing In Internet
+170,85,42,7,0,iphone,7,Sitting + Surfing In Internet
+171,85,42,7,2,iphone,7,Sitting + Surfing In Internet
+172,86,43,7,0,iphone,10,Standing + Outside
+173,86,43,7,1,iphone,10,Standing + Outside
+174,87,43,7,0,iphone,10,Standing + Outside
+175,87,43,7,1,iphone,10,Standing + Outside
+176,88,44,7,0,iphone,11,Walking + Indoor
+177,88,44,7,1,iphone,11,Walking + Indoor
+178,89,44,7,0,iphone,11,Walking + Indoor
+179,89,44,7,1,iphone,11,Walking + Indoor
+180,90,45,7,0,iphone,12,Walking + Outside
+181,90,45,7,2,iphone,12,Walking + Outside
+182,91,45,7,0,iphone,12,Walking + Outside
+183,91,45,7,2,iphone,12,Walking + Outside
+184,92,46,8,1,iphone,1,Lying + Sleeping
+185,92,46,8,2,iphone,1,Lying + Sleeping
+186,93,46,8,1,iphone,1,Lying + Sleeping
+187,93,46,8,2,iphone,1,Lying + Sleeping
+188,94,47,8,0,iphone,6,Sitting + In Meeting
+189,94,47,8,1,iphone,6,Sitting + In Meeting
+190,95,47,8,0,iphone,6,Sitting + In Meeting
+191,95,47,8,1,iphone,6,Sitting + In Meeting
+192,96,48,8,1,iphone,8,Sitting + Watch TV
+193,96,48,8,2,iphone,8,Sitting + Watch TV
+194,97,48,8,1,iphone,8,Sitting + Watch TV
+195,97,48,8,2,iphone,8,Sitting + Watch TV
+196,98,49,8,0,iphone,14,Walking + Talking
+197,98,49,8,2,iphone,14,Walking + Talking
+198,99,49,8,0,iphone,14,Walking + Talking
+199,99,49,8,2,iphone,14,Walking + Talking
+200,100,50,9,1,android,1,Lying + Sleeping
+201,100,50,9,2,android,1,Lying + Sleeping
+202,101,50,9,1,android,1,Lying + Sleeping
+203,101,50,9,2,android,1,Lying + Sleeping
+204,102,51,9,0,android,2,Lying + Surfing In Internet
+205,102,51,9,1,android,2,Lying + Surfing In Internet
+206,103,51,9,0,android,2,Lying + Surfing In Internet
+207,103,51,9,1,android,2,Lying + Surfing In Internet
+208,104,52,9,1,android,7,Sitting + Surfing In Internet
+209,104,52,9,2,android,7,Sitting + Surfing In Internet
+210,105,52,9,1,android,7,Sitting + Surfing In Internet
+211,105,52,9,2,android,7,Sitting + Surfing In Internet
+212,106,53,9,0,android,12,Walking + Outside
+213,106,53,9,1,android,12,Walking + Outside
+214,107,53,9,0,android,12,Walking + Outside
+215,107,53,9,1,android,12,Walking + Outside
+216,108,54,10,1,iphone,0,Cycling + Exercise
+217,108,54,10,2,iphone,0,Cycling + Exercise
+218,109,54,10,1,iphone,0,Cycling + Exercise
+219,109,54,10,2,iphone,0,Cycling + Exercise
+220,110,55,10,1,iphone,13,Walking + Shopping
+221,110,55,10,2,iphone,13,Walking + Shopping
+222,111,55,10,1,iphone,13,Walking + Shopping
+223,111,55,10,2,iphone,13,Walking + Shopping
+224,112,56,10,0,iphone,14,Walking + Talking
+225,112,56,10,2,iphone,14,Walking + Talking
+226,113,56,10,0,iphone,14,Walking + Talking
+227,113,56,10,2,iphone,14,Walking + Talking
+228,114,57,11,1,iphone,5,Sitting + In Car
+229,114,57,11,2,iphone,5,Sitting + In Car
+230,115,57,11,1,iphone,5,Sitting + In Car
+231,115,57,11,2,iphone,5,Sitting + In Car
+232,116,58,11,0,iphone,6,Sitting + In Meeting
+233,116,58,11,1,iphone,6,Sitting + In Meeting
+234,117,58,11,0,iphone,6,Sitting + In Meeting
+235,117,58,11,1,iphone,6,Sitting + In Meeting
+236,118,59,11,0,iphone,9,Standing + Inside
+237,118,59,11,2,iphone,9,Standing + Inside
+238,119,59,11,0,iphone,9,Standing + Inside
+239,119,59,11,2,iphone,9,Standing + Inside
+240,120,60,11,0,iphone,10,Standing + Outside
+241,120,60,11,1,iphone,10,Standing + Outside
+242,121,60,11,0,iphone,10,Standing + Outside
+243,121,60,11,1,iphone,10,Standing + Outside
+244,122,61,11,0,iphone,11,Walking + Indoor
+245,122,61,11,2,iphone,11,Walking + Indoor
+246,123,61,11,0,iphone,11,Walking + Indoor
+247,123,61,11,2,iphone,11,Walking + Indoor
+248,124,62,11,1,iphone,12,Walking + Outside
+249,124,62,11,2,iphone,12,Walking + Outside
+250,125,62,11,1,iphone,12,Walking + Outside
+251,125,62,11,2,iphone,12,Walking + Outside
+252,126,63,11,1,iphone,13,Walking + Shopping
+253,126,63,11,2,iphone,13,Walking + Shopping
+254,127,63,11,1,iphone,13,Walking + Shopping
+255,127,63,11,2,iphone,13,Walking + Shopping
+256,128,64,11,1,iphone,14,Walking + Talking
+257,128,64,11,2,iphone,14,Walking + Talking
+258,129,64,11,1,iphone,14,Walking + Talking
+259,129,64,11,2,iphone,14,Walking + Talking
+260,130,65,12,0,android,0,Cycling + Exercise
+261,130,65,12,2,android,0,Cycling + Exercise
+262,131,65,12,0,android,0,Cycling + Exercise
+263,131,65,12,2,android,0,Cycling + Exercise
+264,132,66,12,1,android,1,Lying + Sleeping
+265,132,66,12,2,android,1,Lying + Sleeping
+266,133,66,12,1,android,1,Lying + Sleeping
+267,133,66,12,2,android,1,Lying + Sleeping
+268,134,67,12,0,android,2,Lying + Surfing In Internet
+269,134,67,12,2,android,2,Lying + Surfing In Internet
+270,135,67,12,0,android,2,Lying + Surfing In Internet
+271,135,67,12,2,android,2,Lying + Surfing In Internet
+272,136,68,12,0,android,5,Sitting + In Car
+273,136,68,12,2,android,5,Sitting + In Car
+274,137,68,12,0,android,5,Sitting + In Car
+275,137,68,12,2,android,5,Sitting + In Car
+276,138,69,12,1,android,6,Sitting + In Meeting
+277,138,69,12,2,android,6,Sitting + In Meeting
+278,139,69,12,1,android,6,Sitting + In Meeting
+279,139,69,12,2,android,6,Sitting + In Meeting
+280,140,70,12,0,android,7,Sitting + Surfing In Internet
+281,140,70,12,2,android,7,Sitting + Surfing In Internet
+282,141,70,12,0,android,7,Sitting + Surfing In Internet
+283,141,70,12,2,android,7,Sitting + Surfing In Internet
+284,142,71,12,0,android,11,Walking + Indoor
+285,142,71,12,2,android,11,Walking + Indoor
+286,143,71,12,0,android,11,Walking + Indoor
+287,143,71,12,2,android,11,Walking + Indoor
+288,144,72,12,0,android,12,Walking + Outside
+289,144,72,12,2,android,12,Walking + Outside
+290,145,72,12,0,android,12,Walking + Outside
+291,145,72,12,2,android,12,Walking + Outside
+292,146,73,13,0,iphone,1,Lying + Sleeping
+293,146,73,13,1,iphone,1,Lying + Sleeping
+294,147,73,13,0,iphone,1,Lying + Sleeping
+295,147,73,13,1,iphone,1,Lying + Sleeping
+296,148,74,13,1,iphone,3,Lying + Watching TV
+297,148,74,13,2,iphone,3,Lying + Watching TV
+298,149,74,13,1,iphone,3,Lying + Watching TV
+299,149,74,13,2,iphone,3,Lying + Watching TV
+300,150,75,13,0,iphone,5,Sitting + In Car
+301,150,75,13,1,iphone,5,Sitting + In Car
+302,151,75,13,0,iphone,5,Sitting + In Car
+303,151,75,13,1,iphone,5,Sitting + In Car
+304,152,76,13,0,iphone,6,Sitting + In Meeting
+305,152,76,13,1,iphone,6,Sitting + In Meeting
+306,153,76,13,0,iphone,6,Sitting + In Meeting
+307,153,76,13,1,iphone,6,Sitting + In Meeting
+308,154,77,13,1,iphone,8,Sitting + Watch TV
+309,154,77,13,2,iphone,8,Sitting + Watch TV
+310,155,77,13,1,iphone,8,Sitting + Watch TV
+311,155,77,13,2,iphone,8,Sitting + Watch TV
+312,156,78,13,0,iphone,9,Standing + Inside
+313,156,78,13,1,iphone,9,Standing + Inside
+314,157,78,13,0,iphone,9,Standing + Inside
+315,157,78,13,1,iphone,9,Standing + Inside
+316,158,79,13,0,iphone,10,Standing + Outside
+317,158,79,13,1,iphone,10,Standing + Outside
+318,159,79,13,0,iphone,10,Standing + Outside
+319,159,79,13,1,iphone,10,Standing + Outside
+320,160,80,13,0,iphone,12,Walking + Outside
+321,160,80,13,1,iphone,12,Walking + Outside
+322,161,80,13,0,iphone,12,Walking + Outside
+323,161,80,13,1,iphone,12,Walking + Outside
+324,162,81,13,0,iphone,13,Walking + Shopping
+325,162,81,13,1,iphone,13,Walking + Shopping
+326,163,81,13,0,iphone,13,Walking + Shopping
+327,163,81,13,1,iphone,13,Walking + Shopping
+328,164,82,14,0,android,1,Lying + Sleeping
+329,164,82,14,1,android,1,Lying + Sleeping
+330,165,82,14,0,android,1,Lying + Sleeping
+331,165,82,14,1,android,1,Lying + Sleeping
+332,166,83,14,1,android,2,Lying + Surfing In Internet
+333,166,83,14,2,android,2,Lying + Surfing In Internet
+334,167,83,14,1,android,2,Lying + Surfing In Internet
+335,167,83,14,2,android,2,Lying + Surfing In Internet
+336,168,84,14,0,android,3,Lying + Watching TV
+337,168,84,14,2,android,3,Lying + Watching TV
+338,169,84,14,0,android,3,Lying + Watching TV
+339,169,84,14,2,android,3,Lying + Watching TV
+340,170,85,14,0,android,7,Sitting + Surfing In Internet
+341,170,85,14,2,android,7,Sitting + Surfing In Internet
+342,171,85,14,0,android,7,Sitting + Surfing In Internet
+343,171,85,14,2,android,7,Sitting + Surfing In Internet
+344,172,86,14,0,android,8,Sitting + Watch TV
+345,172,86,14,2,android,8,Sitting + Watch TV
+346,173,86,14,0,android,8,Sitting + Watch TV
+347,173,86,14,2,android,8,Sitting + Watch TV
+348,174,87,15,0,android,1,Lying + Sleeping
+349,174,87,15,1,android,1,Lying + Sleeping
+350,175,87,15,0,android,1,Lying + Sleeping
+351,175,87,15,1,android,1,Lying + Sleeping
+352,176,88,15,1,android,5,Sitting + In Car
+353,176,88,15,2,android,5,Sitting + In Car
+354,177,88,15,1,android,5,Sitting + In Car
+355,177,88,15,2,android,5,Sitting + In Car
+356,178,89,15,0,android,6,Sitting + In Meeting
+357,178,89,15,1,android,6,Sitting + In Meeting
+358,179,89,15,0,android,6,Sitting + In Meeting
+359,179,89,15,1,android,6,Sitting + In Meeting
+360,180,90,15,0,android,7,Sitting + Surfing In Internet
+361,180,90,15,1,android,7,Sitting + Surfing In Internet
+362,181,90,15,0,android,7,Sitting + Surfing In Internet
+363,181,90,15,1,android,7,Sitting + Surfing In Internet
+364,182,91,15,1,android,8,Sitting + Watch TV
+365,182,91,15,2,android,8,Sitting + Watch TV
+366,183,91,15,1,android,8,Sitting + Watch TV
+367,183,91,15,2,android,8,Sitting + Watch TV
+368,184,92,15,0,android,9,Standing + Inside
+369,184,92,15,2,android,9,Standing + Inside
+370,185,92,15,0,android,9,Standing + Inside
+371,185,92,15,2,android,9,Standing + Inside
+372,186,93,15,0,android,10,Standing + Outside
+373,186,93,15,2,android,10,Standing + Outside
+374,187,93,15,0,android,10,Standing + Outside
+375,187,93,15,2,android,10,Standing + Outside
+376,188,94,15,0,android,12,Walking + Outside
+377,188,94,15,1,android,12,Walking + Outside
+378,189,94,15,0,android,12,Walking + Outside
+379,189,94,15,1,android,12,Walking + Outside
+380,190,95,16,1,iphone,0,Cycling + Exercise
+381,190,95,16,2,iphone,0,Cycling + Exercise
+382,191,95,16,1,iphone,0,Cycling + Exercise
+383,191,95,16,2,iphone,0,Cycling + Exercise
+384,192,96,16,1,iphone,1,Lying + Sleeping
+385,192,96,16,2,iphone,1,Lying + Sleeping
+386,193,96,16,1,iphone,1,Lying + Sleeping
+387,193,96,16,2,iphone,1,Lying + Sleeping
+388,194,97,16,0,iphone,4,Running + Exercise
+389,194,97,16,1,iphone,4,Running + Exercise
+390,195,97,16,0,iphone,4,Running + Exercise
+391,195,97,16,1,iphone,4,Running + Exercise
+392,196,98,16,0,iphone,6,Sitting + In Meeting
+393,196,98,16,1,iphone,6,Sitting + In Meeting
+394,197,98,16,0,iphone,6,Sitting + In Meeting
+395,197,98,16,1,iphone,6,Sitting + In Meeting
+396,198,99,16,0,iphone,10,Standing + Outside
+397,198,99,16,1,iphone,10,Standing + Outside
+398,199,99,16,0,iphone,10,Standing + Outside
+399,199,99,16,1,iphone,10,Standing + Outside
+400,200,100,16,1,iphone,11,Walking + Indoor
+401,200,100,16,2,iphone,11,Walking + Indoor
+402,201,100,16,1,iphone,11,Walking + Indoor
+403,201,100,16,2,iphone,11,Walking + Indoor
+404,202,101,16,0,iphone,12,Walking + Outside
+405,202,101,16,1,iphone,12,Walking + Outside
+406,203,101,16,0,iphone,12,Walking + Outside
+407,203,101,16,1,iphone,12,Walking + Outside
+408,204,102,17,1,iphone,1,Lying + Sleeping
+409,204,102,17,2,iphone,1,Lying + Sleeping
+410,205,102,17,1,iphone,1,Lying + Sleeping
+411,205,102,17,2,iphone,1,Lying + Sleeping
+412,206,103,17,0,iphone,4,Running + Exercise
+413,206,103,17,2,iphone,4,Running + Exercise
+414,207,103,17,0,iphone,4,Running + Exercise
+415,207,103,17,2,iphone,4,Running + Exercise
+416,208,104,17,0,iphone,5,Sitting + In Car
+417,208,104,17,2,iphone,5,Sitting + In Car
+418,209,104,17,0,iphone,5,Sitting + In Car
+419,209,104,17,2,iphone,5,Sitting + In Car
+420,210,105,17,1,iphone,6,Sitting + In Meeting
+421,210,105,17,2,iphone,6,Sitting + In Meeting
+422,211,105,17,1,iphone,6,Sitting + In Meeting
+423,211,105,17,2,iphone,6,Sitting + In Meeting
+424,212,106,17,0,iphone,7,Sitting + Surfing In Internet
+425,212,106,17,2,iphone,7,Sitting + Surfing In Internet
+426,213,106,17,0,iphone,7,Sitting + Surfing In Internet
+427,213,106,17,2,iphone,7,Sitting + Surfing In Internet
+428,214,107,17,0,iphone,8,Sitting + Watch TV
+429,214,107,17,1,iphone,8,Sitting + Watch TV
+430,215,107,17,0,iphone,8,Sitting + Watch TV
+431,215,107,17,1,iphone,8,Sitting + Watch TV
+432,216,108,17,0,iphone,10,Standing + Outside
+433,216,108,17,2,iphone,10,Standing + Outside
+434,217,108,17,0,iphone,10,Standing + Outside
+435,217,108,17,2,iphone,10,Standing + Outside
+436,218,109,17,0,iphone,12,Walking + Outside
+437,218,109,17,2,iphone,12,Walking + Outside
+438,219,109,17,0,iphone,12,Walking + Outside
+439,219,109,17,2,iphone,12,Walking + Outside
+440,220,110,17,0,iphone,14,Walking + Talking
+441,220,110,17,2,iphone,14,Walking + Talking
+442,221,110,17,0,iphone,14,Walking + Talking
+443,221,110,17,2,iphone,14,Walking + Talking
+444,222,111,18,1,iphone,0,Cycling + Exercise
+445,222,111,18,2,iphone,0,Cycling + Exercise
+446,223,111,18,1,iphone,0,Cycling + Exercise
+447,223,111,18,2,iphone,0,Cycling + Exercise
+448,224,112,18,1,iphone,1,Lying + Sleeping
+449,224,112,18,2,iphone,1,Lying + Sleeping
+450,225,112,18,1,iphone,1,Lying + Sleeping
+451,225,112,18,2,iphone,1,Lying + Sleeping
+452,226,113,18,1,iphone,6,Sitting + In Meeting
+453,226,113,18,2,iphone,6,Sitting + In Meeting
+454,227,113,18,1,iphone,6,Sitting + In Meeting
+455,227,113,18,2,iphone,6,Sitting + In Meeting
+456,228,114,18,0,iphone,7,Sitting + Surfing In Internet
+457,228,114,18,1,iphone,7,Sitting + Surfing In Internet
+458,229,114,18,0,iphone,7,Sitting + Surfing In Internet
+459,229,114,18,1,iphone,7,Sitting + Surfing In Internet
+460,230,115,18,0,iphone,14,Walking + Talking
+461,230,115,18,1,iphone,14,Walking + Talking
+462,231,115,18,0,iphone,14,Walking + Talking
+463,231,115,18,1,iphone,14,Walking + Talking
+464,232,116,19,1,android,0,Cycling + Exercise
+465,232,116,19,2,android,0,Cycling + Exercise
+466,233,116,19,1,android,0,Cycling + Exercise
+467,233,116,19,2,android,0,Cycling + Exercise
+468,234,117,19,0,android,4,Running + Exercise
+469,234,117,19,2,android,4,Running + Exercise
+470,235,117,19,0,android,4,Running + Exercise
+471,235,117,19,2,android,4,Running + Exercise
+472,236,118,19,0,android,5,Sitting + In Car
+473,236,118,19,1,android,5,Sitting + In Car
+474,237,118,19,0,android,5,Sitting + In Car
+475,237,118,19,1,android,5,Sitting + In Car
+476,238,119,19,0,android,12,Walking + Outside
+477,238,119,19,1,android,12,Walking + Outside
+478,239,119,19,0,android,12,Walking + Outside
+479,239,119,19,1,android,12,Walking + Outside
+480,240,120,20,0,android,1,Lying + Sleeping
+481,240,120,20,1,android,1,Lying + Sleeping
+482,241,120,20,0,android,1,Lying + Sleeping
+483,241,120,20,1,android,1,Lying + Sleeping
+484,242,121,20,1,android,2,Lying + Surfing In Internet
+485,242,121,20,2,android,2,Lying + Surfing In Internet
+486,243,121,20,1,android,2,Lying + Surfing In Internet
+487,243,121,20,2,android,2,Lying + Surfing In Internet
+488,244,122,20,0,android,3,Lying + Watching TV
+489,244,122,20,2,android,3,Lying + Watching TV
+490,245,122,20,0,android,3,Lying + Watching TV
+491,245,122,20,2,android,3,Lying + Watching TV
+492,246,123,20,0,android,5,Sitting + In Car
+493,246,123,20,2,android,5,Sitting + In Car
+494,247,123,20,0,android,5,Sitting + In Car
+495,247,123,20,2,android,5,Sitting + In Car
+496,248,124,20,0,android,7,Sitting + Surfing In Internet
+497,248,124,20,1,android,7,Sitting + Surfing In Internet
+498,249,124,20,0,android,7,Sitting + Surfing In Internet
+499,249,124,20,1,android,7,Sitting + Surfing In Internet
+500,250,125,20,1,android,8,Sitting + Watch TV
+501,250,125,20,2,android,8,Sitting + Watch TV
+502,251,125,20,1,android,8,Sitting + Watch TV
+503,251,125,20,2,android,8,Sitting + Watch TV
+504,252,126,20,0,android,10,Standing + Outside
+505,252,126,20,1,android,10,Standing + Outside
+506,253,126,20,0,android,10,Standing + Outside
+507,253,126,20,1,android,10,Standing + Outside
+508,254,127,20,0,android,14,Walking + Talking
+509,254,127,20,1,android,14,Walking + Talking
+510,255,127,20,0,android,14,Walking + Talking
+511,255,127,20,1,android,14,Walking + Talking
+512,256,128,21,1,iphone,1,Lying + Sleeping
+513,256,128,21,2,iphone,1,Lying + Sleeping
+514,257,128,21,1,iphone,1,Lying + Sleeping
+515,257,128,21,2,iphone,1,Lying + Sleeping
+516,258,129,21,1,iphone,6,Sitting + In Meeting
+517,258,129,21,2,iphone,6,Sitting + In Meeting
+518,259,129,21,1,iphone,6,Sitting + In Meeting
+519,259,129,21,2,iphone,6,Sitting + In Meeting
+520,260,130,21,1,iphone,8,Sitting + Watch TV
+521,260,130,21,2,iphone,8,Sitting + Watch TV
+522,261,130,21,1,iphone,8,Sitting + Watch TV
+523,261,130,21,2,iphone,8,Sitting + Watch TV
+524,262,131,21,0,iphone,9,Standing + Inside
+525,262,131,21,1,iphone,9,Standing + Inside
+526,263,131,21,0,iphone,9,Standing + Inside
+527,263,131,21,1,iphone,9,Standing + Inside
+528,264,132,21,0,iphone,10,Standing + Outside
+529,264,132,21,2,iphone,10,Standing + Outside
+530,265,132,21,0,iphone,10,Standing + Outside
+531,265,132,21,2,iphone,10,Standing + Outside
+532,266,133,21,1,iphone,11,Walking + Indoor
+533,266,133,21,2,iphone,11,Walking + Indoor
+534,267,133,21,1,iphone,11,Walking + Indoor
+535,267,133,21,2,iphone,11,Walking + Indoor
+536,268,134,21,1,iphone,12,Walking + Outside
+537,268,134,21,2,iphone,12,Walking + Outside
+538,269,134,21,1,iphone,12,Walking + Outside
+539,269,134,21,2,iphone,12,Walking + Outside
+540,270,135,21,0,iphone,14,Walking + Talking
+541,270,135,21,2,iphone,14,Walking + Talking
+542,271,135,21,0,iphone,14,Walking + Talking
+543,271,135,21,2,iphone,14,Walking + Talking
+544,272,136,22,1,iphone,1,Lying + Sleeping
+545,272,136,22,2,iphone,1,Lying + Sleeping
+546,273,136,22,1,iphone,1,Lying + Sleeping
+547,273,136,22,2,iphone,1,Lying + Sleeping
+548,274,137,22,0,iphone,2,Lying + Surfing In Internet
+549,274,137,22,1,iphone,2,Lying + Surfing In Internet
+550,275,137,22,0,iphone,2,Lying + Surfing In Internet
+551,275,137,22,1,iphone,2,Lying + Surfing In Internet
+552,276,138,22,0,iphone,5,Sitting + In Car
+553,276,138,22,1,iphone,5,Sitting + In Car
+554,277,138,22,0,iphone,5,Sitting + In Car
+555,277,138,22,1,iphone,5,Sitting + In Car
+556,278,139,22,0,iphone,6,Sitting + In Meeting
+557,278,139,22,1,iphone,6,Sitting + In Meeting
+558,279,139,22,0,iphone,6,Sitting + In Meeting
+559,279,139,22,1,iphone,6,Sitting + In Meeting
+560,280,140,22,0,iphone,7,Sitting + Surfing In Internet
+561,280,140,22,2,iphone,7,Sitting + Surfing In Internet
+562,281,140,22,0,iphone,7,Sitting + Surfing In Internet
+563,281,140,22,2,iphone,7,Sitting + Surfing In Internet
+564,282,141,22,1,iphone,8,Sitting + Watch TV
+565,282,141,22,2,iphone,8,Sitting + Watch TV
+566,283,141,22,1,iphone,8,Sitting + Watch TV
+567,283,141,22,2,iphone,8,Sitting + Watch TV
+568,284,142,22,0,iphone,12,Walking + Outside
+569,284,142,22,2,iphone,12,Walking + Outside
+570,285,142,22,0,iphone,12,Walking + Outside
+571,285,142,22,2,iphone,12,Walking + Outside
+572,286,143,22,0,iphone,14,Walking + Talking
+573,286,143,22,1,iphone,14,Walking + Talking
+574,287,143,22,0,iphone,14,Walking + Talking
+575,287,143,22,1,iphone,14,Walking + Talking
+576,288,144,23,0,android,8,Sitting + Watch TV
+577,288,144,23,1,android,8,Sitting + Watch TV
+578,289,144,23,0,android,8,Sitting + Watch TV
+579,289,144,23,1,android,8,Sitting + Watch TV
+580,290,145,23,0,android,12,Walking + Outside
+581,290,145,23,1,android,12,Walking + Outside
+582,291,145,23,0,android,12,Walking + Outside
+583,291,145,23,1,android,12,Walking + Outside
+584,292,146,23,0,android,14,Walking + Talking
+585,292,146,23,2,android,14,Walking + Talking
+586,293,146,23,0,android,14,Walking + Talking
+587,293,146,23,2,android,14,Walking + Talking
+588,294,147,24,0,android,0,Cycling + Exercise
+589,294,147,24,1,android,0,Cycling + Exercise
+590,295,147,24,0,android,0,Cycling + Exercise
+591,295,147,24,1,android,0,Cycling + Exercise
+592,296,148,24,0,android,1,Lying + Sleeping
+593,296,148,24,2,android,1,Lying + Sleeping
+594,297,148,24,0,android,1,Lying + Sleeping
+595,297,148,24,2,android,1,Lying + Sleeping
+596,298,149,24,0,android,4,Running + Exercise
+597,298,149,24,2,android,4,Running + Exercise
+598,299,149,24,0,android,4,Running + Exercise
+599,299,149,24,2,android,4,Running + Exercise
+600,300,150,24,1,android,5,Sitting + In Car
+601,300,150,24,2,android,5,Sitting + In Car
+602,301,150,24,1,android,5,Sitting + In Car
+603,301,150,24,2,android,5,Sitting + In Car
+604,302,151,24,0,android,6,Sitting + In Meeting
+605,302,151,24,2,android,6,Sitting + In Meeting
+606,303,151,24,0,android,6,Sitting + In Meeting
+607,303,151,24,2,android,6,Sitting + In Meeting
+608,304,152,24,0,android,7,Sitting + Surfing In Internet
+609,304,152,24,2,android,7,Sitting + Surfing In Internet
+610,305,152,24,0,android,7,Sitting + Surfing In Internet
+611,305,152,24,2,android,7,Sitting + Surfing In Internet
+612,306,153,24,1,android,8,Sitting + Watch TV
+613,306,153,24,2,android,8,Sitting + Watch TV
+614,307,153,24,1,android,8,Sitting + Watch TV
+615,307,153,24,2,android,8,Sitting + Watch TV
+616,308,154,25,0,iphone,0,Cycling + Exercise
+617,308,154,25,2,iphone,0,Cycling + Exercise
+618,309,154,25,0,iphone,0,Cycling + Exercise
+619,309,154,25,2,iphone,0,Cycling + Exercise
+620,310,155,25,0,iphone,1,Lying + Sleeping
+621,310,155,25,2,iphone,1,Lying + Sleeping
+622,311,155,25,0,iphone,1,Lying + Sleeping
+623,311,155,25,2,iphone,1,Lying + Sleeping
+624,312,156,25,0,iphone,9,Standing + Inside
+625,312,156,25,2,iphone,9,Standing + Inside
+626,313,156,25,0,iphone,9,Standing + Inside
+627,313,156,25,2,iphone,9,Standing + Inside
+628,314,157,25,1,iphone,10,Standing + Outside
+629,314,157,25,2,iphone,10,Standing + Outside
+630,315,157,25,1,iphone,10,Standing + Outside
+631,315,157,25,2,iphone,10,Standing + Outside
+632,316,158,25,0,iphone,12,Walking + Outside
+633,316,158,25,1,iphone,12,Walking + Outside
+634,317,158,25,0,iphone,12,Walking + Outside
+635,317,158,25,1,iphone,12,Walking + Outside
+636,318,159,26,0,android,0,Cycling + Exercise
+637,318,159,26,2,android,0,Cycling + Exercise
+638,319,159,26,0,android,0,Cycling + Exercise
+639,319,159,26,2,android,0,Cycling + Exercise
+640,320,160,26,0,android,4,Running + Exercise
+641,320,160,26,2,android,4,Running + Exercise
+642,321,160,26,0,android,4,Running + Exercise
+643,321,160,26,2,android,4,Running + Exercise
+644,322,161,26,0,android,8,Sitting + Watch TV
+645,322,161,26,1,android,8,Sitting + Watch TV
+646,323,161,26,0,android,8,Sitting + Watch TV
+647,323,161,26,1,android,8,Sitting + Watch TV
+648,324,162,27,0,iphone,1,Lying + Sleeping
+649,324,162,27,1,iphone,1,Lying + Sleeping
+650,325,162,27,0,iphone,1,Lying + Sleeping
+651,325,162,27,1,iphone,1,Lying + Sleeping
+652,326,163,27,0,iphone,4,Running + Exercise
+653,326,163,27,1,iphone,4,Running + Exercise
+654,327,163,27,0,iphone,4,Running + Exercise
+655,327,163,27,1,iphone,4,Running + Exercise
+656,328,164,27,0,iphone,5,Sitting + In Car
+657,328,164,27,2,iphone,5,Sitting + In Car
+658,329,164,27,0,iphone,5,Sitting + In Car
+659,329,164,27,2,iphone,5,Sitting + In Car
+660,330,165,27,1,iphone,6,Sitting + In Meeting
+661,330,165,27,2,iphone,6,Sitting + In Meeting
+662,331,165,27,1,iphone,6,Sitting + In Meeting
+663,331,165,27,2,iphone,6,Sitting + In Meeting
+664,332,166,27,0,iphone,8,Sitting + Watch TV
+665,332,166,27,2,iphone,8,Sitting + Watch TV
+666,333,166,27,0,iphone,8,Sitting + Watch TV
+667,333,166,27,2,iphone,8,Sitting + Watch TV
+668,334,167,27,0,iphone,9,Standing + Inside
+669,334,167,27,2,iphone,9,Standing + Inside
+670,335,167,27,0,iphone,9,Standing + Inside
+671,335,167,27,2,iphone,9,Standing + Inside
+672,336,168,27,0,iphone,11,Walking + Indoor
+673,336,168,27,1,iphone,11,Walking + Indoor
+674,337,168,27,0,iphone,11,Walking + Indoor
+675,337,168,27,1,iphone,11,Walking + Indoor
+676,338,169,27,1,iphone,14,Walking + Talking
+677,338,169,27,2,iphone,14,Walking + Talking
+678,339,169,27,1,iphone,14,Walking + Talking
+679,339,169,27,2,iphone,14,Walking + Talking
+680,340,170,28,1,iphone,6,Sitting + In Meeting
+681,340,170,28,2,iphone,6,Sitting + In Meeting
+682,341,170,28,1,iphone,6,Sitting + In Meeting
+683,341,170,28,2,iphone,6,Sitting + In Meeting
+684,342,171,28,1,iphone,12,Walking + Outside
+685,342,171,28,2,iphone,12,Walking + Outside
+686,343,171,28,1,iphone,12,Walking + Outside
+687,343,171,28,2,iphone,12,Walking + Outside
+688,344,172,29,1,iphone,0,Cycling + Exercise
+689,344,172,29,2,iphone,0,Cycling + Exercise
+690,345,172,29,1,iphone,0,Cycling + Exercise
+691,345,172,29,2,iphone,0,Cycling + Exercise
+692,346,173,29,0,iphone,1,Lying + Sleeping
+693,346,173,29,1,iphone,1,Lying + Sleeping
+694,347,173,29,0,iphone,1,Lying + Sleeping
+695,347,173,29,1,iphone,1,Lying + Sleeping
+696,348,174,29,1,iphone,2,Lying + Surfing In Internet
+697,348,174,29,2,iphone,2,Lying + Surfing In Internet
+698,349,174,29,1,iphone,2,Lying + Surfing In Internet
+699,349,174,29,2,iphone,2,Lying + Surfing In Internet
+700,350,175,29,0,iphone,5,Sitting + In Car
+701,350,175,29,1,iphone,5,Sitting + In Car
+702,351,175,29,0,iphone,5,Sitting + In Car
+703,351,175,29,1,iphone,5,Sitting + In Car
+704,352,176,29,0,iphone,6,Sitting + In Meeting
+705,352,176,29,1,iphone,6,Sitting + In Meeting
+706,353,176,29,0,iphone,6,Sitting + In Meeting
+707,353,176,29,1,iphone,6,Sitting + In Meeting
+708,354,177,29,0,iphone,7,Sitting + Surfing In Internet
+709,354,177,29,1,iphone,7,Sitting + Surfing In Internet
+710,355,177,29,0,iphone,7,Sitting + Surfing In Internet
+711,355,177,29,1,iphone,7,Sitting + Surfing In Internet
+712,356,178,29,0,iphone,13,Walking + Shopping
+713,356,178,29,1,iphone,13,Walking + Shopping
+714,357,178,29,0,iphone,13,Walking + Shopping
+715,357,178,29,1,iphone,13,Walking + Shopping
+716,358,179,30,1,android,2,Lying + Surfing In Internet
+717,358,179,30,2,android,2,Lying + Surfing In Internet
+718,359,179,30,1,android,2,Lying + Surfing In Internet
+719,359,179,30,2,android,2,Lying + Surfing In Internet
+720,360,180,30,1,android,5,Sitting + In Car
+721,360,180,30,2,android,5,Sitting + In Car
+722,361,180,30,1,android,5,Sitting + In Car
+723,361,180,30,2,android,5,Sitting + In Car
+724,362,181,30,0,android,6,Sitting + In Meeting
+725,362,181,30,1,android,6,Sitting + In Meeting
+726,363,181,30,0,android,6,Sitting + In Meeting
+727,363,181,30,1,android,6,Sitting + In Meeting
+728,364,182,30,1,android,7,Sitting + Surfing In Internet
+729,364,182,30,2,android,7,Sitting + Surfing In Internet
+730,365,182,30,1,android,7,Sitting + Surfing In Internet
+731,365,182,30,2,android,7,Sitting + Surfing In Internet
+732,366,183,30,0,android,8,Sitting + Watch TV
+733,366,183,30,2,android,8,Sitting + Watch TV
+734,367,183,30,0,android,8,Sitting + Watch TV
+735,367,183,30,2,android,8,Sitting + Watch TV
+736,368,184,30,0,android,10,Standing + Outside
+737,368,184,30,2,android,10,Standing + Outside
+738,369,184,30,0,android,10,Standing + Outside
+739,369,184,30,2,android,10,Standing + Outside
+740,370,185,30,0,android,11,Walking + Indoor
+741,370,185,30,1,android,11,Walking + Indoor
+742,371,185,30,0,android,11,Walking + Indoor
+743,371,185,30,1,android,11,Walking + Indoor
+744,372,186,30,0,android,12,Walking + Outside
+745,372,186,30,1,android,12,Walking + Outside
+746,373,186,30,0,android,12,Walking + Outside
+747,373,186,30,1,android,12,Walking + Outside
+748,374,187,30,1,android,14,Walking + Talking
+749,374,187,30,2,android,14,Walking + Talking
+750,375,187,30,1,android,14,Walking + Talking
+751,375,187,30,2,android,14,Walking + Talking
+752,376,188,31,1,android,8,Sitting + Watch TV
+753,376,188,31,2,android,8,Sitting + Watch TV
+754,377,188,31,1,android,8,Sitting + Watch TV
+755,377,188,31,2,android,8,Sitting + Watch TV
+756,378,189,32,1,iphone,1,Lying + Sleeping
+757,378,189,32,2,iphone,1,Lying + Sleeping
+758,379,189,32,1,iphone,1,Lying + Sleeping
+759,379,189,32,2,iphone,1,Lying + Sleeping
+760,380,190,32,1,iphone,6,Sitting + In Meeting
+761,380,190,32,2,iphone,6,Sitting + In Meeting
+762,381,190,32,1,iphone,6,Sitting + In Meeting
+763,381,190,32,2,iphone,6,Sitting + In Meeting
+764,382,191,32,0,iphone,7,Sitting + Surfing In Internet
+765,382,191,32,1,iphone,7,Sitting + Surfing In Internet
+766,383,191,32,0,iphone,7,Sitting + Surfing In Internet
+767,383,191,32,1,iphone,7,Sitting + Surfing In Internet
+768,384,192,32,1,iphone,14,Walking + Talking
+769,384,192,32,2,iphone,14,Walking + Talking
+770,385,192,32,1,iphone,14,Walking + Talking
+771,385,192,32,2,iphone,14,Walking + Talking
+772,386,193,33,0,android,13,Walking + Shopping
+773,386,193,33,1,android,13,Walking + Shopping
+774,387,193,33,0,android,13,Walking + Shopping
+775,387,193,33,1,android,13,Walking + Shopping
+776,388,194,34,0,android,6,Sitting + In Meeting
+777,388,194,34,1,android,6,Sitting + In Meeting
+778,389,194,34,0,android,6,Sitting + In Meeting
+779,389,194,34,1,android,6,Sitting + In Meeting
+780,390,195,35,0,iphone,0,Cycling + Exercise
+781,390,195,35,2,iphone,0,Cycling + Exercise
+782,391,195,35,0,iphone,0,Cycling + Exercise
+783,391,195,35,2,iphone,0,Cycling + Exercise
+784,392,196,35,0,iphone,1,Lying + Sleeping
+785,392,196,35,2,iphone,1,Lying + Sleeping
+786,393,196,35,0,iphone,1,Lying + Sleeping
+787,393,196,35,2,iphone,1,Lying + Sleeping
+788,394,197,35,0,iphone,5,Sitting + In Car
+789,394,197,35,2,iphone,5,Sitting + In Car
+790,395,197,35,0,iphone,5,Sitting + In Car
+791,395,197,35,2,iphone,5,Sitting + In Car
+792,396,198,35,1,iphone,6,Sitting + In Meeting
+793,396,198,35,2,iphone,6,Sitting + In Meeting
+794,397,198,35,1,iphone,6,Sitting + In Meeting
+795,397,198,35,2,iphone,6,Sitting + In Meeting
+796,398,199,35,1,iphone,13,Walking + Shopping
+797,398,199,35,2,iphone,13,Walking + Shopping
+798,399,199,35,1,iphone,13,Walking + Shopping
+799,399,199,35,2,iphone,13,Walking + Shopping
+800,400,200,36,0,android,0,Cycling + Exercise
+801,400,200,36,1,android,0,Cycling + Exercise
+802,401,200,36,0,android,0,Cycling + Exercise
+803,401,200,36,1,android,0,Cycling + Exercise
+804,402,201,36,1,android,1,Lying + Sleeping
+805,402,201,36,2,android,1,Lying + Sleeping
+806,403,201,36,1,android,1,Lying + Sleeping
+807,403,201,36,2,android,1,Lying + Sleeping
+808,404,202,36,0,android,4,Running + Exercise
+809,404,202,36,1,android,4,Running + Exercise
+810,405,202,36,0,android,4,Running + Exercise
+811,405,202,36,1,android,4,Running + Exercise
+812,406,203,36,0,android,6,Sitting + In Meeting
+813,406,203,36,2,android,6,Sitting + In Meeting
+814,407,203,36,0,android,6,Sitting + In Meeting
+815,407,203,36,2,android,6,Sitting + In Meeting
+816,408,204,36,0,android,7,Sitting + Surfing In Internet
+817,408,204,36,2,android,7,Sitting + Surfing In Internet
+818,409,204,36,0,android,7,Sitting + Surfing In Internet
+819,409,204,36,2,android,7,Sitting + Surfing In Internet
+820,410,205,36,0,android,8,Sitting + Watch TV
+821,410,205,36,2,android,8,Sitting + Watch TV
+822,411,205,36,0,android,8,Sitting + Watch TV
+823,411,205,36,2,android,8,Sitting + Watch TV
+824,412,206,36,0,android,14,Walking + Talking
+825,412,206,36,2,android,14,Walking + Talking
+826,413,206,36,0,android,14,Walking + Talking
+827,413,206,36,2,android,14,Walking + Talking
+828,414,207,37,0,iphone,0,Cycling + Exercise
+829,414,207,37,2,iphone,0,Cycling + Exercise
+830,415,207,37,0,iphone,0,Cycling + Exercise
+831,415,207,37,2,iphone,0,Cycling + Exercise
+832,416,208,37,0,iphone,1,Lying + Sleeping
+833,416,208,37,1,iphone,1,Lying + Sleeping
+834,417,208,37,0,iphone,1,Lying + Sleeping
+835,417,208,37,1,iphone,1,Lying + Sleeping
+836,418,209,37,1,iphone,2,Lying + Surfing In Internet
+837,418,209,37,2,iphone,2,Lying + Surfing In Internet
+838,419,209,37,1,iphone,2,Lying + Surfing In Internet
+839,419,209,37,2,iphone,2,Lying + Surfing In Internet
+840,420,210,37,0,iphone,4,Running + Exercise
+841,420,210,37,1,iphone,4,Running + Exercise
+842,421,210,37,0,iphone,4,Running + Exercise
+843,421,210,37,1,iphone,4,Running + Exercise
+844,422,211,37,0,iphone,6,Sitting + In Meeting
+845,422,211,37,1,iphone,6,Sitting + In Meeting
+846,423,211,37,0,iphone,6,Sitting + In Meeting
+847,423,211,37,1,iphone,6,Sitting + In Meeting
+848,424,212,37,0,iphone,7,Sitting + Surfing In Internet
+849,424,212,37,1,iphone,7,Sitting + Surfing In Internet
+850,425,212,37,0,iphone,7,Sitting + Surfing In Internet
+851,425,212,37,1,iphone,7,Sitting + Surfing In Internet
+852,426,213,37,1,iphone,8,Sitting + Watch TV
+853,426,213,37,2,iphone,8,Sitting + Watch TV
+854,427,213,37,1,iphone,8,Sitting + Watch TV
+855,427,213,37,2,iphone,8,Sitting + Watch TV
+856,428,214,37,0,iphone,9,Standing + Inside
+857,428,214,37,2,iphone,9,Standing + Inside
+858,429,214,37,0,iphone,9,Standing + Inside
+859,429,214,37,2,iphone,9,Standing + Inside
+860,430,215,37,1,iphone,11,Walking + Indoor
+861,430,215,37,2,iphone,11,Walking + Indoor
+862,431,215,37,1,iphone,11,Walking + Indoor
+863,431,215,37,2,iphone,11,Walking + Indoor
+864,432,216,37,0,iphone,12,Walking + Outside
+865,432,216,37,2,iphone,12,Walking + Outside
+866,433,216,37,0,iphone,12,Walking + Outside
+867,433,216,37,2,iphone,12,Walking + Outside
+868,434,217,37,0,iphone,13,Walking + Shopping
+869,434,217,37,1,iphone,13,Walking + Shopping
+870,435,217,37,0,iphone,13,Walking + Shopping
+871,435,217,37,1,iphone,13,Walking + Shopping
+872,436,218,37,1,iphone,14,Walking + Talking
+873,436,218,37,2,iphone,14,Walking + Talking
+874,437,218,37,1,iphone,14,Walking + Talking
+875,437,218,37,2,iphone,14,Walking + Talking
+876,438,219,38,0,android,1,Lying + Sleeping
+877,438,219,38,2,android,1,Lying + Sleeping
+878,439,219,38,0,android,1,Lying + Sleeping
+879,439,219,38,2,android,1,Lying + Sleeping
+880,440,220,38,1,android,4,Running + Exercise
+881,440,220,38,2,android,4,Running + Exercise
+882,441,220,38,1,android,4,Running + Exercise
+883,441,220,38,2,android,4,Running + Exercise
+884,442,221,38,0,android,5,Sitting + In Car
+885,442,221,38,2,android,5,Sitting + In Car
+886,443,221,38,0,android,5,Sitting + In Car
+887,443,221,38,2,android,5,Sitting + In Car
+888,444,222,38,0,android,13,Walking + Shopping
+889,444,222,38,1,android,13,Walking + Shopping
+890,445,222,38,0,android,13,Walking + Shopping
+891,445,222,38,1,android,13,Walking + Shopping
+892,446,223,38,0,android,14,Walking + Talking
+893,446,223,38,1,android,14,Walking + Talking
+894,447,223,38,0,android,14,Walking + Talking
+895,447,223,38,1,android,14,Walking + Talking
+896,448,224,39,1,iphone,1,Lying + Sleeping
+897,448,224,39,2,iphone,1,Lying + Sleeping
+898,449,224,39,1,iphone,1,Lying + Sleeping
+899,449,224,39,2,iphone,1,Lying + Sleeping
+900,450,225,39,0,iphone,4,Running + Exercise
+901,450,225,39,1,iphone,4,Running + Exercise
+902,451,225,39,0,iphone,4,Running + Exercise
+903,451,225,39,1,iphone,4,Running + Exercise
+904,452,226,39,0,iphone,5,Sitting + In Car
+905,452,226,39,2,iphone,5,Sitting + In Car
+906,453,226,39,0,iphone,5,Sitting + In Car
+907,453,226,39,2,iphone,5,Sitting + In Car
+908,454,227,39,1,iphone,7,Sitting + Surfing In Internet
+909,454,227,39,2,iphone,7,Sitting + Surfing In Internet
+910,455,227,39,1,iphone,7,Sitting + Surfing In Internet
+911,455,227,39,2,iphone,7,Sitting + Surfing In Internet
+912,456,228,39,0,iphone,8,Sitting + Watch TV
+913,456,228,39,1,iphone,8,Sitting + Watch TV
+914,457,228,39,0,iphone,8,Sitting + Watch TV
+915,457,228,39,1,iphone,8,Sitting + Watch TV
+916,458,229,39,0,iphone,12,Walking + Outside
+917,458,229,39,1,iphone,12,Walking + Outside
+918,459,229,39,0,iphone,12,Walking + Outside
+919,459,229,39,1,iphone,12,Walking + Outside
+920,460,230,39,0,iphone,13,Walking + Shopping
+921,460,230,39,1,iphone,13,Walking + Shopping
+922,461,230,39,0,iphone,13,Walking + Shopping
+923,461,230,39,1,iphone,13,Walking + Shopping
+924,462,231,40,0,android,6,Sitting + In Meeting
+925,462,231,40,1,android,6,Sitting + In Meeting
+926,463,231,40,0,android,6,Sitting + In Meeting
+927,463,231,40,1,android,6,Sitting + In Meeting
+928,464,232,41,0,iphone,0,Cycling + Exercise
+929,464,232,41,1,iphone,0,Cycling + Exercise
+930,465,232,41,0,iphone,0,Cycling + Exercise
+931,465,232,41,1,iphone,0,Cycling + Exercise
+932,466,233,41,1,iphone,1,Lying + Sleeping
+933,466,233,41,2,iphone,1,Lying + Sleeping
+934,467,233,41,1,iphone,1,Lying + Sleeping
+935,467,233,41,2,iphone,1,Lying + Sleeping
+936,468,234,41,0,iphone,4,Running + Exercise
+937,468,234,41,1,iphone,4,Running + Exercise
+938,469,234,41,0,iphone,4,Running + Exercise
+939,469,234,41,1,iphone,4,Running + Exercise
+940,470,235,41,0,iphone,5,Sitting + In Car
+941,470,235,41,2,iphone,5,Sitting + In Car
+942,471,235,41,0,iphone,5,Sitting + In Car
+943,471,235,41,2,iphone,5,Sitting + In Car
+944,472,236,41,0,iphone,6,Sitting + In Meeting
+945,472,236,41,1,iphone,6,Sitting + In Meeting
+946,473,236,41,0,iphone,6,Sitting + In Meeting
+947,473,236,41,1,iphone,6,Sitting + In Meeting
+948,474,237,41,0,iphone,7,Sitting + Surfing In Internet
+949,474,237,41,2,iphone,7,Sitting + Surfing In Internet
+950,475,237,41,0,iphone,7,Sitting + Surfing In Internet
+951,475,237,41,2,iphone,7,Sitting + Surfing In Internet
+952,476,238,41,1,iphone,8,Sitting + Watch TV
+953,476,238,41,2,iphone,8,Sitting + Watch TV
+954,477,238,41,1,iphone,8,Sitting + Watch TV
+955,477,238,41,2,iphone,8,Sitting + Watch TV
+956,478,239,42,1,iphone,0,Cycling + Exercise
+957,478,239,42,2,iphone,0,Cycling + Exercise
+958,479,239,42,1,iphone,0,Cycling + Exercise
+959,479,239,42,2,iphone,0,Cycling + Exercise
+960,480,240,42,0,iphone,1,Lying + Sleeping
+961,480,240,42,2,iphone,1,Lying + Sleeping
+962,481,240,42,0,iphone,1,Lying + Sleeping
+963,481,240,42,2,iphone,1,Lying + Sleeping
+964,482,241,42,0,iphone,3,Lying + Watching TV
+965,482,241,42,2,iphone,3,Lying + Watching TV
+966,483,241,42,0,iphone,3,Lying + Watching TV
+967,483,241,42,2,iphone,3,Lying + Watching TV
+968,484,242,42,1,iphone,4,Running + Exercise
+969,484,242,42,2,iphone,4,Running + Exercise
+970,485,242,42,1,iphone,4,Running + Exercise
+971,485,242,42,2,iphone,4,Running + Exercise
+972,486,243,42,1,iphone,6,Sitting + In Meeting
+973,486,243,42,2,iphone,6,Sitting + In Meeting
+974,487,243,42,1,iphone,6,Sitting + In Meeting
+975,487,243,42,2,iphone,6,Sitting + In Meeting
+976,488,244,42,0,iphone,8,Sitting + Watch TV
+977,488,244,42,2,iphone,8,Sitting + Watch TV
+978,489,244,42,0,iphone,8,Sitting + Watch TV
+979,489,244,42,2,iphone,8,Sitting + Watch TV
+980,490,245,43,0,android,1,Lying + Sleeping
+981,490,245,43,1,android,1,Lying + Sleeping
+982,491,245,43,0,android,1,Lying + Sleeping
+983,491,245,43,1,android,1,Lying + Sleeping
+984,492,246,43,0,android,4,Running + Exercise
+985,492,246,43,1,android,4,Running + Exercise
+986,493,246,43,0,android,4,Running + Exercise
+987,493,246,43,1,android,4,Running + Exercise
+988,494,247,43,0,android,6,Sitting + In Meeting
+989,494,247,43,1,android,6,Sitting + In Meeting
+990,495,247,43,0,android,6,Sitting + In Meeting
+991,495,247,43,1,android,6,Sitting + In Meeting
+992,496,248,43,1,android,8,Sitting + Watch TV
+993,496,248,43,2,android,8,Sitting + Watch TV
+994,497,248,43,1,android,8,Sitting + Watch TV
+995,497,248,43,2,android,8,Sitting + Watch TV
+996,498,249,44,1,iphone,1,Lying + Sleeping
+997,498,249,44,2,iphone,1,Lying + Sleeping
+998,499,249,44,1,iphone,1,Lying + Sleeping
+999,499,249,44,2,iphone,1,Lying + Sleeping
+1000,500,250,44,0,iphone,3,Lying + Watching TV
+1001,500,250,44,1,iphone,3,Lying + Watching TV
+1002,501,250,44,0,iphone,3,Lying + Watching TV
+1003,501,250,44,1,iphone,3,Lying + Watching TV
+1004,502,251,44,0,iphone,4,Running + Exercise
+1005,502,251,44,2,iphone,4,Running + Exercise
+1006,503,251,44,0,iphone,4,Running + Exercise
+1007,503,251,44,2,iphone,4,Running + Exercise
+1008,504,252,44,0,iphone,7,Sitting + Surfing In Internet
+1009,504,252,44,2,iphone,7,Sitting + Surfing In Internet
+1010,505,252,44,0,iphone,7,Sitting + Surfing In Internet
+1011,505,252,44,2,iphone,7,Sitting + Surfing In Internet
+1012,506,253,44,1,iphone,9,Standing + Inside
+1013,506,253,44,2,iphone,9,Standing + Inside
+1014,507,253,44,1,iphone,9,Standing + Inside
+1015,507,253,44,2,iphone,9,Standing + Inside
+1016,508,254,44,1,iphone,12,Walking + Outside
+1017,508,254,44,2,iphone,12,Walking + Outside
+1018,509,254,44,1,iphone,12,Walking + Outside
+1019,509,254,44,2,iphone,12,Walking + Outside
+1020,510,255,44,0,iphone,13,Walking + Shopping
+1021,510,255,44,2,iphone,13,Walking + Shopping
+1022,511,255,44,0,iphone,13,Walking + Shopping
+1023,511,255,44,2,iphone,13,Walking + Shopping
+1024,512,256,44,0,iphone,14,Walking + Talking
+1025,512,256,44,2,iphone,14,Walking + Talking
+1026,513,256,44,0,iphone,14,Walking + Talking
+1027,513,256,44,2,iphone,14,Walking + Talking
+1028,514,257,45,0,iphone,0,Cycling + Exercise
+1029,514,257,45,1,iphone,0,Cycling + Exercise
+1030,515,257,45,0,iphone,0,Cycling + Exercise
+1031,515,257,45,1,iphone,0,Cycling + Exercise
+1032,516,258,45,0,iphone,5,Sitting + In Car
+1033,516,258,45,1,iphone,5,Sitting + In Car
+1034,517,258,45,0,iphone,5,Sitting + In Car
+1035,517,258,45,1,iphone,5,Sitting + In Car
+1036,518,259,45,0,iphone,6,Sitting + In Meeting
+1037,518,259,45,2,iphone,6,Sitting + In Meeting
+1038,519,259,45,0,iphone,6,Sitting + In Meeting
+1039,519,259,45,2,iphone,6,Sitting + In Meeting
+1040,520,260,45,0,iphone,7,Sitting + Surfing In Internet
+1041,520,260,45,2,iphone,7,Sitting + Surfing In Internet
+1042,521,260,45,0,iphone,7,Sitting + Surfing In Internet
+1043,521,260,45,2,iphone,7,Sitting + Surfing In Internet
+1044,522,261,46,1,android,5,Sitting + In Car
+1045,522,261,46,2,android,5,Sitting + In Car
+1046,523,261,46,1,android,5,Sitting + In Car
+1047,523,261,46,2,android,5,Sitting + In Car
+1048,524,262,46,0,android,6,Sitting + In Meeting
+1049,524,262,46,1,android,6,Sitting + In Meeting
+1050,525,262,46,0,android,6,Sitting + In Meeting
+1051,525,262,46,1,android,6,Sitting + In Meeting
+1052,526,263,46,0,android,8,Sitting + Watch TV
+1053,526,263,46,2,android,8,Sitting + Watch TV
+1054,527,263,46,0,android,8,Sitting + Watch TV
+1055,527,263,46,2,android,8,Sitting + Watch TV
+1056,528,264,47,0,iphone,1,Lying + Sleeping
+1057,528,264,47,2,iphone,1,Lying + Sleeping
+1058,529,264,47,0,iphone,1,Lying + Sleeping
+1059,529,264,47,2,iphone,1,Lying + Sleeping
+1060,530,265,47,0,iphone,3,Lying + Watching TV
+1061,530,265,47,1,iphone,3,Lying + Watching TV
+1062,531,265,47,0,iphone,3,Lying + Watching TV
+1063,531,265,47,1,iphone,3,Lying + Watching TV
+1064,532,266,47,1,iphone,4,Running + Exercise
+1065,532,266,47,2,iphone,4,Running + Exercise
+1066,533,266,47,1,iphone,4,Running + Exercise
+1067,533,266,47,2,iphone,4,Running + Exercise
+1068,534,267,47,1,iphone,5,Sitting + In Car
+1069,534,267,47,2,iphone,5,Sitting + In Car
+1070,535,267,47,1,iphone,5,Sitting + In Car
+1071,535,267,47,2,iphone,5,Sitting + In Car
+1072,536,268,47,0,iphone,6,Sitting + In Meeting
+1073,536,268,47,1,iphone,6,Sitting + In Meeting
+1074,537,268,47,0,iphone,6,Sitting + In Meeting
+1075,537,268,47,1,iphone,6,Sitting + In Meeting
+1076,538,269,47,1,iphone,7,Sitting + Surfing In Internet
+1077,538,269,47,2,iphone,7,Sitting + Surfing In Internet
+1078,539,269,47,1,iphone,7,Sitting + Surfing In Internet
+1079,539,269,47,2,iphone,7,Sitting + Surfing In Internet
+1080,540,270,47,1,iphone,8,Sitting + Watch TV
+1081,540,270,47,2,iphone,8,Sitting + Watch TV
+1082,541,270,47,1,iphone,8,Sitting + Watch TV
+1083,541,270,47,2,iphone,8,Sitting + Watch TV
+1084,542,271,47,1,iphone,14,Walking + Talking
+1085,542,271,47,2,iphone,14,Walking + Talking
+1086,543,271,47,1,iphone,14,Walking + Talking
+1087,543,271,47,2,iphone,14,Walking + Talking
+1088,544,272,48,0,iphone,0,Cycling + Exercise
+1089,544,272,48,2,iphone,0,Cycling + Exercise
+1090,545,272,48,0,iphone,0,Cycling + Exercise
+1091,545,272,48,2,iphone,0,Cycling + Exercise
+1092,546,273,48,0,iphone,1,Lying + Sleeping
+1093,546,273,48,2,iphone,1,Lying + Sleeping
+1094,547,273,48,0,iphone,1,Lying + Sleeping
+1095,547,273,48,2,iphone,1,Lying + Sleeping
+1096,548,274,48,0,iphone,11,Walking + Indoor
+1097,548,274,48,1,iphone,11,Walking + Indoor
+1098,549,274,48,0,iphone,11,Walking + Indoor
+1099,549,274,48,1,iphone,11,Walking + Indoor
+1100,550,275,48,1,iphone,14,Walking + Talking
+1101,550,275,48,2,iphone,14,Walking + Talking
+1102,551,275,48,1,iphone,14,Walking + Talking
+1103,551,275,48,2,iphone,14,Walking + Talking
+1104,552,276,49,1,android,1,Lying + Sleeping
+1105,552,276,49,2,android,1,Lying + Sleeping
+1106,553,276,49,1,android,1,Lying + Sleeping
+1107,553,276,49,2,android,1,Lying + Sleeping
+1108,554,277,49,1,android,6,Sitting + In Meeting
+1109,554,277,49,2,android,6,Sitting + In Meeting
+1110,555,277,49,1,android,6,Sitting + In Meeting
+1111,555,277,49,2,android,6,Sitting + In Meeting
+1112,556,278,49,0,android,7,Sitting + Surfing In Internet
+1113,556,278,49,2,android,7,Sitting + Surfing In Internet
+1114,557,278,49,0,android,7,Sitting + Surfing In Internet
+1115,557,278,49,2,android,7,Sitting + Surfing In Internet
+1116,558,279,49,0,android,9,Standing + Inside
+1117,558,279,49,2,android,9,Standing + Inside
+1118,559,279,49,0,android,9,Standing + Inside
+1119,559,279,49,2,android,9,Standing + Inside
+1120,560,280,50,0,iphone,1,Lying + Sleeping
+1121,560,280,50,1,iphone,1,Lying + Sleeping
+1122,561,280,50,0,iphone,1,Lying + Sleeping
+1123,561,280,50,1,iphone,1,Lying + Sleeping
+1124,562,281,50,0,iphone,2,Lying + Surfing In Internet
+1125,562,281,50,2,iphone,2,Lying + Surfing In Internet
+1126,563,281,50,0,iphone,2,Lying + Surfing In Internet
+1127,563,281,50,2,iphone,2,Lying + Surfing In Internet
+1128,564,282,50,1,iphone,4,Running + Exercise
+1129,564,282,50,2,iphone,4,Running + Exercise
+1130,565,282,50,1,iphone,4,Running + Exercise
+1131,565,282,50,2,iphone,4,Running + Exercise
+1132,566,283,50,0,iphone,5,Sitting + In Car
+1133,566,283,50,2,iphone,5,Sitting + In Car
+1134,567,283,50,0,iphone,5,Sitting + In Car
+1135,567,283,50,2,iphone,5,Sitting + In Car
+1136,568,284,50,1,iphone,6,Sitting + In Meeting
+1137,568,284,50,2,iphone,6,Sitting + In Meeting
+1138,569,284,50,1,iphone,6,Sitting + In Meeting
+1139,569,284,50,2,iphone,6,Sitting + In Meeting
+1140,570,285,50,1,iphone,7,Sitting + Surfing In Internet
+1141,570,285,50,2,iphone,7,Sitting + Surfing In Internet
+1142,571,285,50,1,iphone,7,Sitting + Surfing In Internet
+1143,571,285,50,2,iphone,7,Sitting + Surfing In Internet
+1144,572,286,50,0,iphone,9,Standing + Inside
+1145,572,286,50,1,iphone,9,Standing + Inside
+1146,573,286,50,0,iphone,9,Standing + Inside
+1147,573,286,50,1,iphone,9,Standing + Inside
+1148,574,287,50,0,iphone,10,Standing + Outside
+1149,574,287,50,2,iphone,10,Standing + Outside
+1150,575,287,50,0,iphone,10,Standing + Outside
+1151,575,287,50,2,iphone,10,Standing + Outside
+1152,576,288,50,0,iphone,11,Walking + Indoor
+1153,576,288,50,2,iphone,11,Walking + Indoor
+1154,577,288,50,0,iphone,11,Walking + Indoor
+1155,577,288,50,2,iphone,11,Walking + Indoor
+1156,578,289,50,0,iphone,12,Walking + Outside
+1157,578,289,50,2,iphone,12,Walking + Outside
+1158,579,289,50,0,iphone,12,Walking + Outside
+1159,579,289,50,2,iphone,12,Walking + Outside
+1160,580,290,50,0,iphone,14,Walking + Talking
+1161,580,290,50,1,iphone,14,Walking + Talking
+1162,581,290,50,0,iphone,14,Walking + Talking
+1163,581,290,50,1,iphone,14,Walking + Talking
+1164,582,291,51,0,iphone,0,Cycling + Exercise
+1165,582,291,51,2,iphone,0,Cycling + Exercise
+1166,583,291,51,0,iphone,0,Cycling + Exercise
+1167,583,291,51,2,iphone,0,Cycling + Exercise
+1168,584,292,51,0,iphone,1,Lying + Sleeping
+1169,584,292,51,2,iphone,1,Lying + Sleeping
+1170,585,292,51,0,iphone,1,Lying + Sleeping
+1171,585,292,51,2,iphone,1,Lying + Sleeping
+1172,586,293,51,0,iphone,3,Lying + Watching TV
+1173,586,293,51,2,iphone,3,Lying + Watching TV
+1174,587,293,51,0,iphone,3,Lying + Watching TV
+1175,587,293,51,2,iphone,3,Lying + Watching TV
+1176,588,294,51,0,iphone,4,Running + Exercise
+1177,588,294,51,1,iphone,4,Running + Exercise
+1178,589,294,51,0,iphone,4,Running + Exercise
+1179,589,294,51,1,iphone,4,Running + Exercise
+1180,590,295,51,0,iphone,5,Sitting + In Car
+1181,590,295,51,1,iphone,5,Sitting + In Car
+1182,591,295,51,0,iphone,5,Sitting + In Car
+1183,591,295,51,1,iphone,5,Sitting + In Car
+1184,592,296,51,1,iphone,10,Standing + Outside
+1185,592,296,51,2,iphone,10,Standing + Outside
+1186,593,296,51,1,iphone,10,Standing + Outside
+1187,593,296,51,2,iphone,10,Standing + Outside
+1188,594,297,51,1,iphone,12,Walking + Outside
+1189,594,297,51,2,iphone,12,Walking + Outside
+1190,595,297,51,1,iphone,12,Walking + Outside
+1191,595,297,51,2,iphone,12,Walking + Outside
+1192,596,298,51,1,iphone,14,Walking + Talking
+1193,596,298,51,2,iphone,14,Walking + Talking
+1194,597,298,51,1,iphone,14,Walking + Talking
+1195,597,298,51,2,iphone,14,Walking + Talking
+1196,598,299,52,1,iphone,0,Cycling + Exercise
+1197,598,299,52,2,iphone,0,Cycling + Exercise
+1198,599,299,52,1,iphone,0,Cycling + Exercise
+1199,599,299,52,2,iphone,0,Cycling + Exercise
+1200,600,300,52,0,iphone,1,Lying + Sleeping
+1201,600,300,52,1,iphone,1,Lying + Sleeping
+1202,601,300,52,0,iphone,1,Lying + Sleeping
+1203,601,300,52,1,iphone,1,Lying + Sleeping
+1204,602,301,52,1,iphone,5,Sitting + In Car
+1205,602,301,52,2,iphone,5,Sitting + In Car
+1206,603,301,52,1,iphone,5,Sitting + In Car
+1207,603,301,52,2,iphone,5,Sitting + In Car
+1208,604,302,52,1,iphone,6,Sitting + In Meeting
+1209,604,302,52,2,iphone,6,Sitting + In Meeting
+1210,605,302,52,1,iphone,6,Sitting + In Meeting
+1211,605,302,52,2,iphone,6,Sitting + In Meeting
+1212,606,303,52,0,iphone,7,Sitting + Surfing In Internet
+1213,606,303,52,2,iphone,7,Sitting + Surfing In Internet
+1214,607,303,52,0,iphone,7,Sitting + Surfing In Internet
+1215,607,303,52,2,iphone,7,Sitting + Surfing In Internet
+1216,608,304,52,1,iphone,8,Sitting + Watch TV
+1217,608,304,52,2,iphone,8,Sitting + Watch TV
+1218,609,304,52,1,iphone,8,Sitting + Watch TV
+1219,609,304,52,2,iphone,8,Sitting + Watch TV
+1220,610,305,53,0,iphone,6,Sitting + In Meeting
+1221,610,305,53,2,iphone,6,Sitting + In Meeting
+1222,611,305,53,0,iphone,6,Sitting + In Meeting
+1223,611,305,53,2,iphone,6,Sitting + In Meeting
+1224,612,306,54,0,android,1,Lying + Sleeping
+1225,612,306,54,1,android,1,Lying + Sleeping
+1226,613,306,54,0,android,1,Lying + Sleeping
+1227,613,306,54,1,android,1,Lying + Sleeping
+1228,614,307,54,0,android,6,Sitting + In Meeting
+1229,614,307,54,1,android,6,Sitting + In Meeting
+1230,615,307,54,0,android,6,Sitting + In Meeting
+1231,615,307,54,1,android,6,Sitting + In Meeting
+1232,616,308,54,0,android,8,Sitting + Watch TV
+1233,616,308,54,2,android,8,Sitting + Watch TV
+1234,617,308,54,0,android,8,Sitting + Watch TV
+1235,617,308,54,2,android,8,Sitting + Watch TV

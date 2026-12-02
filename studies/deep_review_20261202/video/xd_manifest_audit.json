@@ -1,0 +1,58 @@
+{
+  "train": {
+    "audio_entries": 3954,
+    "audio_unique": 3954,
+    "rgb_entries": 19770,
+    "rgb_unique_clip_ids": 3954,
+    "rgb_crops_per_clip": {
+      "5": 3954
+    },
+    "index_div_5_mismatches": 0,
+    "source_prefixes": 1630,
+    "named_non_youtube_prefixes": 102,
+    "youtube_id_prefixes": 1528
+  },
+  "test": {
+    "audio_entries": 800,
+    "audio_unique": 800,
+    "rgb_entries": 4000,
+    "rgb_unique_clip_ids": 800,
+    "rgb_crops_per_clip": {
+      "5": 800
+    },
+    "index_div_5_mismatches": 0,
+    "source_prefixes": 447,
+    "named_non_youtube_prefixes": 95,
+    "youtube_id_prefixes": 352
+  },
+  "cross_split": {
+    "identical_clip_ids": 0,
+    "shared_source_prefixes": 184,
+    "shared_non_youtube_named_prefixes": 95,
+    "shared_youtube_id_prefixes": 89,
+    "test_clips_with_source_prefix_in_train": 533,
+    "shared_source_examples": [
+      "A.Beautiful.Mind.2001",
+      "About.Time.2013",
+      "Bad.Boys.1995",
+      "Bad.Boys.II.2003",
+      "Be.with.You.2018",
+      "Before.Sunrise.1995",
+      "Before.Sunset.2004",
+      "Black.Hawk.Down.2001",
+      "Braveheart.1995",
+      "Brick.Mansions.2014",
+      "Bullet.in.the.Head.1990",
+      "Casino.Royale.2006",
+      "City.Of.Men.2007",
+      "City.of.God.2002",
+      "Crank.Dircut.2006",
+      "Deadpool.2.2018",
+      "Deadpool.2016",
+      "Death.Proof.2007",
+      "Desperado.1995",
+      "Election.2005"
+    ]
+  },
+  "scope": "Manifest and code audit only. No videos or feature arrays read. Shared source prefixes do not prove duplicate clips or an invalid split. A non-v= prefix is a name, not a verified movie identity."
+}

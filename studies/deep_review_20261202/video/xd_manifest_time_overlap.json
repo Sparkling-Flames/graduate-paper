@@ -1,0 +1,21 @@
+{
+  "parsed_train": 2396,
+  "parsed_test": 495,
+  "positive_cross_split_time_overlap_pairs": 2,
+  "test_clips_with_positive_overlap": 2,
+  "overlaps": [
+    {
+      "train": "City.of.God.2002__#01-54-15_01-56-20_label_B2-B6-0",
+      "test": "City.of.God.2002__#01-52-20_01-54-32_label_B2-0-0",
+      "overlap_seconds": 17,
+      "test_duration": 132
+    },
+    {
+      "train": "Taken.3.2014__#01-21-19_01-24-00_label_B2-0-0",
+      "test": "Taken.3.2014__#01-20-10_01-21-30_label_A",
+      "overlap_seconds": 11,
+      "test_duration": 80
+    }
+  ],
+  "scope": "Filename timestamp audit only: assumes shared source names and HH-MM-SS ranges denote the same timeline. Not verified against actual footage."
+}

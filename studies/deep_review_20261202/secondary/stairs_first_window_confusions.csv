@@ -1,0 +1,13 @@
+model,activity,predicted_class,count
+ankle,12,2,4
+ankle,12,3,8
+ankle,12,17,2
+ankle,13,2,3
+ankle,13,3,8
+ankle,13,17,3
+prediction,12,2,4
+prediction,12,3,8
+prediction,12,17,2
+prediction,13,2,3
+prediction,13,3,9
+prediction,13,17,2

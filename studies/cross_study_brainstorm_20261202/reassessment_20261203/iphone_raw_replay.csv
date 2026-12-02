@@ -1,0 +1,7 @@
+plan,rotation,train_windows,changed_android_train_windows,iphone_test_windows,changed_iphone_input_windows,predictions_checked_against_archive,reference_predictions_changed_in_this_fit
+0,0,1224,395,820,0,4920,282
+0,1,1224,395,820,0,4920,266
+0,2,1224,395,820,0,4920,259
+1,0,1224,395,820,0,4920,276
+1,1,1224,395,820,0,4920,275
+1,2,1224,395,820,0,4920,287

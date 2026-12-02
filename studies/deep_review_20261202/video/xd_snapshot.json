@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/Roc-Ng/XDVioDet",
+  "commit": "f846d8cfc454943ec165bd2489b71e7dc0a1064d",
+  "commit_date": "2021-04-21T02:42:41Z",
+  "retrieved_at_utc": "2026-12-02T11:21:57.372199+00:00",
+  "files": {
+    "xd_list_audio.list": {
+      "sha256": "8cf666783b12f9a5a679a91f3c0a6a28f8b65a8f919172ba9e2892ca988db1d2",
+      "bytes": 389711
+    },
+    "xd_list_audio_test.list": {
+      "sha256": "42efb26f799c7528bd26cc579ce32ddf7ec1a18d3c0c19ff67f825d01f2dc761",
+      "bytes": 79193
+    },
+    "xd_list_rgb.list": {
+      "sha256": "d16a51992c298d3c78bbe10442c5ff473ecae8a143e0197e32d1c4e73537acf3",
+      "bytes": 1750855
+    },
+    "xd_list_rgb_test.list": {
+      "sha256": "c8793a06117b0b3a90a8478185a048e98be3c96803fd28fb9136cf345af6d816",
+      "bytes": 375965
+    },
+    "xd_dataset.py": {
+      "sha256": "c635143f091b26fce559dfbd0d9e3def3ce5771595170111f9b05f2c6866e247",
+      "bytes": 4863
+    },
+    "xd_model.py": {
+      "sha256": "a4ff4c443dd9c886c339f0169c537692b2b2db40ddfe3e4b46db5e492fd1fced",
+      "bytes": 4684
+    },
+    "xd_train.py": {
+      "sha256": "8b036ddc45c6b47f15eaa152115b8239704e41ec306edd9f633bc815b735aa37",
+      "bytes": 1917
+    }
+  }
+}

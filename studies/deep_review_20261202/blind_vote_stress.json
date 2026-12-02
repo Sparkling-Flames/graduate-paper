@@ -1,0 +1,90 @@
+{
+  "evidence_type": "constructed_stress_test_not_external_replication",
+  "audited_commit": "5fb32c4f0a755146ff0dedc12738dcefa375ed22",
+  "original_source": "studies/imu_next/blind_columns_20261202/run.py",
+  "original_source_sha256": "29045da2814db1217e1e96db0fb37bc2cc2114470b645d723a4231fe4d31e284",
+  "claims": [
+    "Invertible recodings add no grouping information but can change the selected partition.",
+    "Raw-value duplicate removal does not ensure invariance to redundant feature engineering.",
+    "One unrelated singleton can make this rule abstain on all previously resolved rows.",
+    "A table partition alone does not establish its physical recording or day semantics."
+  ],
+  "limitations": [
+    "Constructed, finite example; does not estimate prevalence or accuracy on natural datasets.",
+    "Abstention is not a false assignment, but its coverage is globally unstable here.",
+    "Recovering multiple candidate partitions does not by itself identify physical provenance."
+  ],
+  "cases": [
+    {
+      "case": "base_2_record_1_day",
+      "rows": 48,
+      "columns": 3,
+      "recovered_partition": "record",
+      "voter_column_indices": [
+        0,
+        1
+      ],
+      "eligible_columns": 3,
+      "candidate_partitions": 2,
+      "leader_votes": 2,
+      "runner_up_votes": 1,
+      "decision": "group",
+      "assigned_rows": 48,
+      "true_pair_hits": 48,
+      "false_pair_links": 0
+    },
+    {
+      "case": "same_information_exact_day_duplicates",
+      "rows": 48,
+      "columns": 6,
+      "recovered_partition": "record",
+      "voter_column_indices": [
+        0,
+        1
+      ],
+      "eligible_columns": 3,
+      "candidate_partitions": 2,
+      "leader_votes": 2,
+      "runner_up_votes": 1,
+      "decision": "group",
+      "assigned_rows": 48,
+      "true_pair_hits": 48,
+      "false_pair_links": 0
+    },
+    {
+      "case": "same_information_invertible_day_recodings",
+      "rows": 48,
+      "columns": 6,
+      "recovered_partition": "day",
+      "voter_column_indices": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "eligible_columns": 6,
+      "candidate_partitions": 2,
+      "leader_votes": 4,
+      "runner_up_votes": 2,
+      "decision": "group",
+      "assigned_rows": 48,
+      "true_pair_hits": 48,
+      "false_pair_links": 72
+    },
+    {
+      "case": "base_plus_one_unrelated_singleton",
+      "rows": 49,
+      "columns": 3,
+      "recovered_partition": "none",
+      "voter_column_indices": [],
+      "eligible_columns": 0,
+      "candidate_partitions": 0,
+      "leader_votes": 0,
+      "runner_up_votes": 0,
+      "decision": "abstain",
+      "assigned_rows": 0,
+      "true_pair_hits": 0,
+      "false_pair_links": 0
+    }
+  ]
+}
