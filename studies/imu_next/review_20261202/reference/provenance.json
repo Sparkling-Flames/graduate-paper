@@ -1,0 +1,7 @@
+{
+  "source_commit": "52ec77919f8129867bec91ec17a6f4c18a313f4f",
+  "source_path": "studies/reviewer_audit_20261202/time_unit/window_inventory.csv",
+  "sha256": "7a7dbbb24fd83424aa730e2757b3236ee8cc4791fe93de6749cfdd51fbcf9dbb",
+  "data_rows": 2874,
+  "identifiers": "Existing public anonymous record and participant integers; no UUIDs, timestamps, coordinates, or raw signals."
+}

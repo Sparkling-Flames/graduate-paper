@@ -21,7 +21,13 @@ TIME_DIR = "studies/reviewer_audit_20261202/time_unit"
 
 
 def review_table(name):
-    data = subprocess.check_output(["git", "show", f"{REVIEW}:{TIME_DIR}/{name}"], cwd=HERE)
+    # Keep the published input reachable in a single-branch checkout or source
+    # archive. Other historical tables retain the original Git fallback.
+    archived = HERE / "reference" / name
+    if archived.is_file():
+        data = archived.read_bytes()
+    else:
+        data = subprocess.check_output(["git", "show", f"{REVIEW}:{TIME_DIR}/{name}"], cwd=HERE)
     return pd.read_csv(BytesIO(data))
 
 

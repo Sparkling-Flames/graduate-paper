@@ -1,0 +1,568 @@
+model,taxonomy,stratum,excluded_from_macro_label,metric,estimate_pp
+extra8,composite15,all,Cycling + Exercise,same_referenced_gain,-3.596877626197925
+extra8,composite15,all,Cycling + Exercise,same_unused_gain,3.2098722602572005
+extra8,composite15,all,Cycling + Exercise,interaction,-6.895602696802555
+extra8,composite15,all,Lying + Sleeping,same_referenced_gain,-3.8909268495209965
+extra8,composite15,all,Lying + Sleeping,same_unused_gain,3.416971446392
+extra8,composite15,all,Lying + Sleeping,interaction,-7.438525633453319
+extra8,composite15,all,Lying + Surfing In Internet,same_referenced_gain,-3.775685274708328
+extra8,composite15,all,Lying + Surfing In Internet,same_unused_gain,3.2422567700427467
+extra8,composite15,all,Lying + Surfing In Internet,interaction,-7.14788039452641
+extra8,composite15,all,Lying + Watching TV,same_referenced_gain,-3.8070162278870265
+extra8,composite15,all,Lying + Watching TV,same_unused_gain,3.183903370564306
+extra8,composite15,all,Lying + Watching TV,interaction,-7.122471930898476
+extra8,composite15,all,Running + Exercise,same_referenced_gain,-3.7902698859494532
+extra8,composite15,all,Running + Exercise,same_unused_gain,3.294426952321209
+extra8,composite15,all,Running + Exercise,interaction,-7.263942162696596
+extra8,composite15,all,Sitting + In Car,same_referenced_gain,-3.52531204248537
+extra8,composite15,all,Sitting + In Car,same_unused_gain,3.4467946432115855
+extra8,composite15,all,Sitting + In Car,interaction,-7.046430852415773
+extra8,composite15,all,Sitting + In Meeting,same_referenced_gain,-3.83325197558478
+extra8,composite15,all,Sitting + In Meeting,same_unused_gain,3.2719434121772806
+extra8,composite15,all,Sitting + In Meeting,interaction,-7.303084316591644
+extra8,composite15,all,Sitting + Surfing In Internet,same_referenced_gain,-3.7729952958103845
+extra8,composite15,all,Sitting + Surfing In Internet,same_unused_gain,3.2152772038663775
+extra8,composite15,all,Sitting + Surfing In Internet,interaction,-7.120874334826397
+extra8,composite15,all,Sitting + Watch TV,same_referenced_gain,-3.8599384344230097
+extra8,composite15,all,Sitting + Watch TV,same_unused_gain,3.3317457505860832
+extra8,composite15,all,Sitting + Watch TV,interaction,-7.317041232139494
+extra8,composite15,all,Standing + Inside,same_referenced_gain,-3.613406176541184
+extra8,composite15,all,Standing + Inside,same_unused_gain,3.134404837193244
+extra8,composite15,all,Standing + Inside,interaction,-6.897780885032918
+extra8,composite15,all,Standing + Outside,same_referenced_gain,-3.707039214925127
+extra8,composite15,all,Standing + Outside,same_unused_gain,2.960794007820538
+extra8,composite15,all,Standing + Outside,interaction,-6.602214802417954
+extra8,composite15,all,Walking + Indoor,same_referenced_gain,-3.3376776358570575
+extra8,composite15,all,Walking + Indoor,same_unused_gain,3.404678686565393
+extra8,composite15,all,Walking + Indoor,interaction,-6.872694170210783
+extra8,composite15,all,Walking + Outside,same_referenced_gain,-3.563634642232956
+extra8,composite15,all,Walking + Outside,same_unused_gain,3.3105335946403565
+extra8,composite15,all,Walking + Outside,interaction,-6.9957169100798255
+extra8,composite15,all,Walking + Shopping,same_referenced_gain,-3.326238481398446
+extra8,composite15,all,Walking + Shopping,same_unused_gain,3.3637453312612995
+extra8,composite15,all,Walking + Shopping,interaction,-6.816509866975233
+extra8,composite15,all,Walking + Talking,same_referenced_gain,-3.6116719380908546
+extra8,composite15,all,Walking + Talking,same_unused_gain,3.245432562491253
+extra8,composite15,all,Walking + Talking,interaction,-6.96582471061769
+extra8,composite15,android,Cycling + Exercise,same_referenced_gain,-2.9228657827324165
+extra8,composite15,android,Cycling + Exercise,same_unused_gain,1.2993475478765573
+extra8,composite15,android,Cycling + Exercise,interaction,-4.621205535812988
+extra8,composite15,android,Lying + Sleeping,same_referenced_gain,-3.347567268693116
+extra8,composite15,android,Lying + Sleeping,same_unused_gain,1.4434147481392814
+extra8,composite15,android,Lying + Sleeping,interaction,-5.360199088692569
+extra8,composite15,android,Lying + Surfing In Internet,same_referenced_gain,-3.2775742001252075
+extra8,composite15,android,Lying + Surfing In Internet,same_unused_gain,1.1683974274364473
+extra8,composite15,android,Lying + Surfing In Internet,interaction,-4.837170139877841
+extra8,composite15,android,Lying + Watching TV,same_referenced_gain,-3.506110953679023
+extra8,composite15,android,Lying + Watching TV,same_unused_gain,0.973985235443289
+extra8,composite15,android,Lying + Watching TV,interaction,-5.017691070294207
+extra8,composite15,android,Running + Exercise,same_referenced_gain,-3.314393182807384
+extra8,composite15,android,Running + Exercise,same_unused_gain,1.0335415457060078
+extra8,composite15,android,Running + Exercise,interaction,-4.930574561015429
+extra8,composite15,android,Sitting + In Car,same_referenced_gain,-3.0221588684978378
+extra8,composite15,android,Sitting + In Car,same_unused_gain,1.4201413506335283
+extra8,composite15,android,Sitting + In Car,interaction,-4.913132825632142
+extra8,composite15,android,Sitting + In Meeting,same_referenced_gain,-3.3924977761231676
+extra8,composite15,android,Sitting + In Meeting,same_unused_gain,1.181668731977561
+extra8,composite15,android,Sitting + In Meeting,interaction,-5.248194036077353
+extra8,composite15,android,Sitting + Surfing In Internet,same_referenced_gain,-3.3358277800717215
+extra8,composite15,android,Sitting + Surfing In Internet,same_unused_gain,1.3473178942150923
+extra8,composite15,android,Sitting + Surfing In Internet,interaction,-5.369388867358473
+extra8,composite15,android,Sitting + Watch TV,same_referenced_gain,-3.3879535868960704
+extra8,composite15,android,Sitting + Watch TV,same_unused_gain,1.2562421513046416
+extra8,composite15,android,Sitting + Watch TV,interaction,-5.184465925535538
+extra8,composite15,android,Standing + Inside,same_referenced_gain,-3.3187227569557924
+extra8,composite15,android,Standing + Inside,same_unused_gain,1.298291732901172
+extra8,composite15,android,Standing + Inside,interaction,-4.83788042168823
+extra8,composite15,android,Standing + Outside,same_referenced_gain,-3.219355932762511
+extra8,composite15,android,Standing + Outside,same_unused_gain,0.9381972255876736
+extra8,composite15,android,Standing + Outside,interaction,-4.405844165868329
+extra8,composite15,android,Walking + Indoor,same_referenced_gain,-3.30251950327465
+extra8,composite15,android,Walking + Indoor,same_unused_gain,1.0564994316832117
+extra8,composite15,android,Walking + Indoor,interaction,-5.0035171274265835
+extra8,composite15,android,Walking + Outside,same_referenced_gain,-3.0782199902486176
+extra8,composite15,android,Walking + Outside,same_unused_gain,1.433017229933718
+extra8,composite15,android,Walking + Outside,interaction,-5.043306780910416
+extra8,composite15,android,Walking + Shopping,same_referenced_gain,-2.7109844790494435
+extra8,composite15,android,Walking + Shopping,same_unused_gain,1.2577993878422637
+extra8,composite15,android,Walking + Shopping,interaction,-4.305870213400928
+extra8,composite15,android,Walking + Talking,same_referenced_gain,-3.242188819933438
+extra8,composite15,android,Walking + Talking,same_unused_gain,1.0748951126765562
+extra8,composite15,android,Walking + Talking,interaction,-4.810932831536083
+extra8,composite15,iphone,Cycling + Exercise,same_referenced_gain,-3.840983958296099
+extra8,composite15,iphone,Cycling + Exercise,same_unused_gain,4.317209221937633
+extra8,composite15,iphone,Cycling + Exercise,interaction,-8.173336031498357
+extra8,composite15,iphone,Lying + Sleeping,same_referenced_gain,-4.098918725065107
+extra8,composite15,iphone,Lying + Sleeping,same_unused_gain,4.512819503119103
+extra8,composite15,iphone,Lying + Sleeping,interaction,-8.620681771086621
+extra8,composite15,iphone,Lying + Surfing In Internet,same_referenced_gain,-3.9764295636363594
+extra8,composite15,iphone,Lying + Surfing In Internet,same_unused_gain,4.292476012616342
+extra8,composite15,iphone,Lying + Surfing In Internet,interaction,-8.433427980280616
+extra8,composite15,iphone,Lying + Watching TV,same_referenced_gain,-3.8937305057569853
+extra8,composite15,iphone,Lying + Watching TV,same_unused_gain,4.413368980634583
+extra8,composite15,iphone,Lying + Watching TV,interaction,-8.330159132622097
+extra8,composite15,iphone,Running + Exercise,same_referenced_gain,-3.967675422200617
+extra8,composite15,iphone,Running + Exercise,same_unused_gain,4.540139938070789
+extra8,composite15,iphone,Running + Exercise,interaction,-8.567936567832879
+extra8,composite15,iphone,Sitting + In Car,same_referenced_gain,-3.7169682808117566
+extra8,composite15,iphone,Sitting + In Car,same_unused_gain,4.570930745211326
+extra8,composite15,iphone,Sitting + In Car,interaction,-8.260856260804049
+extra8,composite15,iphone,Sitting + In Meeting,same_referenced_gain,-3.9937821629471983
+extra8,composite15,iphone,Sitting + In Meeting,same_unused_gain,4.432034290033175
+extra8,composite15,iphone,Sitting + In Meeting,interaction,-8.475788025899828
+extra8,composite15,iphone,Sitting + Surfing In Internet,same_referenced_gain,-3.9270680326536174
+extra8,composite15,iphone,Sitting + Surfing In Internet,same_unused_gain,4.204418055986364
+extra8,composite15,iphone,Sitting + Surfing In Internet,interaction,-8.053369922213284
+extra8,composite15,iphone,Sitting + Watch TV,same_referenced_gain,-4.03493267498463
+extra8,composite15,iphone,Sitting + Watch TV,same_unused_gain,4.394022189619802
+extra8,composite15,iphone,Sitting + Watch TV,interaction,-8.436980573333253
+extra8,composite15,iphone,Standing + Inside,same_referenced_gain,-3.7501763859602315
+extra8,composite15,iphone,Standing + Inside,same_unused_gain,4.270834500522142
+extra8,composite15,iphone,Standing + Inside,interaction,-8.127197809722741
+extra8,composite15,iphone,Standing + Outside,same_referenced_gain,-3.8892899278997697
+extra8,composite15,iphone,Standing + Outside,same_unused_gain,4.101770514259958
+extra8,composite15,iphone,Standing + Outside,interaction,-7.8390350151075125
+extra8,composite15,iphone,Walking + Indoor,same_referenced_gain,-3.393822489158617
+extra8,composite15,iphone,Walking + Indoor,same_unused_gain,4.647791336489478
+extra8,composite15,iphone,Walking + Indoor,interaction,-7.999975151854811
+extra8,composite15,iphone,Walking + Outside,same_referenced_gain,-3.752083928886915
+extra8,composite15,iphone,Walking + Outside,same_unused_gain,4.332776429868212
+extra8,composite15,iphone,Walking + Outside,interaction,-8.085134669742178
+extra8,composite15,iphone,Walking + Shopping,same_referenced_gain,-3.5283734668309847
+extra8,composite15,iphone,Walking + Shopping,same_unused_gain,4.563514903580549
+extra8,composite15,iphone,Walking + Shopping,interaction,-8.140156518618054
+extra8,composite15,iphone,Walking + Talking,same_referenced_gain,-3.740703830693921
+extra8,composite15,iphone,Walking + Talking,same_unused_gain,4.434665089389631
+extra8,composite15,iphone,Walking + Talking,interaction,-8.177275836079371
+extra8,base6,all,Cycling,same_referenced_gain,-2.225466348274935
+extra8,base6,all,Cycling,same_unused_gain,2.9018334880979575
+extra8,base6,all,Cycling,interaction,-5.07022679346934
+extra8,base6,all,Lying,same_referenced_gain,-2.98875521032719
+extra8,base6,all,Lying,same_unused_gain,3.362925763298411
+extra8,base6,all,Lying,interaction,-6.4047814593616526
+extra8,base6,all,Running,same_referenced_gain,-2.7669646755792145
+extra8,base6,all,Running,same_unused_gain,3.13858662587718
+extra8,base6,all,Running,interaction,-6.101577297972654
+extra8,base6,all,Sitting,same_referenced_gain,-2.803654687489481
+extra8,base6,all,Sitting,same_unused_gain,3.4692021767453993
+extra8,base6,all,Sitting,interaction,-6.31683304863428
+extra8,base6,all,Standing,same_referenced_gain,-2.4791121416628896
+extra8,base6,all,Standing,same_unused_gain,2.494850428058792
+extra8,base6,all,Standing,interaction,-4.882702052039879
+extra8,base6,all,Walking,same_referenced_gain,-2.519033612882913
+extra8,base6,all,Walking,same_unused_gain,3.236338144202108
+extra8,base6,all,Walking,interaction,-5.8431704603181895
+extra8,base6,android,Cycling,same_referenced_gain,-2.0977016698528446
+extra8,base6,android,Cycling,same_unused_gain,1.3421687044474446
+extra8,base6,android,Cycling,interaction,-3.7775744408791
+extra8,base6,android,Lying,same_referenced_gain,-3.396890468284275
+extra8,base6,android,Lying,same_unused_gain,1.3710064115034093
+extra8,base6,android,Lying,interaction,-5.460518101190332
+extra8,base6,android,Running,same_referenced_gain,-3.193978390062753
+extra8,base6,android,Running,same_unused_gain,0.597911898369906
+extra8,base6,android,Running,interaction,-4.643807711445937
+extra8,base6,android,Sitting,same_referenced_gain,-3.2769327578618657
+extra8,base6,android,Sitting,same_unused_gain,1.485143548022203
+extra8,base6,android,Sitting,interaction,-5.499410489208352
+extra8,base6,android,Standing,same_referenced_gain,-3.031831352254747
+extra8,base6,android,Standing,same_unused_gain,0.6103783010378934
+extra8,base6,android,Standing,interaction,-3.5271798656651954
+extra8,base6,android,Walking,same_referenced_gain,-2.9499936345443016
+extra8,base6,android,Walking,same_unused_gain,1.2961257419415666
+extra8,base6,android,Walking,interaction,-5.171877685751864
+extra8,base6,iphone,Cycling,same_referenced_gain,-2.2807184510833904
+extra8,base6,iphone,Cycling,same_unused_gain,3.6313094216447603
+extra8,base6,iphone,Cycling,interaction,-5.793905393228636
+extra8,base6,iphone,Lying,same_referenced_gain,-2.8713970622334415
+extra8,base6,iphone,Lying,same_unused_gain,4.170323189407545
+extra8,base6,iphone,Lying,interaction,-6.9230986753285295
+extra8,base6,iphone,Running,same_referenced_gain,-2.6354545500160413
+extra8,base6,iphone,Running,same_unused_gain,4.255515426817599
+extra8,base6,iphone,Running,interaction,-6.898786894965298
+extra8,base6,iphone,Sitting,same_referenced_gain,-2.64806823849585
+extra8,base6,iphone,Sitting,same_unused_gain,4.252626019478265
+extra8,base6,iphone,Sitting,interaction,-6.743808304494323
+extra8,base6,iphone,Standing,same_referenced_gain,-2.308636938978401
+extra8,base6,iphone,Standing,same_unused_gain,3.373498683780903
+extra8,base6,iphone,Standing,interaction,-5.616087854327411
+extra8,base6,iphone,Walking,same_referenced_gain,-2.3904809542472547
+extra8,base6,iphone,Walking,same_unused_gain,4.061116971306964
+extra8,base6,iphone,Walking,interaction,-6.288446669517639
+extra128,composite15,all,Cycling + Exercise,same_referenced_gain,-3.7463590962600364
+extra128,composite15,all,Cycling + Exercise,same_unused_gain,0.8744656498555646
+extra128,composite15,all,Cycling + Exercise,interaction,-4.528713154090068
+extra128,composite15,all,Lying + Sleeping,same_referenced_gain,-4.072742540710109
+extra128,composite15,all,Lying + Sleeping,same_unused_gain,0.8570746664475237
+extra128,composite15,all,Lying + Sleeping,interaction,-4.877435098064264
+extra128,composite15,all,Lying + Surfing In Internet,same_referenced_gain,-4.00512532266493
+extra128,composite15,all,Lying + Surfing In Internet,same_unused_gain,0.9124901228790121
+extra128,composite15,all,Lying + Surfing In Internet,interaction,-4.9169370630464515
+extra128,composite15,all,Lying + Watching TV,same_referenced_gain,-3.6566045485704675
+extra128,composite15,all,Lying + Watching TV,same_unused_gain,0.7291093890427499
+extra128,composite15,all,Lying + Watching TV,interaction,-4.321929773859826
+extra128,composite15,all,Running + Exercise,same_referenced_gain,-3.9786067917513526
+extra128,composite15,all,Running + Exercise,same_unused_gain,0.892217843376078
+extra128,composite15,all,Running + Exercise,interaction,-4.793666419902585
+extra128,composite15,all,Sitting + In Car,same_referenced_gain,-3.647950505344592
+extra128,composite15,all,Sitting + In Car,same_unused_gain,1.0885797775211894
+extra128,composite15,all,Sitting + In Car,interaction,-4.6734751454862495
+extra128,composite15,all,Sitting + In Meeting,same_referenced_gain,-4.033644539046903
+extra128,composite15,all,Sitting + In Meeting,same_unused_gain,0.7522001704142072
+extra128,composite15,all,Sitting + In Meeting,interaction,-4.699687958981921
+extra128,composite15,all,Sitting + Surfing In Internet,same_referenced_gain,-3.943783249449299
+extra128,composite15,all,Sitting + Surfing In Internet,same_unused_gain,0.6368983685711856
+extra128,composite15,all,Sitting + Surfing In Internet,interaction,-4.483860708253281
+extra128,composite15,all,Sitting + Watch TV,same_referenced_gain,-3.987169182715722
+extra128,composite15,all,Sitting + Watch TV,same_unused_gain,0.7214313669977029
+extra128,composite15,all,Sitting + Watch TV,interaction,-4.752042855257977
+extra128,composite15,all,Standing + Inside,same_referenced_gain,-3.8148683285648284
+extra128,composite15,all,Standing + Inside,same_unused_gain,0.7181080493418401
+extra128,composite15,all,Standing + Inside,interaction,-4.515368998249839
+extra128,composite15,all,Standing + Outside,same_referenced_gain,-3.9805083682999975
+extra128,composite15,all,Standing + Outside,same_unused_gain,0.7118251651790801
+extra128,composite15,all,Standing + Outside,interaction,-4.638006324496888
+extra128,composite15,all,Walking + Indoor,same_referenced_gain,-3.5107930388298407
+extra128,composite15,all,Walking + Indoor,same_unused_gain,1.0297627165982366
+extra128,composite15,all,Walking + Indoor,interaction,-4.429851972821843
+extra128,composite15,all,Walking + Outside,same_referenced_gain,-3.6931820015382013
+extra128,composite15,all,Walking + Outside,same_unused_gain,0.9729954098489719
+extra128,composite15,all,Walking + Outside,interaction,-4.602929729788477
+extra128,composite15,all,Walking + Shopping,same_referenced_gain,-3.4589192246640983
+extra128,composite15,all,Walking + Shopping,same_unused_gain,1.1438278890442481
+extra128,composite15,all,Walking + Shopping,interaction,-4.490867097641394
+extra128,composite15,all,Walking + Talking,same_referenced_gain,-3.8180792963452697
+extra128,composite15,all,Walking + Talking,same_unused_gain,0.7859929621533472
+extra128,composite15,all,Walking + Talking,interaction,-4.475684300624242
+extra128,composite15,android,Cycling + Exercise,same_referenced_gain,-2.345372387792876
+extra128,composite15,android,Cycling + Exercise,same_unused_gain,-1.2242225375209868
+extra128,composite15,android,Cycling + Exercise,interaction,-0.6576266569649772
+extra128,composite15,android,Lying + Sleeping,same_referenced_gain,-2.848607752656807
+extra128,composite15,android,Lying + Sleeping,same_unused_gain,-1.5100754471814815
+extra128,composite15,android,Lying + Sleeping,interaction,-1.0039374314046354
+extra128,composite15,android,Lying + Surfing In Internet,same_referenced_gain,-2.7471913734334663
+extra128,composite15,android,Lying + Surfing In Internet,same_unused_gain,-1.5270547026092565
+extra128,composite15,android,Lying + Surfing In Internet,interaction,-0.9173078656326384
+extra128,composite15,android,Lying + Watching TV,same_referenced_gain,-2.907188539908483
+extra128,composite15,android,Lying + Watching TV,same_unused_gain,-1.8939080819319205
+extra128,composite15,android,Lying + Watching TV,interaction,-0.49708082579274926
+extra128,composite15,android,Running + Exercise,same_referenced_gain,-2.76335652565839
+extra128,composite15,android,Running + Exercise,same_unused_gain,-1.6790125872514283
+extra128,composite15,android,Running + Exercise,interaction,-0.5940957601933384
+extra128,composite15,android,Sitting + In Car,same_referenced_gain,-2.4608384846536
+extra128,composite15,android,Sitting + In Car,same_unused_gain,-1.0939470830197333
+extra128,composite15,android,Sitting + In Car,interaction,-1.0604462133848693
+extra128,composite15,android,Sitting + In Meeting,same_referenced_gain,-2.913083208827749
+extra128,composite15,android,Sitting + In Meeting,same_unused_gain,-1.566135120424411
+extra128,composite15,android,Sitting + In Meeting,interaction,-0.9213608064006756
+extra128,composite15,android,Sitting + Surfing In Internet,same_referenced_gain,-2.7255256834181187
+extra128,composite15,android,Sitting + Surfing In Internet,same_unused_gain,-1.637361025891432
+extra128,composite15,android,Sitting + Surfing In Internet,interaction,-0.7115867764657724
+extra128,composite15,android,Sitting + Watch TV,same_referenced_gain,-2.768067792429766
+extra128,composite15,android,Sitting + Watch TV,same_unused_gain,-1.6549613331627169
+extra128,composite15,android,Sitting + Watch TV,interaction,-0.8479125743217402
+extra128,composite15,android,Standing + Inside,same_referenced_gain,-2.921321004488518
+extra128,composite15,android,Standing + Inside,same_unused_gain,-1.2261242495381133
+extra128,composite15,android,Standing + Inside,interaction,-1.2641817107101327
+extra128,composite15,android,Standing + Outside,same_referenced_gain,-2.8850698373549983
+extra128,composite15,android,Standing + Outside,same_unused_gain,-1.5530097329072752
+extra128,composite15,android,Standing + Outside,interaction,-1.134269193035333
+extra128,composite15,android,Walking + Indoor,same_referenced_gain,-2.6337059584701135
+extra128,composite15,android,Walking + Indoor,same_unused_gain,-1.7064459446292677
+extra128,composite15,android,Walking + Indoor,interaction,-0.40275174889594034
+extra128,composite15,android,Walking + Outside,same_referenced_gain,-2.6248644502059912
+extra128,composite15,android,Walking + Outside,same_unused_gain,-1.3841675985034712
+extra128,composite15,android,Walking + Outside,interaction,-0.7940357422772252
+extra128,composite15,android,Walking + Shopping,same_referenced_gain,-2.642609519894683
+extra128,composite15,android,Walking + Shopping,same_unused_gain,-1.4064413647291791
+extra128,composite15,android,Walking + Shopping,interaction,-0.9086605978360778
+extra128,composite15,android,Walking + Talking,same_referenced_gain,-2.809730759331973
+extra128,composite15,android,Walking + Talking,same_unused_gain,-1.8938235634191003
+extra128,composite15,android,Walking + Talking,interaction,-0.4562109166054246
+extra128,composite15,iphone,Cycling + Exercise,same_referenced_gain,-4.100220600395881
+extra128,composite15,iphone,Cycling + Exercise,same_unused_gain,1.9512621458149102
+extra128,composite15,iphone,Cycling + Exercise,interaction,-6.179993603090006
+extra128,composite15,iphone,Lying + Sleeping,same_referenced_gain,-4.372122796174713
+extra128,composite15,iphone,Lying + Sleeping,same_unused_gain,2.0093754976194287
+extra128,composite15,iphone,Lying + Sleeping,interaction,-6.520320035708551
+extra128,composite15,iphone,Lying + Surfing In Internet,same_referenced_gain,-4.369666884351519
+extra128,composite15,iphone,Lying + Surfing In Internet,same_unused_gain,2.0012702063892585
+extra128,composite15,iphone,Lying + Surfing In Internet,interaction,-6.536482638472427
+extra128,composite15,iphone,Lying + Watching TV,same_referenced_gain,-3.7160131000405436
+extra128,composite15,iphone,Lying + Watching TV,same_unused_gain,2.0295585420717024
+extra128,composite15,iphone,Lying + Watching TV,interaction,-5.956725316004553
+extra128,composite15,iphone,Running + Exercise,same_referenced_gain,-4.279284586985553
+extra128,composite15,iphone,Running + Exercise,same_unused_gain,2.1338600795290152
+extra128,composite15,iphone,Running + Exercise,interaction,-6.5883530428773724
+extra128,composite15,iphone,Sitting + In Car,same_referenced_gain,-3.9366422448907485
+extra128,composite15,iphone,Sitting + In Car,same_unused_gain,2.142371523981295
+extra128,composite15,iphone,Sitting + In Car,interaction,-6.179906855027243
+extra128,composite15,iphone,Sitting + In Meeting,same_referenced_gain,-4.283524559616625
+extra128,composite15,iphone,Sitting + In Meeting,same_unused_gain,1.8737832212104986
+extra128,composite15,iphone,Sitting + In Meeting,interaction,-6.28530955109373
+extra128,composite15,iphone,Sitting + Surfing In Internet,same_referenced_gain,-4.2567646640948045
+extra128,composite15,iphone,Sitting + Surfing In Internet,same_unused_gain,1.6830593799025635
+extra128,composite15,iphone,Sitting + Surfing In Internet,interaction,-6.010713747941962
+extra128,composite15,iphone,Sitting + Watch TV,same_referenced_gain,-4.318902496293227
+extra128,composite15,iphone,Sitting + Watch TV,same_unused_gain,1.723549392648779
+extra128,composite15,iphone,Sitting + Watch TV,interaction,-6.2539443800976215
+extra128,composite15,iphone,Standing + Inside,same_referenced_gain,-4.033926469361987
+extra128,composite15,iphone,Standing + Inside,same_unused_gain,1.8496457224749485
+extra128,composite15,iphone,Standing + Inside,interaction,-6.075897233463942
+extra128,composite15,iphone,Standing + Outside,same_referenced_gain,-4.229229233180206
+extra128,composite15,iphone,Standing + Outside,same_unused_gain,1.8208845357069112
+extra128,composite15,iphone,Standing + Outside,interaction,-6.144790992381911
+extra128,composite15,iphone,Walking + Indoor,same_referenced_gain,-3.707678326835407
+extra128,composite15,iphone,Walking + Indoor,same_unused_gain,2.3139316578549063
+extra128,composite15,iphone,Walking + Indoor,interaction,-6.142910612157887
+extra128,composite15,iphone,Walking + Outside,same_referenced_gain,-3.9201637603579536
+extra128,composite15,iphone,Walking + Outside,same_unused_gain,2.112592464154141
+extra128,composite15,iphone,Walking + Outside,interaction,-6.205079079270417
+extra128,composite15,iphone,Walking + Shopping,same_referenced_gain,-3.665337630652575
+extra128,composite15,iphone,Walking + Shopping,same_unused_gain,2.3701925553691106
+extra128,composite15,iphone,Walking + Shopping,interaction,-6.1083922033578935
+extra128,composite15,iphone,Walking + Talking,same_referenced_gain,-4.019778238296987
+extra128,composite15,iphone,Walking + Talking,same_unused_gain,2.0657244739846434
+extra128,composite15,iphone,Walking + Talking,interaction,-6.163208481354091
+extra128,base6,all,Cycling,same_referenced_gain,-2.0459793836385445
+extra128,base6,all,Cycling,same_unused_gain,0.8706462554439511
+extra128,base6,all,Cycling,interaction,-2.7758687657782923
+extra128,base6,all,Lying,same_referenced_gain,-2.799567117755899
+extra128,base6,all,Lying,same_unused_gain,0.7683871717599203
+extra128,base6,all,Lying,interaction,-3.521712384439791
+extra128,base6,all,Running,same_referenced_gain,-2.6962729310142293
+extra128,base6,all,Running,same_unused_gain,0.9203523973013887
+extra128,base6,all,Running,interaction,-3.517737910053338
+extra128,base6,all,Sitting,same_referenced_gain,-2.67489428830944
+extra128,base6,all,Sitting,same_unused_gain,0.9394173332016493
+extra128,base6,all,Sitting,interaction,-3.5837538686209376
+extra128,base6,all,Standing,same_referenced_gain,-2.4718594355460537
+extra128,base6,all,Standing,same_unused_gain,0.335213515873258
+extra128,base6,all,Standing,interaction,-2.802852669072544
+extra128,base6,all,Walking,same_referenced_gain,-2.440632449043693
+extra128,base6,all,Walking,same_unused_gain,1.1036750529326214
+extra128,base6,all,Walking,interaction,-3.475890674230913
+extra128,base6,android,Cycling,same_referenced_gain,-1.5637160541271669
+extra128,base6,android,Cycling,same_unused_gain,-1.1894717501198486
+extra128,base6,android,Cycling,interaction,0.17709506343309514
+extra128,base6,android,Lying,same_referenced_gain,-3.014019899291108
+extra128,base6,android,Lying,same_unused_gain,-2.25567023355851
+extra128,base6,android,Lying,interaction,-0.48587706334568637
+extra128,base6,android,Running,same_referenced_gain,-2.7340716401506056
+extra128,base6,android,Running,same_unused_gain,-2.4628838893650853
+extra128,base6,android,Running,interaction,0.354981574393684
+extra128,base6,android,Sitting,same_referenced_gain,-2.8645112857061092
+extra128,base6,android,Sitting,same_unused_gain,-2.0467606210663787
+extra128,base6,android,Sitting,interaction,-0.5237527253996823
+extra128,base6,android,Standing,same_referenced_gain,-3.11427270693905
+extra128,base6,android,Standing,same_unused_gain,-1.8822896537930447
+extra128,base6,android,Standing,interaction,-1.191719883725797
+extra128,base6,android,Walking,same_referenced_gain,-2.6893085338470626
+extra128,base6,android,Walking,same_unused_gain,-1.9278574501223347
+extra128,base6,android,Walking,interaction,-0.40994327060198615
+extra128,base6,iphone,Cycling,same_referenced_gain,-2.1761981770042182
+extra128,base6,iphone,Cycling,same_unused_gain,1.681596105899628
+extra128,base6,iphone,Cycling,interaction,-3.8909595106314954
+extra128,base6,iphone,Lying,same_referenced_gain,-2.6878642256713845
+extra128,base6,iphone,Lying,same_unused_gain,1.8564670870622493
+extra128,base6,iphone,Lying,interaction,-4.596601542610888
+extra128,base6,iphone,Running,same_referenced_gain,-2.6775773394552997
+extra128,base6,iphone,Running,same_unused_gain,2.1928703202991215
+extra128,base6,iphone,Running,interaction,-5.03436594203612
+extra128,base6,iphone,Sitting,same_referenced_gain,-2.5738454211612862
+extra128,base6,iphone,Sitting,same_unused_gain,1.9666255852079175
+extra128,base6,iphone,Sitting,interaction,-4.6236478301354085
+extra128,base6,iphone,Standing,same_referenced_gain,-2.2517230209567116
+extra128,base6,iphone,Standing,same_unused_gain,1.2555580619127142
+extra128,base6,iphone,Standing,interaction,-3.537195166320611
+extra128,base6,iphone,Walking,same_referenced_gain,-2.3199498867585873
+extra128,base6,iphone,Walking,same_unused_gain,2.218254726419879
+extra128,base6,iphone,Walking,interaction,-4.604144890462472
+rbf,composite15,all,Cycling + Exercise,same_referenced_gain,6.289092983052037
+rbf,composite15,all,Cycling + Exercise,same_unused_gain,8.049775111874355
+rbf,composite15,all,Cycling + Exercise,interaction,-2.1812909001426477
+rbf,composite15,all,Lying + Sleeping,same_referenced_gain,6.4130287710847185
+rbf,composite15,all,Lying + Sleeping,same_unused_gain,8.253086516114491
+rbf,composite15,all,Lying + Sleeping,interaction,-2.0295736882442617
+rbf,composite15,all,Lying + Surfing In Internet,same_referenced_gain,6.068501426511308
+rbf,composite15,all,Lying + Surfing In Internet,same_unused_gain,7.654628579077704
+rbf,composite15,all,Lying + Surfing In Internet,interaction,-1.8775572546277632
+rbf,composite15,all,Lying + Watching TV,same_referenced_gain,6.153833157816492
+rbf,composite15,all,Lying + Watching TV,same_unused_gain,7.477262230421297
+rbf,composite15,all,Lying + Watching TV,interaction,-1.7133225734293986
+rbf,composite15,all,Running + Exercise,same_referenced_gain,5.428430227671023
+rbf,composite15,all,Running + Exercise,same_unused_gain,6.994183819249287
+rbf,composite15,all,Running + Exercise,interaction,-1.773150105616464
+rbf,composite15,all,Sitting + In Car,same_referenced_gain,6.664556182589526
+rbf,composite15,all,Sitting + In Car,same_unused_gain,8.37266209649717
+rbf,composite15,all,Sitting + In Car,interaction,-1.7898324584145837
+rbf,composite15,all,Sitting + In Meeting,same_referenced_gain,6.139823616182773
+rbf,composite15,all,Sitting + In Meeting,same_unused_gain,7.898954455073893
+rbf,composite15,all,Sitting + In Meeting,interaction,-1.9077601388849614
+rbf,composite15,all,Sitting + Surfing In Internet,same_referenced_gain,6.704751647216699
+rbf,composite15,all,Sitting + Surfing In Internet,same_unused_gain,8.46715857971321
+rbf,composite15,all,Sitting + Surfing In Internet,interaction,-2.071565996307009
+rbf,composite15,all,Sitting + Watch TV,same_referenced_gain,6.604929237713995
+rbf,composite15,all,Sitting + Watch TV,same_unused_gain,8.311098509187628
+rbf,composite15,all,Sitting + Watch TV,interaction,-1.6880295309702358
+rbf,composite15,all,Standing + Inside,same_referenced_gain,5.8654289271915445
+rbf,composite15,all,Standing + Inside,same_unused_gain,7.738868259903945
+rbf,composite15,all,Standing + Inside,interaction,-2.037717060797092
+rbf,composite15,all,Standing + Outside,same_referenced_gain,5.6292905182732556
+rbf,composite15,all,Standing + Outside,same_unused_gain,7.003551621035332
+rbf,composite15,all,Standing + Outside,interaction,-1.7229054777011368
+rbf,composite15,all,Walking + Indoor,same_referenced_gain,6.607813045026648
+rbf,composite15,all,Walking + Indoor,same_unused_gain,7.876455155089203
+rbf,composite15,all,Walking + Indoor,interaction,-1.3729038963702898
+rbf,composite15,all,Walking + Outside,same_referenced_gain,5.673328571962665
+rbf,composite15,all,Walking + Outside,same_unused_gain,7.414599675383395
+rbf,composite15,all,Walking + Outside,interaction,-2.0194181381058893
+rbf,composite15,all,Walking + Shopping,same_referenced_gain,5.596444312912458
+rbf,composite15,all,Walking + Shopping,same_unused_gain,7.171586844860321
+rbf,composite15,all,Walking + Shopping,interaction,-1.5194051850180534
+rbf,composite15,all,Walking + Talking,same_referenced_gain,6.14559951786753
+rbf,composite15,all,Walking + Talking,same_unused_gain,7.364006174348489
+rbf,composite15,all,Walking + Talking,interaction,-1.31337844100277
+rbf,composite15,android,Cycling + Exercise,same_referenced_gain,0.379787880537615
+rbf,composite15,android,Cycling + Exercise,same_unused_gain,-0.5928786516532175
+rbf,composite15,android,Cycling + Exercise,interaction,-0.19423176763418087
+rbf,composite15,android,Lying + Sleeping,same_referenced_gain,0.9901402754658152
+rbf,composite15,android,Lying + Sleeping,same_unused_gain,0.19248544483878188
+rbf,composite15,android,Lying + Sleeping,interaction,-0.20385399614187844
+rbf,composite15,android,Lying + Surfing In Internet,same_referenced_gain,0.9295192639195348
+rbf,composite15,android,Lying + Surfing In Internet,same_unused_gain,-0.0033870524421516024
+rbf,composite15,android,Lying + Surfing In Internet,interaction,-0.12546287231907893
+rbf,composite15,android,Lying + Watching TV,same_referenced_gain,1.1741642793413358
+rbf,composite15,android,Lying + Watching TV,same_unused_gain,0.155013779498437
+rbf,composite15,android,Lying + Watching TV,interaction,-0.3754568635657887
+rbf,composite15,android,Running + Exercise,same_referenced_gain,1.066610335667838
+rbf,composite15,android,Running + Exercise,same_unused_gain,0.1451821546663303
+rbf,composite15,android,Running + Exercise,interaction,-0.031870895370793635
+rbf,composite15,android,Sitting + In Car,same_referenced_gain,1.0462201443976704
+rbf,composite15,android,Sitting + In Car,same_unused_gain,0.13557155946774063
+rbf,composite15,android,Sitting + In Car,interaction,-0.10538234130114114
+rbf,composite15,android,Sitting + In Meeting,same_referenced_gain,0.23360259796485192
+rbf,composite15,android,Sitting + In Meeting,same_unused_gain,-0.4265808774896075
+rbf,composite15,android,Sitting + In Meeting,interaction,-0.2989998798422096
+rbf,composite15,android,Sitting + Surfing In Internet,same_referenced_gain,1.9102897079814907
+rbf,composite15,android,Sitting + Surfing In Internet,same_unused_gain,0.9094985183148042
+rbf,composite15,android,Sitting + Surfing In Internet,interaction,-0.1298134316838581
+rbf,composite15,android,Sitting + Watch TV,same_referenced_gain,1.0463057987662003
+rbf,composite15,android,Sitting + Watch TV,same_unused_gain,0.20675970320531853
+rbf,composite15,android,Sitting + Watch TV,interaction,0.11402798445456964
+rbf,composite15,android,Standing + Inside,same_referenced_gain,1.0429093659182362
+rbf,composite15,android,Standing + Inside,same_unused_gain,0.04214809491230235
+rbf,composite15,android,Standing + Inside,interaction,-0.06305682732921232
+rbf,composite15,android,Standing + Outside,same_referenced_gain,1.4396020452196114
+rbf,composite15,android,Standing + Outside,same_unused_gain,0.034485869858772666
+rbf,composite15,android,Standing + Outside,interaction,0.24685813753835145
+rbf,composite15,android,Walking + Indoor,same_referenced_gain,1.4157508101882519
+rbf,composite15,android,Walking + Indoor,same_unused_gain,-0.12328407199093341
+rbf,composite15,android,Walking + Indoor,interaction,0.6257375518051472
+rbf,composite15,android,Walking + Outside,same_referenced_gain,1.1316405105500016
+rbf,composite15,android,Walking + Outside,same_unused_gain,0.021230440296132334
+rbf,composite15,android,Walking + Outside,interaction,-0.056657105400847056
+rbf,composite15,android,Walking + Shopping,same_referenced_gain,-0.25579193278306256
+rbf,composite15,android,Walking + Shopping,same_unused_gain,0.04214809491230235
+rbf,composite15,android,Walking + Shopping,interaction,-0.4093771736495587
+rbf,composite15,android,Walking + Talking,same_referenced_gain,1.049980039719917
+rbf,composite15,android,Walking + Talking,same_unused_gain,-0.14831967762277934
+rbf,composite15,android,Walking + Talking,interaction,0.12474389783150677
+rbf,composite15,iphone,Cycling + Exercise,same_referenced_gain,9.956897267861914
+rbf,composite15,iphone,Cycling + Exercise,same_unused_gain,13.215630287470324
+rbf,composite15,iphone,Cycling + Exercise,interaction,-3.493951590779661
+rbf,composite15,iphone,Lying + Sleeping,same_referenced_gain,9.77606473829994
+rbf,composite15,iphone,Lying + Sleeping,same_unused_gain,13.043440887383094
+rbf,composite15,iphone,Lying + Sleeping,interaction,-3.258381014484389
+rbf,composite15,iphone,Lying + Surfing In Internet,same_referenced_gain,8.92050287341982
+rbf,composite15,iphone,Lying + Surfing In Internet,same_unused_gain,11.634214525078885
+rbf,composite15,iphone,Lying + Surfing In Internet,interaction,-2.915727966474543
+rbf,composite15,iphone,Lying + Watching TV,same_referenced_gain,9.210953103548485
+rbf,composite15,iphone,Lying + Watching TV,same_unused_gain,11.707286505456807
+rbf,composite15,iphone,Lying + Watching TV,interaction,-2.5317440822997335
+rbf,composite15,iphone,Running + Exercise,same_referenced_gain,8.276076231251173
+rbf,composite15,iphone,Running + Exercise,same_unused_gain,11.156870220296202
+rbf,composite15,iphone,Running + Exercise,interaction,-2.9210356684549827
+rbf,composite15,iphone,Sitting + In Car,same_referenced_gain,10.243585352450534
+rbf,composite15,iphone,Sitting + In Car,same_unused_gain,13.365001278227997
+rbf,composite15,iphone,Sitting + In Car,interaction,-2.917800397124647
+rbf,composite15,iphone,Sitting + In Meeting,same_referenced_gain,9.774842329866459
+rbf,composite15,iphone,Sitting + In Meeting,same_unused_gain,12.8983779360327
+rbf,composite15,iphone,Sitting + In Meeting,interaction,-3.065621868419568
+rbf,composite15,iphone,Sitting + Surfing In Internet,same_referenced_gain,9.946238990156505
+rbf,composite15,iphone,Sitting + Surfing In Internet,same_unused_gain,13.217637196229864
+rbf,composite15,iphone,Sitting + Surfing In Internet,interaction,-3.3577309410133838
+rbf,composite15,iphone,Sitting + Watch TV,same_referenced_gain,10.185890675814383
+rbf,composite15,iphone,Sitting + Watch TV,same_unused_gain,13.136871707330688
+rbf,composite15,iphone,Sitting + Watch TV,interaction,-2.8432983989899205
+rbf,composite15,iphone,Standing + Inside,same_referenced_gain,9.280672181979083
+rbf,composite15,iphone,Standing + Inside,same_unused_gain,12.642342620527424
+rbf,composite15,iphone,Standing + Inside,interaction,-3.2923084360954973
+rbf,composite15,iphone,Standing + Outside,same_referenced_gain,8.769827130874003
+rbf,composite15,iphone,Standing + Outside,same_unused_gain,11.613525993728487
+rbf,composite15,iphone,Standing + Outside,interaction,-2.9793538669507575
+rbf,composite15,iphone,Walking + Indoor,same_referenced_gain,10.030106698528098
+rbf,composite15,iphone,Walking + Indoor,same_unused_gain,12.819634022276903
+rbf,composite15,iphone,Walking + Indoor,interaction,-2.6839219994723384
+rbf,composite15,iphone,Walking + Outside,same_referenced_gain,8.429801134789885
+rbf,composite15,iphone,Walking + Outside,same_unused_gain,11.65435435717575
+rbf,composite15,iphone,Walking + Outside,interaction,-3.2473488828007118
+rbf,composite15,iphone,Walking + Shopping,same_referenced_gain,9.124058241239334
+rbf,composite15,iphone,Walking + Shopping,same_unused_gain,12.029650801404882
+rbf,composite15,iphone,Walking + Shopping,interaction,-2.7138514316664293
+rbf,composite15,iphone,Walking + Talking,same_referenced_gain,9.421971086127561
+rbf,composite15,iphone,Walking + Talking,same_unused_gain,11.922189603605679
+rbf,composite15,iphone,Walking + Talking,interaction,-2.308423771211235
+rbf,base6,all,Cycling,same_referenced_gain,8.05195334946293
+rbf,base6,all,Cycling,same_unused_gain,9.957817791098478
+rbf,base6,all,Cycling,interaction,-2.375111992601229
+rbf,base6,all,Lying,same_referenced_gain,8.540416560919992
+rbf,base6,all,Lying,same_unused_gain,10.256175085645836
+rbf,base6,all,Lying,interaction,-1.5399039700821422
+rbf,base6,all,Running,same_referenced_gain,5.642097634396092
+rbf,base6,all,Running,same_unused_gain,7.002162171748287
+rbf,base6,all,Running,interaction,-1.2323177679279158
+rbf,base6,all,Sitting,same_referenced_gain,8.501328323636667
+rbf,base6,all,Sitting,same_unused_gain,10.1020708549786
+rbf,base6,all,Sitting,interaction,-1.2597216067354597
+rbf,base6,all,Standing,same_referenced_gain,6.425262896012629
+rbf,base6,all,Standing,same_unused_gain,7.680750836215441
+rbf,base6,all,Standing,interaction,-1.1249382581005958
+rbf,base6,all,Walking,same_referenced_gain,7.03625836323049
+rbf,base6,all,Walking,same_unused_gain,8.141138277394504
+rbf,base6,all,Walking,interaction,-0.8233046111942972
+rbf,base6,android,Cycling,same_referenced_gain,-2.0195284094979398
+rbf,base6,android,Cycling,same_unused_gain,-1.42253166392127
+rbf,base6,android,Cycling,interaction,-1.4470836358205432
+rbf,base6,android,Lying,same_referenced_gain,0.2434514086616076
+rbf,base6,android,Lying,same_unused_gain,0.9510457433633747
+rbf,base6,android,Lying,interaction,-1.1443336108495288
+rbf,base6,android,Running,same_referenced_gain,-0.09642553513331506
+rbf,base6,android,Running,same_unused_gain,0.644038593773464
+rbf,base6,android,Running,interaction,-0.992473193483059
+rbf,base6,android,Sitting,same_referenced_gain,0.40325165223584064
+rbf,base6,android,Sitting,same_unused_gain,0.7157786122356263
+rbf,base6,android,Sitting,interaction,-0.5473251172871656
+rbf,base6,android,Standing,same_referenced_gain,0.7827028492334733
+rbf,base6,android,Standing,same_unused_gain,0.6385238919455979
+rbf,base6,android,Standing,interaction,-0.43917322908946305
+rbf,base6,android,Walking,same_referenced_gain,-0.1273932176606678
+rbf,base6,android,Walking,same_unused_gain,0.25086095491413546
+rbf,base6,android,Walking,interaction,-0.8285802283033966
+rbf,base6,iphone,Cycling,same_referenced_gain,12.41657878641807
+rbf,base6,iphone,Cycling,same_unused_gain,15.116312489988065
+rbf,base6,iphone,Cycling,interaction,-2.959652555858757
+rbf,base6,iphone,Lying,same_referenced_gain,11.897533411175587
+rbf,base6,iphone,Lying,same_unused_gain,14.195683961914217
+rbf,base6,iphone,Lying,interaction,-1.8497956160631719
+rbf,base6,iphone,Running,same_referenced_gain,7.710279883907999
+rbf,base6,iphone,Running,same_unused_gain,9.351784301900524
+rbf,base6,iphone,Running,interaction,-1.3554879733496565
+rbf,base6,iphone,Sitting,same_referenced_gain,11.935489242418864
+rbf,base6,iphone,Sitting,same_unused_gain,14.268809672049395
+rbf,base6,iphone,Sitting,interaction,-1.7381909625445158
+rbf,base6,iphone,Standing,same_referenced_gain,9.799793299340141
+rbf,base6,iphone,Standing,same_unused_gain,11.807932992958397
+rbf,base6,iphone,Standing,interaction,-1.5328490283673488
+rbf,base6,iphone,Walking,same_referenced_gain,10.274145594970097
+rbf,base6,iphone,Walking,same_unused_gain,11.879242948770866
+rbf,base6,iphone,Walking,interaction,-0.9774646884328749

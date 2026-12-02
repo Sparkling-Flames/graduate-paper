@@ -1,0 +1,3 @@
+published_shl_features:52: FutureWarning: DataFrame.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+published_shl_features:53: FutureWarning: DataFrame.fillna with 'method' is deprecated and will raise in a future version. Use obj.ffill() or obj.bfill() instead.
+{'main_target_anchor_any_field_value_different': 19, 'main_target_anchor_any_field_source_different': 23, 'target_any_future_field': 8, 'target_any_field_age_over_30s': 0, 'target_all_fields_present_past_within30s': 415, 'all_usable_field_values_reconstructed': 232452}

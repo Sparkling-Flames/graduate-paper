@@ -1,0 +1,20 @@
+[
+  {
+    "file": "val.zip",
+    "url": "http://www.shl-dataset.org/wp-content/uploads/SHLChallenge2021/SHL-2021-Validate_11052021.zip",
+    "bytes": 11381456,
+    "sha256": "d40feb3ec6c9edaf44b67b3a59a53258eac844b7c0ac7a62abe89cb46a9d9cf7"
+  },
+  {
+    "file": "wifi.ipynb",
+    "url": "https://raw.githubusercontent.com/dbalabka/shl-activity-recognition-2021/0d2b93c93987a6ccfcc91a6fde26177d8bd07a45/notebooks/features_wifi.ipynb",
+    "bytes": 49030,
+    "sha256": "6e346661317dfabf74b2313806fd0b735f67df385973ab8384df6b1db162ba14"
+  },
+  {
+    "file": "prepare.py",
+    "url": "https://raw.githubusercontent.com/dbalabka/shl-activity-recognition-2021/0d2b93c93987a6ccfcc91a6fde26177d8bd07a45/shl/prepare.py",
+    "bytes": 4812,
+    "sha256": "beddf6cd972f476cdee379f09eb34accd37615a039d39fb5b21d8d560e5fd9f9"
+  }
+]

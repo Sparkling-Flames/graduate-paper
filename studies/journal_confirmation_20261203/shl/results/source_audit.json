@@ -1,0 +1,23 @@
+{
+  "usable_seconds": 38742,
+  "unique_donor_updates": 37402,
+  "future_source_usable_seconds": 345,
+  "future_source_target_seconds": 7,
+  "future_source_anchor_seconds": 5,
+  "future_source_background_seconds": 0,
+  "equidistant_targets": 530,
+  "equidistant_source_age_counts": {
+    "-15": 1,
+    "0": 286,
+    "1": 239,
+    "3": 2,
+    "4": 1,
+    "13": 1
+  },
+  "wifi_logged_rounded_seconds": 158681,
+  "wifi_rounded_seconds_with_multiple_rows": 0,
+  "main_pairs": 264,
+  "background_rows": 771,
+  "train_rows_per_arm": 1035,
+  "targets": 528
+}

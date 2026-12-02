@@ -1,0 +1,35 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "base_reviewed_commit": "0e2588034982ef5a81ad232a0d00b74a02bcce4a",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "source_sha256": {
+    "sources.py": "e7cce5108a56597c2b356d9cb8a7c5c630ead47fd25be3cb4729fdeec4034d1f",
+    "experiment.py": "24ccf92e21c7d2ad8658a769a3099bb6522d8b6c1c088581195105c083e94ba5",
+    "reference_check.py": "4074f41eddfd34ffbeef2c411a0075e3f541ed38ef389cc7ecbbaebebfae4f44"
+  },
+  "protocol_sha256": "b6f926cebbc82f13d20baf88429722819380969a349f3d49d89644d2256d96c9"
+}

@@ -1,0 +1,121 @@
+{
+  "head": "0e2588034982ef5a81ad232a0d00b74a02bcce4a",
+  "analysis": "post-hoc rescoring and routing of existing candidate predictions; no new training or data split",
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "inputs": [
+    {
+      "path": "studies/imu_next/outer_record_choice_20261203/README.md",
+      "sha256": "ea30937596679fa55572a72e4f700c54583de3772e559803a06b9ef4ef7abd5e"
+    },
+    {
+      "path": "studies/imu_next/outer_record_choice_20261203/choices.csv",
+      "sha256": "b9f9a0ec7e9f75af5e5ad720f409c3e71eedecd7920aeada2f86e6da11844502"
+    },
+    {
+      "path": "studies/imu_next/outer_record_choice_20261203/effects.csv",
+      "sha256": "a76f1163adef1b4ff60eda8e002d3723513e96b1116a455630f22cc735be39b4"
+    },
+    {
+      "path": "studies/imu_next/outer_record_choice_20261203/experiment.py",
+      "sha256": "2ff696a512c654482d557e80918fb4b27d267563bf0f177e69c06c54efd7e9ae"
+    },
+    {
+      "path": "studies/imu_next/outer_record_choice_20261203/outer_predictions.npz",
+      "sha256": "ab3049451f90aa03ecb239c6352aef84a09227dda17b825e5d981bffee87351c"
+    },
+    {
+      "path": "studies/imu_next/outer_record_choice_20261203/pooled.csv",
+      "sha256": "f745d64f7332cbb9a2180f124d12cd50b8d5e9cc6c5458afca8ee6cfde449a7a"
+    },
+    {
+      "path": "studies/imu_next/outer_record_choice_20261203/protocol.md",
+      "sha256": "cc19d91476c026b1ea80e0e81cbc1240ea2f4a50193716526562ad03c1eb3ae2"
+    },
+    {
+      "path": "studies/imu_next/outer_record_choice_20261203/scores.csv",
+      "sha256": "45d8fc2cf3c847182ee1f64bf3f0e71de0d433087759ad04152a2d1d7d5ef258"
+    },
+    {
+      "path": "studies/imu_next/outer_record_choice_20261203/test_index.csv",
+      "sha256": "071baac2c0f45987e18abbc49db9b98529edd142ed12ea04791c8d795a1ff80e"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/README.md",
+      "sha256": "684978bb0c4a67c1f4527519b7bfb800c8e5599d240e18add9651f35787e77b5"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/experiment.py",
+      "sha256": "24ccf92e21c7d2ad8658a769a3099bb6522d8b6c1c088581195105c083e94ba5"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/hips/choices.csv",
+      "sha256": "27de25ee3c053719d330e71ca009b6f6aeeddb3074c751832df7a6fc6eef36b2"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/hips/leave_day_out.csv",
+      "sha256": "414be2ed0c0ecd1f1c6cfc65e65fd31281a0c609946b630d993872e1ca7b2c58"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/hips/outer_index.csv",
+      "sha256": "b5e4ff144ae7ad65b91f8b00f1a5fe502977a0a6c4c23bd30e7846e21036b025"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/hips/outer_predictions.npz",
+      "sha256": "42e0711a6c7e0ec9c1175dd8265daefd51ae0a18229a7d724a143d5f64e2eae2"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/hips/outer_scores.csv",
+      "sha256": "e7d5e72633958cd9c89d42dbf8e6243a0ecbaf43d83227a385d46b87e40dc8d2"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/hips/paired_predictions.npz",
+      "sha256": "b85139d6f4fbb6392f0a0d7d0337f27aa54e8e305e53bc10c69cbee151ca37fd"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/hips/test_support.csv",
+      "sha256": "30020fa5569b48a20079115361f79ab48a71b677bb4adf6615dfb9dcc3471389"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/protocol.md",
+      "sha256": "7f1e58d32dbefa5742900b3d760612d4f7ff651770c055584b6378848a20f3a9"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/radio/choices.csv",
+      "sha256": "60d587517c2435ab62d1957063c7811b4c33a47386e48816a77ba8b3ddfe85a3"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/radio/leave_day_out.csv",
+      "sha256": "c994c9ba28c16cd454fcc953330b1c5d4d1a5cfa5567f73b0d5865d032969955"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/radio/outer_index.csv",
+      "sha256": "2c6c65307c69d32f623c69a9e52e6ac1a38d30aa6253f220d6cf511e9a98be03"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/radio/outer_predictions.npz",
+      "sha256": "a870fcd61aeea1f0be33a388503e73ffdd9a74fd260a71ec90826029f52f867a"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/radio/outer_scores.csv",
+      "sha256": "fe549be94ba1d46352b49e1f89de567ba1553f21f4d421bfb991b9cf929a18b9"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/radio/paired_predictions.npz",
+      "sha256": "cc06bb0ad748746e38ec90fa07b3170412f3eb6740c6cefc7df525e3d1538b23"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/radio/test_support.csv",
+      "sha256": "42b11ef7cc88843b952ce3b8f30a4705067f4a77a295f70018f189e16a466ea6"
+    },
+    {
+      "path": "studies/imu_next/shl_natural_context_20261203/sources.py",
+      "sha256": "e7cce5108a56597c2b356d9cb8a7c5c630ead47fd25be3cb4729fdeec4034d1f"
+    }
+  ]
+}

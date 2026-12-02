@@ -1,0 +1,31 @@
+platform,class_id,label,windows,records,pairs,people
+android,0,Cycling + Exercise,24,12,6,6
+android,1,Lying + Sleeping,44,22,11,11
+android,2,Lying + Surfing In Internet,24,12,6,6
+android,3,Lying + Watching TV,12,6,3,3
+android,4,Running + Exercise,28,14,7,7
+android,5,Sitting + In Car,36,18,9,9
+android,6,Sitting + In Meeting,52,26,13,13
+android,7,Sitting + Surfing In Internet,40,20,10,10
+android,8,Sitting + Watch TV,56,28,14,14
+android,9,Standing + Inside,8,4,2,2
+android,10,Standing + Outside,12,6,3,3
+android,11,Walking + Indoor,8,4,2,2
+android,12,Walking + Outside,36,18,9,9
+android,13,Walking + Shopping,8,4,2,2
+android,14,Walking + Talking,28,14,7,7
+iphone,0,Cycling + Exercise,60,30,15,15
+iphone,1,Lying + Sleeping,108,54,27,27
+iphone,2,Lying + Surfing In Internet,24,12,6,6
+iphone,3,Lying + Watching TV,24,12,6,6
+iphone,4,Running + Exercise,52,26,13,13
+iphone,5,Sitting + In Car,68,34,17,17
+iphone,6,Sitting + In Meeting,96,48,24,24
+iphone,7,Sitting + Surfing In Internet,60,30,15,15
+iphone,8,Sitting + Watch TV,48,24,12,12
+iphone,9,Standing + Inside,40,20,10,10
+iphone,10,Standing + Outside,36,18,9,9
+iphone,11,Walking + Indoor,32,16,8,8
+iphone,12,Walking + Outside,68,34,17,17
+iphone,13,Walking + Shopping,40,20,10,10
+iphone,14,Walking + Talking,64,32,16,16

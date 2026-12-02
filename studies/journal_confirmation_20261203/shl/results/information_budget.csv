@@ -1,0 +1,9 @@
+wifi_fields,arm,swap_wifi,train_rows,source_fields,onehot_columns,input_columns,max_features_sqrt
+prefix,0,0,1035,1,42,50,7
+prefix,0,1,1035,1,42,50,7
+prefix,1,0,1035,1,42,50,7
+prefix,1,1,1035,1,42,50,7
+six,0,0,1035,6,316,324,18
+six,0,1,1035,6,316,324,18
+six,1,0,1035,6,316,324,18
+six,1,1,1035,6,316,324,18

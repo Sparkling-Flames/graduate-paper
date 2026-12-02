@@ -1,0 +1,25 @@
+{
+  "base_journal_commit": "0e2588034982ef5a81ad232a0d00b74a02bcce4a",
+  "checked_main_commit": "aa5cba78d6e29895b83d67153437f7e1360d474a",
+  "branch": "codex/journal-confirmation-20261203",
+  "user_facing_date": "2026-12-03 Australia/Sydney",
+  "fixed_context_score_cells_verified": 2952,
+  "outer_extrasensory_score_cells_verified": 180,
+  "shl_new_cells_verified": 24,
+  "shl_baseline_cells_verified": 12,
+  "python_scripts_parsed": 8,
+  "local_markdown_links_checked": true,
+  "shl_delivery_hashes_match": true,
+  "window_inventory_byte_identical_to_published_history": true,
+  "window_inventory_rows": 2874,
+  "window_inventory_reader_verified_with_git_disabled": true,
+  "figure_png_visually_inspected": true,
+  "no_raw_signal_network_identifier_or_cache_files_published": true,
+  "notes": [
+    "ExtraSensory fixed-context and outer supplements re-score saved predictions; no new model training.",
+    "New SHL orthogonal model fits use official raw radio validation data.",
+    "Repeated scoring, model seeds and CLI verification are not additional independent cohorts.",
+    "No new untouched collection or true leave-new-day retraining is claimed."
+  ],
+  "integration_formatting": "Trailing whitespace removed from generated SVG, selection script and SHL run log; SHL result arrays unchanged; artifact hashes refreshed."
+}

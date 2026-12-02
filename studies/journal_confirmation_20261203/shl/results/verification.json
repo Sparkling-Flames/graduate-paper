@@ -1,0 +1,6 @@
+{
+  "cells_checked_with_sklearn": 24,
+  "baseline_cells_checked": 12,
+  "targets": 528,
+  "all_support_and_fixed_budget_checks_passed": true
+}

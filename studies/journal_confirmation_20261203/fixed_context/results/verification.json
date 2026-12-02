@@ -1,0 +1,147 @@
+{
+  "analysis_type": "verification_and_new_saved_prediction_analysis_no_model_training",
+  "input_head": "0e2588034982ef5a81ad232a0d00b74a02bcce4a",
+  "original_checks": [
+    {
+      "model": "extra8",
+      "check": "original_contrast_same",
+      "max_abs_error": 4.884981308350689e-14
+    },
+    {
+      "model": "extra8",
+      "check": "original_contrast_other",
+      "max_abs_error": 3.198830089701232e-14
+    },
+    {
+      "model": "extra8",
+      "check": "original_contrast_interaction",
+      "max_abs_error": 5.5067062021407764e-14
+    },
+    {
+      "model": "extra8",
+      "check": "all_archived_per_run_scores",
+      "count": 720,
+      "max_abs_error": 4.973799150320701e-14
+    },
+    {
+      "model": "extra128",
+      "check": "original_contrast_same",
+      "max_abs_error": 7.593925488436071e-14
+    },
+    {
+      "model": "extra128",
+      "check": "original_contrast_other",
+      "max_abs_error": 4.546363285840016e-14
+    },
+    {
+      "model": "extra128",
+      "check": "original_contrast_interaction",
+      "max_abs_error": 5.728750807065808e-14
+    },
+    {
+      "model": "extra128",
+      "check": "all_archived_per_run_scores",
+      "count": 720,
+      "max_abs_error": 4.263256414560601e-14
+    },
+    {
+      "model": "rbf",
+      "check": "original_contrast_same",
+      "max_abs_error": 1.0658141036401503e-14
+    },
+    {
+      "model": "rbf",
+      "check": "original_contrast_other",
+      "max_abs_error": 1.6042722705833512e-14
+    },
+    {
+      "model": "rbf",
+      "check": "original_contrast_interaction",
+      "max_abs_error": 1.3322676295501878e-14
+    },
+    {
+      "model": "rbf",
+      "check": "all_archived_per_run_scores",
+      "count": 36,
+      "max_abs_error": 2.842170943040401e-14
+    },
+    {
+      "model": "rbf_by_platform",
+      "check": "original_contrast_same",
+      "max_abs_error": 0.0
+    },
+    {
+      "model": "rbf_by_platform",
+      "check": "original_contrast_other",
+      "max_abs_error": 0.0
+    },
+    {
+      "model": "rbf_by_platform",
+      "check": "original_contrast_interaction",
+      "max_abs_error": 0.0
+    },
+    {
+      "model": "rbf_by_platform",
+      "check": "all_archived_per_run_scores",
+      "count": 36,
+      "max_abs_error": 2.1316282072803006e-14
+    },
+    {
+      "model": "motionsense",
+      "check": "original_contrast_same",
+      "max_abs_error": 3.552713678800501e-14
+    },
+    {
+      "model": "motionsense",
+      "check": "original_contrast_other",
+      "max_abs_error": 3.9995784462121264e-14
+    },
+    {
+      "model": "motionsense",
+      "check": "original_contrast_interaction",
+      "max_abs_error": 4.8405723873656825e-14
+    },
+    {
+      "model": "motionsense",
+      "check": "all_archived_per_run_scores",
+      "count": 1440,
+      "max_abs_error": 4.263256414560601e-14
+    },
+    {
+      "model": "rbf_by_platform",
+      "check": "unit_prediction_identity",
+      "corresponding_predictions": 22248,
+      "differing_predictions": 0
+    }
+  ],
+  "input_sha256": {
+    "studies/imu_next/fixed_audio_learners_20261203/extra8.npz": "aaa7d6f6d35d04529dd2015e4767475839ab87d86c8c2e24ae0918138ee64d6c",
+    "studies/imu_next/fixed_audio_learners_20261203/extra128.npz": "15e1baa0a069a6a0785b5235807060329ef7967532b47557d12ca097d741dfbe",
+    "studies/imu_next/fixed_audio_learners_20261203/rbf.npz": "988b577e4f1d0a388bab79a37d0707ccd29e150e41c757a9941e971148751963",
+    "studies/imu_next/fixed_audio_learners_20261203/rbf_by_platform.npz": "1b4fec1d2372beeb2c596135842a0496f1441dc1259d163d92a77563fdf7bd1d",
+    "studies/imu_next/fixed_audio_learners_20261203/test_index.csv": "a5b17bd5ebff47c24723a54bd26a0109f02f3bf50969b3b841514eeeedcf1b45",
+    "studies/imu_next/fixed_audio_learners_20261203/scores.csv": "bacbc6e010e5d71cbea8b10664a2d470d7286eb29355ea7e54181d0e1c84eb93",
+    "studies/imu_next/fixed_audio_learners_20261203/contrasts.csv": "e3c257038e05c897b79aeb9ea9f2326016e5525c428fa111e710508b5cbd2759",
+    "studies/imu_next/fixed_train_audio_20261202/predictions.npz": "aaa7d6f6d35d04529dd2015e4767475839ab87d86c8c2e24ae0918138ee64d6c",
+    "studies/imu_next/fixed_posture_20261203/predictions.npz": "c70b6921d5cb38b45d76ee071bfe505c0d066d502cd25b5d9cc87cdd9ffe83eb",
+    "studies/imu_next/fixed_posture_20261203/scores.csv": "d629e00ff9fe9bd64bbc697ce3ac94729b387c48f122bb764ad35c591c1050b8",
+    "studies/imu_next/fixed_posture_20261203/contrasts.csv": "ef4ed85ad7e6070f971d5f6a3b895f922686fdeb4cc19b26bb0f8833214325db"
+  },
+  "raw_refit_dependency_check": {
+    "pinned_commit": "52ec77919f8129867bec91ec17a6f4c18a313f4f",
+    "git_object_available": true,
+    "stderr": ""
+  },
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "bootstrap_draws": 2000,
+  "original_and_all_people_rng": 2718,
+  "supplemental_platform_rng": 2026120201,
+  "independent_test_people": 55,
+  "independent_posture_test_people": 24,
+  "posture_test_windows": 536,
+  "audio_test_windows": 1236,
+  "confidence_scope": "Fixed fitted models, pairings, and windows; participant cluster resampling.",
+  "supplement_status": "Retrospective diagnostic, selected after original result inspection."
+}

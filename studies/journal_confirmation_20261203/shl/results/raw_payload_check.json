@@ -1,0 +1,7 @@
+{
+  "equidistant_targets": 530,
+  "identical_ordered_full_ap_payload": 525,
+  "identical_sorted_multiset_payload": 525,
+  "identical_ap_set_payload": 525,
+  "wifi_rows_with_duplicated_identical_ap_tuple": 0
+}

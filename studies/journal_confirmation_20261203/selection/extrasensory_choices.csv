@@ -1,0 +1,7 @@
+fold,validation,choice,inner_margin_to_second_pp,outer_best,chosen_outer_pct,outer_gap_to_best_pp
+0,same,native,3.8788746809,rms,35.5488696188,-1.6488920531
+0,other,rms,0.4525670403,rms,37.1977616718,0.0000000000
+1,same,native,3.5067396693,common_g,35.7515665869,-1.7809777532
+1,other,common_g,0.5351277679,common_g,37.5325443400,0.0000000000
+2,same,native,3.5901091782,common_g,36.7689806914,-2.7718885674
+2,other,common_g,0.5343851776,common_g,39.5408692588,0.0000000000

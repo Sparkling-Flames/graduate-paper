@@ -1,0 +1,21 @@
+cohort,session,wifi,exposure,windows,supported_classes,published_f1_pct,rms_f1_pct,rms_gain_pp,metric,refit
+radio,17331,0,seen,100,5,72.9350078646,56.5917877668,-16.3432200979,classes with true support in this day; descriptive,False
+radio,17331,0,unseen,100,5,37.4620563938,30.6647742256,-6.7972821683,classes with true support in this day; descriptive,False
+radio,17331,1,seen,100,5,94.4677222371,89.7801897841,-4.6875324530,classes with true support in this day; descriptive,False
+radio,17331,1,unseen,100,5,78.6093436685,78.8674806173,0.2581369488,classes with true support in this day; descriptive,False
+radio,17350,0,seen,12,2,79.0969239094,61.7065850816,-17.3903388278,classes with true support in this day; descriptive,False
+radio,17350,0,unseen,12,2,75.2134462759,44.5982350982,-30.6152111777,classes with true support in this day; descriptive,False
+radio,17350,1,seen,12,2,92.3093487395,83.4953898226,-8.8139589169,classes with true support in this day; descriptive,False
+radio,17350,1,unseen,12,2,76.1485760971,71.7519840840,-4.3965920131,classes with true support in this day; descriptive,False
+radio,17354,0,seen,124,3,68.5249983060,51.3246392455,-17.2003590606,classes with true support in this day; descriptive,False
+radio,17354,0,unseen,124,3,45.9011880292,32.4074078272,-13.4937802020,classes with true support in this day; descriptive,False
+radio,17354,1,seen,124,3,91.2137477843,81.2006378195,-10.0131099648,classes with true support in this day; descriptive,False
+radio,17354,1,unseen,124,3,77.5666451289,59.4851386137,-18.0815065152,classes with true support in this day; descriptive,False
+radio,17361,0,seen,130,5,57.3210065573,42.4117953547,-14.9092112026,classes with true support in this day; descriptive,False
+radio,17361,0,unseen,130,5,22.8444623307,20.1733932186,-2.6710691120,classes with true support in this day; descriptive,False
+radio,17361,1,seen,130,5,96.1193373844,92.9900175658,-3.1293198186,classes with true support in this day; descriptive,False
+radio,17361,1,unseen,130,5,83.2428577192,80.6830367385,-2.5598209807,classes with true support in this day; descriptive,False
+radio,17365,0,seen,162,4,62.2081863390,44.4084936283,-17.7996927107,classes with true support in this day; descriptive,False
+radio,17365,0,unseen,162,4,36.0466840416,24.8484354171,-11.1982486245,classes with true support in this day; descriptive,False
+radio,17365,1,seen,162,4,95.3319362757,89.0516542255,-6.2802820502,classes with true support in this day; descriptive,False
+radio,17365,1,unseen,162,4,81.6769717897,73.2329058407,-8.4440659490,classes with true support in this day; descriptive,False

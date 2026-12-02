@@ -1,0 +1,39 @@
+[
+  {
+    "dataset": "ExtraSensory",
+    "checks": "All 180 outer seed scores, pooled scores, original intervals, selected predictions, and row grouping verified",
+    "clusters": 50,
+    "draws": 2000,
+    "draws_missing_any_truth_class": 0
+  },
+  {
+    "dataset": "hips",
+    "checks": "Outer pooled scores, argmax choices, and selected prediction arrays verified",
+    "outer_windows": 672,
+    "outer_updates_inferred_from_code": 336,
+    "outer_days": 8
+  },
+  {
+    "dataset": "hips",
+    "checks": "All original leave-day-out rows reproduced; no refitting occurs",
+    "paired_seconds": 352,
+    "paired_updates": 352,
+    "paired_pairs": 176,
+    "paired_days": 8
+  },
+  {
+    "dataset": "radio",
+    "checks": "Outer pooled scores, argmax choices, and selected prediction arrays verified",
+    "outer_windows": 1038,
+    "outer_updates_inferred_from_code": 519,
+    "outer_days": 5
+  },
+  {
+    "dataset": "radio",
+    "checks": "All original leave-day-out rows reproduced; no refitting occurs",
+    "paired_seconds": 528,
+    "paired_updates": 528,
+    "paired_pairs": 264,
+    "paired_days": 5
+  }
+]

@@ -1,0 +1,14 @@
+Data reconstructed 38742 pairs 264 background 771
+Baseline changed predictions 4
+Crossed prefix encoded columns 42
+Crossed six encoded columns 316
+representation                      converted  published        rms  rms_minus_published  converted_minus_published
+wifi_fields gps_anchor wifi_source
+prefix      other      other        83.531806  83.434670  80.601059            -2.833611                   0.097136
+                       same         85.117586  84.384012  82.615428            -1.768584                   0.733574
+            same       other        85.692389  85.889976  83.365898            -2.524078                  -0.197588
+                       same         93.832128  94.448420  91.678167            -2.770253                  -0.616292
+six         other      other        85.710769  85.811646  82.744405            -3.067241                  -0.100877
+                       same         86.820719  86.252426  85.363353            -0.889073                   0.568293
+            same       other        87.094610  87.383278  85.199923            -2.183355                  -0.288667
+                       same         92.910138  94.186646  91.074640            -3.112006                  -1.276507

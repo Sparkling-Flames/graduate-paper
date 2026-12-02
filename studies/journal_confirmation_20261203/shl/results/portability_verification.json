@@ -1,0 +1,7 @@
+{
+  "portable_cli_retrained": true,
+  "predictions_identical_to_initial_run": true,
+  "all_csv_tables_identical_to_initial_run": true,
+  "field_source_audit_identical": true,
+  "raw_payload_identity_audit_identical": true
+}

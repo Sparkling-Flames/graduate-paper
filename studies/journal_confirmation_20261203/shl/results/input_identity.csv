@@ -1,0 +1,4 @@
+comparison,targets,same_source,same_full_ap_payload,same_prefix,same_six_fields
+main_same_anchor,528,528,528,528,509
+main_other_anchor,528,0,172,206,162
+equidistant_other_anchor,530,0,525,528,527

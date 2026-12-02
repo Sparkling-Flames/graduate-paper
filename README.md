@@ -6,6 +6,10 @@
 
 单位核验给主线提供物理参照。少标注的相反动作迁移有独立的研究问题与实验。知识蒸馏材料见[毕业论文主分支](https://github.com/Sparkling-Flames/graduate-paper/tree/main)和[任务 #112](https://github.com/Sparkling-Flames/graduate-paper/issues/112)。
 
+## 2026-12-03 独立复核与新增实验
+
+本轮独立复算固定上下文和外层选择结果，补做 SHL 的 GPS × Wi-Fi 训练通道交叉实验，并追查完整无线测量与六列特征各自的时间来源。结果支持继续形成一篇范围明确的实证稿件；平台构成会改变排名表述，固定 g 已接近外层选择策略，SHL 提供了有解释力的边界。[完整结论、论文框架与后续优先级](studies/journal_confirmation_20261203/README.md) · [主要结果图](studies/journal_confirmation_20261203/confirmation_results.png) · [实际重训与原始来源核查](studies/journal_confirmation_20261203/shl/AUDIT_REPORT.md)
+
 ## 实验与文档导航
 
 | 要回答的问题 | 阅读入口 |
