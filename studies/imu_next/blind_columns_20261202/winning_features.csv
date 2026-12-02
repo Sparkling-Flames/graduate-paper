@@ -1,0 +1,11 @@
+case,family_after_unblinding,votes
+full_anonymous,audio_max,6
+full_anonymous,audio_mean,13
+full_anonymous,audio_min,4
+full_anonymous,audio_std,13
+variable_2_to_4,audio_max,6
+variable_2_to_4,audio_mean,13
+variable_2_to_4,audio_min,4
+variable_2_to_4,audio_std,13
+controlled_day_summaries,day,2
+posthoc_day66_with_acc,day,57

@@ -1,0 +1,4 @@
+condition,windows,exact_zero_distance,median_standardized_distance
+all,68,68,0.0
+remove_copy,68,0,1.7207539861242913
+remove_other_sitting,68,68,0.0

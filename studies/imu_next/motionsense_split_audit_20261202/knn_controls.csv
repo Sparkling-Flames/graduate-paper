@@ -1,0 +1,7 @@
+control,test_subset,test_rows,correct_rows,accuracy,newly_correct_vs_original,newly_wrong_vs_original
+delete_equal_rows_other_recording,all,331419,191286,0.5771727028323663,481,363
+delete_equal_rows_other_recording,known_copy,10292,8898,0.8645549941702293,0,52
+delete_equal_rows_other_recording,other_test_rows,321127,182388,0.5679622080983536,481,311
+leave_one_aligned_twin_out,all,331419,190109,0.5736213071670604,0,1059
+leave_one_aligned_twin_out,known_copy,10292,7891,0.7667120093276331,0,1059
+leave_one_aligned_twin_out,other_test_rows,321127,182218,0.5674328225281586,0,0

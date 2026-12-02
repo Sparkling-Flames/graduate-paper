@@ -1,0 +1,6 @@
+absolute_latitude_difference_degrees,pairs
+zero,8
+"(0,0.0001]",131
+"(0.0001,0.001]",70
+"(0.001,0.01]",51
+>0.01,62

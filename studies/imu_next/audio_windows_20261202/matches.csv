@@ -1,0 +1,15 @@
+recipe,rotation,condition,test_windows,matched_audio,matched_another_record
+whole,0,same,1236,1236,0
+whole,0,other,1236,0,0
+repeat,0,same,1236,1236,0
+repeat,0,other,1236,0,0
+repeat,1,same,1236,1236,0
+repeat,1,other,1236,0,0
+repeat,2,same,1236,1236,0
+repeat,2,other,1236,0,0
+separate,0,same,1236,0,0
+separate,0,other,1236,0,0
+separate,1,same,1236,0,0
+separate,1,other,1236,0,0
+separate,2,same,1236,0,0
+separate,2,other,1236,0,0

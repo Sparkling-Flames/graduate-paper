@@ -1,0 +1,6 @@
+contrast,estimate_pp,low_pp,high_pp
+full_si_minus_g_pp,2.230108,1.112380,3.287139
+dedup_si_minus_g_pp,2.307351,1.169039,3.394368
+remove_copy_g_pp,-0.252249,-0.909939,0.107346
+remove_copy_si_pp,-0.175005,-0.541280,0.037548
+change_si_minus_g_after_removal_pp,0.077244,-0.099291,0.383738

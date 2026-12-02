@@ -1,0 +1,3 @@
+training,tested_rows,same_prediction,same_three_neighbour_indices,max_abs_distance_difference
+full,4096,4096,4096,8.881784197001252e-16
+dedup,4096,4096,4096,8.881784197001252e-16

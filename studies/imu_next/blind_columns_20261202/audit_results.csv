@@ -1,0 +1,11 @@
+case,rows,columns,decision,eligible_columns,candidate_partitions,leader_votes,runner_up_votes,true_groups,true_singletons,true_pairs,found_groups,exact_groups,tp_pairs,fp_pairs,missed_or_unresolved_pairs,assigned_rows,cross_tp_pairs,cross_fp_pairs,cross_missed_pairs
+full_anonymous,4144,119,group,53.0,18.0,36.0,1.0,1036.0,0.0,6216.0,1036.0,1036.0,6216.0,0.0,0.0,4144.0,2546.0,0.0,0.0
+known_audio52,4144,52,group,,,,,1036.0,0.0,6216.0,1036.0,1036.0,6216.0,0.0,0.0,4144.0,2546.0,0.0,0.0
+variable_2_to_4,3116,119,group,53.0,18.0,36.0,1.0,1036.0,0.0,3473.0,1036.0,1036.0,3473.0,0.0,0.0,3116.0,,,
+variable_1_to_4,2584,119,abstain,0.0,0.0,0.0,0.0,1036.0,264.0,2581.0,0.0,0.0,0.0,0.0,2581.0,0.0,,,
+acc_only,4144,66,abstain,0.0,0.0,0.0,0.0,1036.0,0.0,6216.0,0.0,0.0,0.0,0.0,6216.0,0.0,,,
+controlled_low_cardinality,4144,70,abstain,0.0,0.0,0.0,0.0,1036.0,0.0,6216.0,0.0,0.0,0.0,0.0,6216.0,0.0,,,
+controlled_day_summaries,4144,68,group,2.0,1.0,2.0,0.0,1036.0,0.0,6216.0,298.0,59.0,6216.0,32112.0,0.0,4144.0,,,
+posthoc_day66_with_acc,4144,132,group,66.0,10.0,57.0,1.0,1036.0,0.0,6216.0,298.0,59.0,6216.0,32112.0,0.0,4144.0,,,
+posthoc_day66_with_full,4144,185,abstain,119.0,28.0,57.0,36.0,1036.0,0.0,6216.0,0.0,0.0,0.0,0.0,6216.0,0.0,,,
+uci_official,10299,561,abstain,0.0,0.0,0.0,0.0,,,,,,,,,,,,

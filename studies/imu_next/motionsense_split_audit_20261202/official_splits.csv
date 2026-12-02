@@ -1,0 +1,7 @@
+source,side,recordings,raw_rows,sitting_recordings,sitting_rows,known_pair_recordings,known_pair_rows,percent_all_rows,percent_sitting_rows
+six_activity_import_and_sensplit,train,216,1081446,24,234657,1,10292,0.9516887574599194,4.385976126857498
+six_activity_import_and_sensplit,test,144,331419,24,104121,1,10292,3.105434510393188,9.884653432064617
+pmc_combined_original,train,192,846789,0,0,0,0,0.0,
+pmc_combined_original,test,120,227298,0,0,0,0,0.0,
+four_activity_trial_classifier,train,168,621973,0,0,0,0,0.0,
+four_activity_trial_classifier,test,96,145687,0,0,0,0,0.0,

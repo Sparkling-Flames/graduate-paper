@@ -1,0 +1,7 @@
+training,test_subset,training_rows,test_rows,correct_rows,accuracy,newly_correct_vs_original,newly_wrong_vs_original
+as_published,all,1081446,331419,191168,0.5768166580672804,0,0
+as_published,known_copy,1081446,10292,8950,0.8696074621064904,0,0
+as_published,other_test_rows,1081446,321127,182218,0.5674328225281586,0,0
+without_known_training_copy,all,1071154,331419,190332,0.5742941714265024,691,1527
+without_known_training_copy,known_copy,1071154,10292,7891,0.7667120093276331,0,1059
+without_known_training_copy,other_test_rows,1071154,321127,182441,0.5681272518349438,691,468

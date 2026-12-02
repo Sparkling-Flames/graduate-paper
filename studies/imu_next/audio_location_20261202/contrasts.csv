@@ -1,0 +1,9 @@
+same_acc,block_changed_to_same,other_block_same,effect_pp,subject_low_pp,subject_high_pp,negative_seeds
+False,audio,False,-12.94382641,-14.86247469,-11.37241269,20
+False,latitude,False,-0.35325770,-1.33316353,0.62989954,12
+False,audio,True,-12.24401141,-14.03083604,-10.56563352,20
+False,latitude,True,0.34655731,-0.70741620,1.38042891,8
+True,audio,False,-7.88193710,-9.07119878,-6.58804779,20
+True,latitude,False,0.17544224,-0.94472545,1.37554473,10
+True,audio,True,-7.61234952,-8.84817116,-6.40805660,20
+True,latitude,True,0.44502982,-0.04466953,0.83270357,4

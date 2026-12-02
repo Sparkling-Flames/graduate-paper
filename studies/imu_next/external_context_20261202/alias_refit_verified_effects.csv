@@ -1,0 +1,9 @@
+context,same_acc,same_context,comparison,mean_pp,low_pp,high_pp
+prefix,False,False,gain_common_g_minus_mixed,2.31686,1.01601,3.63186
+prefix,False,True,gain_common_g_minus_mixed,-0.72732,-1.84585,0.29999
+prefix,True,False,gain_common_g_minus_mixed,2.89362,1.65200,4.10118
+prefix,True,True,gain_common_g_minus_mixed,-0.33354,-1.24459,0.55294
+local,False,False,gain_common_g_minus_mixed,2.87188,1.44925,4.43991
+local,True,True,gain_common_g_minus_mixed,1.81367,0.46525,3.23438
+prefix,False,vary,delta_gain_same_minus_other_context,-3.04418,-4.21843,-1.90348
+prefix,True,vary,delta_gain_same_minus_other_context,-3.22716,-4.20183,-2.29713

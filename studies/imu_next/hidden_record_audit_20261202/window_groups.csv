@@ -1,0 +1,4 @@
+method,windows,true_records,found_groups,exact_records,merged_groups,split_records,true_pairs,candidate_pairs,true_positive_pairs,false_positive_pairs,false_negative_pairs
+audio52,4144,1036,1036,1036,0,0,6216,6216,6216,0,0
+whole119,4144,1036,4144,0,0,1036,6216,0,0,0,6216
+latitude1,4144,1036,976,940,36,0,6216,9032,6216,2816,0

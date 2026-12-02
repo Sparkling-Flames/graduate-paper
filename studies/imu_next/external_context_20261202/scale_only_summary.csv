@@ -1,0 +1,17 @@
+si_person_parity,unit,context,same_acc,same_context,macro_f1
+0,common_g,prefix,False,False,0.851646086
+0,common_g,prefix,False,True,0.909533470
+0,common_g,prefix,True,False,0.869171416
+0,common_g,prefix,True,True,0.932101064
+0,mixed,prefix,False,False,0.819908479
+0,mixed,prefix,False,True,0.920609063
+0,mixed,prefix,True,False,0.835146118
+0,mixed,prefix,True,True,0.937977472
+1,common_g,prefix,False,False,0.851646086
+1,common_g,prefix,False,True,0.909533470
+1,common_g,prefix,True,False,0.869171416
+1,common_g,prefix,True,True,0.932101064
+1,mixed,prefix,False,False,0.832182597
+1,mixed,prefix,False,True,0.914914012
+1,mixed,prefix,True,False,0.833310063
+1,mixed,prefix,True,True,0.937563502

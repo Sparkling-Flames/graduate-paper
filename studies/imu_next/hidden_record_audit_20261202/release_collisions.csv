@@ -1,0 +1,4 @@
+subset,records,unique_groups,collision_groups,records_in_collisions,max_group,false_pairs_total,false_pairs_same_person,false_pairs_different_people
+all_complete,367752,367751,1,2,2,1,0,1
+all_std_zero,2,1,1,2,2,1,0,1
+some_std_nonzero,367750,367750,0,0,1,0,0,0

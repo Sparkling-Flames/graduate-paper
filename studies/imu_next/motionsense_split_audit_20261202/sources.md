@@ -1,0 +1,8 @@
+# 公开代码来源与选入范围
+
+1. MotionSense 作者的六活动导入笔记本。固定提交 261cb0d，首个代码单元列出六个活动，构建两张时间序列表，将试验编号大于 10 的数据放到测试侧。执行输出记录了训练表和测试表行数；这份示例没有分窗、训练分类器。[原始笔记本](https://github.com/mmalekzadeh/motion-sense/blob/261cb0d60611a049ab38127738e42cc510ed50f4/codes/0_import_dataset_and_creat_labeld_time_series.ipynb)
+2. 同一位作者的 sensplit 教程。固定提交 65bfaef，示例实际选择全部六类活动，以编号 1–9 的 trials 训练、11–16 测试，打印两边行数并示范导出特征和标签 CSV。与上一项是同一种切分，两个实例只计一次。[作者的分割示例](https://github.com/mmalekzadeh/sensplit/blob/65bfaef6f9c2cf1b063538bd8825295e7c2eae62/README.md)
+3. 发布者的四活动分类实验（固定提交 261cb0d）使用长试验训练、短试验测试；实际送入分类器的是走、跑和上下楼四类。另一个原作者的 PMC combined 示例在 ORIGINAL 部分仅选择五类，额外保留站立。两者均未选择静坐。两者实际处理的录制数与行数已按原包复算。[四活动实验笔记本](https://github.com/mmalekzadeh/motion-sense/blob/261cb0d60611a049ab38127738e42cc510ed50f4/codes/gen_paper_codes/1_MotionSense_Trial.ipynb) · [五活动实验](https://github.com/mmalekzadeh/motion-sense/blob/261cb0d60611a049ab38127738e42cc510ed50f4/pmc_combined/README.md)
+4. William Lin 等四人署名的独立活动识别分析。项目 README 自述为 Summer 2024。固定 Git 提交 accf737。以下单元号以笔记本 JSON 的 cells 数组从 0 开始。10 读取原始逐文件数据；58 以长短试验分割；61 建立 3 邻居 KNN 等模型；62 计算角速度、去重力加速度的模长，移除姿态与重力字段；63 将完整数据按实际活动标签划分；64 进行模型拟合与评分，并保存 KNN 的整体准确率。原数据的行号也保留为模型特征。此次只重放这一条六活动逐行 KNN。其余分类器和时序特征版本不用于本次后果估计。[原项目与背景](https://github.com/WilliamLin630/MotionSense/tree/accf737a789006a47b73913a955307fdafd80b66) · [实际运行的笔记本](https://github.com/WilliamLin630/MotionSense/blob/accf737a789006a47b73913a955307fdafd80b66/MotionSense.ipynb)
+
+数据源为发布者的 A_DeviceMotion_data.zip，本地沿用既有公开下载。从另一组跑过的全库重复审计读取这一对文件的名字、等长前缀、12 个字段及已验证的二进制相等结果。这里仅追踪其进入实际管线的去向与后果。[原始数据](https://github.com/mmalekzadeh/motion-sense/blob/261cb0d60611a049ab38127738e42cc510ed50f4/data/A_DeviceMotion_data.zip) · [已核定文件对](../external_context_20261202/matching_public_raw_files.csv)

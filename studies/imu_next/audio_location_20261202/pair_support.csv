@@ -1,0 +1,5 @@
+precision,block,total_pairs,different_pairs
+float64,audio,322,322
+float64,latitude,322,314
+float32,audio,322,322
+float32,latitude,322,306

@@ -1,0 +1,7 @@
+context,same_acc,same_context,comparison,mean_pp,low_pp,high_pp
+prefix,False,False,gain_common_g_minus_mixed,2.56005,1.33132,3.87671
+prefix,False,True,gain_common_g_minus_mixed,-0.82281,-1.71447,0.06405
+prefix,True,False,gain_common_g_minus_mixed,3.49433,2.12495,4.99748
+prefix,True,True,gain_common_g_minus_mixed,-0.56694,-1.61794,0.47120
+prefix,False,vary,delta_gain_same_minus_other_context,-3.38286,-4.50754,-2.36117
+prefix,True,vary,delta_gain_same_minus_other_context,-4.06127,-5.36521,-2.81717

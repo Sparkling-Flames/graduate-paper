@@ -1,0 +1,7 @@
+method,split,train_windows,test_windows,true_shared_records,shared_records_with_correct_link,true_shared_windows,shared_windows_with_correct_link,all_flagged_test_windows,flagged_without_true_shared_record,true_cross_pairs,candidate_cross_pairs,true_positive_pairs,false_positive_pairs,false_negative_pairs
+audio52,random_rows,2900,1244,766,766,1176,1176,1176,0,2546,2546,2546,0,0
+audio52,group_recordings,2900,1244,0,0,0,0,0,0,0,0,0,0,0
+whole119,random_rows,2900,1244,766,0,1176,0,0,0,2546,0,0,0,2546
+whole119,group_recordings,2900,1244,0,0,0,0,0,0,0,0,0,0,0
+latitude1,random_rows,2900,1244,766,766,1176,1176,1180,4,2546,3690,2546,1144,0
+latitude1,group_recordings,2900,1244,0,0,0,0,92,92,0,1120,0,1120,0

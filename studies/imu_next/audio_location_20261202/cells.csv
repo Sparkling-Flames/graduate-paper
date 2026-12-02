@@ -1,0 +1,9 @@
+same_acc,same_audio,same_latitude,native_macro_f1,common_g_macro_f1,gain_pp,positive_seeds
+False,False,False,0.34635058,0.36399507,1.76444894,16
+False,False,True,0.35119391,0.36530582,1.41119124,14
+False,True,False,0.71373856,0.60194478,-11.17937747,0
+False,True,True,0.71720051,0.60887231,-10.83282017,0
+True,False,False,0.40593299,0.44759188,4.16588920,20
+True,False,True,0.40778063,0.45119394,4.34133144,20
+True,True,False,0.94535161,0.90819113,-3.71604790,0
+True,True,True,0.94205972,0.90934954,-3.27101808,0

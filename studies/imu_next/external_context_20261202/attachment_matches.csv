@@ -1,0 +1,5 @@
+attachment,same_training_record,distinct_contexts,test_windows_with_exact_context_in_train,test_windows
+recording_prefix,True,323,540,540
+recording_prefix,False,323,4,540
+window_local,True,972,0,540
+window_local,False,972,0,540
