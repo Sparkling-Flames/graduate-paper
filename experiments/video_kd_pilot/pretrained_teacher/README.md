@@ -48,6 +48,8 @@
 
 后续已完成温度干预、相同输入规格下的教师对照，以及固定本轮 T=2 学生的 OWF 和 Hockey 外测。[补充实验和对结论的修正](../temperature_review/README.md)
 
+四个开发折的教师分类头另有六档正则化、置信度门槛和折外提示的复算记录，附改变教师默认判决的短片明细。[教师分数诊断](head_diagnostics/README.md)
+
 训练依赖原有的 RLVS 原包、学生像素缓存、分组清单、供体表，以及前轮已保存的 CE、LS 和旧 KD 独立选轮预测。运行使用 Python 3.11、torch 2.7.1、torchvision 0.22.1 和 RTX 4060 Laptop GPU。
 
 ```powershell
