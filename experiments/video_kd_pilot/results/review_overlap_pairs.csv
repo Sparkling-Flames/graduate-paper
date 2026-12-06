@@ -1,0 +1,12 @@
+source,training_clip,test_clip,evidence
+rlvs_full,rlvs/NV_824.mp4,rlvs/NV_761.mp4,63 consecutive aligned frames
+rlvs_full,rlvs/NV_872.avi,rlvs/NV_869.avi,shared presenter and tabletop scene
+rlvs_full,rlvs/NV_872.avi,rlvs/NV_870.avi,shared presenter and tabletop scene
+rlvs_full,rlvs/NV_891.avi,rlvs/NV_890.avi,shared presenter and tabletop scene
+rlvs_full,rlvs/NV_960.mp4,rlvs/NV_965.mp4,shared scene and closely matching boundary frame
+owf,OWF-600/no_fight/dy_nf_0190.mp4,OWF-600/no_fight/dy_nf_0189.mp4,shared scene and closely matching boundary frame
+owf,OWF-600/no_fight/dy_nf_0140.mp4,OWF-600/no_fight/dy_nf_0131.mp4,shared camera people and objects
+owf,OWF-600/no_fight/dy_nf_0140.mp4,OWF-600/no_fight/dy_nf_0139.mp4,shared camera people and objects
+owf,OWF-600/no_fight/dy_nf_0060.mp4,OWF-600/no_fight/dy_nf_0059.mp4,shared indoor person scene and subtitles
+owf,OWF-600/fighting/dy_f_0288.mp4,OWF-600/fighting/dy_f_0290.mp4,shared corridor crowd and captions
+hockey,hockey/fi476_xvid.avi,hockey/fi462_xvid.avi,shared broadcast scene and matching short frame sequence

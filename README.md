@@ -1,26 +1,41 @@
-# 轻量一维卷积网络的人体活动识别与知识蒸馏
+# 本科 #112 · 轻量视频活动识别中的知识蒸馏
 
-本仓库保存毕业论文的研究代码、实验记录和写作材料。11 月 26 日的实验已经按原目录展开，训练入口和已完成的结果均可直接打开。
+本科论文以 RLVS 打斗／暴力短片识别为主实验，OWF 为冻结模型的跨来源检验，Hockey Fight 为补充对照。UCI HAR 保留作按人划分的前期基线。
 
 ## 从哪里开始
 
+最新的 RLVS 逐片审计比较同一学生在 T=2 与 T=8 下的判决。固定第 30 轮，非暴力片新增 88 次误报，其中 80 次教师判对。查看[温度实验与逐片解释](experiments/video_kd_pilot/temperature_review/README.md)及[215 条改判短片清单](experiments/video_kd_pilot/temperature_review/t2_t8_changed_clips.csv)。
+
+**[一图读懂论文](docs/本科112_一图读懂论文.md)** · [实验与证据索引](docs/112_实验进展.md) · [RLVS 预训练教师实验](experiments/video_kd_pilot/pretrained_teacher/README.md) · [原视频教师的三库结果](experiments/video_kd_pilot/grouped_v2/thesis_results.csv)
+
+## 早期传感器研究与学习材料
+
 | 用途 | 入口 |
 | --- | --- |
+| 在本机训练或复现实验 | [Windows HAR 环境与 CUDA 入口](docs/HAR环境.md) |
+| 查看少标注时教师软概率能否超过硬伪标签 | [MotionSense 低标注验证](experiments/label_budget_kd/README.md) · [SelfHAR 精读](docs/少标注蒸馏_文献精读.md) |
+| 判断怎样缓解过拟合、什么样的蒸馏差距值得追 | [原论文精读与本地配对实验](docs/提示词1_过拟合与蒸馏效应.md) |
+| 检查增加 MotionSense 训练数据对两种手机场景的影响 | [五类联合训练与蒸馏对照](experiments/uci_motion_kd/README.md) |
+| 查看 #112 正式测试成绩、逐人误差与 CPU 延迟 | [UCI HAR 正式结果](experiments/uci_kd_thesis/正式测试结果.md) · [训练与复现入口](experiments/uci_kd_thesis/README.md) |
+| 查阅早期 1D CNN 研究方案 | [传感器研究框架](docs/本科论文研究框架_1D_CNN与知识蒸馏.md) |
+| 阅读前期选题与学习笔记 | [早期选题记录](docs/选题决定与学习起点.md) |
+| 比较选题及单人实施条件 | [研究方向总览](docs/HAR_研究方向总览.md) |
+| 看动作切换时两种教师怎样影响学生 | [11 月 28 日独立核对与选题判断](docs/窗口标签与动作切换_独立核对.md) · [Pro 原报告](studies/har_policy_20261127/research/round6_policy/report/HAR_KD_independent_review_20261127.md) |
 | 查看排期 | [毕业论文十二周进度计划](docs/毕业论文十二周进度计划.pdf) |
 | 比较 UCI HAR 的补充训练数据 | [MotionSense 与 PAMAP2 英文会议简报](docs/MotionSense_and_PAMAP2_comparison.pdf) · [本地数据与下载来源](data/README.md) |
 | 了解已有结果 | [11 月 26 日研究进展](studies/har_cnn_20261126/output/har_cnn_20261126/HAR_1D_CNN_研究进展_20261126.pdf) · [汇总数据](studies/har_cnn_20261126/output/har_cnn_20261126/analysis_summary.json) |
 | 阅读 UCI HAR 训练代码 | [run_cnn.py](studies/har_cnn_20261126/research/round5/cnn_experiments/run_cnn.py) · [实验协议](studies/har_cnn_20261126/research/round5/cnn_experiments/protocol.md) |
 | 阅读 MotionSense 训练代码 | [run_motionsense.py](studies/har_cnn_20261126/research/round5/motionsense_experiments/run_motionsense.py) |
-| 查看依赖、数据准备与复现命令 | [原始复现说明](studies/har_cnn_20261126/README.md) |
+| 查看依赖、数据准备与复现命令 | [11 月 26 日 UCI HAR 与 MotionSense](studies/har_cnn_20261126/README.md) · [11 月 27 日 OPPORTUNITY 训练与连续评价](studies/har_policy_20261127/research/round6_policy/README.md) |
 | 开始新实验 | [experiments/](experiments/) |
 
 ## 目录约定
 
-- `studies/har_cnn_20261126/` 是既有研究的完整快照。代码、协议、权重、预测和图表保留原有相对路径。已有指标来自开发验证集。
+- `studies/` 按日期保留研究快照及其包内路径。11 月 26 日快照包含 UCI HAR、MotionSense 时序 CNN 实验。11 月 27 日快照包含 OPPORTUNITY 的训练代码、权重、逐窗预测、事件表，以及 HAPT 的标签审计。两个快照的模型指标均用于开发选题。
 - `experiments/` 存放后续实验。每项实验的代码直接入库，输出写入该实验自己的目录，以便和历史结果比较。
 - `docs/` 存放进度计划、前期报告与后续论文稿件。`examples/` 存放已有的独立练习脚本。
 - `data/` 存放本机公开数据及其原始下载包。云端数据快照使用 GitHub Releases 附件单独存放；原始 ZIP 由 Git 忽略。下载入口、许可与放置路径见[数据说明](data/README.md)。
-- `archives/` 存放原始交付 ZIP，作为本机备份。Git 中已包含展开的研究快照。
+- `archives/` 存放原始交付 ZIP 的本机备份。日常查阅和复现使用 `studies/` 中展开的文件。
 
 ## 查看命令行入口
 

@@ -1,6 +1,8 @@
 # 更换视频数据集后，蒸馏能否帮助轻量学生？
 
-**建议保留现有传感器 HAR 作为本科主实验。若希望在 #112 中加入视频，RLVS 值得专门研究采集条件改变时蒸馏还能保留多少识别性能，Hockey Fight 适合作为对照。** 本轮在 RTX 4060 Laptop GPU 上完成 2 个教师和 18 个学生。按各自验证集选轮，蒸馏相对直接标签平滑在冰球库只提高 0.21 个百分点，在 RLVS 子集低 1.08 点。两个来源都没达到预设的同库推进条件。[均值](results/test_summary.csv) · [配对差和区间](results/paired_intervals.csv)
+RLVS 的教师替换、独立选轮和逐片错误传递见[预训练教师实验](pretrained_teacher/README.md)。下列先导及旧主表均使用从头训练的视频教师。
+
+**早期双库试点。** 当前本科论文使用[重新分组后的实验](grouped_v2/protocol.md)和[论文主结果表](grouped_v2/thesis_results.csv)。以下数据用于追溯首轮筛选。 本轮在 RTX 4060 Laptop GPU 上完成 2 个教师和 18 个学生。按各自验证集选轮，蒸馏相对直接标签平滑在冰球库只提高 0.21 个百分点，在 RLVS 子集低 1.08 点。两个来源都没达到预设的同库推进条件。[均值](results/test_summary.csv) · [配对差和区间](results/paired_intervals.csv)
 
 本实验保留 #112 的核心比较。固定一个轻量学生，只改变训练信号，在未参与训练和选轮的视频上比较硬标签、直接标签平滑和经典知识蒸馏。视频输入是片段级 RGB，输出是片段的二类标签。已有 UCI HAR、MotionSense 实验用惯性信号识别六类日常活动，在人员之间划分，两类实验各自回答自己的泛化问题。[实验协议](protocol.md) · [MotionSense 人员覆盖实验](../motionsense_fixed_duration/README.md)
 

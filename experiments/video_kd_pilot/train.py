@@ -62,19 +62,27 @@ def write_json(path, record):
     pending.replace(path)
 
 
-def fit(folder, method, seed, train_x, train_y, val_x, val_y, targets=None):
+def fit(folder, method, seed, train_x, train_y, val_x, val_y, targets=None,
+        *, epochs=EPOCHS, width_override=None, save_epochs=(), learning_rate=.001, head_dropout=0.):
     # An interrupted model restarts from its paired initialisation; complete runs are reusable.
     done = folder / "done.json"
     if done.is_file():
         record = json.loads(done.read_text(encoding="utf-8"))
-        assert (record["method"], record["seed"], record["epochs"]) == (method, seed, EPOCHS)
+        assert (record["method"], record["seed"], record["epochs"]) == (method, seed, epochs)
+        assert record["width"] == (width_override or (24 if method == "teacher" else 8))
+        assert record.get("learning_rate", .001) == learning_rate
+        assert record.get("head_dropout", 0.) == head_dropout
+        assert all((folder / f"epoch_{e}.pt").is_file() for e in save_epochs)
         assert all((folder / name).is_file() for name in ("best.pt", "last.pt", "curves.csv"))
         return
     folder.mkdir(parents=True, exist_ok=True)
     seed_all(seed)
-    width = 24 if method == "teacher" else 8
+    width = width_override or (24 if method == "teacher" else 8)
     model = Model(width).to(device="cuda", memory_format=torch.channels_last_3d)
-    optimizer = torch.optim.AdamW(model.parameters(), lr=.001, weight_decay=.0001)
+    if head_dropout:
+        # A pre-hook keeps the deployment architecture and checkpoint keys identical.
+        model.head.register_forward_pre_hook(lambda layer, args: (F.dropout(args[0],head_dropout,layer.training),))
+    optimizer = torch.optim.AdamW(model.parameters(), lr=learning_rate, weight_decay=.0001)
     target_y = train_y.cuda()
     batch_rng = np.random.default_rng(seed + 10000)
     bf16 = torch.cuda.is_bf16_supported()
@@ -83,7 +91,7 @@ def fit(folder, method, seed, train_x, train_y, val_x, val_y, targets=None):
     best = None
     rows = []
     start = time.monotonic()
-    for epoch in range(1, EPOCHS + 1):
+    for epoch in range(1, epochs + 1):
         model.train()
         order = torch.from_numpy(batch_rng.permutation(len(train_y))).cuda()
         flip = torch.from_numpy(batch_rng.random(len(train_y)) < .5).cuda()
@@ -98,11 +106,17 @@ def fit(folder, method, seed, train_x, train_y, val_x, val_y, targets=None):
             loss.backward()
             optimizer.step()
         train_f1, train_nll = f1_nll(predict(model, train_x), train_y)
-        val_f1, val_nll = f1_nll(predict(model, val_x), val_y)
+        val_logits = predict(model, val_x)
+        val_f1, val_nll = f1_nll(val_logits, val_y)
         if not np.isfinite([train_nll, val_nll]).all():
             raise ValueError(f"Nonfinite loss in {folder}, epoch {epoch}")
         rows.append(dict(epoch=epoch, train_f1=train_f1, val_f1=val_f1,
                          train_nll=train_nll, val_nll=val_nll))
+        if save_epochs:
+            for label in (0, 1):
+                rows[-1][f"val_recall_{label}"] = (val_logits[val_y == label].argmax(1) == label).double().mean().item()
+        if epoch in save_epochs:
+            torch.save(model.state_dict(), folder / f"epoch_{epoch}.pt")
         key = (val_f1, -val_nll, -epoch)
         if best is None or key > best:
             best = key
@@ -111,7 +125,7 @@ def fit(folder, method, seed, train_x, train_y, val_x, val_y, targets=None):
             print(folder.parent.name, folder.name, epoch, f"val F1 {val_f1:.3f}", flush=True)
     torch.save(model.state_dict(), folder / "last.pt")
     pd.DataFrame(rows).to_csv(folder / "curves.csv", index=False)
-    write_json(done, dict(method=method, seed=seed, width=width, epochs=EPOCHS, batch=BATCH,
+    write_json(done, dict(method=method, seed=seed, width=width, epochs=epochs, learning_rate=learning_rate, head_dropout=head_dropout, batch=BATCH,
                           selected_epoch=-best[2], val_f1=best[0], val_nll=-best[1],
                           parameters=sum(p.numel() for p in model.parameters()), seconds=time.monotonic()-start,
                           train_clips=len(train_y), val_clips=len(val_y), cuda=torch.version.cuda,

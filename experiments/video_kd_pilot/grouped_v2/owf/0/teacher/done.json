@@ -1,0 +1,19 @@
+{
+  "method": "teacher",
+  "seed": 20261120,
+  "width": 24,
+  "epochs": 30,
+  "learning_rate": 0.001,
+  "batch": 32,
+  "selected_epoch": 19,
+  "val_f1": 0.7395833333333333,
+  "val_nll": 0.6836032271385193,
+  "parameters": 161450,
+  "seconds": 1.125,
+  "train_clips": 201,
+  "val_clips": 50,
+  "cuda": "12.6",
+  "pytorch": "2.7.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "bf16": true
+}

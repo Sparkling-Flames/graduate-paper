@@ -1,5 +1,9 @@
 # 本地数据
 
+## 本科 #112 视频数据
+
+[video_har](video_har/) 保存三库原包 `rlvs.zip`、`owf.zip`、`hockey.zip`。当前训练及评分按清单的 `dataset` 与 `index` 读取 `rlvs_full_rgb.npy`、`owf_rgb.npy`、`hockey_rgb.npy`；`rlvs_rgb.npy` 是先导子集缓存，旧实验和全量准备脚本仍引用它。素材组、折号、冻结权重和逐片预测在实验目录。[当前划分](../experiments/video_kd_pilot/grouped_v2/manifest.csv) · [实验索引](../docs/112_实验进展.md)
+
 ## 下载和存放
 
 克隆仓库后，按实验需要下载 ZIP，保存至下表路径。Git 只跟踪本目录的说明；抽样清单、指标和图表随对应实验代码提交。

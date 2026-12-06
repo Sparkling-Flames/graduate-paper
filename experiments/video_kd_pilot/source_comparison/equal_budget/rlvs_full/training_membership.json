@@ -1,0 +1,2660 @@
+[
+  {
+    "split": "train",
+    "clip": "rlvs/NV_1.mp4",
+    "index": 0,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_8.mp4",
+    "index": 7,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_14.mp4",
+    "index": 13,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_35.mp4",
+    "index": 34,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_36.mp4",
+    "index": 35,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_37.mp4",
+    "index": 36,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_41.mp4",
+    "index": 40,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_42.mp4",
+    "index": 41,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_48.mp4",
+    "index": 47,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_51.mp4",
+    "index": 50,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_54.mp4",
+    "index": 53,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_58.mp4",
+    "index": 57,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_61.mp4",
+    "index": 60,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_65.mp4",
+    "index": 64,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_70.mp4",
+    "index": 69,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_72.mp4",
+    "index": 71,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_76.mp4",
+    "index": 75,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_93.mp4",
+    "index": 92,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_96.mp4",
+    "index": 95,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_97.mp4",
+    "index": 96,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_100.mp4",
+    "index": 99,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_101.mp4",
+    "index": 100,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_104.mp4",
+    "index": 103,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_106.mp4",
+    "index": 105,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_107.mp4",
+    "index": 106,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_111.mp4",
+    "index": 110,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_119.mp4",
+    "index": 118,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_120.mp4",
+    "index": 119,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_122.mp4",
+    "index": 121,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_125.mp4",
+    "index": 124,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_133.mp4",
+    "index": 132,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_134.mp4",
+    "index": 133,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_137.mp4",
+    "index": 136,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_140.mp4",
+    "index": 139,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_142.mp4",
+    "index": 141,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_144.mp4",
+    "index": 143,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_146.mp4",
+    "index": 145,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_153.mp4",
+    "index": 152,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_154.mp4",
+    "index": 153,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_171.mp4",
+    "index": 170,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_192.mp4",
+    "index": 191,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_201.mp4",
+    "index": 200,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_202.mp4",
+    "index": 201,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_206.mp4",
+    "index": 205,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_218.mp4",
+    "index": 217,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_219.mp4",
+    "index": 218,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_228.mp4",
+    "index": 227,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_229.mp4",
+    "index": 228,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_231.mp4",
+    "index": 230,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_246.mp4",
+    "index": 245,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_247.mp4",
+    "index": 246,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_256.mp4",
+    "index": 255,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_261.mp4",
+    "index": 260,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_269.mp4",
+    "index": 268,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_270.mp4",
+    "index": 269,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_271.mp4",
+    "index": 270,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_276.mp4",
+    "index": 275,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_280.mp4",
+    "index": 279,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_281.mp4",
+    "index": 280,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_293.mp4",
+    "index": 292,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_303.mp4",
+    "index": 302,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_307.mp4",
+    "index": 306,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_308.mp4",
+    "index": 307,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_310.mp4",
+    "index": 309,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_313.mp4",
+    "index": 312,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_315.mp4",
+    "index": 314,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_319.mp4",
+    "index": 318,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_321.mp4",
+    "index": 320,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_323.mp4",
+    "index": 322,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_324.mp4",
+    "index": 323,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_329.mp4",
+    "index": 328,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_330.mp4",
+    "index": 329,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_334.mp4",
+    "index": 333,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_338.mp4",
+    "index": 337,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_371.mp4",
+    "index": 370,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_375.mp4",
+    "index": 374,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_380.mp4",
+    "index": 379,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_394.mp4",
+    "index": 393,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_399.mp4",
+    "index": 398,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_405.mp4",
+    "index": 404,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_409.mp4",
+    "index": 408,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_411.mp4",
+    "index": 410,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_414.mp4",
+    "index": 413,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_418.mp4",
+    "index": 417,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_423.mp4",
+    "index": 422,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_425.mp4",
+    "index": 424,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_428.mp4",
+    "index": 427,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_430.mp4",
+    "index": 429,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_434.mp4",
+    "index": 433,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_444.mp4",
+    "index": 443,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_446.mp4",
+    "index": 445,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_448.mp4",
+    "index": 447,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_449.mp4",
+    "index": 448,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_451.mp4",
+    "index": 450,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_460.mp4",
+    "index": 459,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_462.mp4",
+    "index": 461,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_466.mp4",
+    "index": 465,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_476.mp4",
+    "index": 475,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_477.mp4",
+    "index": 476,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_479.mp4",
+    "index": 478,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_481.mp4",
+    "index": 480,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_485.mp4",
+    "index": 484,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_486.mp4",
+    "index": 485,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_501.mp4",
+    "index": 500,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_503.mp4",
+    "index": 502,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_507.mp4",
+    "index": 506,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_508.mp4",
+    "index": 507,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_512.mp4",
+    "index": 511,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_515.mp4",
+    "index": 514,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_516.mp4",
+    "index": 515,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_521.mp4",
+    "index": 520,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_522.mp4",
+    "index": 521,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_533.mp4",
+    "index": 532,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_537.mp4",
+    "index": 536,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_545.mp4",
+    "index": 544,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_550.mp4",
+    "index": 549,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_553.mp4",
+    "index": 552,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_555.mp4",
+    "index": 554,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_558.mp4",
+    "index": 557,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_562.mp4",
+    "index": 561,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_565.mp4",
+    "index": 564,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_566.mp4",
+    "index": 565,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_567.mp4",
+    "index": 566,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_568.mp4",
+    "index": 567,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_572.mp4",
+    "index": 571,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_574.mp4",
+    "index": 573,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_576.mp4",
+    "index": 575,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_592.mp4",
+    "index": 591,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_593.mp4",
+    "index": 592,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_600.mp4",
+    "index": 599,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_611.mp4",
+    "index": 610,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_614.mp4",
+    "index": 613,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_619.mp4",
+    "index": 618,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_632.mp4",
+    "index": 631,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_633.mp4",
+    "index": 632,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_638.mp4",
+    "index": 637,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_640.mp4",
+    "index": 639,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_641.mp4",
+    "index": 640,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_643.mp4",
+    "index": 642,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_647.mp4",
+    "index": 646,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_651.mp4",
+    "index": 650,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_668.mp4",
+    "index": 667,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_678.mp4",
+    "index": 677,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_679.mp4",
+    "index": 678,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_684.mp4",
+    "index": 683,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_686.mp4",
+    "index": 685,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_688.mp4",
+    "index": 687,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_691.mp4",
+    "index": 690,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_699.mp4",
+    "index": 698,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_706.mp4",
+    "index": 705,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_708.mp4",
+    "index": 707,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_714.mp4",
+    "index": 713,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_715.mp4",
+    "index": 714,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_720.mp4",
+    "index": 719,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_721.mp4",
+    "index": 720,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_723.mp4",
+    "index": 722,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_726.mp4",
+    "index": 725,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_728.mp4",
+    "index": 727,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_733.mp4",
+    "index": 732,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_736.mp4",
+    "index": 735,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_737.mp4",
+    "index": 736,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_740.mp4",
+    "index": 739,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_747.mp4",
+    "index": 746,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_749.mp4",
+    "index": 748,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_754.mp4",
+    "index": 753,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_755.mp4",
+    "index": 754,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_757.mp4",
+    "index": 756,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_759.mp4",
+    "index": 758,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_783.mp4",
+    "index": 782,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_785.mp4",
+    "index": 784,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_787.mp4",
+    "index": 786,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_793.mp4",
+    "index": 792,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_795.mp4",
+    "index": 794,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_799.mp4",
+    "index": 798,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_800.mp4",
+    "index": 799,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_826.mp4",
+    "index": 825,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_829.mp4",
+    "index": 828,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_847.mp4",
+    "index": 846,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_848.mp4",
+    "index": 847,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_849.mp4",
+    "index": 848,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_872.avi",
+    "index": 871,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_875.avi",
+    "index": 874,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_877.avi",
+    "index": 876,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_880.avi",
+    "index": 879,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_896.avi",
+    "index": 895,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_902.avi",
+    "index": 901,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_904.avi",
+    "index": 903,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_907.avi",
+    "index": 906,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_911.mp4",
+    "index": 910,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_914.mp4",
+    "index": 913,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_916.mp4",
+    "index": 915,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_918.mp4",
+    "index": 917,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_920.mp4",
+    "index": 919,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_922.mp4",
+    "index": 921,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_923.mp4",
+    "index": 922,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_926.mp4",
+    "index": 925,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_930.mp4",
+    "index": 929,
+    "label": 0
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/NV_940.mp4",
+    "index": 939,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_947.mp4",
+    "index": 946,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_950.mp4",
+    "index": 949,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_951.mp4",
+    "index": 950,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_953.mp4",
+    "index": 952,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_971.mp4",
+    "index": 970,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_972.mp4",
+    "index": 971,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_974.mp4",
+    "index": 973,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/NV_988.mp4",
+    "index": 987,
+    "label": 0
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_3.mp4",
+    "index": 1002,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_4.mp4",
+    "index": 1003,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_8.mp4",
+    "index": 1007,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_9.mp4",
+    "index": 1008,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_21.mp4",
+    "index": 1020,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_23.mp4",
+    "index": 1022,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_35.mp4",
+    "index": 1034,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_36.mp4",
+    "index": 1035,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_39.mp4",
+    "index": 1038,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_42.mp4",
+    "index": 1041,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_43.mp4",
+    "index": 1042,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_45.mp4",
+    "index": 1044,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_49.mp4",
+    "index": 1048,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_50.mp4",
+    "index": 1049,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_52.mp4",
+    "index": 1051,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_53.mp4",
+    "index": 1052,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_54.mp4",
+    "index": 1053,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_55.mp4",
+    "index": 1054,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_57.mp4",
+    "index": 1056,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_64.mp4",
+    "index": 1063,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_66.mp4",
+    "index": 1065,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_68.mp4",
+    "index": 1067,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_69.mp4",
+    "index": 1068,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_71.mp4",
+    "index": 1070,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_74.mp4",
+    "index": 1073,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_76.mp4",
+    "index": 1075,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_77.mp4",
+    "index": 1076,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_89.mp4",
+    "index": 1088,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_93.mp4",
+    "index": 1092,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_95.mp4",
+    "index": 1094,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_96.mp4",
+    "index": 1095,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_97.mp4",
+    "index": 1096,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_98.mp4",
+    "index": 1097,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_99.mp4",
+    "index": 1098,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_106.mp4",
+    "index": 1105,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_108.mp4",
+    "index": 1107,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_109.mp4",
+    "index": 1108,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_110.mp4",
+    "index": 1109,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_128.mp4",
+    "index": 1127,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_129.mp4",
+    "index": 1128,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_137.mp4",
+    "index": 1136,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_142.mp4",
+    "index": 1141,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_143.mp4",
+    "index": 1142,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_155.mp4",
+    "index": 1154,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_156.mp4",
+    "index": 1155,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_157.mp4",
+    "index": 1156,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_159.mp4",
+    "index": 1158,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_167.mp4",
+    "index": 1166,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_168.mp4",
+    "index": 1167,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_171.mp4",
+    "index": 1170,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_172.mp4",
+    "index": 1171,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_175.mp4",
+    "index": 1174,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_177.mp4",
+    "index": 1176,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_180.mp4",
+    "index": 1179,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_182.mp4",
+    "index": 1181,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_193.mp4",
+    "index": 1192,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_194.mp4",
+    "index": 1193,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_195.mp4",
+    "index": 1194,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_196.mp4",
+    "index": 1195,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_201.mp4",
+    "index": 1200,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_202.mp4",
+    "index": 1201,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_203.mp4",
+    "index": 1202,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_204.mp4",
+    "index": 1203,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_206.mp4",
+    "index": 1205,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_210.mp4",
+    "index": 1209,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_213.mp4",
+    "index": 1212,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_222.mp4",
+    "index": 1221,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_224.mp4",
+    "index": 1223,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_229.mp4",
+    "index": 1228,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_253.mp4",
+    "index": 1252,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_258.mp4",
+    "index": 1257,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_265.mp4",
+    "index": 1264,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_270.mp4",
+    "index": 1269,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_276.mp4",
+    "index": 1275,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_285.mp4",
+    "index": 1284,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_287.mp4",
+    "index": 1286,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_295.mp4",
+    "index": 1294,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_299.mp4",
+    "index": 1298,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_300.mp4",
+    "index": 1299,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_304.mp4",
+    "index": 1303,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_310.mp4",
+    "index": 1309,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_319.mp4",
+    "index": 1318,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_321.mp4",
+    "index": 1320,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_323.mp4",
+    "index": 1322,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_327.mp4",
+    "index": 1326,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_330.mp4",
+    "index": 1329,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_335.mp4",
+    "index": 1334,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_336.mp4",
+    "index": 1335,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_351.mp4",
+    "index": 1350,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_374.mp4",
+    "index": 1373,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_383.mp4",
+    "index": 1382,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_384.mp4",
+    "index": 1383,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_387.mp4",
+    "index": 1386,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_388.mp4",
+    "index": 1387,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_392.mp4",
+    "index": 1391,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_393.mp4",
+    "index": 1392,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_397.mp4",
+    "index": 1396,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_399.mp4",
+    "index": 1398,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_411.mp4",
+    "index": 1410,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_412.mp4",
+    "index": 1411,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_419.mp4",
+    "index": 1418,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_420.mp4",
+    "index": 1419,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_433.mp4",
+    "index": 1432,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_436.mp4",
+    "index": 1435,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_437.mp4",
+    "index": 1436,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_453.mp4",
+    "index": 1452,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_459.mp4",
+    "index": 1458,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_474.mp4",
+    "index": 1473,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_476.mp4",
+    "index": 1475,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_477.mp4",
+    "index": 1476,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_479.mp4",
+    "index": 1478,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_481.mp4",
+    "index": 1480,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_483.mp4",
+    "index": 1482,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_484.mp4",
+    "index": 1483,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_486.mp4",
+    "index": 1485,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_492.mp4",
+    "index": 1491,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_509.mp4",
+    "index": 1508,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_511.mp4",
+    "index": 1510,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_512.mp4",
+    "index": 1511,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_514.mp4",
+    "index": 1513,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_515.mp4",
+    "index": 1514,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_520.mp4",
+    "index": 1519,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_521.mp4",
+    "index": 1520,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_523.mp4",
+    "index": 1522,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_525.mp4",
+    "index": 1524,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_527.mp4",
+    "index": 1526,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_528.mp4",
+    "index": 1527,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_529.mp4",
+    "index": 1528,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_541.mp4",
+    "index": 1540,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_542.mp4",
+    "index": 1541,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_546.mp4",
+    "index": 1545,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_548.mp4",
+    "index": 1547,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_551.mp4",
+    "index": 1550,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_555.mp4",
+    "index": 1554,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_556.mp4",
+    "index": 1555,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_557.mp4",
+    "index": 1556,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_564.mp4",
+    "index": 1563,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_566.mp4",
+    "index": 1565,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_568.mp4",
+    "index": 1567,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_572.mp4",
+    "index": 1571,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_574.mp4",
+    "index": 1573,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_576.mp4",
+    "index": 1575,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_580.mp4",
+    "index": 1579,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_581.mp4",
+    "index": 1580,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_583.mp4",
+    "index": 1582,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_586.mp4",
+    "index": 1585,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_592.mp4",
+    "index": 1591,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_593.mp4",
+    "index": 1592,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_594.mp4",
+    "index": 1593,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_596.mp4",
+    "index": 1595,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_601.mp4",
+    "index": 1600,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_603.mp4",
+    "index": 1602,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_605.mp4",
+    "index": 1604,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_607.mp4",
+    "index": 1606,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_611.mp4",
+    "index": 1610,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_613.mp4",
+    "index": 1612,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_614.mp4",
+    "index": 1613,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_616.mp4",
+    "index": 1615,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_619.mp4",
+    "index": 1618,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_621.mp4",
+    "index": 1620,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_622.mp4",
+    "index": 1621,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_623.mp4",
+    "index": 1622,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_627.mp4",
+    "index": 1626,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_630.mp4",
+    "index": 1629,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_648.mp4",
+    "index": 1647,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_654.mp4",
+    "index": 1653,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_656.mp4",
+    "index": 1655,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_658.mp4",
+    "index": 1657,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_659.mp4",
+    "index": 1658,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_661.mp4",
+    "index": 1660,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_664.mp4",
+    "index": 1663,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_665.mp4",
+    "index": 1664,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_669.mp4",
+    "index": 1668,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_676.mp4",
+    "index": 1675,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_677.mp4",
+    "index": 1676,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_681.mp4",
+    "index": 1680,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_685.mp4",
+    "index": 1684,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_686.mp4",
+    "index": 1685,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_687.mp4",
+    "index": 1686,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_688.mp4",
+    "index": 1687,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_694.mp4",
+    "index": 1693,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_695.mp4",
+    "index": 1694,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_697.mp4",
+    "index": 1696,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_701.mp4",
+    "index": 1700,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_707.mp4",
+    "index": 1706,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_708.mp4",
+    "index": 1707,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_709.mp4",
+    "index": 1708,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_722.mp4",
+    "index": 1721,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_731.mp4",
+    "index": 1730,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_734.mp4",
+    "index": 1733,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_735.mp4",
+    "index": 1734,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_737.mp4",
+    "index": 1736,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_740.mp4",
+    "index": 1739,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_767.mp4",
+    "index": 1766,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_768.mp4",
+    "index": 1767,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_769.mp4",
+    "index": 1768,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_771.mp4",
+    "index": 1770,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_772.mp4",
+    "index": 1771,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_777.mp4",
+    "index": 1776,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_795.mp4",
+    "index": 1794,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_805.mp4",
+    "index": 1804,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_806.mp4",
+    "index": 1805,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_807.mp4",
+    "index": 1806,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_808.mp4",
+    "index": 1807,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_837.mp4",
+    "index": 1836,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_840.mp4",
+    "index": 1839,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_841.mp4",
+    "index": 1840,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_846.mp4",
+    "index": 1845,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_847.mp4",
+    "index": 1846,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_849.mp4",
+    "index": 1848,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_850.mp4",
+    "index": 1849,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_861.mp4",
+    "index": 1860,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_883.mp4",
+    "index": 1882,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_887.mp4",
+    "index": 1886,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_892.mp4",
+    "index": 1891,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_895.mp4",
+    "index": 1894,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_896.mp4",
+    "index": 1895,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_901.mp4",
+    "index": 1900,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_902.mp4",
+    "index": 1901,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_905.mp4",
+    "index": 1904,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_951.mp4",
+    "index": 1950,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_955.mp4",
+    "index": 1954,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_960.mp4",
+    "index": 1959,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_962.mp4",
+    "index": 1961,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_963.mp4",
+    "index": 1962,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_966.mp4",
+    "index": 1965,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_968.mp4",
+    "index": 1967,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_972.mp4",
+    "index": 1971,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_975.mp4",
+    "index": 1974,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_980.mp4",
+    "index": 1979,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_983.mp4",
+    "index": 1982,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_985.mp4",
+    "index": 1984,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_986.mp4",
+    "index": 1985,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_988.mp4",
+    "index": 1987,
+    "label": 1
+  },
+  {
+    "split": "val",
+    "clip": "rlvs/V_990.mp4",
+    "index": 1989,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_994.mp4",
+    "index": 1993,
+    "label": 1
+  },
+  {
+    "split": "train",
+    "clip": "rlvs/V_995.mp4",
+    "index": 1994,
+    "label": 1
+  }
+]

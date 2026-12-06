@@ -1,0 +1,10 @@
+{
+  "rlvs_full": {
+    "variant": "refresh_bn",
+    "epoch": 15
+  },
+  "owf": {
+    "variant": "dropout",
+    "epoch": 20
+  }
+}
