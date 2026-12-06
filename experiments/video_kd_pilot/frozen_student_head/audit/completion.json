@@ -1,0 +1,22 @@
+{
+  "complete": true,
+  "audited_source_backbones": 48,
+  "audited_new_heads": 96,
+  "pixel_decisions": 22176,
+  "all_backbone_and_bn_bitwise_unchanged": true,
+  "model_parameters": 19258,
+  "primary_decision_differences": 0,
+  "deployment_decision_differences": 0,
+  "maximum_pixel_vs_saved_deployment_margin_error": 3.552713678800501e-15,
+  "maximum_pixel_vs_saved_primary_probability_error": 1.5384747237279228e-07,
+  "maximum_recomputed_final_projected_gradient": 6.401419831616583e-08,
+  "train_only_standardization_verified": 96,
+  "inner_nll_penalty_selection_verified": 96,
+  "shared_inner_membership_verified": true,
+  "read_heldout_or_external_pixels": false,
+  "canonical_model_sha256": "ad05ed92fc7a348c71139ec19b216304375541440d4f5f1662ec917732ea2287",
+  "audit_script_sha256": "ebd189622d6ac461bd94ab9d1eb130cc4f624885e0ffdf4f8d5691419a600e32",
+  "torch": "2.7.1+cpu",
+  "threads": 4,
+  "seconds": 9.442166228999895
+}
