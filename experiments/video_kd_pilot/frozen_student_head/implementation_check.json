@@ -1,0 +1,13 @@
+{
+  "synthetic_only": true,
+  "project_clips_read": false,
+  "sklearn_coefficient_max_absolute_difference": 3.5882387230956603e-07,
+  "sklearn_objective_absolute_difference": 4.829470157119431e-15,
+  "analytic_gradient_finite_difference_l2_error": 1.5026714724952046e-07,
+  "scaler_folding_max_absolute_difference": 3.552713678800501e-15,
+  "zero_variance_dimension_handled": true,
+  "positive_constraint_bound_test": true,
+  "positive_constraint_projected_gradient": 7.806255641895632e-18,
+  "positive_standardized_lower_bound": 1e-08,
+  "implementation_sha256": "9461cacba11d393e8644bf39cbdb1c2791b2396236e9e0d0ab874efad32fe946"
+}

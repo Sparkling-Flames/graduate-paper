@@ -1,0 +1,50 @@
+{
+  "primary_backbone_condition": "C1",
+  "descriptive_backbone_conditions": [
+    "CE",
+    "scaled_C1",
+    "C01"
+  ],
+  "conditions": [
+    "CE",
+    "C1",
+    "scaled_C1",
+    "C01"
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    20261121,
+    20261122,
+    20261123
+  ],
+  "backbones": 48,
+  "methods": [
+    "original",
+    "linear32",
+    "margin_affine"
+  ],
+  "newly_fitted_heads": 96,
+  "lambda_grid": [
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "selection": "3-fold grouped raw-view inner NLL, all fitting inside outer training clips",
+  "training_views": "raw and horizontal flip, each weighted .5",
+  "label_source": "hard training labels only",
+  "backbone_updated": false,
+  "bn_refreshed": false,
+  "outer_validation_for_selection": false,
+  "no_heldout_or_external_data": true,
+  "threads": 1,
+  "script_sha256": "9461cacba11d393e8644bf39cbdb1c2791b2396236e9e0d0ab874efad32fe946",
+  "source_feature_root": "/workspace/scratch/780f9680c736/head_followup/features",
+  "repo": "/workspace/scratch/780f9680c736/graduate-paper"
+}

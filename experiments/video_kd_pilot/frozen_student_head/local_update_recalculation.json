@@ -1,0 +1,775 @@
+{
+  "repository_commit": "abb152bc963e3c2487293a584447a06039ae9527",
+  "review_scope": "Stored scores/predictions/targets and source/metadata only; no training, no holdout pixels, no new-head holdout evaluation.",
+  "input_sha256": {
+    "experiments/video_kd_pilot/cloud_followup_20261206/training_extension/fixed_student_kd.py": "7d57db52a3504318b9f2c465a82b21294aa34f525c0d3f3e071552f9969584bb",
+    "experiments/video_kd_pilot/grouped_v2/manifest.csv": "30d49ae82d5cadc28f7b7baf6ca32e7a7c08cadfb0dd4e99a6b2ddb9bc734e5b",
+    "experiments/video_kd_pilot/matched_student/teacher_margins.csv.gz": "6b5f913f67028cf2ae10d1b9e38d986d9280507a46f497647758d8a49b3f55b5",
+    "experiments/video_kd_pilot/pretrained_teacher/teacher_logits.csv.gz": "e9bdc27cbc62658b980cde67caa7d0992051b79033b252dd401e08a19cffe2bb",
+    "experiments/video_kd_pilot/teacher_scale_control/analysis/results/predictions_fixed30.csv.gz": "08a31d396c382d0ebd133c7114852e7188eca7457840ae933814a95b46d9f293",
+    "experiments/video_kd_pilot/teacher_scale_review/README.md": "314e8dcb0ecec901e33eace7275d48caa0ac7774c9dabb94c066c473510a1b44",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C01_20261121/config.json": "4130979794d4e473ffb644338b8f84f833d34183ef13d66bf4e95e90e96a6cdc",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C01_20261121/done.json": "35fbda6f9536ecab02efa86e51d8b169fa4e3a264efad9f9aca7f2762e7255ab",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C01_20261121/validation_predictions.csv.gz": "141ec1a38fcde6b37febf629a75962f566f21897d0ed4a6c90f67ca13957923d",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C01_20261122/config.json": "8d2aec65c91591decffffa05f5d21a1e30b6c292a2fad66c0fe8a220db2e8551",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C01_20261122/done.json": "39d123a3b2c6c9121a2def91ae8a48d0009fd99f22db60fe97a3ec5de11b5bdf",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C01_20261122/validation_predictions.csv.gz": "eca290ce348f0ab36737775b94b683da546f2060b6948459dd187de3188fb490",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C01_20261123/config.json": "45d0f2d8ab348cc5bdb03b5b9108ae74497ff743ed74d28b2df29326d7b4e766",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C01_20261123/done.json": "2809fc80a059f22c9f41378380d9404b1d0719a50c6649a24300ca18b74b2a67",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C01_20261123/validation_predictions.csv.gz": "1d9ee03f2d9aa0378ae762390c6cdf1a867048afb02c34353b40788634e81a20",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C1_20261121/config.json": "95e291c263e71bce20b0c0869996964e1b8b5977f3d9b711c55e1fd6a5480747",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C1_20261121/done.json": "1d2d49f57fda21d52be0c7f270dfba5c222e4a1d6fdc0ccc2e7c89b98a2fcd81",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C1_20261121/validation_predictions.csv.gz": "ca3e4084214d2819b1e935a5c89633860c07816e819ef8b7c416122a01aa0551",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C1_20261122/config.json": "fd813a1eb30a49abb4a76ba52327e8df50fcd653e5544c18bfeb9aeae8af70ff",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C1_20261122/done.json": "10a818a46775c3508c14f69b836600fa1889df55961410250b7ca9f43d4bb202",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C1_20261122/validation_predictions.csv.gz": "d2f04b419742b800b5a59570819ad6b0d1dcad19fd7ff7666d5f89c4f814538f",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C1_20261123/config.json": "18dcfc8d0f9fd850ccc5509d81d9acbeffcd571d6517181e393fac0abe823540",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C1_20261123/done.json": "43ac77f98c97391c575b6a9ec909e6a7aa5aba415b1813c784a82d9288c6f1c7",
+    "experiments/video_kd_pilot/teacher_scale_review/full/C1_20261123/validation_predictions.csv.gz": "2c28ea7e155090bcfbf86dd7e315b633f0afc6cbd7f879e9e82e4118e8a3c587",
+    "experiments/video_kd_pilot/teacher_scale_review/full/CE_20261121/config.json": "fd8330b7cb78c96dcfa98be3e34b010a4e26ba4c9fb3f7384be22d7c29f98405",
+    "experiments/video_kd_pilot/teacher_scale_review/full/CE_20261121/done.json": "ffaa3dd1035095d595c5cb146d8aa6036d16550c20f49d4f35142756ad68d72c",
+    "experiments/video_kd_pilot/teacher_scale_review/full/CE_20261121/validation_predictions.csv.gz": "f47e6967f2051fb2a49108043155dfe4449744028576863a5d20dec1ae823906",
+    "experiments/video_kd_pilot/teacher_scale_review/full/CE_20261122/config.json": "4228291974d7c0ca251eef9fbc0d54666683a8f9c6c2985fa1712b0caa87321b",
+    "experiments/video_kd_pilot/teacher_scale_review/full/CE_20261122/done.json": "eb5bab2309c07a0f20088a004966264926b6d5099e459ba2a6b0f328869aaa8f",
+    "experiments/video_kd_pilot/teacher_scale_review/full/CE_20261122/validation_predictions.csv.gz": "77f3ac6df3754d19692149bfb8da45a279258115b7300c6554ce403edc09c2ff",
+    "experiments/video_kd_pilot/teacher_scale_review/full/CE_20261123/config.json": "c34f08df5ce8b9242a8bd828a34d95281e35c7e35ce6b0db123bf44b1d01fa35",
+    "experiments/video_kd_pilot/teacher_scale_review/full/CE_20261123/done.json": "18c524287be6441643d468fe53d93490d0e035797802843c97edca8c8e65b5f0",
+    "experiments/video_kd_pilot/teacher_scale_review/full/CE_20261123/validation_predictions.csv.gz": "0dbfd7e3dba68afe09ddebe4d08281dc1011066f2f532c042c29b7ee63cf6cf3",
+    "experiments/video_kd_pilot/teacher_scale_review/full/scaled_C1_20261121/config.json": "7b1867bcac94c0c2896c4a97cac97051ce27d6bcb7f25884133a3e96ac4ff26f",
+    "experiments/video_kd_pilot/teacher_scale_review/full/scaled_C1_20261121/done.json": "b3827c5e2a33aeef70e7f68d71fb4a9b013973e0a0bd857f0d0128beef020497",
+    "experiments/video_kd_pilot/teacher_scale_review/full/scaled_C1_20261121/validation_predictions.csv.gz": "619ef57865c72cadb905cdeb8a90a38de7825bc4139a1c8097155527788205fe",
+    "experiments/video_kd_pilot/teacher_scale_review/full/scaled_C1_20261122/config.json": "e5c656def4f15cb47be0cbc83a7c870edfda642e231ef55430d7869a5a3a5dca",
+    "experiments/video_kd_pilot/teacher_scale_review/full/scaled_C1_20261122/done.json": "700c9dd106918546ad8c4b9de9d75664578a3b86356b34e44b41df3d3ddc2a95",
+    "experiments/video_kd_pilot/teacher_scale_review/full/scaled_C1_20261122/validation_predictions.csv.gz": "c90506cfe16600e1a6881ba039569cd92c87f375565ccffd62ab72219dca61c0",
+    "experiments/video_kd_pilot/teacher_scale_review/full/scaled_C1_20261123/config.json": "427fd4dd2040e1b4c5ebc5dcdeafdac6051a22974ec1a16a991bc90c44f658a4",
+    "experiments/video_kd_pilot/teacher_scale_review/full/scaled_C1_20261123/done.json": "bbe319a545d169e0bbeb860116a86bd97db901337b53df654cf4216d997ea462",
+    "experiments/video_kd_pilot/teacher_scale_review/full/scaled_C1_20261123/validation_predictions.csv.gz": "a2a67bcbd159f5e3abddc4ddd06ad053b0eac55beb14cf94bc35ce6af43b6e14",
+    "experiments/video_kd_pilot/teacher_scale_review/full/targets.npz": "544974924761327ba666a03945141aa00759b8a2b4a99eb4d27220d1ef4eabc9",
+    "experiments/video_kd_pilot/teacher_scale_review/full_internal_events.csv": "4655c98959ac87733274d1098a9f02452fa5d91210a6a7eb9af86bff5cd21079",
+    "experiments/video_kd_pilot/teacher_scale_review/full_internal_intervals.csv": "2ea3f4b210ae0ca82667c705043d0e25c7f06ee3a5ce50a8c6baf8a7e3755244",
+    "experiments/video_kd_pilot/teacher_scale_review/full_internal_predictions.csv.gz": "632a86f3215bf28addbe7a887ffdbb98d59bc6f9bdfc9e08056817e83de81cea",
+    "experiments/video_kd_pilot/teacher_scale_review/full_internal_scores.csv": "1cb38250e4476d01e23f59733a5e941d0fcff82a29e67a9a37ec62334d0d5e3b",
+    "experiments/video_kd_pilot/teacher_scale_review/full_train.py": "0dfe0fe60bf80ca011a26d4253f89753a56b4ccd79687997058a80a0cf3e210e",
+    "experiments/video_kd_pilot/teacher_scale_review/nonviolent_content.csv": "e22ff161abbbfd9393b24137044e86ec236bfa8aecf9fd988feb6a8221220a2c",
+    "experiments/video_kd_pilot/teacher_scale_review/replay.py": "778f11f5825360aec2761d9583bef6f667f5f25546281635bd2f50eab681ae93",
+    "experiments/video_kd_pilot/teacher_scale_review/review_cases.py": "3ed5b35f02a5115293bf98300d767ac1585dac3e0b80e0a1aa9ad29581c309fc",
+    "experiments/video_kd_pilot/teacher_scale_review/visual_notes.csv": "1afdfb89e540825ba43c810bbadecbc9cdf51011c81ac400cf8b6692113162e9",
+    "experiments/video_kd_pilot/train.py": "ad05ed92fc7a348c71139ec19b216304375541440d4f5f1662ec917732ea2287"
+  },
+  "membership": {
+    "development_clips": 924,
+    "development_groups": 80,
+    "internal_holdout_clips": 209,
+    "internal_holdout_groups": 19,
+    "internal_holdout_nonviolent": 70,
+    "internal_holdout_violent": 139,
+    "clip_disjoint": true,
+    "material_group_disjoint": true,
+    "holdout_previously_used": true,
+    "decisions_per_condition": 627
+  },
+  "recomputed_scores_by_seed": [
+    {
+      "condition": "C01",
+      "fold": -1,
+      "seed": 20261121,
+      "f1": 84.85507246376811,
+      "auc": 0.9332990750256938,
+      "nll": 0.3051235955109384,
+      "fp": 15,
+      "fn": 13,
+      "high_errors": 3
+    },
+    {
+      "condition": "C01",
+      "fold": -1,
+      "seed": 20261122,
+      "f1": 76.99004019765982,
+      "auc": 0.8886947584789312,
+      "nll": 0.4161609354479587,
+      "fp": 21,
+      "fn": 22,
+      "high_errors": 4
+    },
+    {
+      "condition": "C01",
+      "fold": -1,
+      "seed": 20261123,
+      "f1": 78.03237334454488,
+      "auc": 0.877492291880781,
+      "nll": 0.4095250211461138,
+      "fp": 23,
+      "fn": 17,
+      "high_errors": 2
+    },
+    {
+      "condition": "C1",
+      "fold": -1,
+      "seed": 20261121,
+      "f1": 86.03802672147995,
+      "auc": 0.9263103802672148,
+      "nll": 0.3612134028207493,
+      "fp": 13,
+      "fn": 13,
+      "high_errors": 8
+    },
+    {
+      "condition": "C1",
+      "fold": -1,
+      "seed": 20261122,
+      "f1": 77.75243309002433,
+      "auc": 0.8932168550873587,
+      "nll": 0.4381467461148743,
+      "fp": 19,
+      "fn": 23,
+      "high_errors": 7
+    },
+    {
+      "condition": "C1",
+      "fold": -1,
+      "seed": 20261123,
+      "f1": 84.1355843475985,
+      "auc": 0.9097636176772868,
+      "nll": 0.37657199550416187,
+      "fp": 17,
+      "fn": 12,
+      "high_errors": 5
+    },
+    {
+      "condition": "CE",
+      "fold": -1,
+      "seed": 20261121,
+      "f1": 87.28710462287104,
+      "auc": 0.9276464542651592,
+      "nll": 0.32353604034665695,
+      "fp": 10,
+      "fn": 14,
+      "high_errors": 5
+    },
+    {
+      "condition": "CE",
+      "fold": -1,
+      "seed": 20261122,
+      "f1": 75.94094094094093,
+      "auc": 0.876464542651593,
+      "nll": 0.43480285266833535,
+      "fp": 19,
+      "fn": 27,
+      "high_errors": 3
+    },
+    {
+      "condition": "CE",
+      "fold": -1,
+      "seed": 20261123,
+      "f1": 82.56153525239883,
+      "auc": 0.8988694758478931,
+      "nll": 0.37932528569985885,
+      "fp": 18,
+      "fn": 14,
+      "high_errors": 4
+    },
+    {
+      "condition": "posthoc_C1",
+      "fold": -1,
+      "seed": 20261121,
+      "f1": 86.03802672147995,
+      "auc": 0.9263103802672148,
+      "nll": 0.324979130578925,
+      "fp": 13,
+      "fn": 13,
+      "high_errors": 1
+    },
+    {
+      "condition": "posthoc_C1",
+      "fold": -1,
+      "seed": 20261122,
+      "f1": 77.75243309002433,
+      "auc": 0.8932168550873587,
+      "nll": 0.3832410720520073,
+      "fp": 19,
+      "fn": 23,
+      "high_errors": 1
+    },
+    {
+      "condition": "posthoc_C1",
+      "fold": -1,
+      "seed": 20261123,
+      "f1": 84.1355843475985,
+      "auc": 0.9097636176772868,
+      "nll": 0.35203234483976314,
+      "fp": 17,
+      "fn": 12,
+      "high_errors": 2
+    },
+    {
+      "condition": "scaled_C1",
+      "fold": -1,
+      "seed": 20261121,
+      "f1": 82.21551790825404,
+      "auc": 0.9103802672147996,
+      "nll": 0.36715909380172307,
+      "fp": 17,
+      "fn": 16,
+      "high_errors": 4
+    },
+    {
+      "condition": "scaled_C1",
+      "fold": -1,
+      "seed": 20261122,
+      "f1": 79.44616977225674,
+      "auc": 0.8820143884892087,
+      "nll": 0.41453829222771654,
+      "fp": 20,
+      "fn": 18,
+      "high_errors": 3
+    },
+    {
+      "condition": "scaled_C1",
+      "fold": -1,
+      "seed": 20261123,
+      "f1": 78.32007872968587,
+      "auc": 0.8866392600205549,
+      "nll": 0.4004390006886924,
+      "fp": 24,
+      "fn": 15,
+      "high_errors": 4
+    }
+  ],
+  "recomputed_condition_summary": [
+    {
+      "condition": "C01",
+      "f1_mean_pp": 79.95916200199093,
+      "auc_mean": 0.899828708461802,
+      "nll_mean": 0.37693651736833694,
+      "fp_total": 59,
+      "fn_total": 52,
+      "high_errors_total": 9
+    },
+    {
+      "condition": "C1",
+      "f1_mean_pp": 82.64201471970092,
+      "auc_mean": 0.9097636176772866,
+      "nll_mean": 0.3919773814799285,
+      "fp_total": 49,
+      "fn_total": 48,
+      "high_errors_total": 20
+    },
+    {
+      "condition": "CE",
+      "f1_mean_pp": 81.92986027207026,
+      "auc_mean": 0.9009934909215485,
+      "nll_mean": 0.3792213929049504,
+      "fp_total": 47,
+      "fn_total": 55,
+      "high_errors_total": 12
+    },
+    {
+      "condition": "posthoc_C1",
+      "f1_mean_pp": 82.64201471970092,
+      "auc_mean": 0.9097636176772866,
+      "nll_mean": 0.3534175158235651,
+      "fp_total": 49,
+      "fn_total": 48,
+      "high_errors_total": 4
+    },
+    {
+      "condition": "scaled_C1",
+      "f1_mean_pp": 79.99392213673222,
+      "auc_mean": 0.8930113052415211,
+      "nll_mean": 0.39404546223937736,
+      "fp_total": 61,
+      "fn_total": 49,
+      "high_errors_total": 11
+    }
+  ],
+  "recomputed_events": [
+    {
+      "condition": "scaled_C1",
+      "reference": "C1",
+      "label": 0,
+      "decisions": 210,
+      "corrected": 2,
+      "introduced": 14
+    },
+    {
+      "condition": "scaled_C1",
+      "reference": "C1",
+      "label": 1,
+      "decisions": 417,
+      "corrected": 16,
+      "introduced": 17
+    },
+    {
+      "condition": "C01",
+      "reference": "scaled_C1",
+      "label": 0,
+      "decisions": 210,
+      "corrected": 12,
+      "introduced": 10
+    },
+    {
+      "condition": "C01",
+      "reference": "scaled_C1",
+      "label": 1,
+      "decisions": 417,
+      "corrected": 17,
+      "introduced": 20
+    },
+    {
+      "condition": "scaled_C1",
+      "reference": "CE",
+      "label": 0,
+      "decisions": 210,
+      "corrected": 8,
+      "introduced": 22
+    },
+    {
+      "condition": "scaled_C1",
+      "reference": "CE",
+      "label": 1,
+      "decisions": 417,
+      "corrected": 30,
+      "introduced": 24
+    },
+    {
+      "condition": "C1",
+      "reference": "CE",
+      "label": 0,
+      "decisions": 210,
+      "corrected": 12,
+      "introduced": 14
+    },
+    {
+      "condition": "C1",
+      "reference": "CE",
+      "label": 1,
+      "decisions": 417,
+      "corrected": 25,
+      "introduced": 18
+    },
+    {
+      "condition": "posthoc_C1",
+      "reference": "C1",
+      "label": 0,
+      "decisions": 210,
+      "corrected": 0,
+      "introduced": 0
+    },
+    {
+      "condition": "posthoc_C1",
+      "reference": "C1",
+      "label": 1,
+      "decisions": 417,
+      "corrected": 0,
+      "introduced": 0
+    }
+  ],
+  "recomputed_intervals": [
+    {
+      "condition": "scaled_C1",
+      "reference": "C1",
+      "metric": "f1_pp",
+      "lo": -6.182898780980497,
+      "hi": 0.5979813488943078,
+      "valid": 2000
+    },
+    {
+      "condition": "scaled_C1",
+      "reference": "C1",
+      "metric": "nll",
+      "lo": -0.04683057447793029,
+      "hi": 0.0507184894248397,
+      "valid": 2000
+    },
+    {
+      "condition": "C01",
+      "reference": "scaled_C1",
+      "metric": "f1_pp",
+      "lo": -2.922237551977064,
+      "hi": 2.819313757558017,
+      "valid": 2000
+    },
+    {
+      "condition": "C01",
+      "reference": "scaled_C1",
+      "metric": "nll",
+      "lo": -0.06279741814502414,
+      "hi": 0.026261093902044116,
+      "valid": 2000
+    },
+    {
+      "condition": "scaled_C1",
+      "reference": "CE",
+      "metric": "f1_pp",
+      "lo": -6.583020162376811,
+      "hi": 2.716254778085075,
+      "valid": 2000
+    },
+    {
+      "condition": "scaled_C1",
+      "reference": "CE",
+      "metric": "nll",
+      "lo": -0.03941616927361261,
+      "hi": 0.07432847639712549,
+      "valid": 2000
+    },
+    {
+      "condition": "C1",
+      "reference": "CE",
+      "metric": "f1_pp",
+      "lo": -2.903431118672324,
+      "hi": 4.556996298754175,
+      "valid": 2000
+    },
+    {
+      "condition": "C1",
+      "reference": "CE",
+      "metric": "nll",
+      "lo": -0.03657817962203229,
+      "hi": 0.06744407832856175,
+      "valid": 2000
+    },
+    {
+      "condition": "posthoc_C1",
+      "reference": "C1",
+      "metric": "f1_pp",
+      "lo": 0.0,
+      "hi": 0.0,
+      "valid": 2000
+    },
+    {
+      "condition": "posthoc_C1",
+      "reference": "C1",
+      "metric": "nll",
+      "lo": -0.09484280783292265,
+      "hi": 0.0030807657665999945,
+      "valid": 2000
+    }
+  ],
+  "per_seed_scaled_vs_C1_f1": [
+    {
+      "seed": 20261121,
+      "scaled_minus_C1_f1_pp": -3.822508813225909
+    },
+    {
+      "seed": 20261122,
+      "scaled_minus_C1_f1_pp": 1.6937366822324122
+    },
+    {
+      "seed": 20261123,
+      "scaled_minus_C1_f1_pp": -5.8155056179126206
+    }
+  ],
+  "key_differences": {
+    "scaled_minus_C1_mean_f1_pp": -2.648092582968701,
+    "posthoc_minus_C1_mean_nll": -0.03855986565636338,
+    "C01_minus_scaled_mean_f1_pp": -0.03476013474129047
+  },
+  "stored_table_agreement": {
+    "max_metric_absolute_errors": {
+      "f1": 2.842170943040401e-14,
+      "auc": 0.0,
+      "nll": 1.6653345369377348e-16,
+      "fp": 0.0,
+      "fn": 0.0,
+      "high_errors": 0.0
+    },
+    "max_interval_absolute_error": 1.942890293094024e-16,
+    "all_events_exact": true
+  },
+  "uncertainty": {
+    "method": "paired material-group percentile bootstrap; every draw applied to all conditions and seeds; average three per-model metrics",
+    "rng": "numpy.default_rng(112)",
+    "requested_resamples": 2000,
+    "valid_resamples": 2000,
+    "interval_quantiles": [
+      0.025,
+      0.975
+    ],
+    "conditions_fixed": [
+      "trained_models",
+      "scale",
+      "seeds",
+      "labels",
+      "material_group_definitions"
+    ],
+    "does_not_measure": "retraining randomness, alternative split design, or an independent final test"
+  },
+  "scale": {
+    "value": 0.61115075796017,
+    "formula": "mean_abs(C01 targets on all development raw+flip views) / mean_abs(C1 targets on same views)",
+    "train_clips": 924,
+    "train_views": 1848,
+    "target_clip_order_matches_development_manifest": true,
+    "mean_abs_C1": 8.621638090666355,
+    "mean_abs_C01": 5.269120653969016,
+    "scaled_target_max_abs_error": 0.0,
+    "teacher_target_changed_binary_decisions": 0,
+    "inference_only_margin_max_abs_error": 1.7763568394002505e-15,
+    "inference_only_changed_student_decisions": 0
+  },
+  "archived_training_scope": [
+    {
+      "condition": "CE",
+      "seed": 20261121,
+      "train_clips": 924,
+      "logging_clips": 924,
+      "logging_is_training": true,
+      "selected_epoch": 30,
+      "initial_state_sha256": "9aa90af0059ec27837eff41cf7e13464f8f088599eb4ec18665a8c8e0010ac1c",
+      "batch_stream_sha256": "a453eaf04237b0c9e5a061877b25c83380d676d72f19169f9ae627c587a3c24e",
+      "train_x_sha256": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+      "train_y_sha256": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+    },
+    {
+      "condition": "CE",
+      "seed": 20261122,
+      "train_clips": 924,
+      "logging_clips": 924,
+      "logging_is_training": true,
+      "selected_epoch": 30,
+      "initial_state_sha256": "5f561acbfa89b64fc056c71bf2d83a88b2bcf13854a7531bbd625b487782df4e",
+      "batch_stream_sha256": "acbcdd8064407cb47288493705fb283bece3ec34064d2663b4aaba46834b9ade",
+      "train_x_sha256": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+      "train_y_sha256": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+    },
+    {
+      "condition": "CE",
+      "seed": 20261123,
+      "train_clips": 924,
+      "logging_clips": 924,
+      "logging_is_training": true,
+      "selected_epoch": 30,
+      "initial_state_sha256": "5b56c6082ae26dc46b410f3a9283eff911c1fc9f9f1cb225ccc4fbfd17d29e6b",
+      "batch_stream_sha256": "685746bb41cc9fa69ed1eaf63379d7bdea1fb5ed3b4a0fbad2731db23a555bcf",
+      "train_x_sha256": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+      "train_y_sha256": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+    },
+    {
+      "condition": "C1",
+      "seed": 20261121,
+      "train_clips": 924,
+      "logging_clips": 924,
+      "logging_is_training": true,
+      "selected_epoch": 30,
+      "initial_state_sha256": "9aa90af0059ec27837eff41cf7e13464f8f088599eb4ec18665a8c8e0010ac1c",
+      "batch_stream_sha256": "a453eaf04237b0c9e5a061877b25c83380d676d72f19169f9ae627c587a3c24e",
+      "train_x_sha256": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+      "train_y_sha256": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+    },
+    {
+      "condition": "C1",
+      "seed": 20261122,
+      "train_clips": 924,
+      "logging_clips": 924,
+      "logging_is_training": true,
+      "selected_epoch": 30,
+      "initial_state_sha256": "5f561acbfa89b64fc056c71bf2d83a88b2bcf13854a7531bbd625b487782df4e",
+      "batch_stream_sha256": "acbcdd8064407cb47288493705fb283bece3ec34064d2663b4aaba46834b9ade",
+      "train_x_sha256": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+      "train_y_sha256": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+    },
+    {
+      "condition": "C1",
+      "seed": 20261123,
+      "train_clips": 924,
+      "logging_clips": 924,
+      "logging_is_training": true,
+      "selected_epoch": 30,
+      "initial_state_sha256": "5b56c6082ae26dc46b410f3a9283eff911c1fc9f9f1cb225ccc4fbfd17d29e6b",
+      "batch_stream_sha256": "685746bb41cc9fa69ed1eaf63379d7bdea1fb5ed3b4a0fbad2731db23a555bcf",
+      "train_x_sha256": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+      "train_y_sha256": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+    },
+    {
+      "condition": "scaled_C1",
+      "seed": 20261121,
+      "train_clips": 924,
+      "logging_clips": 924,
+      "logging_is_training": true,
+      "selected_epoch": 30,
+      "initial_state_sha256": "9aa90af0059ec27837eff41cf7e13464f8f088599eb4ec18665a8c8e0010ac1c",
+      "batch_stream_sha256": "a453eaf04237b0c9e5a061877b25c83380d676d72f19169f9ae627c587a3c24e",
+      "train_x_sha256": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+      "train_y_sha256": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+    },
+    {
+      "condition": "scaled_C1",
+      "seed": 20261122,
+      "train_clips": 924,
+      "logging_clips": 924,
+      "logging_is_training": true,
+      "selected_epoch": 30,
+      "initial_state_sha256": "5f561acbfa89b64fc056c71bf2d83a88b2bcf13854a7531bbd625b487782df4e",
+      "batch_stream_sha256": "acbcdd8064407cb47288493705fb283bece3ec34064d2663b4aaba46834b9ade",
+      "train_x_sha256": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+      "train_y_sha256": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+    },
+    {
+      "condition": "scaled_C1",
+      "seed": 20261123,
+      "train_clips": 924,
+      "logging_clips": 924,
+      "logging_is_training": true,
+      "selected_epoch": 30,
+      "initial_state_sha256": "5b56c6082ae26dc46b410f3a9283eff911c1fc9f9f1cb225ccc4fbfd17d29e6b",
+      "batch_stream_sha256": "685746bb41cc9fa69ed1eaf63379d7bdea1fb5ed3b4a0fbad2731db23a555bcf",
+      "train_x_sha256": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+      "train_y_sha256": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+    },
+    {
+      "condition": "C01",
+      "seed": 20261121,
+      "train_clips": 924,
+      "logging_clips": 924,
+      "logging_is_training": true,
+      "selected_epoch": 30,
+      "initial_state_sha256": "9aa90af0059ec27837eff41cf7e13464f8f088599eb4ec18665a8c8e0010ac1c",
+      "batch_stream_sha256": "a453eaf04237b0c9e5a061877b25c83380d676d72f19169f9ae627c587a3c24e",
+      "train_x_sha256": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+      "train_y_sha256": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+    },
+    {
+      "condition": "C01",
+      "seed": 20261122,
+      "train_clips": 924,
+      "logging_clips": 924,
+      "logging_is_training": true,
+      "selected_epoch": 30,
+      "initial_state_sha256": "5f561acbfa89b64fc056c71bf2d83a88b2bcf13854a7531bbd625b487782df4e",
+      "batch_stream_sha256": "acbcdd8064407cb47288493705fb283bece3ec34064d2663b4aaba46834b9ade",
+      "train_x_sha256": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+      "train_y_sha256": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+    },
+    {
+      "condition": "C01",
+      "seed": 20261123,
+      "train_clips": 924,
+      "logging_clips": 924,
+      "logging_is_training": true,
+      "selected_epoch": 30,
+      "initial_state_sha256": "5b56c6082ae26dc46b410f3a9283eff911c1fc9f9f1cb225ccc4fbfd17d29e6b",
+      "batch_stream_sha256": "685746bb41cc9fa69ed1eaf63379d7bdea1fb5ed3b4a0fbad2731db23a555bcf",
+      "train_x_sha256": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+      "train_y_sha256": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+    }
+  ],
+  "persistent_nonviolent_review": {
+    "development_nonviolent_clips": 340,
+    "persistent_clips": 49,
+    "persistent_groups": 16,
+    "original_teacher_correct": 31,
+    "matched_teacher_correct": 25,
+    "both_teacher_correct": 19,
+    "original_only_correct": 12,
+    "matched_only_correct": 6,
+    "neither_correct": 12,
+    "both_correct_groups": 10,
+    "both_correct_clips": [
+      "rlvs/NV_538.mp4",
+      "rlvs/NV_539.mp4",
+      "rlvs/NV_469.mp4",
+      "rlvs/NV_474.mp4",
+      "rlvs/NV_502.mp4",
+      "rlvs/NV_552.mp4",
+      "rlvs/NV_557.mp4",
+      "rlvs/NV_597.mp4",
+      "rlvs/NV_652.mp4",
+      "rlvs/NV_730.mp4",
+      "rlvs/NV_731.mp4",
+      "rlvs/NV_732.mp4",
+      "rlvs/NV_733.mp4",
+      "rlvs/NV_734.mp4",
+      "rlvs/NV_735.mp4",
+      "rlvs/NV_736.mp4",
+      "rlvs/NV_842.mp4",
+      "rlvs/NV_846.mp4",
+      "rlvs/NV_928.mp4"
+    ],
+    "original_video_frame_checks": 8,
+    "category_summary": [
+      {
+        "category": "人物及生活场景",
+        "clips": 12,
+        "groups": 7,
+        "original_teacher_correct": 9,
+        "matched_teacher_correct": 4,
+        "both_teacher_correct": 3
+      },
+      {
+        "category": "体育及运动",
+        "clips": 28,
+        "groups": 10,
+        "original_teacher_correct": 14,
+        "matched_teacher_correct": 13,
+        "both_teacher_correct": 8
+      },
+      {
+        "category": "音乐演奏",
+        "clips": 9,
+        "groups": 3,
+        "original_teacher_correct": 8,
+        "matched_teacher_correct": 8,
+        "both_teacher_correct": 8
+      }
+    ],
+    "violin_clip_ids": [
+      730,
+      731,
+      732,
+      733,
+      734,
+      735,
+      736
+    ],
+    "violin_group": 30,
+    "violin_fold": 2,
+    "group30_all_students_correct_clips": [
+      "rlvs/NV_721.mp4",
+      "rlvs/NV_722.mp4",
+      "rlvs/NV_723.mp4",
+      "rlvs/NV_724.mp4",
+      "rlvs/NV_725.mp4",
+      "rlvs/NV_726.mp4",
+      "rlvs/NV_727.mp4",
+      "rlvs/NV_728.mp4",
+      "rlvs/NV_729.mp4",
+      "rlvs/NV_740.mp4"
+    ],
+    "group30_total_nonviolent_clips": 20,
+    "scaled_only_persistent_clips": 72,
+    "scaled_only_persistent_groups": 17,
+    "group30_all_students_wrong_clips": [
+      "rlvs/NV_730.mp4",
+      "rlvs/NV_731.mp4",
+      "rlvs/NV_732.mp4",
+      "rlvs/NV_733.mp4",
+      "rlvs/NV_734.mp4",
+      "rlvs/NV_735.mp4",
+      "rlvs/NV_736.mp4",
+      "rlvs/NV_739.mp4"
+    ],
+    "group30_mixed_clips": [
+      "rlvs/NV_737.mp4",
+      "rlvs/NV_738.mp4"
+    ]
+  },
+  "interpretation_limits": [
+    "FP/FN and high-confidence errors count clip-seed decisions, not distinct videos; macro-F1, AUC, NLL average individual models.",
+    "The 19-clip subset is correct under BOTH teachers. Matched-view teacher alone is correct for 25 of 49 clips.",
+    "Visual categories are local reviewer annotations. This audit verifies joins/counts, not the visual content itself.",
+    "Persistent-error subset was selected from these development predictions and is descriptive; it does not estimate category-level population error.",
+    "Stored full/ validation predictions and val_* metrics use training clips as logging data; they are not holdout validation results.",
+    "Single selection_epochs=[30] makes the generic best-checkpoint selection rule a fixed endpoint.",
+    "The same previously used holdout under two training coverages is not two independent tests; intervals include zero for full-training F1 and posthoc NLL differences."
+  ],
+  "archived_source_identity_matches_after_line_ending_normalization": true,
+  "training_extension_line_endings": {
+    "current_lf_sha256": "7d57db52a3504318b9f2c465a82b21294aa34f525c0d3f3e071552f9969584bb",
+    "archived_crlf_sha256": "e85326e6e66788888da90ab2139daf1ca8beb14d25387f72e9f9751c2b7b2c2f",
+    "byte_equal": false,
+    "content_equal_after_line_ending_normalization": true
+  },
+  "training_log_labels_groups_indices_match_manifest": true,
+  "visual_annotation_join_matches": true
+}

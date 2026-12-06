@@ -1,0 +1,57 @@
+{
+  "complete": true,
+  "primary_source": "C1",
+  "descriptive_sources": [
+    "CE",
+    "scaled_C1",
+    "C01"
+  ],
+  "backbone_models": 48,
+  "new_heads": 96,
+  "methods": [
+    "original",
+    "margin_affine",
+    "linear32"
+  ],
+  "seeds": [
+    20261121,
+    20261122,
+    20261123
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "unique_development_clips": 924,
+  "material_groups": 80,
+  "judgments_per_source_head": 2772,
+  "original_head_argmax_differences": 0,
+  "affine_within_fold_auc_differences": 0,
+  "main_score": "linear32=native_float32_head; margin_affine=strict_float64_positive_affine; original=archived_original",
+  "metric_helper": "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/teacher_scale_control/analysis/aggregate.py",
+  "metric_helper_sha256": "4d02f6358136ac769414647a9d1f3288912526e965814d991053bd7224f2a2f4",
+  "script_sha256": "187c476fc11e220c9455958070b72114fcb2690cfe4ceb61051aa3714694afed",
+  "original_focus_clips": 49,
+  "original_teacher_correct": 31,
+  "matched_teacher_correct": 25,
+  "both_teachers_correct": 19,
+  "manual_violin_clips": [
+    "rlvs/NV_730.mp4",
+    "rlvs/NV_731.mp4",
+    "rlvs/NV_732.mp4",
+    "rlvs/NV_733.mp4",
+    "rlvs/NV_734.mp4",
+    "rlvs/NV_735.mp4",
+    "rlvs/NV_736.mp4"
+  ],
+  "subsets_used_for_selection": false,
+  "heldout_or_external_read": false,
+  "bootstrap_requested": 2000,
+  "bootstrap_valid": 1995,
+  "bootstrap_seed": 1121206,
+  "bootstrap_scope": "within original fold, material groups; identical multiplicities for every seed and head; fixed trained/fitted models and selected regularization",
+  "inference_scope": "development diagnostic only; no retraining or seed-population uncertainty; selected error subsets descriptive",
+  "threshold_reproducibility_scope": "Fits no classifier and uses no true labels; only asks whether new decisions are monotone in old scores"
+}
