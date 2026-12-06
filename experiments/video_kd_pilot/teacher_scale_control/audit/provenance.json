@@ -1,0 +1,38 @@
+{
+  "expected_models": 48,
+  "models_checked": 48,
+  "complete": true,
+  "clip_model_comparisons": 11088,
+  "parameters": 19258,
+  "all_strict_canonical_loads": true,
+  "projection_used": false,
+  "BN_recalibration_performed": false,
+  "inputs_match_training": true,
+  "membership_matches_frozen_manifest": true,
+  "batch_flip_streams_regenerated": true,
+  "max_absolute_probability_difference": 1.1102230246251565e-16,
+  "argmax_differences": 0,
+  "all_equal_within_1e_6": true,
+  "old_prefix_comparisons": 12,
+  "expected_old_prefix_comparisons": 12,
+  "old_prefix_interpretation": "Observe actual raw state and prediction differences; identical prefix is not assumed or enforced",
+  "scope": "Each model's raw validation clips from the frozen 924-clip development set; no heldout or external inference",
+  "execution": {
+    "torch": "2.7.1+cpu",
+    "device": "cpu",
+    "precision": "float32 forward, float64 final softmax",
+    "threads": 2
+  },
+  "unchanged_checkpoints_predictions_and_model_source": true,
+  "pixels_sha256": "24db102b8d8e5c3aeca41387e57ed1c7fc41241736ce9ac033745cd73994a96b",
+  "manifest_sha256": "30d49ae82d5cadc28f7b7baf6ca32e7a7c08cadfb0dd4e99a6b2ddb9bc734e5b",
+  "canonical_model_sha256": "ad05ed92fc7a348c71139ec19b216304375541440d4f5f1662ec917732ea2287",
+  "unchanged_training_extension_sha256": "7d57db52a3504318b9f2c465a82b21294aa34f525c0d3f3e071552f9969584bb",
+  "teacher_source_sha256": {
+    "C1": "e9bdc27cbc62658b980cde67caa7d0992051b79033b252dd401e08a19cffe2bb",
+    "scaled_C1": "c10d0eb11eb6038eeaae07765c426155f6f75867ee4b761569018da932e61760",
+    "C01": "e1a765b873ab50c031a331ea3da5136d619894b50798e18448b936f0685d4af7"
+  },
+  "script_sha256": "e6d201d47ee07671e7cb47439a5035ca05b03c590b6c4e1289227a5b2bc14c7a",
+  "tolerance_note": "1e-6 probability tolerance is an engineering check, not statistical equivalence"
+}

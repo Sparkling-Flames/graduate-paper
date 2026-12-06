@@ -1,0 +1,55 @@
+{
+  "purpose": "Single same-host evaluation-cadence audit; excluded from the 48-model primary matrix",
+  "baseline_run": "/workspace/scratch/780f9680c736/scale_followup/fits/fold0_C1_seed20261121",
+  "probe_run": "/workspace/scratch/780f9680c736/scale_followup/prefix_cadence_probe/fold0_C1_seed20261121_evaluate_5_10_15_20_30",
+  "command": [
+    "/workspace/scratch/780f9680c736/kd_runtime/bin/python",
+    "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/cloud_followup_20261206/training_extension/fixed_student_kd.py",
+    "--repo",
+    "/workspace/scratch/780f9680c736/graduate-paper",
+    "--pixels",
+    "/workspace/scratch/780f9680c736/scale_followup/data/rlvs_development_rgb.npy",
+    "--output",
+    "/workspace/scratch/780f9680c736/scale_followup/prefix_cadence_probe/fold0_C1_seed20261121_evaluate_5_10_15_20_30",
+    "--fold",
+    "0",
+    "--seed",
+    "20261121",
+    "--device",
+    "cpu",
+    "--threads",
+    "4",
+    "--epochs",
+    "30",
+    "--selection-epochs",
+    "5",
+    "10",
+    "15",
+    "20",
+    "30",
+    "--temperature",
+    "2",
+    "--lambda-kd",
+    ".5",
+    "--teacher-logits",
+    "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/pretrained_teacher/teacher_logits.csv.gz"
+  ],
+  "changed_fit_fields": [
+    "selection_epochs"
+  ],
+  "original_selection_epochs": [
+    30
+  ],
+  "probe_selection_epochs": [
+    5,
+    10,
+    15,
+    20,
+    30
+  ],
+  "trainer_sha256": "7d57db52a3504318b9f2c465a82b21294aa34f525c0d3f3e071552f9969584bb",
+  "source_unmodified": true,
+  "baseline_config_sha256": "4ca4fcc99e6b89ba7190484cde9ca2ccad84cdc97a958c6844db76ecc57d9b80",
+  "teacher_sha256": "e9bdc27cbc62658b980cde67caa7d0992051b79033b252dd401e08a19cffe2bb",
+  "script_sha256": "e7f3fc0c56beadab887dcc32f868fe0de16c6037e9718e5b075c62f2b67f2969"
+}

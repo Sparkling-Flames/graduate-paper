@@ -1,0 +1,25 @@
+{
+  "scope": "924 development clips; only outer-training clips enter scale estimation",
+  "source_base_commit": "3e3cbc2e23467f482a7cc2d5549e877fb869d695",
+  "training_views": 5544,
+  "training_scales": {
+    "0": 0.6116492842187218,
+    "1": 0.6292399579666293,
+    "2": 0.6194075697369716,
+    "3": 0.6252642341550156
+  },
+  "student_retraining": false,
+  "corrected": 36,
+  "introduced": 51,
+  "changed_decisions": 87,
+  "posthoc_mean_nll_before": 0.5377367224820886,
+  "posthoc_mean_nll_after": 0.44072277427436934,
+  "posthoc_decisions_changed": 0,
+  "within_fold_auc_identical": true,
+  "diagnostic_only_pooled_auc_before": 0.873836623690572,
+  "diagnostic_only_pooled_auc_after": 0.873841659951652,
+  "mean_within_fold_auc": 0.8847611941547737,
+  "C1_vs_CE_corrected": 57,
+  "C1_vs_CE_introduced": 37,
+  "inference_limit": "Mean absolute margin matching does not isolate target ranking changes or imply gradient matching."
+}

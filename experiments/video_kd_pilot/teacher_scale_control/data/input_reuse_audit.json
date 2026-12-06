@@ -1,0 +1,23 @@
+{
+  "development_clips": 924,
+  "pixel_hashes_matching_previous_cloud": 924,
+  "all_receipt_columns_match": true,
+  "cache_shape": [
+    2000,
+    8,
+    64,
+    64,
+    3
+  ],
+  "cache_dtype": "uint8",
+  "other_zero_rows": 1076,
+  "heldout_or_external_decoded": false,
+  "python": "3.12.16",
+  "torch": "2.7.1+cpu",
+  "pyav": "16.1.0",
+  "numpy": "2.3.5",
+  "scikit_learn": "1.8.0",
+  "scipy": "1.17.0",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "previous_receipt": "experiments/video_kd_pilot/cloud_followup_20261206/data/decoded_development.csv"
+}

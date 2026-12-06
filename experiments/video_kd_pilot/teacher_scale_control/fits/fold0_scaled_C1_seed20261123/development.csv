@@ -1,0 +1,2 @@
+epoch,refresh_bn,val_f1,val_nll,val_auc,val_accuracy
+30,True,0.790003471017008,0.4161442518234253,0.8922222222222222,0.8

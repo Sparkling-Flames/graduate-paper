@@ -1,0 +1,103 @@
+{
+  "source_predictions": "/workspace/scratch/780f9680c736/scale_followup/analysis/results/predictions_fixed30.csv.gz",
+  "source_sha256": "08a31d396c382d0ebd133c7114852e7188eca7457840ae933814a95b46d9f293",
+  "output_sha256": "f5ec7891cfd025aaae1e37ac36c85f4f35eed09630f3ea3c4362f2eb802e5f71",
+  "script_sha256": "8b3ea79156fdd07b7dbabe55efe780b9cb04b8f285a4eed30a664823a95eb5df",
+  "epoch": 30,
+  "conditions": [
+    "CE",
+    "C1",
+    "scaled_C1",
+    "C01"
+  ],
+  "seeds": [
+    20261121,
+    20261122,
+    20261123
+  ],
+  "unique_nonviolent_clips_retained": 340,
+  "nonviolent_material_groups": 25,
+  "per_condition": {
+    "CE": {
+      "false_positive_seed_counts": {
+        "0": 159,
+        "1": 62,
+        "2": 43,
+        "3": 76
+      },
+      "high_conf_false_positive_seed_counts": {
+        "0": 292,
+        "1": 29,
+        "2": 12,
+        "3": 7
+      },
+      "persistent_false_positive_clips": 76,
+      "persistent_false_positive_material_groups": 19,
+      "false_positive_judgments_across_three_seeds": 376,
+      "high_conf_false_positive_judgments_across_three_seeds": 74
+    },
+    "C1": {
+      "false_positive_seed_counts": {
+        "0": 165,
+        "1": 63,
+        "2": 45,
+        "3": 67
+      },
+      "high_conf_false_positive_seed_counts": {
+        "0": 271,
+        "1": 33,
+        "2": 18,
+        "3": 18
+      },
+      "persistent_false_positive_clips": 67,
+      "persistent_false_positive_material_groups": 19,
+      "false_positive_judgments_across_three_seeds": 354,
+      "high_conf_false_positive_judgments_across_three_seeds": 123
+    },
+    "scaled_C1": {
+      "false_positive_seed_counts": {
+        "0": 168,
+        "1": 63,
+        "2": 37,
+        "3": 72
+      },
+      "high_conf_false_positive_seed_counts": {
+        "0": 292,
+        "1": 27,
+        "2": 12,
+        "3": 9
+      },
+      "persistent_false_positive_clips": 72,
+      "persistent_false_positive_material_groups": 17,
+      "false_positive_judgments_across_three_seeds": 353,
+      "high_conf_false_positive_judgments_across_three_seeds": 78
+    },
+    "C01": {
+      "false_positive_seed_counts": {
+        "0": 161,
+        "1": 70,
+        "2": 37,
+        "3": 72
+      },
+      "high_conf_false_positive_seed_counts": {
+        "0": 298,
+        "1": 21,
+        "2": 14,
+        "3": 7
+      },
+      "persistent_false_positive_clips": 72,
+      "persistent_false_positive_material_groups": 19,
+      "false_positive_judgments_across_three_seeds": 360,
+      "high_conf_false_positive_judgments_across_three_seeds": 70
+    }
+  },
+  "scaled_C1_persistent_false_positive_clips": 72,
+  "all_training_conditions_persistent_false_positive_clips": 49,
+  "all_training_conditions_persistent_false_positive_groups": 16,
+  "probability_columns": "Recorded probability of violence (class 1), not probability of the predicted class.",
+  "false_positive_rule": "Nonviolent ground truth and student margin > 0; margin == 0 predicts nonviolence.",
+  "high_conf_false_positive_rule": "Nonviolent ground truth and margin >= log(19), equivalent to p(violence) >= .95 without probability-rounding ambiguity.",
+  "sorting": "Original manifest index; all 340 nonviolent clips retained.",
+  "use": "Descriptive subsequent human label/scene review list only; not used for this round of training, sample exclusion, relabeling, or effect estimation.",
+  "independence": "Three seeds repeat each clip; four conditions repeat the same clips. Counts of model judgments are not counts of independent videos."
+}

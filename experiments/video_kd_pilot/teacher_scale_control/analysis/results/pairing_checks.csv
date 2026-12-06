@@ -1,0 +1,13 @@
+fold,seed,completed_conditions,paired,student_parameters,epoch,checkpoint_selection
+0,20261121,4,True,19258,30,False
+0,20261122,4,True,19258,30,False
+0,20261123,4,True,19258,30,False
+1,20261121,4,True,19258,30,False
+1,20261122,4,True,19258,30,False
+1,20261123,4,True,19258,30,False
+2,20261121,4,True,19258,30,False
+2,20261122,4,True,19258,30,False
+2,20261123,4,True,19258,30,False
+3,20261121,4,True,19258,30,False
+3,20261122,4,True,19258,30,False
+3,20261123,4,True,19258,30,False
