@@ -1,0 +1,72 @@
+{
+  "analysis_exit_code": 0,
+  "working_directory": "/tmp",
+  "output_directory": "/tmp/kd_cli_portability_j21iix47/recomputed",
+  "files": [
+    {
+      "file": "cv_membership.csv",
+      "rows": 924,
+      "columns": 5,
+      "values_exact_equal": true,
+      "csv_payload_byte_equal": true
+    },
+    {
+      "file": "decision_reconstruction_summary.csv",
+      "rows": 4,
+      "columns": 10,
+      "values_exact_equal": true,
+      "csv_payload_byte_equal": true
+    },
+    {
+      "file": "error_strata.csv",
+      "rows": 96,
+      "columns": 22,
+      "values_exact_equal": true,
+      "csv_payload_byte_equal": true
+    },
+    {
+      "file": "group_effects.csv",
+      "rows": 320,
+      "columns": 20,
+      "values_exact_equal": true,
+      "csv_payload_byte_equal": true
+    },
+    {
+      "file": "model_metrics.csv",
+      "rows": 48,
+      "columns": 40,
+      "values_exact_equal": true,
+      "csv_payload_byte_equal": true
+    },
+    {
+      "file": "paired_intervals.csv",
+      "rows": 20,
+      "columns": 8,
+      "values_exact_equal": true,
+      "csv_payload_byte_equal": true
+    },
+    {
+      "file": "postprocessing_folds.csv",
+      "rows": 240,
+      "columns": 15,
+      "values_exact_equal": true,
+      "csv_payload_byte_equal": true
+    },
+    {
+      "file": "postprocessing_predictions.csv.gz",
+      "rows": 11088,
+      "columns": 17,
+      "values_exact_equal": true,
+      "csv_payload_byte_equal": true
+    },
+    {
+      "file": "summary.csv",
+      "rows": 4,
+      "columns": 41,
+      "values_exact_equal": true,
+      "csv_payload_byte_equal": true
+    }
+  ],
+  "scope_exact_equal": true,
+  "fixed_student_source_unchanged": true
+}

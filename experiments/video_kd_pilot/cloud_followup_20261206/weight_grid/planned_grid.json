@@ -1,0 +1,20 @@
+{
+  "seed": 20261121,
+  "epochs": 60,
+  "temperature": 2,
+  "folds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "weights": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "parallel_jobs": 2,
+  "threads_per_job": 4,
+  "purpose": "same-CPU paired development screening; no held-out/external evaluation"
+}

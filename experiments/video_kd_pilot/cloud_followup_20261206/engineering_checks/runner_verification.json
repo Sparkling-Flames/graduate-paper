@@ -1,0 +1,19 @@
+{
+  "runner_checks": [
+    {
+      "case": "original_defaults",
+      "commands": 16,
+      "grid_preserved": true,
+      "real_training_launched": false
+    },
+    {
+      "case": "cli_overrides",
+      "commands": 16,
+      "grid_preserved": true,
+      "real_training_launched": false
+    }
+  ],
+  "original_default_plan_exact_match": true,
+  "analysis_helpers_ast_unchanged": true,
+  "fixed_student_sha256": "7d57db52a3504318b9f2c465a82b21294aa34f525c0d3f3e071552f9969584bb"
+}

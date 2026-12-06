@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+/data/*.npy
+/data/*.bin
+/data/upstream_url.txt
+/feature_target_geometry/targets/centered_targets_fold*.npz

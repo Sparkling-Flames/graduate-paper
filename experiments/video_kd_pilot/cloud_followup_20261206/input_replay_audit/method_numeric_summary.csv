@@ -1,0 +1,3 @@
+method,clips,mean_absolute_probability_difference,maximum_absolute_probability_difference,changed_decisions
+CE,924,0.0006952813254820276,0.00910157077877033,1
+KD_T2_lambda0p5,924,0.0007414409290012388,0.010735741541347377,1

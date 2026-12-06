@@ -1,0 +1,23 @@
+{
+  "scope": "Per-fold training clips only: dataset=rlvs_full, clip_fold>=0, clip_fold!=analysis_fold",
+  "views": [
+    "raw",
+    "flip"
+  ],
+  "view_weighting": "equal per clip and per view",
+  "observations_not_independent": "Two views per clip; folds share training clips. No inferential p-values or CIs.",
+  "features_source": "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/pretrained_teacher/features.npz",
+  "feature_cache_sha256": "1d1e6c2aefbc3977f3670bce5a53ecf052abe5b7f6698c3fdbd4fd96be7da3bd",
+  "manifest_sha256": "30d49ae82d5cadc28f7b7baf6ca32e7a7c08cadfb0dd4e99a6b2ddb9bc734e5b",
+  "script_sha256": "f2dc34b3e1ccafc4c84dba8dfbe32476571c9bca4b8191921115bcf146d6b9f4",
+  "membership_sha256": "8f79f0ff90aba58d679aeaa523b00f33dd15b78a7db31537f449e878596764da",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "blas_threads": 1,
+  "pca_method": "float64 eigvalsh of exact centered Gram matrix; negative numerical eigenvalues clipped at zero",
+  "mean_direction": "normalize(mean of unnormalized 512-D training features, both views)",
+  "centered_targets": "training feature minus its fold training mean; no validation centering or tuning",
+  "validation_or_heldout_metrics_used": false,
+  "student_training_performed": false,
+  "architecture_or_active_training_code_modified": false
+}

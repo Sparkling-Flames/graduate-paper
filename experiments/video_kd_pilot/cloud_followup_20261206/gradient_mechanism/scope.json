@@ -1,0 +1,23 @@
+{
+  "scope": "development-training minibatches only; no held-out/external data",
+  "replay": "Archived checkpoints, CPU float32, train-mode BN; not historic training gradients",
+  "snapshots": [
+    0,
+    15,
+    30,
+    60
+  ],
+  "student_seed": 20261121,
+  "probe_seed": 20261206,
+  "batches_per_fold": 8,
+  "batch_size": 32,
+  "shared_batch_membership": true,
+  "teacher_targets": [
+    "archived C=1 T=2",
+    "archived C=1 T=8",
+    "refitted C=.1 T=2"
+  ],
+  "limitation": "Gradient opposition can be beneficial regularization. This diagnostic does not establish causal harm.",
+  "torch": "2.7.1+cpu",
+  "seconds": 28.468283974999395
+}

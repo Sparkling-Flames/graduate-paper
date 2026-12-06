@@ -1,0 +1,18 @@
+{
+  "seed": 20261121,
+  "folds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "epochs": 60,
+  "temperature": 2,
+  "conditions": [
+    "C01_lambda05",
+    "centered_feature_beta1"
+  ],
+  "parallel_jobs": 2,
+  "threads_per_job": 4,
+  "purpose": "development-only single-seed independent interventions"
+}

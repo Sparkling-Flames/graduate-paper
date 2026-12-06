@@ -1,0 +1,42 @@
+{
+  "stage": "weights",
+  "methods": [
+    "CE",
+    "C1_lambda0.1",
+    "C1_lambda0.25",
+    "C1_lambda0.5"
+  ],
+  "completed_runs": 16,
+  "development_clips": 924,
+  "material_groups": 80,
+  "seeds": [
+    20261121
+  ],
+  "student_parameters": 19258,
+  "training_projection_parameters": {
+    "CE": 0,
+    "C1_lambda0.1": 0,
+    "C1_lambda0.25": 0,
+    "C1_lambda0.5": 0
+  },
+  "device": "cpu",
+  "dtype": "float32",
+  "epochs": 60,
+  "selection_epochs": [
+    5,
+    10,
+    15,
+    20,
+    30,
+    45,
+    60
+  ],
+  "training_view_batchnorm_reestimated": true,
+  "held_out_or_external_evaluation": false,
+  "integration_runs_included": false,
+  "metrics": "F1/accuracy/recalls in percent; AUC and NLL unscaled; means are equal-weight outer-fold means",
+  "bootstrap": "2000 paired material-group draws within the original folds; exclude draws missing a true class in any fold; fixed models and fixed selected checkpoints",
+  "selected_warning": "The same development labels choose checkpoints and report selected metrics; not unbiased held-out performance",
+  "interpretation": "single-seed exploratory paired CPU experiment; cannot establish seed robustness or replace the archived GPU results",
+  "teacher_opportunity_reference": "archived C=1 teacher, fixed across all methods for comparable diagnostic denominators"
+}

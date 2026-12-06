@@ -1,0 +1,48 @@
+{
+  "stage": "all",
+  "methods": [
+    "CE",
+    "C1_lambda0.1",
+    "C1_lambda0.25",
+    "C1_lambda0.5",
+    "C01_lambda05",
+    "centered_feature_beta1"
+  ],
+  "completed_runs": 24,
+  "development_clips": 924,
+  "material_groups": 80,
+  "seeds": [
+    20261121
+  ],
+  "student_parameters": 19258,
+  "training_projection_parameters": {
+    "CE": 0,
+    "C1_lambda0.1": 0,
+    "C1_lambda0.25": 0,
+    "C1_lambda0.5": 0,
+    "C01_lambda05": 0,
+    "centered_feature_beta1": 16384
+  },
+  "device": "cpu",
+  "dtype": "float32",
+  "epochs": 60,
+  "selection_epochs": [
+    5,
+    10,
+    15,
+    20,
+    30,
+    45,
+    60
+  ],
+  "training_view_batchnorm_reestimated": true,
+  "held_out_or_external_evaluation": false,
+  "integration_runs_included": false,
+  "metrics": "F1/accuracy/recalls in percent; AUC and NLL unscaled; means are equal-weight outer-fold means",
+  "checkpoint_archive": "best.pt and epoch_30.pt required; all seven checkpoints' predictions retained; other epoch weights/last.pt are not required or claimed archived",
+  "feature_projection_archive": "best_projection.pt and last_projection.pt are separate training-only artifacts",
+  "bootstrap": "2000 paired material-group draws within the original folds; exclude draws missing a true class in any fold; fixed models and fixed selected checkpoints",
+  "selected_warning": "The same development labels choose checkpoints and report selected metrics; not unbiased held-out performance",
+  "interpretation": "single-seed exploratory paired CPU experiment; cannot establish seed robustness or replace the archived GPU results",
+  "teacher_opportunity_reference": "archived C=1 teacher, fixed across all methods for comparable diagnostic denominators"
+}

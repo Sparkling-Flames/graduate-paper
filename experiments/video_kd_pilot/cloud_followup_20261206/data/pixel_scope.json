@@ -1,0 +1,50 @@
+{
+  "source": "https://www.kaggle.com/api/v1/datasets/download/mohamedmustafa/real-life-violence-situations-dataset",
+  "scope": "924 development clips only; original indices, other cache rows are zero",
+  "decoded_clips": 924,
+  "groups": 80,
+  "holdout_decoded": false,
+  "external_decoded": false,
+  "archive_member_crc_verified": true,
+  "archived_frame_positions_verified": true,
+  "decoder": "PyAV 16.1.0",
+  "ffmpeg": {
+    "libavutil": [
+      60,
+      8,
+      100
+    ],
+    "libavcodec": [
+      62,
+      11,
+      100
+    ],
+    "libavformat": [
+      62,
+      3,
+      100
+    ],
+    "libavdevice": [
+      62,
+      1,
+      100
+    ],
+    "libavfilter": [
+      11,
+      4,
+      100
+    ],
+    "libswscale": [
+      9,
+      1,
+      100
+    ],
+    "libswresample": [
+      6,
+      1,
+      100
+    ]
+  },
+  "pixel_equivalence": "Same source bytes and sampling/resize recipe; old pixel-cache hashes unavailable. Backend-specific numerical differences must be measured with archived models.",
+  "elapsed_seconds": 208.89204102600024
+}
