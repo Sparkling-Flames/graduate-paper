@@ -35,8 +35,12 @@
 
 ## 对本科论文的取舍
 
+下列建议记录本次教师诊断时的判断。后续已完成匹配视图学生训练与非暴力误报逐片复核。[匹配输入学生实测](../../matched_student/README.md)
+
+后续云端学生也已完成 C=0.1 干预。第 30 轮的高置信错误由 48 条降到 26 条，共同判错的 134 条片获得了更温和的错误分数。本地只缩放原学生输出的对照进一步分出了置信度和实际改判的贡献。[云端训练与独立复核](../../cloud_followup_20261206/independent_review/README.md)
+
 - **保留两个学生对照。** 在已多次使用的 209 条内部留出片上，正常 KD 对同类交换 KD 的 macro-F1 差为 +1.60 点，按 19 个素材组重抽的条件性 95% 区间为 [+0.09, +3.00]。对硬标签 CE 的差为 +0.22 点 [−1.74, +2.07]。前者检验逐片配对的价值，后者检验相对普通训练的净收益。教师本身在该留出集的 NLL 为 0.3247。上述新诊断没有产生新的学生成绩。[原始指标](../means.csv) · [配对区间](../paired_intervals.csv)
-- **优先检验学生能否学到自己看得见的线索。** 固定 19,258 参数学生、T=2、教师项权重 0.5、原开发折与配对种子。比较来自教师原有 16 帧 112×112 中心裁剪和来自学生同一份 8 帧 64×64 像素的两套提示，两种输入各拟合 C=1 教师头。已有开发结果给出两套教师的 F1（90.94%、85.29%）；对应的匹配视图学生尚待训练。这个对照估计更换整套教师输入的效果，帧数、分辨率和裁剪仍共同变化。已有图像和视频研究分别检验或采用了共享内容视图。[已有输入对照](../../temperature_review/input_scores.csv) · [Beyer 等，CVPR 2022](https://openaccess.thecvf.com/content/CVPR2022/papers/Beyer_Knowledge_Distillation_A_Good_Teacher_Is_Patient_and_Consistent_CVPR_2022_paper.pdf) · [Radevski 等，ICCV 2023](https://openaccess.thecvf.com/content/ICCV2023/papers/Radevski_Multimodal_Distillation_for_Egocentric_Action_Recognition_ICCV_2023_paper.pdf)
+- **师生输入匹配已完成开发集复核。** 固定 19,258 参数学生、T=2、教师项权重 0.5、原开发折与配对种子。比较来自教师原有 16 帧 112×112 中心裁剪和来自学生同一份 8 帧 64×64 像素的两套提示，两种输入各拟合 C=1 教师头。已有开发结果给出两套教师的 F1（90.94%、85.29%）。12 个配对学生在固定第 30 轮净增 25 次非暴力误报，各自选轮后净增 18 次。[学生逐片比较](../../matched_student/README.md) 这个对照估计更换整套教师输入的效果，帧数、分辨率和裁剪仍共同变化。已有图像和视频研究分别检验或采用了共享内容视图。[已有输入对照](../../temperature_review/input_scores.csv) · [Beyer 等，CVPR 2022](https://openaccess.thecvf.com/content/CVPR2022/papers/Beyer_Knowledge_Distillation_A_Good_Teacher_Is_Patient_and_Consistent_CVPR_2022_paper.pdf) · [Radevski 等，ICCV 2023](https://openaccess.thecvf.com/content/ICCV2023/papers/Radevski_Multimodal_Distillation_for_Egocentric_Action_Recognition_ICCV_2023_paper.pdf)
 - **C 和蒸馏权重各回答一个问题。** 单独更换 C 检验教师给出的分数；单独降低教师项权重检验学生对这些分数的依赖。升温时损失仍带 T²，观察到教师概率变软无法直接推出训练梯度减弱。T=2 升到 8 后，新出现的 88 次非暴力误报中有 80 次教师本来判对。后续比较应同时数纠正与新增，以同片同种子的 CE 和现行 KD 作参照。只减少新增错误也可能是学生更接近 CE。[温度逐片审计](../../temperature_review/README.md)
 - **保留现有学生作为主线。** CE 从第 15 到 30 轮的训练 F1 由 89.97% 升至 96.65%，开发验证 NLL 由 0.4567 升至 0.5334。曲线支持这段训练出现过拟合，无法单独定位到学生容量、预训练或师生输入。更换预训练学生会同时改变架构、初始化和推理成本，应在该学生自己的 CE 基线上另作比较。蒸馏文献也把模仿教师与提高泛化区分为两个经验问题。[训练曲线](../../grouped_v2/stopping_folds.csv) · [Stanton 等，NeurIPS 2021](https://proceedings.neurips.cc/paper/2021/hash/376c6b9ff3bedbbea56751a84fffc10c-Abstract.html)
 
