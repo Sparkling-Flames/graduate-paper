@@ -1,0 +1,43 @@
+{
+  "canonical_train_sha256": "ad05ed92fc7a348c71139ec19b216304375541440d4f5f1662ec917732ea2287",
+  "config": {
+    "batch_size": 32,
+    "ce_weight": 0.5,
+    "epochs": 30,
+    "feature_weight": 0.0,
+    "kd_until_epoch": null,
+    "learning_rate": 0.001,
+    "logit_weight": 0.5,
+    "refresh_bn": true,
+    "selection_epochs": [
+      30
+    ],
+    "temperature": 2.0,
+    "train_metrics": false,
+    "weight_decay": 0.0001
+  },
+  "device": "cpu",
+  "extension_sha256": "7d57db52a3504318b9f2c465a82b21294aa34f525c0d3f3e071552f9969584bb",
+  "inputs_sha256": {
+    "teacher_features": null,
+    "teacher_logits": "6cb112098343472d62602a9d99f02a754ede15cbd5ff2f45477e3a06865f81d4",
+    "train_x": "b9346c2539640491d7945e4881983a61e1b380a9ef169db325b96bfbcc161ad6",
+    "train_y": "6405ed42eaa2bf4decacc5aac153c556a938ca38a43032fa158c32ed324d4cb0",
+    "val_x": "538c29dd1bb561318d9de680d7db30596e6835843b9708463f94e26e883773a4",
+    "val_y": "3408cfbe352d3b8cae73b2f15388b4074070416b2cf085d68b008c24c8f1bbdd"
+  },
+  "provenance": {
+    "fold": 2,
+    "held_out_pixels_read": false,
+    "input_matching_performed": false,
+    "membership_sha256": "1e4b0690818782b382d3b38fea6a65af0198a40f546b237d3c57fef56ed7cf2c",
+    "pixels": "/workspace/scratch/780f9680c736/scale_followup/data/rlvs_development_rgb.npy",
+    "teacher_features_path": null,
+    "teacher_logits_path": "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/pretrained_teacher/teacher_logits.csv.gz"
+  },
+  "repo": "/workspace/scratch/780f9680c736/graduate-paper",
+  "seed": 20261122,
+  "student_parameters": 19258,
+  "threads": 4,
+  "torch_version": "2.7.1+cpu"
+}

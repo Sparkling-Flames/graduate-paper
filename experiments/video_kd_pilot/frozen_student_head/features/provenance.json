@@ -1,0 +1,39 @@
+{
+  "models": 48,
+  "feature_dimension": 32,
+  "development_clips": 924,
+  "groups": 80,
+  "source_commit": "fdeb73d95aae5043539f9df325487957af843e17",
+  "source_pr": 2,
+  "conditions": [
+    "CE",
+    "C1",
+    "scaled_C1",
+    "C01"
+  ],
+  "seeds": [
+    20261121,
+    20261122,
+    20261123
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "bn": "archived train-only BN statistics; eval throughout, no refresh",
+  "views": "train raw and horizontal flip; validation raw only",
+  "student_frozen": true,
+  "heldout_or_external_pixels_read": false,
+  "epochs_of_archived_models": 30,
+  "extraction": "canonical head forward pre-hook; no altered forward function",
+  "script_sha256": "e2e87dd27cbd936fc700a6c047926921b3421a6ce910c88df3e7260549476b11",
+  "canonical_source_sha256": "ad05ed92fc7a348c71139ec19b216304375541440d4f5f1662ec917732ea2287",
+  "torch": "2.7.1+cpu",
+  "threads": 4,
+  "seconds": 24.482806100999937,
+  "saved_validation_decisions": 11088,
+  "saved_validation_decision_differences": 0,
+  "max_original_probability_difference": 1.1102230246251565e-16
+}

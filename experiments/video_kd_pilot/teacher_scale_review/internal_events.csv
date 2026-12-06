@@ -1,0 +1,11 @@
+condition,reference,label,decisions,corrected,introduced
+scaled_C1,C1,0,840,32,46
+scaled_C1,C1,1,1668,62,79
+C01,scaled_C1,0,840,34,40
+C01,scaled_C1,1,1668,75,64
+scaled_C1,CE,0,840,40,60
+scaled_C1,CE,1,1668,86,86
+C1,CE,0,840,48,54
+C1,CE,1,1668,88,71
+posthoc_C1,C1,0,840,0,0
+posthoc_C1,C1,1,1668,0,0

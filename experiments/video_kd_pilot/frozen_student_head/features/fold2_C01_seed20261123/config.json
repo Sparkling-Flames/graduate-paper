@@ -1,0 +1,26 @@
+{
+  "fold": 2,
+  "seed": 20261123,
+  "condition": "C01",
+  "parent_run": "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/teacher_scale_control/fits/fold2_C01_seed20261123",
+  "parent_weight_sha256": "d6b33c1dfaf467119087207f2bfbded91e7f75ad3b07d6f0c1ff818805161cd7",
+  "original_state_sha256": "675899b2c4e0c0ea8affb33aa0771107c331e5dacbe9d3ce2eefa414f7ef529f",
+  "feature_sha256": "ea3daec3a711d2d102cece6063e1b5755f0d8c3221bb22018d03ced9d8319fdb",
+  "train_clips": 698,
+  "val_clips": 226,
+  "features": 32,
+  "student_parameters": 19258,
+  "bn_updated": false,
+  "backbone_updated": false,
+  "validation_flip_computed": false,
+  "heldout_pixels_read": false,
+  "original_decision_differences": 0,
+  "max_original_probability_difference": 1.1102230246251565e-16,
+  "max_feature_head_replay_logit_difference": 0.0,
+  "inputs_sha256": {
+    "train_x": "b9346c2539640491d7945e4881983a61e1b380a9ef169db325b96bfbcc161ad6",
+    "val_x": "538c29dd1bb561318d9de680d7db30596e6835843b9708463f94e26e883773a4",
+    "train_y": "6405ed42eaa2bf4decacc5aac153c556a938ca38a43032fa158c32ed324d4cb0",
+    "val_y": "3408cfbe352d3b8cae73b2f15388b4074070416b2cf085d68b008c24c8f1bbdd"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "batch_stream_sha256": "685746bb41cc9fa69ed1eaf63379d7bdea1fb5ed3b4a0fbad2731db23a555bcf",
+  "bf16": false,
+  "device": "cpu",
+  "epochs": 30,
+  "initial_state_sha256": "5b56c6082ae26dc46b410f3a9283eff911c1fc9f9f1cb225ccc4fbfd17d29e6b",
+  "parameters": 19258,
+  "projection_parameters": 0,
+  "pytorch": "2.7.1+cu126",
+  "seconds": 56.35900000000038,
+  "seed": 20261123,
+  "selected_epoch": 30,
+  "selection_refresh_bn": true,
+  "selection_rule": "highest macro F1, then lowest NLL, then earliest predefined epoch",
+  "threads": 4,
+  "train_clips": 924,
+  "val_clips": 924,
+  "val_f1": 0.9648330457728611,
+  "val_nll": 0.11892130970954895,
+  "width": 8
+}

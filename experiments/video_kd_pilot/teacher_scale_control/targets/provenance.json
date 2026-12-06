@@ -1,0 +1,36 @@
+{
+  "formula": "a_f = mean_outer_train_raw_flip(abs(C01 margin)) / mean_outer_train_raw_flip(abs(C1 margin))",
+  "construction": "Use a_f*C1 margin for both raw and flip views; one strictly positive coefficient per outer fold",
+  "teacher_logits_in_trainer": "[-margin/2,+margin/2], detached; T=2 and convex lambda=.5 unchanged",
+  "development_clips": 924,
+  "material_groups": 80,
+  "training_clip_fold_instances": 2772,
+  "training_view_instances": 5544,
+  "sources": {
+    "manifest": "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/grouped_v2/manifest.csv",
+    "C1": "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/pretrained_teacher/teacher_logits.csv.gz",
+    "C01": "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/cloud_followup_20261206/head_targets/teacher_C0p1_training_logits.csv.gz",
+    "reference_scale": "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/cloud_followup_20261206/independent_review/score_scale_by_fold.csv"
+  },
+  "source_sha256": {
+    "manifest": "30d49ae82d5cadc28f7b7baf6ca32e7a7c08cadfb0dd4e99a6b2ddb9bc734e5b",
+    "C1": "e9bdc27cbc62658b980cde67caa7d0992051b79033b252dd401e08a19cffe2bb",
+    "C01": "e1a765b873ab50c031a331ea3da5136d619894b50798e18448b936f0685d4af7",
+    "reference_scale": "5ecf72f034f78495cbdb3bd1dd936915b43f3d24819fd20a80689e6cf11fba14"
+  },
+  "source_rows_excluded_by_training_identity": {
+    "C1": 1760,
+    "C01": 0
+  },
+  "source_files_unchanged": true,
+  "heads_refitted": false,
+  "validation_or_heldout_used_in_coefficients": false,
+  "coefficient_uses_labels": false,
+  "classwise_or_viewwise_coefficients": false,
+  "temperature": 2.0,
+  "target_file": "/workspace/scratch/780f9680c736/scale_followup/targets/scaled_C1_training_logits.csv.gz",
+  "target_sha256": "c10d0eb11eb6038eeaae07765c426155f6f75867ee4b761569018da932e61760",
+  "script_sha256": "0ab14251cf5b0ddc10c8cc3d897e6092abc17cf1f41bdd406d0b4377f37596b3",
+  "constraints": "Matches mean absolute training margin only; does not match entropy, each class mean, variance, every sample probability, or actual student gradients",
+  "interpretation": "Training intervention. Distinct from multiplying an already-trained student's output; scaled vs real C01 tests all remaining target differences, not rank alone."
+}

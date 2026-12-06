@@ -1,0 +1,43 @@
+{
+  "canonical_train_sha256": "ad05ed92fc7a348c71139ec19b216304375541440d4f5f1662ec917732ea2287",
+  "config": {
+    "batch_size": 32,
+    "ce_weight": 1.0,
+    "epochs": 30,
+    "feature_weight": 0.0,
+    "kd_until_epoch": null,
+    "learning_rate": 0.001,
+    "logit_weight": 0.0,
+    "refresh_bn": true,
+    "selection_epochs": [
+      30
+    ],
+    "temperature": 2.0,
+    "train_metrics": false,
+    "weight_decay": 0.0001
+  },
+  "device": "cpu",
+  "extension_sha256": "7d57db52a3504318b9f2c465a82b21294aa34f525c0d3f3e071552f9969584bb",
+  "inputs_sha256": {
+    "teacher_features": null,
+    "teacher_logits": null,
+    "train_x": "1d08f9f623bff41b374f8e978b2c121aab7df57950bbb699a939afd2c30058a8",
+    "train_y": "fb9fe480965ca01671e51c1ccfc741125fcfde693f1f98d3b1304e4914ee3649",
+    "val_x": "e75c8c709cb5d1caf90375b9b6cfdcd96942aab72d2882758c892d00ab4bd112",
+    "val_y": "6e1f84758ab81398890573136830132e62a46cba8e4b24691113fa2c694bacac"
+  },
+  "provenance": {
+    "fold": 3,
+    "held_out_pixels_read": false,
+    "input_matching_performed": false,
+    "membership_sha256": "fff2f0ff944827910ffec895b6f4ce0f4c983f80c8a0179f8a4feab7875dc5e0",
+    "pixels": "/workspace/scratch/780f9680c736/scale_followup/data/rlvs_development_rgb.npy",
+    "teacher_features_path": null,
+    "teacher_logits_path": null
+  },
+  "repo": "/workspace/scratch/780f9680c736/graduate-paper",
+  "seed": 20261122,
+  "student_parameters": 19258,
+  "threads": 4,
+  "torch_version": "2.7.1+cpu"
+}

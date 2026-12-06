@@ -1,0 +1,51 @@
+{
+  "conditions": [
+    "CE",
+    "C1",
+    "scaled_C1",
+    "C01"
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    20261121,
+    20261122,
+    20261123
+  ],
+  "runs": 48,
+  "epochs": 30,
+  "selection_epochs": [
+    30
+  ],
+  "primary_endpoint": "fixed30; no checkpoint selection",
+  "temperature": 2.0,
+  "lambda_by_condition": {
+    "CE": 0.0,
+    "C1": 0.5,
+    "scaled_C1": 0.5,
+    "C01": 0.5
+  },
+  "student_parameters": 19258,
+  "student_architecture": "canonical Model(8)",
+  "optimizer": "AdamW lr=.001 weight_decay=.0001 B32; unchanged trainer",
+  "source_script": "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/cloud_followup_20261206/training_extension/fixed_student_kd.py",
+  "source_script_sha256": "7d57db52a3504318b9f2c465a82b21294aa34f525c0d3f3e071552f9969584bb",
+  "teacher_source_sha256": {
+    "C1": "e9bdc27cbc62658b980cde67caa7d0992051b79033b252dd401e08a19cffe2bb",
+    "scaled_C1": "c10d0eb11eb6038eeaae07765c426155f6f75867ee4b761569018da932e61760",
+    "C01": "e1a765b873ab50c031a331ea3da5136d619894b50798e18448b936f0685d4af7"
+  },
+  "inputs": {
+    "repo": "/workspace/scratch/780f9680c736/graduate-paper",
+    "pixels": "/workspace/scratch/780f9680c736/scale_followup/data/rlvs_development_rgb.npy",
+    "targets_dir": "/workspace/scratch/780f9680c736/scale_followup/targets"
+  },
+  "jobs": 2,
+  "threads": 4,
+  "execution_python": "/workspace/scratch/780f9680c736/kd_runtime/bin/python",
+  "scope": "924 development clips, 80 material groups; same CPU float32 anchors; no heldout/external evaluation"
+}

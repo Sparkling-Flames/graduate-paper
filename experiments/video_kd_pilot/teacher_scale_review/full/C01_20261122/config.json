@@ -1,0 +1,38 @@
+{
+  "canonical_train_sha256": "ad05ed92fc7a348c71139ec19b216304375541440d4f5f1662ec917732ea2287",
+  "config": {
+    "batch_size": 32,
+    "ce_weight": 0.5,
+    "epochs": 30,
+    "feature_weight": 0.0,
+    "kd_until_epoch": null,
+    "learning_rate": 0.001,
+    "logit_weight": 0.5,
+    "refresh_bn": true,
+    "selection_epochs": [
+      30
+    ],
+    "temperature": 2.0,
+    "train_metrics": false,
+    "weight_decay": 0.0001
+  },
+  "device": "cpu",
+  "extension_sha256": "e85326e6e66788888da90ab2139daf1ca8beb14d25387f72e9f9751c2b7b2c2f",
+  "inputs_sha256": {
+    "teacher_features": null,
+    "teacher_logits": "5df32721fa361d46345993535b3ae8ed48a5fcd0bc572cd74ce325db76d6fd8d",
+    "train_x": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+    "train_y": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf",
+    "val_x": "3400b421ec83291127f6e8ce7771268dc128b25268bcb1d52b552c6f4aebe919",
+    "val_y": "1b741b8db6f18989d124d6adc8bb476d9825b4e47edd085f62d3aaff0e6b64bf"
+  },
+  "provenance": {
+    "endpoint": "fixed30",
+    "logging_set": "train"
+  },
+  "repo": "D:\\Work\\\u6bd5\u4e1a\u8bba\u6587",
+  "seed": 20261122,
+  "student_parameters": 19258,
+  "threads": 4,
+  "torch_version": "2.7.1+cu126"
+}

@@ -1,0 +1,17 @@
+{
+  "undergraduate_line": true,
+  "primary_condition": "C1",
+  "source_weights_commit": "fdeb73d95aae5043539f9df325487957af843e17",
+  "user_update_commit": "abb152bc963e3c2487293a584447a06039ae9527",
+  "main_at_start": "3e3cbc2e23467f482a7cc2d5549e877fb869d695",
+  "source_weights_unchanged_in_user_update": true,
+  "source_weight_folder": "experiments/video_kd_pilot/teacher_scale_control/fits",
+  "user_update_folder": "experiments/video_kd_pilot/teacher_scale_review",
+  "branch": "research/undergrad112-frozen-head-20261206",
+  "protocol_sha256": "b860900578cbea2f80e9452c931aa14b4d715c086b3311c6afafa7255855dfe9",
+  "scope": "96 train-only readout fits on 48 frozen students; C1 primary; development evaluation; old holdout saved-prediction review separate",
+  "new_heads_evaluated_on_holdout": false,
+  "saved_old_holdout_predictions_reviewed": true,
+  "data": "924 development clips only; original video/pixel cache excluded from this commit",
+  "aggregation": "equal outer folds within seed, then equal three seeds; confusion/event counts sum three repeated seed judgments"
+}

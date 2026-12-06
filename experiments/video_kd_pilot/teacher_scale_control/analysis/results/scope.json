@@ -1,0 +1,73 @@
+{
+  "training_conditions": [
+    "CE",
+    "C1",
+    "scaled_C1",
+    "C01"
+  ],
+  "analysis_conditions": [
+    "CE",
+    "C1",
+    "scaled_C1",
+    "C01",
+    "posthoc_C1"
+  ],
+  "seeds": [
+    20261121,
+    20261122,
+    20261123
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "training_runs": 48,
+  "unique_development_clips": 924,
+  "material_groups": 80,
+  "judgments_per_condition": 2772,
+  "epochs": 30,
+  "evaluation_epochs": [
+    30
+  ],
+  "validation_checkpoint_selection": false,
+  "student_parameters": 19258,
+  "data_scope": "fixed development only; no held-out or external evaluation",
+  "device": "cpu",
+  "precision": "float32",
+  "aggregation": "equal folds within seed, then equal seeds; per-seed confusion/event counts sum the four folds",
+  "auc": "within each fold/seed using signed logits; never pooled across models or fold-specific scales",
+  "high_confidence": "abs(student margin)>=log(19), equivalent to max class probability>=.95",
+  "posthoc": "positive fold scale applied after C1 inference, no weights/threshold/within-fold ranks changed",
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 1121206,
+    "valid_draws": 1995,
+    "unit": "material group within original fold; identical multiplicity for all seeds and conditions",
+    "limitation": "conditional on trained networks and train-estimated scale; no retraining or seed-population uncertainty"
+  },
+  "teacher_sources": {
+    "C1": {
+      "path": "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/pretrained_teacher/teacher_logits.csv.gz",
+      "sha256": "e9bdc27cbc62658b980cde67caa7d0992051b79033b252dd401e08a19cffe2bb"
+    },
+    "C01": {
+      "path": "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/cloud_followup_20261206/head_targets/teacher_C0p1_training_logits.csv.gz",
+      "sha256": "e1a765b873ab50c031a331ea3da5136d619894b50798e18448b936f0685d4af7"
+    },
+    "scaled_C1": {
+      "path": "/workspace/scratch/780f9680c736/scale_followup/targets/scaled_C1_training_logits.csv.gz",
+      "sha256": "c10d0eb11eb6038eeaae07765c426155f6f75867ee4b761569018da932e61760"
+    }
+  },
+  "scale_source": {
+    "path": "/workspace/scratch/780f9680c736/scale_followup/targets/scales.csv",
+    "sha256": "4d66837681160ee71e5bf6c9d1be56232312374ace79652a5b59612990efba12"
+  },
+  "residual_interpretation": "C01-minus-scaled_C1 includes score spacing, offsets, ranks and signs; not a pure rank effect",
+  "training_source_hashes": [
+    "7d57db52a3504318b9f2c465a82b21294aa34f525c0d3f3e071552f9969584bb"
+  ],
+  "script_sha256": "4d02f6358136ac769414647a9d1f3288912526e965814d991053bd7224f2a2f4"
+}

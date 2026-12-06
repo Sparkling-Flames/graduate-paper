@@ -1,0 +1,35 @@
+{
+  "single_probe": true,
+  "excluded_from_primary_matrix": true,
+  "changed_fit_fields": {
+    "selection_epochs": [
+      [
+        30
+      ],
+      [
+        5,
+        10,
+        15,
+        20,
+        30
+      ]
+    ]
+  },
+  "initialization_input_and_batch_stream_hashes_match": true,
+  "identical_raw30_state": true,
+  "raw_state_changed_elements": 0,
+  "raw_state_max_absolute_difference": 0.0,
+  "identical_all_epoch_training_losses": true,
+  "max_absolute_training_loss_difference": 0.0,
+  "epoch30_validation_clips": 220,
+  "identical_epoch30_probabilities": true,
+  "max_absolute_epoch30_probability_difference": 0.0,
+  "argmax_differences": 0,
+  "interpretation": "An observed same-host test of evaluation cadence; not proof of cross-host reproducibility",
+  "actual_probe_selected_epoch": 30,
+  "selected_probe_checkpoint_not_used": true,
+  "trainer_sha256": "7d57db52a3504318b9f2c465a82b21294aa34f525c0d3f3e071552f9969584bb",
+  "baseline_raw30_sha256": "9d2e01b6c1691475dcf3c5fa8768360ecc456cd90fe774892721c0c3f6866246",
+  "probe_raw30_sha256": "9d2e01b6c1691475dcf3c5fa8768360ecc456cd90fe774892721c0c3f6866246",
+  "script_sha256": "e7f3fc0c56beadab887dcc32f868fe0de16c6037e9718e5b075c62f2b67f2969"
+}

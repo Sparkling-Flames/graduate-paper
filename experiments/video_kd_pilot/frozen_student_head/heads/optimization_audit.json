@@ -1,0 +1,16 @@
+{
+  "backbones": 48,
+  "new_heads": 96,
+  "inner_fits": 1440,
+  "final_fits": 96,
+  "inner_max_projected_gradient": 1.2454695754587908e-07,
+  "final_max_projected_gradient": 6.401419831616583e-08,
+  "all_optimizations_success": true,
+  "max_folding_margin_difference": 6.4492054683285005e-06,
+  "max_folding_probability_difference": 5.560264144666149e-07,
+  "folding_classification_differences": 0,
+  "max_folding_auc_difference": 0.0,
+  "positive_bound_active_final": 0,
+  "fitting_script_sha256": "9461cacba11d393e8644bf39cbdb1c2791b2396236e9e0d0ab874efad32fe946",
+  "interpretation": "Convergence and cached-feature float32 folding audit only. Independent full-pixel checkpoint replay is separate."
+}

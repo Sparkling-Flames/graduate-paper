@@ -1,0 +1,7 @@
+{
+  "complete": true,
+  "fitted_backbones": 48,
+  "new_heads": 96,
+  "common_inner_membership_across_conditions_and_seeds": true,
+  "script_sha256": "9461cacba11d393e8644bf39cbdb1c2791b2396236e9e0d0ab874efad32fe946"
+}
