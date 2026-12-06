@@ -1,0 +1,5 @@
+fold,seed,methods,initialization_identical,batch_and_flip_stream_identical,input_and_membership_identical,implementation_and_runtime_identical,student_parameters
+0,20261121,6,True,True,True,True,19258
+1,20261121,6,True,True,True,True,19258
+2,20261121,6,True,True,True,True,19258
+3,20261121,6,True,True,True,True,19258

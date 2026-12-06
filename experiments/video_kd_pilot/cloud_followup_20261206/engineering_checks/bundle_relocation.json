@@ -1,0 +1,13 @@
+{
+  "validation_source": "/tmp/kd_bundle_validation/completion.json",
+  "completed_runs": 24,
+  "all_required_runs_present": true,
+  "regenerated_centered_targets_byte_identical": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "training_source_unchanged": true,
+  "scope": "Relocated publication bundle verified; no new student training or bootstrap"
+}

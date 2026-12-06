@@ -1,0 +1,22 @@
+{
+  "temperature": 2.0,
+  "left_logits": "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/pretrained_teacher/teacher_logits.csv.gz",
+  "right_logits": "/workspace/scratch/780f9680c736/cloud_audit/head_targets/teacher_C0p1_training_logits.csv.gz",
+  "membership": "fixed manifest: dataset=rlvs_full, clip_fold>=0, clip_fold!=outer fold",
+  "training_clip_instances": 2772,
+  "clip_view_instances": 5544,
+  "distinct_development_clips": 924,
+  "excluded_input_rows_left": 1760,
+  "excluded_input_rows_right": 0,
+  "excluded_rows_target_values_used": false,
+  "validation_or_heldout_metrics_computed": false,
+  "selected_targets_sha256": "74ab4c7c1ecc02c0106105126b253c6e5552c63232e11154a181d9f672c132b9",
+  "training_membership_sha256": "849db55b9e23f0d8f577a22255a5667b276de831adfb9069439a26d65513596f",
+  "script_sha256": "55f77b626a91c878c2ff2ae809db09d845fd9719296ac671343e35cd47273066",
+  "target_definition": "margin=z1-z0; logits=[-margin/2,+margin/2]; q=P(class1)=sigmoid(margin/T)",
+  "accuracy_definition": "fraction correct over raw and flip training views; margin=0 predicts class0",
+  "entropy_units": "nats",
+  "q_class_relation": "Pearson(q,label); paired teacher q correlations also within each true class",
+  "aggregate": "all pools training instances; clips repeat across three folds and two views; not independent samples",
+  "limitations": "Training-target description only; no student gradients/training, no validation calibration, no causal attribution. Fixed T and lambda do not ensure equal KD gradient scale for different teacher targets."
+}

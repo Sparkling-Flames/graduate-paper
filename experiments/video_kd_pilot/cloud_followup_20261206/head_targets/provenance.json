@@ -1,0 +1,67 @@
+{
+  "prescription": "LogisticRegression(C=.1,tol=1e-8,max_iter=5000), default lbfgs L2 binary head",
+  "feature_input": "Existing frozen R3D-18 512-D raw/flip features; no centering/standardization/input matching",
+  "training_scope": "For each fold: dataset=rlvs_full, clip_fold>=0, clip_fold!=fold; both views, repeated label",
+  "prediction_scope": "Training clips only; raw and flip signed class-1 decision margins",
+  "teacher_logit_conversion": "Trainer constructs [-margin/2,+margin/2] for two classes",
+  "validation_fitting_or_calibration": false,
+  "heldout_or_external_features_used": false,
+  "student_training_performed": false,
+  "source_feature_sha256": "1d1e6c2aefbc3977f3670bce5a53ecf052abe5b7f6698c3fdbd4fd96be7da3bd",
+  "source_manifest_sha256": "30d49ae82d5cadc28f7b7baf6ca32e7a7c08cadfb0dd4e99a6b2ddb9bc734e5b",
+  "membership_sha256": "5bc6c039ac23fe15132335d4a54b58cdaf2de42fae1573658d99feebfb53e304",
+  "targets_path": "/workspace/scratch/780f9680c736/cloud_audit/head_targets/teacher_C0p1_training_logits.csv.gz",
+  "targets_sha256": "e1a765b873ab50c031a331ea3da5136d619894b50798e18448b936f0685d4af7",
+  "script_sha256": "cfb15b6efc9c9e96b4cce401a38ad4a5309e9da887e25445159b4a7d3594db3d",
+  "rows": 2772,
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "blas_threads": 2,
+  "source_feature_dtype": "float32",
+  "heads": [
+    {
+      "fold": 0,
+      "training_clips": 704,
+      "training_feature_rows": 1408,
+      "C": 0.1,
+      "tol": 1e-08,
+      "max_iter": 5000,
+      "iterations": 168,
+      "head_path": "/workspace/scratch/780f9680c736/cloud_audit/head_targets/head_C0p1_fold0.npz",
+      "head_sha256": "88694c0761b448640e588eec4a2e210ab40caeeaa084863cf28b349dc8a45b94"
+    },
+    {
+      "fold": 1,
+      "training_clips": 705,
+      "training_feature_rows": 1410,
+      "C": 0.1,
+      "tol": 1e-08,
+      "max_iter": 5000,
+      "iterations": 125,
+      "head_path": "/workspace/scratch/780f9680c736/cloud_audit/head_targets/head_C0p1_fold1.npz",
+      "head_sha256": "fc67e20fe93fa3bd6d6a0b852c6e49ce8d6ec32c05e9914666f567ff50cf3733"
+    },
+    {
+      "fold": 2,
+      "training_clips": 698,
+      "training_feature_rows": 1396,
+      "C": 0.1,
+      "tol": 1e-08,
+      "max_iter": 5000,
+      "iterations": 162,
+      "head_path": "/workspace/scratch/780f9680c736/cloud_audit/head_targets/head_C0p1_fold2.npz",
+      "head_sha256": "2c21b9eabb0b95f7327d7fe910fb93c82b0980c45dbfe98d00bc02937003fea5"
+    },
+    {
+      "fold": 3,
+      "training_clips": 665,
+      "training_feature_rows": 1330,
+      "C": 0.1,
+      "tol": 1e-08,
+      "max_iter": 5000,
+      "iterations": 172,
+      "head_path": "/workspace/scratch/780f9680c736/cloud_audit/head_targets/head_C0p1_fold3.npz",
+      "head_sha256": "698ee9384160c2ed1110076c638b9938a123a1a70030c6abebd14bb5c4a9d4c6"
+    }
+  ]
+}

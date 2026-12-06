@@ -1,0 +1,5 @@
+fold,training_clips,training_feature_rows,C,tol,max_iter,iterations,head_path,head_sha256
+0,704,1408,0.1,1e-08,5000,168,/workspace/scratch/780f9680c736/cloud_audit/head_targets/head_C0p1_fold0.npz,88694c0761b448640e588eec4a2e210ab40caeeaa084863cf28b349dc8a45b94
+1,705,1410,0.1,1e-08,5000,125,/workspace/scratch/780f9680c736/cloud_audit/head_targets/head_C0p1_fold1.npz,fc67e20fe93fa3bd6d6a0b852c6e49ce8d6ec32c05e9914666f567ff50cf3733
+2,698,1396,0.1,1e-08,5000,162,/workspace/scratch/780f9680c736/cloud_audit/head_targets/head_C0p1_fold2.npz,2c21b9eabb0b95f7327d7fe910fb93c82b0980c45dbfe98d00bc02937003fea5
+3,665,1330,0.1,1e-08,5000,172,/workspace/scratch/780f9680c736/cloud_audit/head_targets/head_C0p1_fold3.npz,698ee9384160c2ed1110076c638b9938a123a1a70030c6abebd14bb5c4a9d4c6

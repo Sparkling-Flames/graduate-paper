@@ -1,0 +1,27 @@
+{
+  "scope": "First two actual epoch-1 training batches in each development fold",
+  "seed": 20261121,
+  "batch_size": 32,
+  "student_parameters": 19258,
+  "projection": "The extension's bias-free Linear(32,512), seed+1000000, isolated RNG",
+  "optimizer_steps": 0,
+  "student_weights_unchanged": true,
+  "batch_norm": "training mode; batch statistics; running buffers may update across the two batches",
+  "gradient_ratio": "norm of gradient of batch-mean feature loss / norm of gradient of batch-mean CE",
+  "backbone_gradient_ratio": "same ratio excluding the binary head, which has no feature-loss gradient",
+  "centering": "Subtract fold training raw+flip mean in float64, then cast targets to float32",
+  "initial_state_sha256_by_fold": [
+    "10d8079a177c8e742c1aa8cc8244c9711e2dc06dc308c8baddea25a625be0989",
+    "10d8079a177c8e742c1aa8cc8244c9711e2dc06dc308c8baddea25a625be0989",
+    "10d8079a177c8e742c1aa8cc8244c9711e2dc06dc308c8baddea25a625be0989",
+    "10d8079a177c8e742c1aa8cc8244c9711e2dc06dc308c8baddea25a625be0989"
+  ],
+  "membership_sha256": "7a9ae45b2eb7f64c56972061ec9b77bd5a6c59218746b37a8f3b5b5f34f11937",
+  "script_sha256": "821d9e1c0454d309337e9174d5572762ff8f94f5a230097cab39788fc1e335e1",
+  "extension_sha256": "7d57db52a3504318b9f2c465a82b21294aa34f525c0d3f3e071552f9969584bb",
+  "pytorch": "2.7.1+cpu",
+  "threads": 1,
+  "validation_or_heldout_pixels_or_metrics_read": false,
+  "performance_claim": false,
+  "limits": "Only initialization and two correlated batches; not the subsequent training trajectory or generalization"
+}

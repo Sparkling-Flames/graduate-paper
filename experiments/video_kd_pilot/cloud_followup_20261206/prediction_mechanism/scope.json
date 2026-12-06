@@ -1,0 +1,29 @@
+{
+  "repository_commit": "cc9b54ee9abff07f640628f1442f5d1c15db184d",
+  "input_file": "experiments/video_kd_pilot/temperature_review/development_predictions.csv.gz",
+  "unique_development_clips": 924,
+  "material_groups": 80,
+  "seeds": 3,
+  "primary_rule": "fixed30",
+  "sensitivity_rule": "selected",
+  "temperatures": [
+    2,
+    8
+  ],
+  "held_out_or_external_prediction_files_read": false,
+  "new_neural_network_training": false,
+  "postprocessing": "5 group folds within each of the original 4 validation folds; same membership across seeds and T",
+  "threshold_fit": "macro-F1 using calibration-group labels only; evaluated on disjoint groups",
+  "affine_fit": "nonnegative-slope CE-to-KD logit regression on calibration-group scores only; no labels",
+  "threshold_mimic_fit": "CE threshold maximizing agreement with KD decisions on calibration groups; no true labels",
+  "confidence_bins": [
+    0.5,
+    0.6,
+    0.8,
+    0.95,
+    1
+  ],
+  "cv_seed_base": 1121206,
+  "bootstrap_seed": 1121211,
+  "limitation": "exploratory frozen-model mechanism diagnosis; selected checkpoints previously used development labels; not unbiased new-model performance"
+}

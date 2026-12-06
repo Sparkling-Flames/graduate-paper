@@ -1,0 +1,16 @@
+{
+  "completed_runs": 24,
+  "required_weights": 16,
+  "required_all": 24,
+  "missing": {
+    "weights": [],
+    "all": []
+  },
+  "results_written": true,
+  "searched_roots": [
+    "/workspace/scratch/780f9680c736/cloud_audit/weight_grid",
+    "/workspace/scratch/780f9680c736/cloud_audit/intervention_grid"
+  ],
+  "integration_directory_not_traversed": true,
+  "output_stage": "all"
+}

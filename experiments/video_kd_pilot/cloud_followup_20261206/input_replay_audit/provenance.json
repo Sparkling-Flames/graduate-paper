@@ -1,0 +1,40 @@
+{
+  "purpose": "Numerical replay audit of reconstructed development pixels and CPU execution, not reevaluation or selection of methods",
+  "scope": "924 development clips; BN uses each fold's training raw+flip clips; prediction uses that fold's validation raw clips",
+  "archived_selector": {
+    "seed": 20261121,
+    "T": 2,
+    "rule": "fixed30",
+    "epoch": 30
+  },
+  "archived_columns": {
+    "CE": "ce",
+    "KD_T2_lambda0p5": "p"
+  },
+  "original_protocol_verified": "temperature.py applies refresh_bn(network(epoch_30.pt),train_x) before CE/KD raw validation prediction",
+  "BN_protocol": "B32; raw+horizontal flip; per-layer channel first/second moments; preceding BN frozen; original float32 sums cast to float64 accumulators",
+  "current_execution": {
+    "device": "CPU",
+    "precision": "float32 inference; float64 final softmax and BN accumulators",
+    "torch": "2.7.1+cpu",
+    "threads": 2
+  },
+  "original_execution": "Archived metadata: RTX 4060 Laptop GPU, torch2.7.1+cu126, bf16=True",
+  "limitations": "No old RGB-cache hash. GPU bfloat16 versus CPU float32, backend arithmetic and pixel-decoding backend differences are jointly present and cannot be separated by this replay. Close predictions do not prove byte-identical pixels.",
+  "no_heldout_or_external_evaluation": true,
+  "no_student_training_or_checkpoint_selection": true,
+  "original_predictions_unchanged": true,
+  "original_checkpoints_unchanged": true,
+  "pixels_path": "/workspace/scratch/780f9680c736/cloud_audit/data/rlvs_development_rgb.npy",
+  "pixels_sha256": "24db102b8d8e5c3aeca41387e57ed1c7fc41241736ce9ac033745cd73994a96b",
+  "archived_predictions_sha256": "4d7a8cc188706a8a8cdc138bf1af5134bd1eb79fe1ad07dbdfb72da03e77c9fb",
+  "source_code_sha256": {
+    "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/temperature_review/temperature.py": "96886862cff0c2ac7a8463a52ed578c92c352d73d0f12c84e1136092bd3d4cf7",
+    "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/grouped_v2/stopping.py": "0680f0ee6c7c6a10d30fe8d67106e5cf2360d53eafe1b5d55e37525226708d28",
+    "/workspace/scratch/780f9680c736/graduate-paper/experiments/video_kd_pilot/train.py": "ad05ed92fc7a348c71139ec19b216304375541440d4f5f1662ec917732ea2287",
+    "/workspace/scratch/780f9680c736/cloud_audit/training_extension/fixed_student_kd.py": "7d57db52a3504318b9f2c465a82b21294aa34f525c0d3f3e071552f9969584bb"
+  },
+  "script_sha256": "32419dd281c70feb9ac8f2cc26886ffaa196f0342f9d746f55b3bc2185f76512",
+  "review_alert_definition": "mean |p delta|>.02 or max>.15 or >2% changed decisions or |F1 delta|>1pp; engineering alert only, not equivalence criteria",
+  "seconds": 18.145736213999953
+}

@@ -1,0 +1,33 @@
+{
+  "scope": "Per-fold outer-training clips and both views only; no validation scoring/calibration",
+  "C1_tight_prescription": "LogisticRegression(C=1.,solver=lbfgs,tol=1e-8,max_iter=5000)",
+  "archive_prescription": "teacher.py: LogisticRegression(C=1,max_iter=2000), original solver defaults",
+  "main_head_diagnostics_prescription": "diagnose.py::fit_head explicitly uses solver=lbfgs,max_iter=5000,tol=1e-8 for every C including .1",
+  "main_head_diagnostics_sha256": "09f0f17319bc336e22732b75395801a9f1a7643a8d02d15175a3411b09ee31ba",
+  "replication_claim": "Same head fitting prescription as main head_diagnostics; no assertion of bitwise identity across sklearn/BLAS versions",
+  "limitation": "Tight C1 versus archive includes numerical environment/reproducibility differences, not exclusively the tolerance parameter",
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "threads": 2,
+  "fits": [
+    {
+      "fold": 0,
+      "iterations": 257
+    },
+    {
+      "fold": 1,
+      "iterations": 227
+    },
+    {
+      "fold": 2,
+      "iterations": 249
+    },
+    {
+      "fold": 3,
+      "iterations": 276
+    }
+  ],
+  "existing_C01_target_sha256_unchanged": "e1a765b873ab50c031a331ea3da5136d619894b50798e18448b936f0685d4af7",
+  "script_sha256": "48c2bfff94e5b3d9203d8dce8cce0a9f9c0c897e7f58a91bb6187d9a48fe58f3",
+  "student_training_performed": false
+}
