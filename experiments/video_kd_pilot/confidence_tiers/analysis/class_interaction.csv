@@ -1,0 +1,17 @@
+source,analysis_type,comparison,metric,delta_pp,lo_pp,hi_pp,attempted,n_valid
+hockey,posthoc,tier-shuffle,delta_recall0_minus_delta_recall1_pp,1.4935064935065108,0.1331178160919573,3.054446778711497,2000,1999
+hockey,posthoc,kd-tier,delta_recall0_minus_delta_recall1_pp,6.093975468975471,2.375344944288235,9.778522956615733,2000,1999
+hockey,posthoc,kd-shuffle,delta_recall0_minus_delta_recall1_pp,7.587481962481982,4.677120834015134,10.629847040607336,2000,1999
+hockey,posthoc,(tier-shuffle)-(kd-tier),delta_recall0_minus_delta_recall1_pp,-4.60046897546896,-9.129013822434883,0.3457115800865735,2000,1999
+owf,posthoc,tier-shuffle,delta_recall0_minus_delta_recall1_pp,8.847490499537264,7.158043745303909,10.317929485843893,2000,2000
+owf,posthoc,kd-tier,delta_recall0_minus_delta_recall1_pp,-1.8601498133661785,-3.3899787858113397,-0.33820484590098326,2000,2000
+owf,posthoc,kd-shuffle,delta_recall0_minus_delta_recall1_pp,6.987340686171086,5.224899570424082,8.702132345950266,2000,2000
+owf,posthoc,(tier-shuffle)-(kd-tier),delta_recall0_minus_delta_recall1_pp,10.707640312903441,8.10805594705371,13.154832722360313,2000,2000
+rlvs_dev,posthoc,tier-shuffle,delta_recall0_minus_delta_recall1_pp,1.5879329848720647,-0.43867865885573115,3.8252124719014122,2000,1989
+rlvs_dev,posthoc,kd-tier,delta_recall0_minus_delta_recall1_pp,-0.9236516723451937,-3.262404366022763,2.1782169792383663,2000,1989
+rlvs_dev,posthoc,kd-shuffle,delta_recall0_minus_delta_recall1_pp,0.664281312526871,-1.999363786863796,3.790486958222572,2000,1989
+rlvs_dev,posthoc,(tier-shuffle)-(kd-tier),delta_recall0_minus_delta_recall1_pp,2.5115846572172584,-1.8554478764436944,5.88242751798638,2000,1989
+rlvs_internal,posthoc,tier-shuffle,delta_recall0_minus_delta_recall1_pp,1.6895055384263946,-0.307641620662713,3.9434368191720726,2000,1998
+rlvs_internal,posthoc,kd-tier,delta_recall0_minus_delta_recall1_pp,-1.5601804270869213,-3.908855715958948,0.4731316137566115,2000,1998
+rlvs_internal,posthoc,kd-shuffle,delta_recall0_minus_delta_recall1_pp,0.12932511133947333,-2.070541088077872,2.356874298540973,2000,1998
+rlvs_internal,posthoc,(tier-shuffle)-(kd-tier),delta_recall0_minus_delta_recall1_pp,3.249685965513316,-0.1395290192427209,7.29191468253968,2000,1998

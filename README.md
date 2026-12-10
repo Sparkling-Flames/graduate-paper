@@ -4,7 +4,7 @@
 
 ## 从哪里开始
 
-最新的 RLVS 逐片审计比较同一学生在 T=2 与 T=8 下的判决。固定第 30 轮，非暴力片新增 88 次误报，其中 80 次教师判对。查看[温度实验与逐片解释](experiments/video_kd_pilot/temperature_review/README.md)及[215 条改判短片清单](experiments/video_kd_pilot/temperature_review/t2_t8_changed_clips.csv)。
+主实验固定同一个轻量学生，依次给训练片同类另一片的分数、同类且同置信档的另一片的分数、本片自己的分数。RLVS 开发 AUC 依次为 0.8543、0.8647、0.8777；在 209 条内部留出片上，精确配对比同档交换高 1.23 个 macro-F1 点。[三种分配与逐片结果](experiments/video_kd_pilot/confidence_tiers/README.md) · [本科论文的研究问题与贡献](docs/本科112_研究贡献.md)
 
 **[一图读懂论文](docs/本科112_一图读懂论文.md)** · [实验与证据索引](docs/112_实验进展.md) · [RLVS 预训练教师实验](experiments/video_kd_pilot/pretrained_teacher/README.md) · [原视频教师的三库结果](experiments/video_kd_pilot/grouped_v2/thesis_results.csv)
 

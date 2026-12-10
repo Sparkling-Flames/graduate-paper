@@ -1,0 +1,17 @@
+method,ce_correct,teacher_correct,opportunities,correct
+kd,False,False,112,10
+kd,False,True,407,121
+kd,True,False,110,88
+kd,True,True,2143,2027
+shuffle11231,False,False,112,12
+shuffle11231,False,True,407,140
+shuffle11231,True,False,110,88
+shuffle11231,True,True,2143,1995
+shuffle11232,False,False,112,9
+shuffle11232,False,True,407,114
+shuffle11232,True,False,110,95
+shuffle11232,True,True,2143,2007
+shuffle11233,False,False,112,12
+shuffle11233,False,True,407,124
+shuffle11233,True,False,110,91
+shuffle11233,True,True,2143,2016

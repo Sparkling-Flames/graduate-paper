@@ -1,0 +1,23 @@
+{
+  "anchor_equal_state_tensors": 20,
+  "anchor_equal_curve_rows": 30,
+  "students_scored": 96,
+  "newly_trained_tier_students": 36,
+  "batch": 32,
+  "pytorch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "bf16": true,
+  "archived_fixed30_f1_checks": 60,
+  "largest_f1_abs": 2.220446049250313e-16,
+  "archived_fixed30_individual_probability_checks": 5544,
+  "largest_probability_abs": 1.1102230246251565e-16,
+  "single_model_metrics": 2688,
+  "max_abs_metric_error": 2.842170943040401e-14,
+  "opportunity_rows_checked": 192,
+  "transition_rows_checked": 24,
+  "mean_contrasts_checked": 84,
+  "f1_intervals_checked": 12,
+  "posthoc_class_intervals_checked": 16,
+  "prediction_rows": 111360
+}
