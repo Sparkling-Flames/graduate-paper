@@ -1,0 +1,15 @@
+current,reference,label,decisions,corrected,introduced
+mean,tier11231,0,1020,63,65
+mean,tier11231,1,1752,55,34
+mean,tier11232,0,1020,69,62
+mean,tier11232,1,1752,59,45
+mean,tier11233,0,1020,64,61
+mean,tier11233,1,1752,60,46
+kd,mean,0,1020,59,60
+kd,mean,1,1752,55,55
+kd,tier11231,0,1020,69,72
+kd,tier11231,1,1752,66,45
+kd,tier11232,0,1020,71,65
+kd,tier11232,1,1752,66,52
+kd,tier11233,0,1020,59,57
+kd,tier11233,1,1752,63,49

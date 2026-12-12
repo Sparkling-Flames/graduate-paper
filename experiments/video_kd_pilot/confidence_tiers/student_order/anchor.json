@@ -1,0 +1,8 @@
+{
+  "fold": 0,
+  "seed": 20261121,
+  "epoch": 30,
+  "identical_tensors": 20,
+  "identical_curve_rows": 30,
+  "reference": "pretrained_teacher/fits/0/kd_20261121/epoch_30.pt"
+}

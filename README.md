@@ -4,9 +4,9 @@
 
 ## 从哪里开始
 
-主实验固定同一个轻量学生，依次给训练片同类另一片的分数、同类且同置信档的另一片的分数、本片自己的分数。RLVS 开发 AUC 依次为 0.8543、0.8647、0.8777；在 209 条内部留出片上，精确配对比同档交换高 1.23 个 macro-F1 点。[三种分配与逐片结果](experiments/video_kd_pilot/confidence_tiers/README.md) · [本科论文的研究问题与贡献](docs/本科112_研究贡献.md)
+给同一轻量学生依次保留真类、高低置信档、本片精确分数的对应，RLVS 开发 AUC 从 0.8543 升至 0.8647、0.8777。即使教师把一对暴力与非暴力片排反，精确配对学生也比全类交换学生更常把它们排对。这个结果在 RLVS 开发和内部留出同向，换到 OWF 和 Hockey 后方向改变。[本科论文的研究问题与贡献](docs/本科112_研究贡献.md) · [三种分配](experiments/video_kd_pilot/confidence_tiers/README.md) · [近三年文献与新实测](experiments/video_kd_pilot/confidence_tiers/transfer/README.md)
 
-**[一图读懂论文](docs/本科112_一图读懂论文.md)** · [实验与证据索引](docs/112_实验进展.md) · [RLVS 预训练教师实验](experiments/video_kd_pilot/pretrained_teacher/README.md) · [原视频教师的三库结果](experiments/video_kd_pilot/grouped_v2/thesis_results.csv)
+**[一图读懂论文](docs/本科112_一图读懂论文.md)** · [实验与证据索引](docs/112_实验进展.md) · [由硬标签学生给同档片排难度的消融](experiments/video_kd_pilot/confidence_tiers/student_order/README.md) · [RLVS 预训练教师实验](experiments/video_kd_pilot/pretrained_teacher/README.md) · [原视频教师的三库结果](experiments/video_kd_pilot/grouped_v2/thesis_results.csv)
 
 ## 早期传感器研究与学习材料
 

@@ -1,0 +1,20 @@
+{
+  "method": "kd",
+  "seed": 20261121,
+  "width": 8,
+  "epochs": 30,
+  "learning_rate": 0.001,
+  "head_dropout": 0.0,
+  "batch": 32,
+  "selected_epoch": 25,
+  "val_f1": 0.730952380952381,
+  "val_nll": 0.8160241842269897,
+  "parameters": 19258,
+  "seconds": 3.7030000000013388,
+  "train_clips": 698,
+  "val_clips": 226,
+  "cuda": "12.6",
+  "pytorch": "2.7.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "bf16": true
+}

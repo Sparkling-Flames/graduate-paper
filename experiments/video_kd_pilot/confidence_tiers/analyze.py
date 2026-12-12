@@ -21,7 +21,7 @@ UNIT = ["fold", "seed", "clip", "group", "label"]
 SUPPORT = {"rlvs_dev": (924, 80), "rlvs_internal": (209, 19), "owf": (563, 41), "hockey": (157, 15)}
 
 
-def bootstrap_weights(source, rows, n_draws):
+def bootstrap_weights(source, rows, n_draws, seed=1121210):
     clips = rows[["fold", "clip", "group", "label"]].drop_duplicates()
     unique = clips.drop_duplicates("clip")
     assert (len(unique), unique.group.nunique()) == SUPPORT[source]
@@ -35,7 +35,7 @@ def bootstrap_weights(source, rows, n_draws):
     groups = pd.Index(sorted(unique.group.unique()))
     draws = np.zeros((n_draws, len(groups)), dtype=np.int32)
     valid = np.ones(n_draws, dtype=bool)
-    rng = np.random.default_rng(1121210)
+    rng = np.random.default_rng(seed)
     for part in strata:
         numbers, group_ix = np.unique(part.group, return_inverse=True)
         weights = rng.multinomial(len(numbers), np.full(len(numbers), 1 / len(numbers)), n_draws)

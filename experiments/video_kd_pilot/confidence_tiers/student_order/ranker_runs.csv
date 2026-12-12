@@ -1,0 +1,7 @@
+held_a,held_b,seed,train_clips,train_groups,checkpoint
+0,1,20261210,485,41,rankers/omit_0_1/epoch_30.pt
+0,2,20261210,478,40,rankers/omit_0_2/epoch_30.pt
+0,3,20261210,445,39,rankers/omit_0_3/epoch_30.pt
+1,2,20261210,479,41,rankers/omit_1_2/epoch_30.pt
+1,3,20261210,446,40,rankers/omit_1_3/epoch_30.pt
+2,3,20261210,439,39,rankers/omit_2_3/epoch_30.pt
