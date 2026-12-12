@@ -1,0 +1,5 @@
+first,second,model,people,difference_pp,lo95_pp,hi95_pp
+all_for_matched_people,local_linear,extra8,50,0.39972540,-0.90445005,1.61206890
+all_for_matched_people,local_linear,extra128,50,1.47408552,0.62501605,2.35556380
+local_linear,within_10pct,extra8,50,0.22284118,-0.44214150,0.91906038
+local_linear,within_10pct,extra128,50,0.08468407,-0.47522551,0.59481803

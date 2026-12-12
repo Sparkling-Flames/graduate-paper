@@ -1,0 +1,1121 @@
+model,higher_exposure,comparison,group_type,group,higher_gap_pp,comparison_gap_pp,gap_change_pp
+extra8,foreign_near,foreign_far,person,0,-7.77777778,-6.52777778,-1.25000000
+extra8,foreign_near,foreign_far,person,1,-6.66666667,-5.89285714,-0.77380952
+extra8,foreign_near,foreign_far,person,2,-1.58333333,-5.33333333,3.75000000
+extra8,foreign_near,foreign_far,person,3,-0.50000000,-2.33333333,1.83333333
+extra8,foreign_near,foreign_far,person,4,-1.45833333,-1.87500000,0.41666667
+extra8,foreign_near,foreign_far,person,5,-1.66666667,-0.57291667,-1.09375000
+extra8,foreign_near,foreign_far,person,6,-5.62500000,-3.08333333,-2.54166667
+extra8,foreign_near,foreign_far,person,7,-4.23611111,-2.43055556,-1.80555556
+extra8,foreign_near,foreign_far,person,8,-8.64583333,-3.02083333,-5.62500000
+extra8,foreign_near,foreign_far,person,9,2.60416667,2.29166667,0.31250000
+extra8,foreign_near,foreign_far,person,10,-3.05555556,-6.38888889,3.33333333
+extra8,foreign_near,foreign_far,person,11,-4.73958333,-4.11458333,-0.62500000
+extra8,foreign_near,foreign_far,person,12,1.92708333,0.93750000,0.98958333
+extra8,foreign_near,foreign_far,person,13,-3.28703704,-3.28703704,0.00000000
+extra8,foreign_near,foreign_far,person,14,1.33333333,-0.41666667,1.75000000
+extra8,foreign_near,foreign_far,person,15,-1.61458333,-1.09375000,-0.52083333
+extra8,foreign_near,foreign_far,person,16,-1.72619048,-2.02380952,0.29761905
+extra8,foreign_near,foreign_far,person,17,-6.75925926,-2.54629630,-4.21296296
+extra8,foreign_near,foreign_far,person,18,-1.33333333,-1.91666667,0.58333333
+extra8,foreign_near,foreign_far,person,19,2.29166667,0.62500000,1.66666667
+extra8,foreign_near,foreign_far,person,20,-1.87500000,-2.91666667,1.04166667
+extra8,foreign_near,foreign_far,person,21,-5.62500000,-5.62500000,0.00000000
+extra8,foreign_near,foreign_far,person,22,-3.85416667,-3.17708333,-0.67708333
+extra8,foreign_near,foreign_far,person,23,1.66666667,0.55555556,1.11111111
+extra8,foreign_near,foreign_far,person,24,2.97619048,1.01190476,1.96428571
+extra8,foreign_near,foreign_far,person,25,-11.50000000,-6.66666667,-4.83333333
+extra8,foreign_near,foreign_far,person,26,2.08333333,-1.38888889,3.47222222
+extra8,foreign_near,foreign_far,person,27,-5.26041667,-4.01041667,-1.25000000
+extra8,foreign_near,foreign_far,person,28,-2.29166667,-2.70833333,0.41666667
+extra8,foreign_near,foreign_far,person,29,-4.40476190,-7.55952381,3.15476190
+extra8,foreign_near,foreign_far,person,30,0.13888889,-0.09259259,0.23148148
+extra8,foreign_near,foreign_far,person,31,4.58333333,5.83333333,-1.25000000
+extra8,foreign_near,foreign_far,person,32,2.60416667,0.00000000,2.60416667
+extra8,foreign_near,foreign_far,person,33,8.33333333,-1.25000000,9.58333333
+extra8,foreign_near,foreign_far,person,34,-9.16666667,-5.83333333,-3.33333333
+extra8,foreign_near,foreign_far,person,35,-2.41666667,-5.41666667,3.00000000
+extra8,foreign_near,foreign_far,person,36,-3.21428571,-4.88095238,1.66666667
+extra8,foreign_near,foreign_far,person,37,-4.30555556,-6.25000000,1.94444444
+extra8,foreign_near,foreign_far,person,38,-1.25000000,-1.91666667,0.66666667
+extra8,foreign_near,foreign_far,person,39,-2.79761905,-4.34523810,1.54761905
+extra8,foreign_near,foreign_far,person,40,1.66666667,-2.91666667,4.58333333
+extra8,foreign_near,foreign_far,person,41,-3.27380952,-2.50000000,-0.77380952
+extra8,foreign_near,foreign_far,person,42,-4.30555556,-4.93055556,0.62500000
+extra8,foreign_near,foreign_far,person,43,0.20833333,0.52083333,-0.31250000
+extra8,foreign_near,foreign_far,person,44,-10.00000000,-8.75000000,-1.25000000
+extra8,foreign_near,foreign_far,person,45,-1.66666667,-5.41666667,3.75000000
+extra8,foreign_near,foreign_far,person,46,-5.83333333,-7.77777778,1.94444444
+extra8,foreign_near,foreign_far,person,47,-3.12500000,-2.91666667,-0.20833333
+extra8,foreign_near,foreign_far,person,48,-0.20833333,-4.68750000,4.47916667
+extra8,foreign_near,foreign_far,person,49,4.37500000,3.75000000,0.62500000
+extra8,foreign_near,foreign_far,person,50,-2.04545455,0.30303030,-2.34848485
+extra8,foreign_near,foreign_far,person,51,-5.72916667,-6.19791667,0.46875000
+extra8,foreign_near,foreign_far,person,52,-0.90277778,-2.01388889,1.11111111
+extra8,foreign_near,foreign_far,person,53,-3.75000000,-12.08333333,8.33333333
+extra8,foreign_near,foreign_far,person,54,-1.38888889,-6.25000000,4.86111111
+extra8,foreign_near,foreign_far,class,Cycling + Exercise,-4.56349206,-5.81349206,1.25000000
+extra8,foreign_near,foreign_far,class,Lying + Sleeping,-0.02192982,-0.83333333,0.81140351
+extra8,foreign_near,foreign_far,class,Lying + Surfing In Internet,-3.22916667,-4.58333333,1.35416667
+extra8,foreign_near,foreign_far,class,Lying + Watching TV,-1.52777778,-3.05555556,1.52777778
+extra8,foreign_near,foreign_far,class,Running + Exercise,-1.68750000,-3.66666667,1.97916667
+extra8,foreign_near,foreign_far,class,Sitting + In Car,-5.38461538,-4.61538462,-0.76923077
+extra8,foreign_near,foreign_far,class,Sitting + In Meeting,-1.20495495,-2.66891892,1.46396396
+extra8,foreign_near,foreign_far,class,Sitting + Surfing In Internet,-0.11666667,-1.06666667,0.95000000
+extra8,foreign_near,foreign_far,class,Sitting + Watch TV,-4.32692308,-1.73076923,-2.59615385
+extra8,foreign_near,foreign_far,class,Standing + Inside,-4.13194444,-2.25694444,-1.87500000
+extra8,foreign_near,foreign_far,class,Standing + Outside,-6.84027778,-5.93750000,-0.90277778
+extra8,foreign_near,foreign_far,class,Walking + Indoor,-0.20833333,1.33333333,-1.54166667
+extra8,foreign_near,foreign_far,class,Walking + Outside,-4.27884615,-5.11217949,0.83333333
+extra8,foreign_near,foreign_far,class,Walking + Shopping,-3.61111111,-3.88888889,0.27777778
+extra8,foreign_near,foreign_far,class,Walking + Talking,-4.34782609,-3.94927536,-0.39855072
+extra8,foreign_near,foreign_middle,person,0,-7.77777778,-8.05555556,0.27777778
+extra8,foreign_near,foreign_middle,person,1,-6.66666667,-7.61904762,0.95238095
+extra8,foreign_near,foreign_middle,person,2,-1.58333333,-6.75000000,5.16666667
+extra8,foreign_near,foreign_middle,person,3,-0.50000000,0.50000000,-1.00000000
+extra8,foreign_near,foreign_middle,person,4,-1.45833333,-0.83333333,-0.62500000
+extra8,foreign_near,foreign_middle,person,5,-1.66666667,-1.45833333,-0.20833333
+extra8,foreign_near,foreign_middle,person,6,-5.62500000,-7.00000000,1.37500000
+extra8,foreign_near,foreign_middle,person,7,-4.23611111,-4.58333333,0.34722222
+extra8,foreign_near,foreign_middle,person,8,-8.64583333,-5.93750000,-2.70833333
+extra8,foreign_near,foreign_middle,person,9,2.60416667,4.06250000,-1.45833333
+extra8,foreign_near,foreign_middle,person,10,-3.05555556,-6.66666667,3.61111111
+extra8,foreign_near,foreign_middle,person,11,-4.73958333,-3.02083333,-1.71875000
+extra8,foreign_near,foreign_middle,person,12,1.92708333,2.65625000,-0.72916667
+extra8,foreign_near,foreign_middle,person,13,-3.28703704,-3.24074074,-0.04629630
+extra8,foreign_near,foreign_middle,person,14,1.33333333,1.58333333,-0.25000000
+extra8,foreign_near,foreign_middle,person,15,-1.61458333,-2.03125000,0.41666667
+extra8,foreign_near,foreign_middle,person,16,-1.72619048,-3.21428571,1.48809524
+extra8,foreign_near,foreign_middle,person,17,-6.75925926,-3.79629630,-2.96296296
+extra8,foreign_near,foreign_middle,person,18,-1.33333333,-0.91666667,-0.41666667
+extra8,foreign_near,foreign_middle,person,19,2.29166667,-0.31250000,2.60416667
+extra8,foreign_near,foreign_middle,person,20,-1.87500000,-2.39583333,0.52083333
+extra8,foreign_near,foreign_middle,person,21,-5.62500000,-3.90625000,-1.71875000
+extra8,foreign_near,foreign_middle,person,22,-3.85416667,-4.58333333,0.72916667
+extra8,foreign_near,foreign_middle,person,23,1.66666667,-1.38888889,3.05555556
+extra8,foreign_near,foreign_middle,person,24,2.97619048,1.60714286,1.36904762
+extra8,foreign_near,foreign_middle,person,25,-11.50000000,-8.58333333,-2.91666667
+extra8,foreign_near,foreign_middle,person,26,2.08333333,-3.47222222,5.55555556
+extra8,foreign_near,foreign_middle,person,27,-5.26041667,-4.27083333,-0.98958333
+extra8,foreign_near,foreign_middle,person,28,-2.29166667,-7.08333333,4.79166667
+extra8,foreign_near,foreign_middle,person,29,-4.40476190,-4.82142857,0.41666667
+extra8,foreign_near,foreign_middle,person,30,0.13888889,-1.06481481,1.20370370
+extra8,foreign_near,foreign_middle,person,31,4.58333333,7.50000000,-2.91666667
+extra8,foreign_near,foreign_middle,person,32,2.60416667,5.31250000,-2.70833333
+extra8,foreign_near,foreign_middle,person,33,8.33333333,8.75000000,-0.41666667
+extra8,foreign_near,foreign_middle,person,34,-9.16666667,-6.25000000,-2.91666667
+extra8,foreign_near,foreign_middle,person,35,-2.41666667,-6.25000000,3.83333333
+extra8,foreign_near,foreign_middle,person,36,-3.21428571,-2.85714286,-0.35714286
+extra8,foreign_near,foreign_middle,person,37,-4.30555556,-4.58333333,0.27777778
+extra8,foreign_near,foreign_middle,person,38,-1.25000000,-0.08333333,-1.16666667
+extra8,foreign_near,foreign_middle,person,39,-2.79761905,-3.69047619,0.89285714
+extra8,foreign_near,foreign_middle,person,40,1.66666667,3.33333333,-1.66666667
+extra8,foreign_near,foreign_middle,person,41,-3.27380952,-3.75000000,0.47619048
+extra8,foreign_near,foreign_middle,person,42,-4.30555556,-4.23611111,-0.06944444
+extra8,foreign_near,foreign_middle,person,43,0.20833333,2.39583333,-2.18750000
+extra8,foreign_near,foreign_middle,person,44,-10.00000000,-8.12500000,-1.87500000
+extra8,foreign_near,foreign_middle,person,45,-1.66666667,-3.95833333,2.29166667
+extra8,foreign_near,foreign_middle,person,46,-5.83333333,-10.13888889,4.30555556
+extra8,foreign_near,foreign_middle,person,47,-3.12500000,-3.28125000,0.15625000
+extra8,foreign_near,foreign_middle,person,48,-0.20833333,1.35416667,-1.56250000
+extra8,foreign_near,foreign_middle,person,49,4.37500000,5.31250000,-0.93750000
+extra8,foreign_near,foreign_middle,person,50,-2.04545455,-2.68939394,0.64393939
+extra8,foreign_near,foreign_middle,person,51,-5.72916667,-4.84375000,-0.88541667
+extra8,foreign_near,foreign_middle,person,52,-0.90277778,-1.59722222,0.69444444
+extra8,foreign_near,foreign_middle,person,53,-3.75000000,-10.00000000,6.25000000
+extra8,foreign_near,foreign_middle,person,54,-1.38888889,-5.27777778,3.88888889
+extra8,foreign_near,foreign_middle,class,Cycling + Exercise,-4.56349206,-5.17857143,0.61507937
+extra8,foreign_near,foreign_middle,class,Lying + Sleeping,-0.02192982,-0.32894737,0.30701754
+extra8,foreign_near,foreign_middle,class,Lying + Surfing In Internet,-3.22916667,-3.75000000,0.52083333
+extra8,foreign_near,foreign_middle,class,Lying + Watching TV,-1.52777778,-0.78703704,-0.74074074
+extra8,foreign_near,foreign_middle,class,Running + Exercise,-1.68750000,-2.50000000,0.81250000
+extra8,foreign_near,foreign_middle,class,Sitting + In Car,-5.38461538,-6.50641026,1.12179487
+extra8,foreign_near,foreign_middle,class,Sitting + In Meeting,-1.20495495,-1.66666667,0.46171171
+extra8,foreign_near,foreign_middle,class,Sitting + Surfing In Internet,-0.11666667,-0.45000000,0.33333333
+extra8,foreign_near,foreign_middle,class,Sitting + Watch TV,-4.32692308,-2.70833333,-1.61858974
+extra8,foreign_near,foreign_middle,class,Standing + Inside,-4.13194444,-4.16666667,0.03472222
+extra8,foreign_near,foreign_middle,class,Standing + Outside,-6.84027778,-6.97916667,0.13888889
+extra8,foreign_near,foreign_middle,class,Walking + Indoor,-0.20833333,0.08333333,-0.29166667
+extra8,foreign_near,foreign_middle,class,Walking + Outside,-4.27884615,-5.38461538,1.10576923
+extra8,foreign_near,foreign_middle,class,Walking + Shopping,-3.61111111,-2.74305556,-0.86805556
+extra8,foreign_near,foreign_middle,class,Walking + Talking,-4.34782609,-3.82246377,-0.52536232
+extra8,foreign_middle,foreign_far,person,0,-8.05555556,-6.52777778,-1.52777778
+extra8,foreign_middle,foreign_far,person,1,-7.61904762,-5.89285714,-1.72619048
+extra8,foreign_middle,foreign_far,person,2,-6.75000000,-5.33333333,-1.41666667
+extra8,foreign_middle,foreign_far,person,3,0.50000000,-2.33333333,2.83333333
+extra8,foreign_middle,foreign_far,person,4,-0.83333333,-1.87500000,1.04166667
+extra8,foreign_middle,foreign_far,person,5,-1.45833333,-0.57291667,-0.88541667
+extra8,foreign_middle,foreign_far,person,6,-7.00000000,-3.08333333,-3.91666667
+extra8,foreign_middle,foreign_far,person,7,-4.58333333,-2.43055556,-2.15277778
+extra8,foreign_middle,foreign_far,person,8,-5.93750000,-3.02083333,-2.91666667
+extra8,foreign_middle,foreign_far,person,9,4.06250000,2.29166667,1.77083333
+extra8,foreign_middle,foreign_far,person,10,-6.66666667,-6.38888889,-0.27777778
+extra8,foreign_middle,foreign_far,person,11,-3.02083333,-4.11458333,1.09375000
+extra8,foreign_middle,foreign_far,person,12,2.65625000,0.93750000,1.71875000
+extra8,foreign_middle,foreign_far,person,13,-3.24074074,-3.28703704,0.04629630
+extra8,foreign_middle,foreign_far,person,14,1.58333333,-0.41666667,2.00000000
+extra8,foreign_middle,foreign_far,person,15,-2.03125000,-1.09375000,-0.93750000
+extra8,foreign_middle,foreign_far,person,16,-3.21428571,-2.02380952,-1.19047619
+extra8,foreign_middle,foreign_far,person,17,-3.79629630,-2.54629630,-1.25000000
+extra8,foreign_middle,foreign_far,person,18,-0.91666667,-1.91666667,1.00000000
+extra8,foreign_middle,foreign_far,person,19,-0.31250000,0.62500000,-0.93750000
+extra8,foreign_middle,foreign_far,person,20,-2.39583333,-2.91666667,0.52083333
+extra8,foreign_middle,foreign_far,person,21,-3.90625000,-5.62500000,1.71875000
+extra8,foreign_middle,foreign_far,person,22,-4.58333333,-3.17708333,-1.40625000
+extra8,foreign_middle,foreign_far,person,23,-1.38888889,0.55555556,-1.94444444
+extra8,foreign_middle,foreign_far,person,24,1.60714286,1.01190476,0.59523810
+extra8,foreign_middle,foreign_far,person,25,-8.58333333,-6.66666667,-1.91666667
+extra8,foreign_middle,foreign_far,person,26,-3.47222222,-1.38888889,-2.08333333
+extra8,foreign_middle,foreign_far,person,27,-4.27083333,-4.01041667,-0.26041667
+extra8,foreign_middle,foreign_far,person,28,-7.08333333,-2.70833333,-4.37500000
+extra8,foreign_middle,foreign_far,person,29,-4.82142857,-7.55952381,2.73809524
+extra8,foreign_middle,foreign_far,person,30,-1.06481481,-0.09259259,-0.97222222
+extra8,foreign_middle,foreign_far,person,31,7.50000000,5.83333333,1.66666667
+extra8,foreign_middle,foreign_far,person,32,5.31250000,0.00000000,5.31250000
+extra8,foreign_middle,foreign_far,person,33,8.75000000,-1.25000000,10.00000000
+extra8,foreign_middle,foreign_far,person,34,-6.25000000,-5.83333333,-0.41666667
+extra8,foreign_middle,foreign_far,person,35,-6.25000000,-5.41666667,-0.83333333
+extra8,foreign_middle,foreign_far,person,36,-2.85714286,-4.88095238,2.02380952
+extra8,foreign_middle,foreign_far,person,37,-4.58333333,-6.25000000,1.66666667
+extra8,foreign_middle,foreign_far,person,38,-0.08333333,-1.91666667,1.83333333
+extra8,foreign_middle,foreign_far,person,39,-3.69047619,-4.34523810,0.65476190
+extra8,foreign_middle,foreign_far,person,40,3.33333333,-2.91666667,6.25000000
+extra8,foreign_middle,foreign_far,person,41,-3.75000000,-2.50000000,-1.25000000
+extra8,foreign_middle,foreign_far,person,42,-4.23611111,-4.93055556,0.69444444
+extra8,foreign_middle,foreign_far,person,43,2.39583333,0.52083333,1.87500000
+extra8,foreign_middle,foreign_far,person,44,-8.12500000,-8.75000000,0.62500000
+extra8,foreign_middle,foreign_far,person,45,-3.95833333,-5.41666667,1.45833333
+extra8,foreign_middle,foreign_far,person,46,-10.13888889,-7.77777778,-2.36111111
+extra8,foreign_middle,foreign_far,person,47,-3.28125000,-2.91666667,-0.36458333
+extra8,foreign_middle,foreign_far,person,48,1.35416667,-4.68750000,6.04166667
+extra8,foreign_middle,foreign_far,person,49,5.31250000,3.75000000,1.56250000
+extra8,foreign_middle,foreign_far,person,50,-2.68939394,0.30303030,-2.99242424
+extra8,foreign_middle,foreign_far,person,51,-4.84375000,-6.19791667,1.35416667
+extra8,foreign_middle,foreign_far,person,52,-1.59722222,-2.01388889,0.41666667
+extra8,foreign_middle,foreign_far,person,53,-10.00000000,-12.08333333,2.08333333
+extra8,foreign_middle,foreign_far,person,54,-5.27777778,-6.25000000,0.97222222
+extra8,foreign_middle,foreign_far,class,Cycling + Exercise,-5.17857143,-5.81349206,0.63492063
+extra8,foreign_middle,foreign_far,class,Lying + Sleeping,-0.32894737,-0.83333333,0.50438596
+extra8,foreign_middle,foreign_far,class,Lying + Surfing In Internet,-3.75000000,-4.58333333,0.83333333
+extra8,foreign_middle,foreign_far,class,Lying + Watching TV,-0.78703704,-3.05555556,2.26851852
+extra8,foreign_middle,foreign_far,class,Running + Exercise,-2.50000000,-3.66666667,1.16666667
+extra8,foreign_middle,foreign_far,class,Sitting + In Car,-6.50641026,-4.61538462,-1.89102564
+extra8,foreign_middle,foreign_far,class,Sitting + In Meeting,-1.66666667,-2.66891892,1.00225225
+extra8,foreign_middle,foreign_far,class,Sitting + Surfing In Internet,-0.45000000,-1.06666667,0.61666667
+extra8,foreign_middle,foreign_far,class,Sitting + Watch TV,-2.70833333,-1.73076923,-0.97756410
+extra8,foreign_middle,foreign_far,class,Standing + Inside,-4.16666667,-2.25694444,-1.90972222
+extra8,foreign_middle,foreign_far,class,Standing + Outside,-6.97916667,-5.93750000,-1.04166667
+extra8,foreign_middle,foreign_far,class,Walking + Indoor,0.08333333,1.33333333,-1.25000000
+extra8,foreign_middle,foreign_far,class,Walking + Outside,-5.38461538,-5.11217949,-0.27243590
+extra8,foreign_middle,foreign_far,class,Walking + Shopping,-2.74305556,-3.88888889,1.14583333
+extra8,foreign_middle,foreign_far,class,Walking + Talking,-3.82246377,-3.94927536,0.12681159
+extra8,shift_0,foreign_near,person,0,1.38888889,-7.77777778,9.16666667
+extra8,shift_0,foreign_near,person,1,1.07142857,-6.66666667,7.73809524
+extra8,shift_0,foreign_near,person,2,10.58333333,-1.58333333,12.16666667
+extra8,shift_0,foreign_near,person,3,4.58333333,-0.50000000,5.08333333
+extra8,shift_0,foreign_near,person,4,7.29166667,-1.45833333,8.75000000
+extra8,shift_0,foreign_near,person,5,2.44791667,-1.66666667,4.11458333
+extra8,shift_0,foreign_near,person,6,2.83333333,-5.62500000,8.45833333
+extra8,shift_0,foreign_near,person,7,4.44444444,-4.23611111,8.68055556
+extra8,shift_0,foreign_near,person,8,2.70833333,-8.64583333,11.35416667
+extra8,shift_0,foreign_near,person,9,3.02083333,2.60416667,0.41666667
+extra8,shift_0,foreign_near,person,10,7.36111111,-3.05555556,10.41666667
+extra8,shift_0,foreign_near,person,11,4.58333333,-4.73958333,9.32291667
+extra8,shift_0,foreign_near,person,12,2.34375000,1.92708333,0.41666667
+extra8,shift_0,foreign_near,person,13,5.27777778,-3.28703704,8.56481481
+extra8,shift_0,foreign_near,person,14,-0.16666667,1.33333333,-1.50000000
+extra8,shift_0,foreign_near,person,15,2.96875000,-1.61458333,4.58333333
+extra8,shift_0,foreign_near,person,16,1.48809524,-1.72619048,3.21428571
+extra8,shift_0,foreign_near,person,17,2.17592593,-6.75925926,8.93518519
+extra8,shift_0,foreign_near,person,18,3.25000000,-1.33333333,4.58333333
+extra8,shift_0,foreign_near,person,19,6.45833333,2.29166667,4.16666667
+extra8,shift_0,foreign_near,person,20,0.88541667,-1.87500000,2.76041667
+extra8,shift_0,foreign_near,person,21,4.01041667,-5.62500000,9.63541667
+extra8,shift_0,foreign_near,person,22,2.96875000,-3.85416667,6.82291667
+extra8,shift_0,foreign_near,person,23,1.80555556,1.66666667,0.13888889
+extra8,shift_0,foreign_near,person,24,2.91666667,2.97619048,-0.05952381
+extra8,shift_0,foreign_near,person,25,2.75000000,-11.50000000,14.25000000
+extra8,shift_0,foreign_near,person,26,6.52777778,2.08333333,4.44444444
+extra8,shift_0,foreign_near,person,27,4.37500000,-5.26041667,9.63541667
+extra8,shift_0,foreign_near,person,28,2.29166667,-2.29166667,4.58333333
+extra8,shift_0,foreign_near,person,29,2.20238095,-4.40476190,6.60714286
+extra8,shift_0,foreign_near,person,30,2.08333333,0.13888889,1.94444444
+extra8,shift_0,foreign_near,person,31,1.25000000,4.58333333,-3.33333333
+extra8,shift_0,foreign_near,person,32,4.79166667,2.60416667,2.18750000
+extra8,shift_0,foreign_near,person,33,2.08333333,8.33333333,-6.25000000
+extra8,shift_0,foreign_near,person,34,-1.25000000,-9.16666667,7.91666667
+extra8,shift_0,foreign_near,person,35,3.16666667,-2.41666667,5.58333333
+extra8,shift_0,foreign_near,person,36,2.14285714,-3.21428571,5.35714286
+extra8,shift_0,foreign_near,person,37,1.56250000,-4.30555556,5.86805556
+extra8,shift_0,foreign_near,person,38,9.75000000,-1.25000000,11.00000000
+extra8,shift_0,foreign_near,person,39,3.21428571,-2.79761905,6.01190476
+extra8,shift_0,foreign_near,person,40,-6.25000000,1.66666667,-7.91666667
+extra8,shift_0,foreign_near,person,41,4.82142857,-3.27380952,8.09523810
+extra8,shift_0,foreign_near,person,42,0.55555556,-4.30555556,4.86111111
+extra8,shift_0,foreign_near,person,43,3.43750000,0.20833333,3.22916667
+extra8,shift_0,foreign_near,person,44,1.61458333,-10.00000000,11.61458333
+extra8,shift_0,foreign_near,person,45,1.14583333,-1.66666667,2.81250000
+extra8,shift_0,foreign_near,person,46,0.41666667,-5.83333333,6.25000000
+extra8,shift_0,foreign_near,person,47,1.35416667,-3.12500000,4.47916667
+extra8,shift_0,foreign_near,person,48,3.75000000,-0.20833333,3.95833333
+extra8,shift_0,foreign_near,person,49,0.41666667,4.37500000,-3.95833333
+extra8,shift_0,foreign_near,person,50,6.40151515,-2.04545455,8.44696970
+extra8,shift_0,foreign_near,person,51,3.80208333,-5.72916667,9.53125000
+extra8,shift_0,foreign_near,person,52,3.33333333,-0.90277778,4.23611111
+extra8,shift_0,foreign_near,person,53,7.08333333,-3.75000000,10.83333333
+extra8,shift_0,foreign_near,person,54,2.08333333,-1.38888889,3.47222222
+extra8,shift_0,foreign_near,class,Cycling + Exercise,4.66269841,-4.56349206,9.22619048
+extra8,shift_0,foreign_near,class,Lying + Sleeping,0.00000000,-0.02192982,0.02192982
+extra8,shift_0,foreign_near,class,Lying + Surfing In Internet,2.50000000,-3.22916667,5.72916667
+extra8,shift_0,foreign_near,class,Lying + Watching TV,2.82407407,-1.52777778,4.35185185
+extra8,shift_0,foreign_near,class,Running + Exercise,3.14583333,-1.68750000,4.83333333
+extra8,shift_0,foreign_near,class,Sitting + In Car,2.98076923,-5.38461538,8.36538462
+extra8,shift_0,foreign_near,class,Sitting + In Meeting,1.61036036,-1.20495495,2.81531532
+extra8,shift_0,foreign_near,class,Sitting + Surfing In Internet,2.86666667,-0.11666667,2.98333333
+extra8,shift_0,foreign_near,class,Sitting + Watch TV,1.44230769,-4.32692308,5.76923077
+extra8,shift_0,foreign_near,class,Standing + Inside,5.06944444,-4.13194444,9.20138889
+extra8,shift_0,foreign_near,class,Standing + Outside,3.05555556,-6.84027778,9.89583333
+extra8,shift_0,foreign_near,class,Walking + Indoor,9.87500000,-0.20833333,10.08333333
+extra8,shift_0,foreign_near,class,Walking + Outside,3.26923077,-4.27884615,7.54807692
+extra8,shift_0,foreign_near,class,Walking + Shopping,10.90277778,-3.61111111,14.51388889
+extra8,shift_0,foreign_near,class,Walking + Talking,4.69202899,-4.34782609,9.03985507
+extra8,shift_0,shift_1,person,0,1.38888889,1.11111111,0.27777778
+extra8,shift_0,shift_1,person,1,1.07142857,1.19047619,-0.11904762
+extra8,shift_0,shift_1,person,2,10.58333333,10.41666667,0.16666667
+extra8,shift_0,shift_1,person,3,4.58333333,4.75000000,-0.16666667
+extra8,shift_0,shift_1,person,4,7.29166667,8.33333333,-1.04166667
+extra8,shift_0,shift_1,person,5,2.44791667,1.40625000,1.04166667
+extra8,shift_0,shift_1,person,6,2.83333333,2.66666667,0.16666667
+extra8,shift_0,shift_1,person,7,4.44444444,3.88888889,0.55555556
+extra8,shift_0,shift_1,person,8,2.70833333,2.60416667,0.10416667
+extra8,shift_0,shift_1,person,9,3.02083333,1.66666667,1.35416667
+extra8,shift_0,shift_1,person,10,7.36111111,7.77777778,-0.41666667
+extra8,shift_0,shift_1,person,11,4.58333333,3.90625000,0.67708333
+extra8,shift_0,shift_1,person,12,2.34375000,2.55208333,-0.20833333
+extra8,shift_0,shift_1,person,13,5.27777778,4.90740741,0.37037037
+extra8,shift_0,shift_1,person,14,-0.16666667,-0.33333333,0.16666667
+extra8,shift_0,shift_1,person,15,2.96875000,2.50000000,0.46875000
+extra8,shift_0,shift_1,person,16,1.48809524,0.89285714,0.59523810
+extra8,shift_0,shift_1,person,17,2.17592593,1.62037037,0.55555556
+extra8,shift_0,shift_1,person,18,3.25000000,3.25000000,0.00000000
+extra8,shift_0,shift_1,person,19,6.45833333,6.14583333,0.31250000
+extra8,shift_0,shift_1,person,20,0.88541667,0.83333333,0.05208333
+extra8,shift_0,shift_1,person,21,4.01041667,4.11458333,-0.10416667
+extra8,shift_0,shift_1,person,22,2.96875000,3.17708333,-0.20833333
+extra8,shift_0,shift_1,person,23,1.80555556,2.22222222,-0.41666667
+extra8,shift_0,shift_1,person,24,2.91666667,3.09523810,-0.17857143
+extra8,shift_0,shift_1,person,25,2.75000000,2.75000000,0.00000000
+extra8,shift_0,shift_1,person,26,6.52777778,5.69444444,0.83333333
+extra8,shift_0,shift_1,person,27,4.37500000,3.75000000,0.62500000
+extra8,shift_0,shift_1,person,28,2.29166667,2.08333333,0.20833333
+extra8,shift_0,shift_1,person,29,2.20238095,1.84523810,0.35714286
+extra8,shift_0,shift_1,person,30,2.08333333,2.08333333,0.00000000
+extra8,shift_0,shift_1,person,31,1.25000000,1.25000000,0.00000000
+extra8,shift_0,shift_1,person,32,4.79166667,4.68750000,0.10416667
+extra8,shift_0,shift_1,person,33,2.08333333,2.08333333,0.00000000
+extra8,shift_0,shift_1,person,34,-1.25000000,-1.66666667,0.41666667
+extra8,shift_0,shift_1,person,35,3.16666667,2.25000000,0.91666667
+extra8,shift_0,shift_1,person,36,2.14285714,2.08333333,0.05952381
+extra8,shift_0,shift_1,person,37,1.56250000,1.28472222,0.27777778
+extra8,shift_0,shift_1,person,38,9.75000000,9.16666667,0.58333333
+extra8,shift_0,shift_1,person,39,3.21428571,3.21428571,0.00000000
+extra8,shift_0,shift_1,person,40,-6.25000000,-6.25000000,0.00000000
+extra8,shift_0,shift_1,person,41,4.82142857,3.86904762,0.95238095
+extra8,shift_0,shift_1,person,42,0.55555556,0.41666667,0.13888889
+extra8,shift_0,shift_1,person,43,3.43750000,3.64583333,-0.20833333
+extra8,shift_0,shift_1,person,44,1.61458333,1.77083333,-0.15625000
+extra8,shift_0,shift_1,person,45,1.14583333,1.04166667,0.10416667
+extra8,shift_0,shift_1,person,46,0.41666667,0.27777778,0.13888889
+extra8,shift_0,shift_1,person,47,1.35416667,1.87500000,-0.52083333
+extra8,shift_0,shift_1,person,48,3.75000000,3.85416667,-0.10416667
+extra8,shift_0,shift_1,person,49,0.41666667,0.62500000,-0.20833333
+extra8,shift_0,shift_1,person,50,6.40151515,5.68181818,0.71969697
+extra8,shift_0,shift_1,person,51,3.80208333,3.75000000,0.05208333
+extra8,shift_0,shift_1,person,52,3.33333333,2.50000000,0.83333333
+extra8,shift_0,shift_1,person,53,7.08333333,5.41666667,1.66666667
+extra8,shift_0,shift_1,person,54,2.08333333,1.94444444,0.13888889
+extra8,shift_0,shift_1,class,Cycling + Exercise,4.66269841,4.34523810,0.31746032
+extra8,shift_0,shift_1,class,Lying + Sleeping,0.00000000,-0.04385965,0.04385965
+extra8,shift_0,shift_1,class,Lying + Surfing In Internet,2.50000000,2.56944444,-0.06944444
+extra8,shift_0,shift_1,class,Lying + Watching TV,2.82407407,2.68518519,0.13888889
+extra8,shift_0,shift_1,class,Running + Exercise,3.14583333,3.08333333,0.06250000
+extra8,shift_0,shift_1,class,Sitting + In Car,2.98076923,2.72435897,0.25641026
+extra8,shift_0,shift_1,class,Sitting + In Meeting,1.61036036,1.40765766,0.20270270
+extra8,shift_0,shift_1,class,Sitting + Surfing In Internet,2.86666667,2.68333333,0.18333333
+extra8,shift_0,shift_1,class,Sitting + Watch TV,1.44230769,1.12179487,0.32051282
+extra8,shift_0,shift_1,class,Standing + Inside,5.06944444,4.23611111,0.83333333
+extra8,shift_0,shift_1,class,Standing + Outside,3.05555556,2.88194444,0.17361111
+extra8,shift_0,shift_1,class,Walking + Indoor,9.87500000,9.41666667,0.45833333
+extra8,shift_0,shift_1,class,Walking + Outside,3.26923077,2.99679487,0.27243590
+extra8,shift_0,shift_1,class,Walking + Shopping,10.90277778,10.83333333,0.06944444
+extra8,shift_0,shift_1,class,Walking + Talking,4.69202899,4.23913043,0.45289855
+extra8,shift_1,shift_85,person,0,1.11111111,-3.33333333,4.44444444
+extra8,shift_1,shift_85,person,1,1.19047619,-4.64285714,5.83333333
+extra8,shift_1,shift_85,person,2,10.41666667,3.00000000,7.41666667
+extra8,shift_1,shift_85,person,3,4.75000000,0.33333333,4.41666667
+extra8,shift_1,shift_85,person,4,8.33333333,3.95833333,4.37500000
+extra8,shift_1,shift_85,person,5,1.40625000,-2.34375000,3.75000000
+extra8,shift_1,shift_85,person,6,2.66666667,-3.08333333,5.75000000
+extra8,shift_1,shift_85,person,7,3.88888889,-4.51388889,8.40277778
+extra8,shift_1,shift_85,person,8,2.60416667,-7.29166667,9.89583333
+extra8,shift_1,shift_85,person,9,1.66666667,0.93750000,0.72916667
+extra8,shift_1,shift_85,person,10,7.77777778,-3.19444444,10.97222222
+extra8,shift_1,shift_85,person,11,3.90625000,-5.67708333,9.58333333
+extra8,shift_1,shift_85,person,12,2.55208333,2.18750000,0.36458333
+extra8,shift_1,shift_85,person,13,4.90740741,-1.80555556,6.71296296
+extra8,shift_1,shift_85,person,14,-0.33333333,-1.58333333,1.25000000
+extra8,shift_1,shift_85,person,15,2.50000000,-1.82291667,4.32291667
+extra8,shift_1,shift_85,person,16,0.89285714,-5.00000000,5.89285714
+extra8,shift_1,shift_85,person,17,1.62037037,-4.39814815,6.01851852
+extra8,shift_1,shift_85,person,18,3.25000000,-4.83333333,8.08333333
+extra8,shift_1,shift_85,person,19,6.14583333,4.79166667,1.35416667
+extra8,shift_1,shift_85,person,20,0.83333333,-0.72916667,1.56250000
+extra8,shift_1,shift_85,person,21,4.11458333,-5.93750000,10.05208333
+extra8,shift_1,shift_85,person,22,3.17708333,-3.95833333,7.13541667
+extra8,shift_1,shift_85,person,23,2.22222222,-0.55555556,2.77777778
+extra8,shift_1,shift_85,person,24,3.09523810,1.42857143,1.66666667
+extra8,shift_1,shift_85,person,25,2.75000000,-7.00000000,9.75000000
+extra8,shift_1,shift_85,person,26,5.69444444,0.13888889,5.55555556
+extra8,shift_1,shift_85,person,27,3.75000000,-1.92708333,5.67708333
+extra8,shift_1,shift_85,person,28,2.08333333,-4.79166667,6.87500000
+extra8,shift_1,shift_85,person,29,1.84523810,-4.40476190,6.25000000
+extra8,shift_1,shift_85,person,30,2.08333333,-0.50925926,2.59259259
+extra8,shift_1,shift_85,person,31,1.25000000,7.91666667,-6.66666667
+extra8,shift_1,shift_85,person,32,4.68750000,3.43750000,1.25000000
+extra8,shift_1,shift_85,person,33,2.08333333,0.41666667,1.66666667
+extra8,shift_1,shift_85,person,34,-1.66666667,0.83333333,-2.50000000
+extra8,shift_1,shift_85,person,35,2.25000000,-2.33333333,4.58333333
+extra8,shift_1,shift_85,person,36,2.08333333,-2.55952381,4.64285714
+extra8,shift_1,shift_85,person,37,1.28472222,-3.19444444,4.47916667
+extra8,shift_1,shift_85,person,38,9.16666667,1.00000000,8.16666667
+extra8,shift_1,shift_85,person,39,3.21428571,-2.79761905,6.01190476
+extra8,shift_1,shift_85,person,40,-6.25000000,-7.91666667,1.66666667
+extra8,shift_1,shift_85,person,41,3.86904762,-2.97619048,6.84523810
+extra8,shift_1,shift_85,person,42,0.41666667,-4.93055556,5.34722222
+extra8,shift_1,shift_85,person,43,3.64583333,-1.97916667,5.62500000
+extra8,shift_1,shift_85,person,44,1.77083333,-7.29166667,9.06250000
+extra8,shift_1,shift_85,person,45,1.04166667,-2.39583333,3.43750000
+extra8,shift_1,shift_85,person,46,0.27777778,-3.61111111,3.88888889
+extra8,shift_1,shift_85,person,47,1.87500000,-1.04166667,2.91666667
+extra8,shift_1,shift_85,person,48,3.85416667,-1.87500000,5.72916667
+extra8,shift_1,shift_85,person,49,0.62500000,2.60416667,-1.97916667
+extra8,shift_1,shift_85,person,50,5.68181818,-3.40909091,9.09090909
+extra8,shift_1,shift_85,person,51,3.75000000,-5.00000000,8.75000000
+extra8,shift_1,shift_85,person,52,2.50000000,0.13888889,2.36111111
+extra8,shift_1,shift_85,person,53,5.41666667,-7.08333333,12.50000000
+extra8,shift_1,shift_85,person,54,1.94444444,-2.08333333,4.02777778
+extra8,shift_1,shift_85,class,Cycling + Exercise,4.34523810,-1.64682540,5.99206349
+extra8,shift_1,shift_85,class,Lying + Sleeping,-0.04385965,-0.80043860,0.75657895
+extra8,shift_1,shift_85,class,Lying + Surfing In Internet,2.56944444,-2.88194444,5.45138889
+extra8,shift_1,shift_85,class,Lying + Watching TV,2.68518519,-3.37962963,6.06481481
+extra8,shift_1,shift_85,class,Running + Exercise,3.08333333,-0.50000000,3.58333333
+extra8,shift_1,shift_85,class,Sitting + In Car,2.72435897,-1.85897436,4.58333333
+extra8,shift_1,shift_85,class,Sitting + In Meeting,1.40765766,-1.49774775,2.90540541
+extra8,shift_1,shift_85,class,Sitting + Surfing In Internet,2.68333333,-4.18333333,6.86666667
+extra8,shift_1,shift_85,class,Sitting + Watch TV,1.12179487,-1.61858974,2.74038462
+extra8,shift_1,shift_85,class,Standing + Inside,4.23611111,-5.45138889,9.68750000
+extra8,shift_1,shift_85,class,Standing + Outside,2.88194444,-7.74305556,10.62500000
+extra8,shift_1,shift_85,class,Walking + Indoor,9.41666667,-1.33333333,10.75000000
+extra8,shift_1,shift_85,class,Walking + Outside,2.99679487,-4.48717949,7.48397436
+extra8,shift_1,shift_85,class,Walking + Shopping,10.83333333,0.13888889,10.69444444
+extra8,shift_1,shift_85,class,Walking + Talking,4.23913043,-3.06159420,7.30072464
+extra8,shift_0,shift_85,person,0,1.38888889,-3.33333333,4.72222222
+extra8,shift_0,shift_85,person,1,1.07142857,-4.64285714,5.71428571
+extra8,shift_0,shift_85,person,2,10.58333333,3.00000000,7.58333333
+extra8,shift_0,shift_85,person,3,4.58333333,0.33333333,4.25000000
+extra8,shift_0,shift_85,person,4,7.29166667,3.95833333,3.33333333
+extra8,shift_0,shift_85,person,5,2.44791667,-2.34375000,4.79166667
+extra8,shift_0,shift_85,person,6,2.83333333,-3.08333333,5.91666667
+extra8,shift_0,shift_85,person,7,4.44444444,-4.51388889,8.95833333
+extra8,shift_0,shift_85,person,8,2.70833333,-7.29166667,10.00000000
+extra8,shift_0,shift_85,person,9,3.02083333,0.93750000,2.08333333
+extra8,shift_0,shift_85,person,10,7.36111111,-3.19444444,10.55555556
+extra8,shift_0,shift_85,person,11,4.58333333,-5.67708333,10.26041667
+extra8,shift_0,shift_85,person,12,2.34375000,2.18750000,0.15625000
+extra8,shift_0,shift_85,person,13,5.27777778,-1.80555556,7.08333333
+extra8,shift_0,shift_85,person,14,-0.16666667,-1.58333333,1.41666667
+extra8,shift_0,shift_85,person,15,2.96875000,-1.82291667,4.79166667
+extra8,shift_0,shift_85,person,16,1.48809524,-5.00000000,6.48809524
+extra8,shift_0,shift_85,person,17,2.17592593,-4.39814815,6.57407407
+extra8,shift_0,shift_85,person,18,3.25000000,-4.83333333,8.08333333
+extra8,shift_0,shift_85,person,19,6.45833333,4.79166667,1.66666667
+extra8,shift_0,shift_85,person,20,0.88541667,-0.72916667,1.61458333
+extra8,shift_0,shift_85,person,21,4.01041667,-5.93750000,9.94791667
+extra8,shift_0,shift_85,person,22,2.96875000,-3.95833333,6.92708333
+extra8,shift_0,shift_85,person,23,1.80555556,-0.55555556,2.36111111
+extra8,shift_0,shift_85,person,24,2.91666667,1.42857143,1.48809524
+extra8,shift_0,shift_85,person,25,2.75000000,-7.00000000,9.75000000
+extra8,shift_0,shift_85,person,26,6.52777778,0.13888889,6.38888889
+extra8,shift_0,shift_85,person,27,4.37500000,-1.92708333,6.30208333
+extra8,shift_0,shift_85,person,28,2.29166667,-4.79166667,7.08333333
+extra8,shift_0,shift_85,person,29,2.20238095,-4.40476190,6.60714286
+extra8,shift_0,shift_85,person,30,2.08333333,-0.50925926,2.59259259
+extra8,shift_0,shift_85,person,31,1.25000000,7.91666667,-6.66666667
+extra8,shift_0,shift_85,person,32,4.79166667,3.43750000,1.35416667
+extra8,shift_0,shift_85,person,33,2.08333333,0.41666667,1.66666667
+extra8,shift_0,shift_85,person,34,-1.25000000,0.83333333,-2.08333333
+extra8,shift_0,shift_85,person,35,3.16666667,-2.33333333,5.50000000
+extra8,shift_0,shift_85,person,36,2.14285714,-2.55952381,4.70238095
+extra8,shift_0,shift_85,person,37,1.56250000,-3.19444444,4.75694444
+extra8,shift_0,shift_85,person,38,9.75000000,1.00000000,8.75000000
+extra8,shift_0,shift_85,person,39,3.21428571,-2.79761905,6.01190476
+extra8,shift_0,shift_85,person,40,-6.25000000,-7.91666667,1.66666667
+extra8,shift_0,shift_85,person,41,4.82142857,-2.97619048,7.79761905
+extra8,shift_0,shift_85,person,42,0.55555556,-4.93055556,5.48611111
+extra8,shift_0,shift_85,person,43,3.43750000,-1.97916667,5.41666667
+extra8,shift_0,shift_85,person,44,1.61458333,-7.29166667,8.90625000
+extra8,shift_0,shift_85,person,45,1.14583333,-2.39583333,3.54166667
+extra8,shift_0,shift_85,person,46,0.41666667,-3.61111111,4.02777778
+extra8,shift_0,shift_85,person,47,1.35416667,-1.04166667,2.39583333
+extra8,shift_0,shift_85,person,48,3.75000000,-1.87500000,5.62500000
+extra8,shift_0,shift_85,person,49,0.41666667,2.60416667,-2.18750000
+extra8,shift_0,shift_85,person,50,6.40151515,-3.40909091,9.81060606
+extra8,shift_0,shift_85,person,51,3.80208333,-5.00000000,8.80208333
+extra8,shift_0,shift_85,person,52,3.33333333,0.13888889,3.19444444
+extra8,shift_0,shift_85,person,53,7.08333333,-7.08333333,14.16666667
+extra8,shift_0,shift_85,person,54,2.08333333,-2.08333333,4.16666667
+extra8,shift_0,shift_85,class,Cycling + Exercise,4.66269841,-1.64682540,6.30952381
+extra8,shift_0,shift_85,class,Lying + Sleeping,0.00000000,-0.80043860,0.80043860
+extra8,shift_0,shift_85,class,Lying + Surfing In Internet,2.50000000,-2.88194444,5.38194444
+extra8,shift_0,shift_85,class,Lying + Watching TV,2.82407407,-3.37962963,6.20370370
+extra8,shift_0,shift_85,class,Running + Exercise,3.14583333,-0.50000000,3.64583333
+extra8,shift_0,shift_85,class,Sitting + In Car,2.98076923,-1.85897436,4.83974359
+extra8,shift_0,shift_85,class,Sitting + In Meeting,1.61036036,-1.49774775,3.10810811
+extra8,shift_0,shift_85,class,Sitting + Surfing In Internet,2.86666667,-4.18333333,7.05000000
+extra8,shift_0,shift_85,class,Sitting + Watch TV,1.44230769,-1.61858974,3.06089744
+extra8,shift_0,shift_85,class,Standing + Inside,5.06944444,-5.45138889,10.52083333
+extra8,shift_0,shift_85,class,Standing + Outside,3.05555556,-7.74305556,10.79861111
+extra8,shift_0,shift_85,class,Walking + Indoor,9.87500000,-1.33333333,11.20833333
+extra8,shift_0,shift_85,class,Walking + Outside,3.26923077,-4.48717949,7.75641026
+extra8,shift_0,shift_85,class,Walking + Shopping,10.90277778,0.13888889,10.76388889
+extra8,shift_0,shift_85,class,Walking + Talking,4.69202899,-3.06159420,7.75362319
+extra8,same_matched,foreign_matched,person,0,-2.50000000,-4.00000000,1.50000000
+extra8,same_matched,foreign_matched,person,1,-2.33333333,-4.00000000,1.66666667
+extra8,same_matched,foreign_matched,person,2,-1.50000000,-2.66666667,1.16666667
+extra8,same_matched,foreign_matched,person,3,-0.86956522,-1.73913043,0.86956522
+extra8,same_matched,foreign_matched,person,4,2.50000000,-0.50000000,3.00000000
+extra8,same_matched,foreign_matched,person,5,-2.10526316,0.98684211,-3.09210526
+extra8,same_matched,foreign_matched,person,6,-2.64705882,-1.32352941,-1.32352941
+extra8,same_matched,foreign_matched,person,7,-0.62500000,-5.62500000,5.00000000
+extra8,same_matched,foreign_matched,person,8,-14.16666667,-16.87500000,2.70833333
+extra8,same_matched,foreign_matched,person,9,4.56521739,3.04347826,1.52173913
+extra8,same_matched,foreign_matched,person,10,-4.37500000,-2.81250000,-1.56250000
+extra8,same_matched,foreign_matched,person,11,-6.76470588,-4.11764706,-2.64705882
+extra8,same_matched,foreign_matched,person,12,4.79166667,2.50000000,2.29166667
+extra8,same_matched,foreign_matched,person,13,0.00000000,-2.61904762,2.61904762
+extra8,same_matched,foreign_matched,person,14,-2.14285714,8.57142857,-10.71428571
+extra8,same_matched,foreign_matched,person,15,-2.93750000,-2.31250000,-0.62500000
+extra8,same_matched,foreign_matched,person,16,-0.83333333,-4.04761905,3.21428571
+extra8,same_matched,foreign_matched,person,17,-2.63888889,-6.66666667,4.02777778
+extra8,same_matched,foreign_matched,person,18,-6.45833333,-4.37500000,-2.08333333
+extra8,same_matched,foreign_matched,person,19,4.33333333,5.00000000,-0.66666667
+extra8,same_matched,foreign_matched,person,20,2.11538462,-1.34615385,3.46153846
+extra8,same_matched,foreign_matched,person,21,-10.17857143,-5.53571429,-4.64285714
+extra8,same_matched,foreign_matched,person,22,-4.80000000,-2.30000000,-2.50000000
+extra8,same_matched,foreign_matched,person,23,-4.46428571,-0.17857143,-4.28571429
+extra8,same_matched,foreign_matched,person,24,1.89655172,0.00000000,1.89655172
+extra8,same_matched,foreign_matched,person,25,-11.16666667,-9.83333333,-1.33333333
+extra8,same_matched,foreign_matched,person,26,-10.83333333,-1.66666667,-9.16666667
+extra8,same_matched,foreign_matched,person,27,-1.70454545,-3.75000000,2.04545455
+extra8,same_matched,foreign_matched,person,28,-27.50000000,-2.50000000,-25.00000000
+extra8,same_matched,foreign_matched,person,29,-10.68181818,-6.36363636,-4.31818182
+extra8,same_matched,foreign_matched,person,30,-1.30952381,-2.79761905,1.48809524
+extra8,same_matched,foreign_matched,person,31,12.50000000,-10.00000000,22.50000000
+extra8,same_matched,foreign_matched,person,32,2.77777778,5.55555556,-2.77777778
+extra8,same_matched,foreign_matched,person,33,0.83333333,1.25000000,-0.41666667
+extra8,same_matched,foreign_matched,person,34,0.62500000,-17.50000000,18.12500000
+extra8,same_matched,foreign_matched,person,35,-9.10714286,-2.85714286,-6.25000000
+extra8,same_matched,foreign_matched,person,36,-5.00000000,-1.54761905,-3.45238095
+extra8,same_matched,foreign_matched,person,37,-2.85714286,-6.35714286,3.50000000
+extra8,same_matched,foreign_matched,person,38,0.70000000,-0.30000000,1.00000000
+extra8,same_matched,foreign_matched,person,39,-2.75000000,-0.12500000,-2.62500000
+extra8,same_matched,foreign_matched,person,40,-7.50000000,3.75000000,-11.25000000
+extra8,same_matched,foreign_matched,person,41,1.62500000,-3.37500000,5.00000000
+extra8,same_matched,foreign_matched,person,42,-7.10526316,-3.28947368,-3.81578947
+extra8,same_matched,foreign_matched,person,43,-6.04166667,-0.41666667,-5.62500000
+extra8,same_matched,foreign_matched,person,44,-3.08823529,-8.97058824,5.88235294
+extra8,same_matched,foreign_matched,person,45,1.25000000,1.75000000,-0.50000000
+extra8,same_matched,foreign_matched,person,46,-0.93750000,-2.18750000,1.25000000
+extra8,same_matched,foreign_matched,person,47,-5.62500000,-2.60416667,-3.02083333
+extra8,same_matched,foreign_matched,person,48,-5.25000000,-0.50000000,-4.75000000
+extra8,same_matched,foreign_matched,person,49,4.28571429,6.78571429,-2.50000000
+extra8,same_matched,foreign_matched,person,50,-1.71052632,-3.42105263,1.71052632
+extra8,same_matched,foreign_matched,person,51,-8.12500000,-7.12500000,-1.00000000
+extra8,same_matched,foreign_matched,person,52,-2.10000000,-0.80000000,-1.30000000
+extra8,same_matched,foreign_matched,person,53,-8.75000000,-8.75000000,0.00000000
+extra8,same_matched,foreign_matched,person,54,-2.50000000,16.25000000,-18.75000000
+extra8,same_matched,foreign_matched,class,Cycling + Exercise,-4.10714286,-2.45535714,-1.65178571
+extra8,same_matched,foreign_matched,class,Lying + Sleeping,-1.56250000,-0.08928571,-1.47321429
+extra8,same_matched,foreign_matched,class,Lying + Surfing In Internet,-1.76470588,0.58823529,-2.35294118
+extra8,same_matched,foreign_matched,class,Lying + Watching TV,-1.91666667,-0.66666667,-1.25000000
+extra8,same_matched,foreign_matched,class,Running + Exercise,-0.54054054,-0.47297297,-0.06756757
+extra8,same_matched,foreign_matched,class,Sitting + In Car,-3.58870968,-5.36290323,1.77419355
+extra8,same_matched,foreign_matched,class,Sitting + In Meeting,-0.95637584,-0.98993289,0.03355705
+extra8,same_matched,foreign_matched,class,Sitting + Surfing In Internet,0.51948052,-0.61688312,1.13636364
+extra8,same_matched,foreign_matched,class,Sitting + Watch TV,-5.98214286,-4.34523810,-1.63690476
+extra8,same_matched,foreign_matched,class,Standing + Inside,-4.21875000,-5.15625000,0.93750000
+extra8,same_matched,foreign_matched,class,Standing + Outside,-9.66981132,-7.40566038,-2.26415094
+extra8,same_matched,foreign_matched,class,Walking + Indoor,-1.62500000,-1.37500000,-0.25000000
+extra8,same_matched,foreign_matched,class,Walking + Outside,-1.35869565,-2.03804348,0.67934783
+extra8,same_matched,foreign_matched,class,Walking + Shopping,-2.00000000,-3.85714286,1.85714286
+extra8,same_matched,foreign_matched,class,Walking + Talking,-5.19736842,-4.27631579,-0.92105263
+extra128,foreign_near,foreign_far,person,0,1.94444444,-6.52777778,8.47222222
+extra128,foreign_near,foreign_far,person,1,-2.61904762,-8.51190476,5.89285714
+extra128,foreign_near,foreign_far,person,2,5.66666667,-4.91666667,10.58333333
+extra128,foreign_near,foreign_far,person,3,1.33333333,-0.33333333,1.66666667
+extra128,foreign_near,foreign_far,person,4,-3.33333333,-2.50000000,-0.83333333
+extra128,foreign_near,foreign_far,person,5,-1.19791667,-4.16666667,2.96875000
+extra128,foreign_near,foreign_far,person,6,-5.50000000,-3.66666667,-1.83333333
+extra128,foreign_near,foreign_far,person,7,-1.04166667,-1.80555556,0.76388889
+extra128,foreign_near,foreign_far,person,8,-6.66666667,-3.54166667,-3.12500000
+extra128,foreign_near,foreign_far,person,9,2.60416667,-1.04166667,3.64583333
+extra128,foreign_near,foreign_far,person,10,2.77777778,-8.61111111,11.38888889
+extra128,foreign_near,foreign_far,person,11,-1.61458333,2.03125000,-3.64583333
+extra128,foreign_near,foreign_far,person,12,3.69791667,0.67708333,3.02083333
+extra128,foreign_near,foreign_far,person,13,-2.77777778,-3.75000000,0.97222222
+extra128,foreign_near,foreign_far,person,14,-3.16666667,1.00000000,-4.16666667
+extra128,foreign_near,foreign_far,person,15,1.71875000,0.93750000,0.78125000
+extra128,foreign_near,foreign_far,person,16,-0.65476190,-1.42857143,0.77380952
+extra128,foreign_near,foreign_far,person,17,-5.41666667,-3.28703704,-2.12962963
+extra128,foreign_near,foreign_far,person,18,2.41666667,-1.08333333,3.50000000
+extra128,foreign_near,foreign_far,person,19,-1.56250000,-4.06250000,2.50000000
+extra128,foreign_near,foreign_far,person,20,-0.41666667,0.20833333,-0.62500000
+extra128,foreign_near,foreign_far,person,21,-1.87500000,-0.88541667,-0.98958333
+extra128,foreign_near,foreign_far,person,22,-1.09375000,-1.71875000,0.62500000
+extra128,foreign_near,foreign_far,person,23,6.94444444,3.33333333,3.61111111
+extra128,foreign_near,foreign_far,person,24,6.90476190,7.61904762,-0.71428571
+extra128,foreign_near,foreign_far,person,25,-6.16666667,-4.41666667,-1.75000000
+extra128,foreign_near,foreign_far,person,26,0.00000000,-0.97222222,0.97222222
+extra128,foreign_near,foreign_far,person,27,-0.52083333,1.87500000,-2.39583333
+extra128,foreign_near,foreign_far,person,28,0.62500000,0.20833333,0.41666667
+extra128,foreign_near,foreign_far,person,29,-4.52380952,-3.21428571,-1.30952381
+extra128,foreign_near,foreign_far,person,30,0.55555556,1.52777778,-0.97222222
+extra128,foreign_near,foreign_far,person,31,20.83333333,29.58333333,-8.75000000
+extra128,foreign_near,foreign_far,person,32,2.18750000,1.25000000,0.93750000
+extra128,foreign_near,foreign_far,person,33,-1.66666667,-15.00000000,13.33333333
+extra128,foreign_near,foreign_far,person,34,0.00000000,0.41666667,-0.41666667
+extra128,foreign_near,foreign_far,person,35,-4.16666667,-4.83333333,0.66666667
+extra128,foreign_near,foreign_far,person,36,0.83333333,-0.35714286,1.19047619
+extra128,foreign_near,foreign_far,person,37,-4.58333333,-4.86111111,0.27777778
+extra128,foreign_near,foreign_far,person,38,-0.33333333,-0.33333333,0.00000000
+extra128,foreign_near,foreign_far,person,39,-2.55952381,0.89285714,-3.45238095
+extra128,foreign_near,foreign_far,person,40,0.00000000,0.00000000,0.00000000
+extra128,foreign_near,foreign_far,person,41,-6.19047619,-1.90476190,-4.28571429
+extra128,foreign_near,foreign_far,person,42,-5.34722222,-5.06944444,-0.27777778
+extra128,foreign_near,foreign_far,person,43,0.00000000,0.31250000,-0.31250000
+extra128,foreign_near,foreign_far,person,44,-10.57291667,-12.39583333,1.82291667
+extra128,foreign_near,foreign_far,person,45,-1.97916667,0.00000000,-1.97916667
+extra128,foreign_near,foreign_far,person,46,0.69444444,-5.55555556,6.25000000
+extra128,foreign_near,foreign_far,person,47,-5.62500000,-6.77083333,1.14583333
+extra128,foreign_near,foreign_far,person,48,-9.79166667,-11.14583333,1.35416667
+extra128,foreign_near,foreign_far,person,49,0.83333333,-2.18750000,3.02083333
+extra128,foreign_near,foreign_far,person,50,-0.71969697,-0.22727273,-0.49242424
+extra128,foreign_near,foreign_far,person,51,-4.68750000,-5.20833333,0.52083333
+extra128,foreign_near,foreign_far,person,52,0.69444444,-1.52777778,2.22222222
+extra128,foreign_near,foreign_far,person,53,-15.00000000,-25.00000000,10.00000000
+extra128,foreign_near,foreign_far,person,54,0.27777778,-3.05555556,3.33333333
+extra128,foreign_near,foreign_far,class,Cycling + Exercise,-3.69047619,-3.57142857,-0.11904762
+extra128,foreign_near,foreign_far,class,Lying + Sleeping,0.00000000,-0.54824561,0.54824561
+extra128,foreign_near,foreign_far,class,Lying + Surfing In Internet,2.32638889,-0.90277778,3.22916667
+extra128,foreign_near,foreign_far,class,Lying + Watching TV,-4.16666667,-1.57407407,-2.59259259
+extra128,foreign_near,foreign_far,class,Running + Exercise,-0.91666667,-1.64583333,0.72916667
+extra128,foreign_near,foreign_far,class,Sitting + In Car,-1.36217949,0.17628205,-1.53846154
+extra128,foreign_near,foreign_far,class,Sitting + In Meeting,0.09009009,-2.68018018,2.77027027
+extra128,foreign_near,foreign_far,class,Sitting + Surfing In Internet,-1.83333333,-1.30000000,-0.53333333
+extra128,foreign_near,foreign_far,class,Sitting + Watch TV,-2.37179487,0.01602564,-2.38782051
+extra128,foreign_near,foreign_far,class,Standing + Inside,0.52083333,-6.35416667,6.87500000
+extra128,foreign_near,foreign_far,class,Standing + Outside,-6.45833333,-6.42361111,-0.03472222
+extra128,foreign_near,foreign_far,class,Walking + Indoor,1.50000000,1.75000000,-0.25000000
+extra128,foreign_near,foreign_far,class,Walking + Outside,-2.82051282,-3.70192308,0.88141026
+extra128,foreign_near,foreign_far,class,Walking + Shopping,-2.50000000,-3.29861111,0.79861111
+extra128,foreign_near,foreign_far,class,Walking + Talking,-4.27536232,-5.74275362,1.46739130
+extra128,foreign_near,foreign_middle,person,0,1.94444444,0.27777778,1.66666667
+extra128,foreign_near,foreign_middle,person,1,-2.61904762,-6.66666667,4.04761905
+extra128,foreign_near,foreign_middle,person,2,5.66666667,-2.16666667,7.83333333
+extra128,foreign_near,foreign_middle,person,3,1.33333333,-1.33333333,2.66666667
+extra128,foreign_near,foreign_middle,person,4,-3.33333333,-4.58333333,1.25000000
+extra128,foreign_near,foreign_middle,person,5,-1.19791667,-3.48958333,2.29166667
+extra128,foreign_near,foreign_middle,person,6,-5.50000000,-4.04166667,-1.45833333
+extra128,foreign_near,foreign_middle,person,7,-1.04166667,1.38888889,-2.43055556
+extra128,foreign_near,foreign_middle,person,8,-6.66666667,-5.83333333,-0.83333333
+extra128,foreign_near,foreign_middle,person,9,2.60416667,0.72916667,1.87500000
+extra128,foreign_near,foreign_middle,person,10,2.77777778,-10.97222222,13.75000000
+extra128,foreign_near,foreign_middle,person,11,-1.61458333,0.20833333,-1.82291667
+extra128,foreign_near,foreign_middle,person,12,3.69791667,3.12500000,0.57291667
+extra128,foreign_near,foreign_middle,person,13,-2.77777778,-5.00000000,2.22222222
+extra128,foreign_near,foreign_middle,person,14,-3.16666667,-1.16666667,-2.00000000
+extra128,foreign_near,foreign_middle,person,15,1.71875000,-0.52083333,2.23958333
+extra128,foreign_near,foreign_middle,person,16,-0.65476190,-2.50000000,1.84523810
+extra128,foreign_near,foreign_middle,person,17,-5.41666667,-3.61111111,-1.80555556
+extra128,foreign_near,foreign_middle,person,18,2.41666667,-0.08333333,2.50000000
+extra128,foreign_near,foreign_middle,person,19,-1.56250000,-3.33333333,1.77083333
+extra128,foreign_near,foreign_middle,person,20,-0.41666667,0.72916667,-1.14583333
+extra128,foreign_near,foreign_middle,person,21,-1.87500000,-0.62500000,-1.25000000
+extra128,foreign_near,foreign_middle,person,22,-1.09375000,-3.59375000,2.50000000
+extra128,foreign_near,foreign_middle,person,23,6.94444444,0.00000000,6.94444444
+extra128,foreign_near,foreign_middle,person,24,6.90476190,8.92857143,-2.02380952
+extra128,foreign_near,foreign_middle,person,25,-6.16666667,-3.33333333,-2.83333333
+extra128,foreign_near,foreign_middle,person,26,0.00000000,0.00000000,0.00000000
+extra128,foreign_near,foreign_middle,person,27,-0.52083333,0.26041667,-0.78125000
+extra128,foreign_near,foreign_middle,person,28,0.62500000,0.20833333,0.41666667
+extra128,foreign_near,foreign_middle,person,29,-4.52380952,-5.59523810,1.07142857
+extra128,foreign_near,foreign_middle,person,30,0.55555556,2.12962963,-1.57407407
+extra128,foreign_near,foreign_middle,person,31,20.83333333,34.16666667,-13.33333333
+extra128,foreign_near,foreign_middle,person,32,2.18750000,3.64583333,-1.45833333
+extra128,foreign_near,foreign_middle,person,33,-1.66666667,-1.25000000,-0.41666667
+extra128,foreign_near,foreign_middle,person,34,0.00000000,0.00000000,0.00000000
+extra128,foreign_near,foreign_middle,person,35,-4.16666667,-3.75000000,-0.41666667
+extra128,foreign_near,foreign_middle,person,36,0.83333333,-0.05952381,0.89285714
+extra128,foreign_near,foreign_middle,person,37,-4.58333333,-3.88888889,-0.69444444
+extra128,foreign_near,foreign_middle,person,38,-0.33333333,-1.08333333,0.75000000
+extra128,foreign_near,foreign_middle,person,39,-2.55952381,0.59523810,-3.15476190
+extra128,foreign_near,foreign_middle,person,40,0.00000000,0.00000000,0.00000000
+extra128,foreign_near,foreign_middle,person,41,-6.19047619,-4.10714286,-2.08333333
+extra128,foreign_near,foreign_middle,person,42,-5.34722222,1.04166667,-6.38888889
+extra128,foreign_near,foreign_middle,person,43,0.00000000,-1.04166667,1.04166667
+extra128,foreign_near,foreign_middle,person,44,-10.57291667,-13.69791667,3.12500000
+extra128,foreign_near,foreign_middle,person,45,-1.97916667,-1.97916667,0.00000000
+extra128,foreign_near,foreign_middle,person,46,0.69444444,-2.36111111,3.05555556
+extra128,foreign_near,foreign_middle,person,47,-5.62500000,-5.26041667,-0.36458333
+extra128,foreign_near,foreign_middle,person,48,-9.79166667,-7.70833333,-2.08333333
+extra128,foreign_near,foreign_middle,person,49,0.83333333,1.45833333,-0.62500000
+extra128,foreign_near,foreign_middle,person,50,-0.71969697,-1.06060606,0.34090909
+extra128,foreign_near,foreign_middle,person,51,-4.68750000,-4.42708333,-0.26041667
+extra128,foreign_near,foreign_middle,person,52,0.69444444,0.48611111,0.20833333
+extra128,foreign_near,foreign_middle,person,53,-15.00000000,-22.50000000,7.50000000
+extra128,foreign_near,foreign_middle,person,54,0.27777778,-1.80555556,2.08333333
+extra128,foreign_near,foreign_middle,class,Cycling + Exercise,-3.69047619,-3.39285714,-0.29761905
+extra128,foreign_near,foreign_middle,class,Lying + Sleeping,0.00000000,-0.17543860,0.17543860
+extra128,foreign_near,foreign_middle,class,Lying + Surfing In Internet,2.32638889,2.77777778,-0.45138889
+extra128,foreign_near,foreign_middle,class,Lying + Watching TV,-4.16666667,-1.11111111,-3.05555556
+extra128,foreign_near,foreign_middle,class,Running + Exercise,-0.91666667,-1.35416667,0.43750000
+extra128,foreign_near,foreign_middle,class,Sitting + In Car,-1.36217949,-0.68910256,-0.67307692
+extra128,foreign_near,foreign_middle,class,Sitting + In Meeting,0.09009009,-1.52027027,1.61036036
+extra128,foreign_near,foreign_middle,class,Sitting + Surfing In Internet,-1.83333333,-2.01666667,0.18333333
+extra128,foreign_near,foreign_middle,class,Sitting + Watch TV,-2.37179487,-0.59294872,-1.77884615
+extra128,foreign_near,foreign_middle,class,Standing + Inside,0.52083333,-5.83333333,6.35416667
+extra128,foreign_near,foreign_middle,class,Standing + Outside,-6.45833333,-5.24305556,-1.21527778
+extra128,foreign_near,foreign_middle,class,Walking + Indoor,1.50000000,1.29166667,0.20833333
+extra128,foreign_near,foreign_middle,class,Walking + Outside,-2.82051282,-3.17307692,0.35256410
+extra128,foreign_near,foreign_middle,class,Walking + Shopping,-2.50000000,-2.18750000,-0.31250000
+extra128,foreign_near,foreign_middle,class,Walking + Talking,-4.27536232,-5.96014493,1.68478261
+extra128,foreign_middle,foreign_far,person,0,0.27777778,-6.52777778,6.80555556
+extra128,foreign_middle,foreign_far,person,1,-6.66666667,-8.51190476,1.84523810
+extra128,foreign_middle,foreign_far,person,2,-2.16666667,-4.91666667,2.75000000
+extra128,foreign_middle,foreign_far,person,3,-1.33333333,-0.33333333,-1.00000000
+extra128,foreign_middle,foreign_far,person,4,-4.58333333,-2.50000000,-2.08333333
+extra128,foreign_middle,foreign_far,person,5,-3.48958333,-4.16666667,0.67708333
+extra128,foreign_middle,foreign_far,person,6,-4.04166667,-3.66666667,-0.37500000
+extra128,foreign_middle,foreign_far,person,7,1.38888889,-1.80555556,3.19444444
+extra128,foreign_middle,foreign_far,person,8,-5.83333333,-3.54166667,-2.29166667
+extra128,foreign_middle,foreign_far,person,9,0.72916667,-1.04166667,1.77083333
+extra128,foreign_middle,foreign_far,person,10,-10.97222222,-8.61111111,-2.36111111
+extra128,foreign_middle,foreign_far,person,11,0.20833333,2.03125000,-1.82291667
+extra128,foreign_middle,foreign_far,person,12,3.12500000,0.67708333,2.44791667
+extra128,foreign_middle,foreign_far,person,13,-5.00000000,-3.75000000,-1.25000000
+extra128,foreign_middle,foreign_far,person,14,-1.16666667,1.00000000,-2.16666667
+extra128,foreign_middle,foreign_far,person,15,-0.52083333,0.93750000,-1.45833333
+extra128,foreign_middle,foreign_far,person,16,-2.50000000,-1.42857143,-1.07142857
+extra128,foreign_middle,foreign_far,person,17,-3.61111111,-3.28703704,-0.32407407
+extra128,foreign_middle,foreign_far,person,18,-0.08333333,-1.08333333,1.00000000
+extra128,foreign_middle,foreign_far,person,19,-3.33333333,-4.06250000,0.72916667
+extra128,foreign_middle,foreign_far,person,20,0.72916667,0.20833333,0.52083333
+extra128,foreign_middle,foreign_far,person,21,-0.62500000,-0.88541667,0.26041667
+extra128,foreign_middle,foreign_far,person,22,-3.59375000,-1.71875000,-1.87500000
+extra128,foreign_middle,foreign_far,person,23,0.00000000,3.33333333,-3.33333333
+extra128,foreign_middle,foreign_far,person,24,8.92857143,7.61904762,1.30952381
+extra128,foreign_middle,foreign_far,person,25,-3.33333333,-4.41666667,1.08333333
+extra128,foreign_middle,foreign_far,person,26,0.00000000,-0.97222222,0.97222222
+extra128,foreign_middle,foreign_far,person,27,0.26041667,1.87500000,-1.61458333
+extra128,foreign_middle,foreign_far,person,28,0.20833333,0.20833333,0.00000000
+extra128,foreign_middle,foreign_far,person,29,-5.59523810,-3.21428571,-2.38095238
+extra128,foreign_middle,foreign_far,person,30,2.12962963,1.52777778,0.60185185
+extra128,foreign_middle,foreign_far,person,31,34.16666667,29.58333333,4.58333333
+extra128,foreign_middle,foreign_far,person,32,3.64583333,1.25000000,2.39583333
+extra128,foreign_middle,foreign_far,person,33,-1.25000000,-15.00000000,13.75000000
+extra128,foreign_middle,foreign_far,person,34,0.00000000,0.41666667,-0.41666667
+extra128,foreign_middle,foreign_far,person,35,-3.75000000,-4.83333333,1.08333333
+extra128,foreign_middle,foreign_far,person,36,-0.05952381,-0.35714286,0.29761905
+extra128,foreign_middle,foreign_far,person,37,-3.88888889,-4.86111111,0.97222222
+extra128,foreign_middle,foreign_far,person,38,-1.08333333,-0.33333333,-0.75000000
+extra128,foreign_middle,foreign_far,person,39,0.59523810,0.89285714,-0.29761905
+extra128,foreign_middle,foreign_far,person,40,0.00000000,0.00000000,0.00000000
+extra128,foreign_middle,foreign_far,person,41,-4.10714286,-1.90476190,-2.20238095
+extra128,foreign_middle,foreign_far,person,42,1.04166667,-5.06944444,6.11111111
+extra128,foreign_middle,foreign_far,person,43,-1.04166667,0.31250000,-1.35416667
+extra128,foreign_middle,foreign_far,person,44,-13.69791667,-12.39583333,-1.30208333
+extra128,foreign_middle,foreign_far,person,45,-1.97916667,0.00000000,-1.97916667
+extra128,foreign_middle,foreign_far,person,46,-2.36111111,-5.55555556,3.19444444
+extra128,foreign_middle,foreign_far,person,47,-5.26041667,-6.77083333,1.51041667
+extra128,foreign_middle,foreign_far,person,48,-7.70833333,-11.14583333,3.43750000
+extra128,foreign_middle,foreign_far,person,49,1.45833333,-2.18750000,3.64583333
+extra128,foreign_middle,foreign_far,person,50,-1.06060606,-0.22727273,-0.83333333
+extra128,foreign_middle,foreign_far,person,51,-4.42708333,-5.20833333,0.78125000
+extra128,foreign_middle,foreign_far,person,52,0.48611111,-1.52777778,2.01388889
+extra128,foreign_middle,foreign_far,person,53,-22.50000000,-25.00000000,2.50000000
+extra128,foreign_middle,foreign_far,person,54,-1.80555556,-3.05555556,1.25000000
+extra128,foreign_middle,foreign_far,class,Cycling + Exercise,-3.39285714,-3.57142857,0.17857143
+extra128,foreign_middle,foreign_far,class,Lying + Sleeping,-0.17543860,-0.54824561,0.37280702
+extra128,foreign_middle,foreign_far,class,Lying + Surfing In Internet,2.77777778,-0.90277778,3.68055556
+extra128,foreign_middle,foreign_far,class,Lying + Watching TV,-1.11111111,-1.57407407,0.46296296
+extra128,foreign_middle,foreign_far,class,Running + Exercise,-1.35416667,-1.64583333,0.29166667
+extra128,foreign_middle,foreign_far,class,Sitting + In Car,-0.68910256,0.17628205,-0.86538462
+extra128,foreign_middle,foreign_far,class,Sitting + In Meeting,-1.52027027,-2.68018018,1.15990991
+extra128,foreign_middle,foreign_far,class,Sitting + Surfing In Internet,-2.01666667,-1.30000000,-0.71666667
+extra128,foreign_middle,foreign_far,class,Sitting + Watch TV,-0.59294872,0.01602564,-0.60897436
+extra128,foreign_middle,foreign_far,class,Standing + Inside,-5.83333333,-6.35416667,0.52083333
+extra128,foreign_middle,foreign_far,class,Standing + Outside,-5.24305556,-6.42361111,1.18055556
+extra128,foreign_middle,foreign_far,class,Walking + Indoor,1.29166667,1.75000000,-0.45833333
+extra128,foreign_middle,foreign_far,class,Walking + Outside,-3.17307692,-3.70192308,0.52884615
+extra128,foreign_middle,foreign_far,class,Walking + Shopping,-2.18750000,-3.29861111,1.11111111
+extra128,foreign_middle,foreign_far,class,Walking + Talking,-5.96014493,-5.74275362,-0.21739130
+extra128,shift_0,foreign_near,person,0,0.00000000,1.94444444,-1.94444444
+extra128,shift_0,foreign_near,person,1,0.05952381,-2.61904762,2.67857143
+extra128,shift_0,foreign_near,person,2,6.50000000,5.66666667,0.83333333
+extra128,shift_0,foreign_near,person,3,4.58333333,1.33333333,3.25000000
+extra128,shift_0,foreign_near,person,4,4.16666667,-3.33333333,7.50000000
+extra128,shift_0,foreign_near,person,5,3.28125000,-1.19791667,4.47916667
+extra128,shift_0,foreign_near,person,6,2.00000000,-5.50000000,7.50000000
+extra128,shift_0,foreign_near,person,7,6.80555556,-1.04166667,7.84722222
+extra128,shift_0,foreign_near,person,8,3.12500000,-6.66666667,9.79166667
+extra128,shift_0,foreign_near,person,9,0.00000000,2.60416667,-2.60416667
+extra128,shift_0,foreign_near,person,10,12.91666667,2.77777778,10.13888889
+extra128,shift_0,foreign_near,person,11,6.40625000,-1.61458333,8.02083333
+extra128,shift_0,foreign_near,person,12,1.14583333,3.69791667,-2.55208333
+extra128,shift_0,foreign_near,person,13,9.76851852,-2.77777778,12.54629630
+extra128,shift_0,foreign_near,person,14,1.33333333,-3.16666667,4.50000000
+extra128,shift_0,foreign_near,person,15,4.06250000,1.71875000,2.34375000
+extra128,shift_0,foreign_near,person,16,1.25000000,-0.65476190,1.90476190
+extra128,shift_0,foreign_near,person,17,1.29629630,-5.41666667,6.71296296
+extra128,shift_0,foreign_near,person,18,9.33333333,2.41666667,6.91666667
+extra128,shift_0,foreign_near,person,19,3.64583333,-1.56250000,5.20833333
+extra128,shift_0,foreign_near,person,20,3.54166667,-0.41666667,3.95833333
+extra128,shift_0,foreign_near,person,21,1.45833333,-1.87500000,3.33333333
+extra128,shift_0,foreign_near,person,22,1.56250000,-1.09375000,2.65625000
+extra128,shift_0,foreign_near,person,23,5.55555556,6.94444444,-1.38888889
+extra128,shift_0,foreign_near,person,24,0.29761905,6.90476190,-6.60714286
+extra128,shift_0,foreign_near,person,25,1.25000000,-6.16666667,7.41666667
+extra128,shift_0,foreign_near,person,26,6.94444444,0.00000000,6.94444444
+extra128,shift_0,foreign_near,person,27,4.73958333,-0.52083333,5.26041667
+extra128,shift_0,foreign_near,person,28,2.29166667,0.62500000,1.66666667
+extra128,shift_0,foreign_near,person,29,2.67857143,-4.52380952,7.20238095
+extra128,shift_0,foreign_near,person,30,2.82407407,0.55555556,2.26851852
+extra128,shift_0,foreign_near,person,31,0.00000000,20.83333333,-20.83333333
+extra128,shift_0,foreign_near,person,32,2.60416667,2.18750000,0.41666667
+extra128,shift_0,foreign_near,person,33,0.00000000,-1.66666667,1.66666667
+extra128,shift_0,foreign_near,person,34,0.00000000,0.00000000,0.00000000
+extra128,shift_0,foreign_near,person,35,4.58333333,-4.16666667,8.75000000
+extra128,shift_0,foreign_near,person,36,1.30952381,0.83333333,0.47619048
+extra128,shift_0,foreign_near,person,37,-0.27777778,-4.58333333,4.30555556
+extra128,shift_0,foreign_near,person,38,8.58333333,-0.33333333,8.91666667
+extra128,shift_0,foreign_near,person,39,6.25000000,-2.55952381,8.80952381
+extra128,shift_0,foreign_near,person,40,0.00000000,0.00000000,0.00000000
+extra128,shift_0,foreign_near,person,41,3.09523810,-6.19047619,9.28571429
+extra128,shift_0,foreign_near,person,42,0.13888889,-5.34722222,5.48611111
+extra128,shift_0,foreign_near,person,43,2.91666667,0.00000000,2.91666667
+extra128,shift_0,foreign_near,person,44,2.86458333,-10.57291667,13.43750000
+extra128,shift_0,foreign_near,person,45,0.00000000,-1.97916667,1.97916667
+extra128,shift_0,foreign_near,person,46,0.00000000,0.69444444,-0.69444444
+extra128,shift_0,foreign_near,person,47,0.00000000,-5.62500000,5.62500000
+extra128,shift_0,foreign_near,person,48,11.56250000,-9.79166667,21.35416667
+extra128,shift_0,foreign_near,person,49,0.00000000,0.83333333,-0.83333333
+extra128,shift_0,foreign_near,person,50,6.36363636,-0.71969697,7.08333333
+extra128,shift_0,foreign_near,person,51,4.27083333,-4.68750000,8.95833333
+extra128,shift_0,foreign_near,person,52,2.84722222,0.69444444,2.15277778
+extra128,shift_0,foreign_near,person,53,0.00000000,-15.00000000,15.00000000
+extra128,shift_0,foreign_near,person,54,1.94444444,0.27777778,1.66666667
+extra128,shift_0,foreign_near,class,Cycling + Exercise,5.87301587,-3.69047619,9.56349206
+extra128,shift_0,foreign_near,class,Lying + Sleeping,0.03289474,0.00000000,0.03289474
+extra128,shift_0,foreign_near,class,Lying + Surfing In Internet,2.01388889,2.32638889,-0.31250000
+extra128,shift_0,foreign_near,class,Lying + Watching TV,9.30555556,-4.16666667,13.47222222
+extra128,shift_0,foreign_near,class,Running + Exercise,2.83333333,-0.91666667,3.75000000
+extra128,shift_0,foreign_near,class,Sitting + In Car,1.29807692,-1.36217949,2.66025641
+extra128,shift_0,foreign_near,class,Sitting + In Meeting,1.08108108,0.09009009,0.99099099
+extra128,shift_0,foreign_near,class,Sitting + Surfing In Internet,1.73333333,-1.83333333,3.56666667
+extra128,shift_0,foreign_near,class,Sitting + Watch TV,2.37179487,-2.37179487,4.74358974
+extra128,shift_0,foreign_near,class,Standing + Inside,4.44444444,0.52083333,3.92361111
+extra128,shift_0,foreign_near,class,Standing + Outside,2.70833333,-6.45833333,9.16666667
+extra128,shift_0,foreign_near,class,Walking + Indoor,12.50000000,1.50000000,11.00000000
+extra128,shift_0,foreign_near,class,Walking + Outside,3.18910256,-2.82051282,6.00961538
+extra128,shift_0,foreign_near,class,Walking + Shopping,10.72916667,-2.50000000,13.22916667
+extra128,shift_0,foreign_near,class,Walking + Talking,5.32608696,-4.27536232,9.60144928
+extra128,shift_0,shift_1,person,0,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_1,person,1,0.05952381,0.05952381,0.00000000
+extra128,shift_0,shift_1,person,2,6.50000000,6.50000000,0.00000000
+extra128,shift_0,shift_1,person,3,4.58333333,4.33333333,0.25000000
+extra128,shift_0,shift_1,person,4,4.16666667,4.58333333,-0.41666667
+extra128,shift_0,shift_1,person,5,3.28125000,3.17708333,0.10416667
+extra128,shift_0,shift_1,person,6,2.00000000,2.25000000,-0.25000000
+extra128,shift_0,shift_1,person,7,6.80555556,7.01388889,-0.20833333
+extra128,shift_0,shift_1,person,8,3.12500000,3.75000000,-0.62500000
+extra128,shift_0,shift_1,person,9,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_1,person,10,12.91666667,13.75000000,-0.83333333
+extra128,shift_0,shift_1,person,11,6.40625000,6.77083333,-0.36458333
+extra128,shift_0,shift_1,person,12,1.14583333,1.25000000,-0.10416667
+extra128,shift_0,shift_1,person,13,9.76851852,9.25925926,0.50925926
+extra128,shift_0,shift_1,person,14,1.33333333,1.58333333,-0.25000000
+extra128,shift_0,shift_1,person,15,4.06250000,4.16666667,-0.10416667
+extra128,shift_0,shift_1,person,16,1.25000000,1.36904762,-0.11904762
+extra128,shift_0,shift_1,person,17,1.29629630,1.29629630,0.00000000
+extra128,shift_0,shift_1,person,18,9.33333333,8.83333333,0.50000000
+extra128,shift_0,shift_1,person,19,3.64583333,3.64583333,0.00000000
+extra128,shift_0,shift_1,person,20,3.54166667,3.22916667,0.31250000
+extra128,shift_0,shift_1,person,21,1.45833333,1.61458333,-0.15625000
+extra128,shift_0,shift_1,person,22,1.56250000,2.13541667,-0.57291667
+extra128,shift_0,shift_1,person,23,5.55555556,5.83333333,-0.27777778
+extra128,shift_0,shift_1,person,24,0.29761905,0.35714286,-0.05952381
+extra128,shift_0,shift_1,person,25,1.25000000,1.33333333,-0.08333333
+extra128,shift_0,shift_1,person,26,6.94444444,6.11111111,0.83333333
+extra128,shift_0,shift_1,person,27,4.73958333,4.58333333,0.15625000
+extra128,shift_0,shift_1,person,28,2.29166667,1.25000000,1.04166667
+extra128,shift_0,shift_1,person,29,2.67857143,2.97619048,-0.29761905
+extra128,shift_0,shift_1,person,30,2.82407407,3.33333333,-0.50925926
+extra128,shift_0,shift_1,person,31,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_1,person,32,2.60416667,1.97916667,0.62500000
+extra128,shift_0,shift_1,person,33,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_1,person,34,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_1,person,35,4.58333333,5.75000000,-1.16666667
+extra128,shift_0,shift_1,person,36,1.30952381,1.30952381,0.00000000
+extra128,shift_0,shift_1,person,37,-0.27777778,-0.31250000,0.03472222
+extra128,shift_0,shift_1,person,38,8.58333333,8.75000000,-0.16666667
+extra128,shift_0,shift_1,person,39,6.25000000,5.95238095,0.29761905
+extra128,shift_0,shift_1,person,40,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_1,person,41,3.09523810,3.69047619,-0.59523810
+extra128,shift_0,shift_1,person,42,0.13888889,0.00000000,0.13888889
+extra128,shift_0,shift_1,person,43,2.91666667,2.81250000,0.10416667
+extra128,shift_0,shift_1,person,44,2.86458333,2.55208333,0.31250000
+extra128,shift_0,shift_1,person,45,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_1,person,46,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_1,person,47,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_1,person,48,11.56250000,13.33333333,-1.77083333
+extra128,shift_0,shift_1,person,49,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_1,person,50,6.36363636,6.85606061,-0.49242424
+extra128,shift_0,shift_1,person,51,4.27083333,4.37500000,-0.10416667
+extra128,shift_0,shift_1,person,52,2.84722222,2.63888889,0.20833333
+extra128,shift_0,shift_1,person,53,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_1,person,54,1.94444444,2.36111111,-0.41666667
+extra128,shift_0,shift_1,class,Cycling + Exercise,5.87301587,5.85317460,0.01984127
+extra128,shift_0,shift_1,class,Lying + Sleeping,0.03289474,0.03289474,0.00000000
+extra128,shift_0,shift_1,class,Lying + Surfing In Internet,2.01388889,2.15277778,-0.13888889
+extra128,shift_0,shift_1,class,Lying + Watching TV,9.30555556,9.07407407,0.23148148
+extra128,shift_0,shift_1,class,Running + Exercise,2.83333333,2.60416667,0.22916667
+extra128,shift_0,shift_1,class,Sitting + In Car,1.29807692,1.60256410,-0.30448718
+extra128,shift_0,shift_1,class,Sitting + In Meeting,1.08108108,1.22747748,-0.14639640
+extra128,shift_0,shift_1,class,Sitting + Surfing In Internet,1.73333333,1.93333333,-0.20000000
+extra128,shift_0,shift_1,class,Sitting + Watch TV,2.37179487,2.33974359,0.03205128
+extra128,shift_0,shift_1,class,Standing + Inside,4.44444444,4.09722222,0.34722222
+extra128,shift_0,shift_1,class,Standing + Outside,2.70833333,3.22916667,-0.52083333
+extra128,shift_0,shift_1,class,Walking + Indoor,12.50000000,13.33333333,-0.83333333
+extra128,shift_0,shift_1,class,Walking + Outside,3.18910256,3.28525641,-0.09615385
+extra128,shift_0,shift_1,class,Walking + Shopping,10.72916667,10.97222222,-0.24305556
+extra128,shift_0,shift_1,class,Walking + Talking,5.32608696,5.34420290,-0.01811594
+extra128,shift_1,shift_85,person,0,0.00000000,-0.69444444,0.69444444
+extra128,shift_1,shift_85,person,1,0.05952381,-1.01190476,1.07142857
+extra128,shift_1,shift_85,person,2,6.50000000,9.91666667,-3.41666667
+extra128,shift_1,shift_85,person,3,4.33333333,1.16666667,3.16666667
+extra128,shift_1,shift_85,person,4,4.58333333,8.75000000,-4.16666667
+extra128,shift_1,shift_85,person,5,3.17708333,0.88541667,2.29166667
+extra128,shift_1,shift_85,person,6,2.25000000,-3.95833333,6.20833333
+extra128,shift_1,shift_85,person,7,7.01388889,-3.81944444,10.83333333
+extra128,shift_1,shift_85,person,8,3.75000000,-6.56250000,10.31250000
+extra128,shift_1,shift_85,person,9,0.00000000,1.56250000,-1.56250000
+extra128,shift_1,shift_85,person,10,13.75000000,2.22222222,11.52777778
+extra128,shift_1,shift_85,person,11,6.77083333,0.20833333,6.56250000
+extra128,shift_1,shift_85,person,12,1.25000000,3.38541667,-2.13541667
+extra128,shift_1,shift_85,person,13,9.25925926,0.83333333,8.42592593
+extra128,shift_1,shift_85,person,14,1.58333333,-3.33333333,4.91666667
+extra128,shift_1,shift_85,person,15,4.16666667,0.46875000,3.69791667
+extra128,shift_1,shift_85,person,16,1.36904762,-2.50000000,3.86904762
+extra128,shift_1,shift_85,person,17,1.29629630,-1.94444444,3.24074074
+extra128,shift_1,shift_85,person,18,8.83333333,-3.83333333,12.66666667
+extra128,shift_1,shift_85,person,19,3.64583333,4.47916667,-0.83333333
+extra128,shift_1,shift_85,person,20,3.22916667,-1.14583333,4.37500000
+extra128,shift_1,shift_85,person,21,1.61458333,-4.94791667,6.56250000
+extra128,shift_1,shift_85,person,22,2.13541667,-2.86458333,5.00000000
+extra128,shift_1,shift_85,person,23,5.83333333,3.75000000,2.08333333
+extra128,shift_1,shift_85,person,24,0.35714286,5.59523810,-5.23809524
+extra128,shift_1,shift_85,person,25,1.33333333,-4.41666667,5.75000000
+extra128,shift_1,shift_85,person,26,6.11111111,0.13888889,5.97222222
+extra128,shift_1,shift_85,person,27,4.58333333,-0.93750000,5.52083333
+extra128,shift_1,shift_85,person,28,1.25000000,0.41666667,0.83333333
+extra128,shift_1,shift_85,person,29,2.97619048,-2.79761905,5.77380952
+extra128,shift_1,shift_85,person,30,3.33333333,1.43518519,1.89814815
+extra128,shift_1,shift_85,person,31,0.00000000,4.16666667,-4.16666667
+extra128,shift_1,shift_85,person,32,1.97916667,2.08333333,-0.10416667
+extra128,shift_1,shift_85,person,33,0.00000000,0.00000000,0.00000000
+extra128,shift_1,shift_85,person,34,0.00000000,0.00000000,0.00000000
+extra128,shift_1,shift_85,person,35,5.75000000,-2.16666667,7.91666667
+extra128,shift_1,shift_85,person,36,1.30952381,1.54761905,-0.23809524
+extra128,shift_1,shift_85,person,37,-0.31250000,-2.43055556,2.11805556
+extra128,shift_1,shift_85,person,38,8.75000000,3.58333333,5.16666667
+extra128,shift_1,shift_85,person,39,5.95238095,2.67857143,3.27380952
+extra128,shift_1,shift_85,person,40,0.00000000,0.00000000,0.00000000
+extra128,shift_1,shift_85,person,41,3.69047619,1.42857143,2.26190476
+extra128,shift_1,shift_85,person,42,0.00000000,-3.33333333,3.33333333
+extra128,shift_1,shift_85,person,43,2.81250000,-0.31250000,3.12500000
+extra128,shift_1,shift_85,person,44,2.55208333,-5.52083333,8.07291667
+extra128,shift_1,shift_85,person,45,0.00000000,-2.70833333,2.70833333
+extra128,shift_1,shift_85,person,46,0.00000000,0.83333333,-0.83333333
+extra128,shift_1,shift_85,person,47,0.00000000,-0.41666667,0.41666667
+extra128,shift_1,shift_85,person,48,13.33333333,-0.41666667,13.75000000
+extra128,shift_1,shift_85,person,49,0.00000000,2.50000000,-2.50000000
+extra128,shift_1,shift_85,person,50,6.85606061,-3.25757576,10.11363636
+extra128,shift_1,shift_85,person,51,4.37500000,-0.57291667,4.94791667
+extra128,shift_1,shift_85,person,52,2.63888889,-0.62500000,3.26388889
+extra128,shift_1,shift_85,person,53,0.00000000,-5.83333333,5.83333333
+extra128,shift_1,shift_85,person,54,2.36111111,1.94444444,0.41666667
+extra128,shift_1,shift_85,class,Cycling + Exercise,5.85317460,0.01984127,5.83333333
+extra128,shift_1,shift_85,class,Lying + Sleeping,0.03289474,-0.31798246,0.35087719
+extra128,shift_1,shift_85,class,Lying + Surfing In Internet,2.15277778,0.20833333,1.94444444
+extra128,shift_1,shift_85,class,Lying + Watching TV,9.07407407,-2.08333333,11.15740741
+extra128,shift_1,shift_85,class,Running + Exercise,2.60416667,1.37500000,1.22916667
+extra128,shift_1,shift_85,class,Sitting + In Car,1.60256410,0.00000000,1.60256410
+extra128,shift_1,shift_85,class,Sitting + In Meeting,1.22747748,0.33783784,0.88963964
+extra128,shift_1,shift_85,class,Sitting + Surfing In Internet,1.93333333,-4.06666667,6.00000000
+extra128,shift_1,shift_85,class,Sitting + Watch TV,2.33974359,-3.28525641,5.62500000
+extra128,shift_1,shift_85,class,Standing + Inside,4.09722222,-3.36805556,7.46527778
+extra128,shift_1,shift_85,class,Standing + Outside,3.22916667,-4.79166667,8.02083333
+extra128,shift_1,shift_85,class,Walking + Indoor,13.33333333,1.91666667,11.41666667
+extra128,shift_1,shift_85,class,Walking + Outside,3.28525641,1.29807692,1.98717949
+extra128,shift_1,shift_85,class,Walking + Shopping,10.97222222,4.13194444,6.84027778
+extra128,shift_1,shift_85,class,Walking + Talking,5.34420290,0.57971014,4.76449275
+extra128,shift_0,shift_85,person,0,0.00000000,-0.69444444,0.69444444
+extra128,shift_0,shift_85,person,1,0.05952381,-1.01190476,1.07142857
+extra128,shift_0,shift_85,person,2,6.50000000,9.91666667,-3.41666667
+extra128,shift_0,shift_85,person,3,4.58333333,1.16666667,3.41666667
+extra128,shift_0,shift_85,person,4,4.16666667,8.75000000,-4.58333333
+extra128,shift_0,shift_85,person,5,3.28125000,0.88541667,2.39583333
+extra128,shift_0,shift_85,person,6,2.00000000,-3.95833333,5.95833333
+extra128,shift_0,shift_85,person,7,6.80555556,-3.81944444,10.62500000
+extra128,shift_0,shift_85,person,8,3.12500000,-6.56250000,9.68750000
+extra128,shift_0,shift_85,person,9,0.00000000,1.56250000,-1.56250000
+extra128,shift_0,shift_85,person,10,12.91666667,2.22222222,10.69444444
+extra128,shift_0,shift_85,person,11,6.40625000,0.20833333,6.19791667
+extra128,shift_0,shift_85,person,12,1.14583333,3.38541667,-2.23958333
+extra128,shift_0,shift_85,person,13,9.76851852,0.83333333,8.93518519
+extra128,shift_0,shift_85,person,14,1.33333333,-3.33333333,4.66666667
+extra128,shift_0,shift_85,person,15,4.06250000,0.46875000,3.59375000
+extra128,shift_0,shift_85,person,16,1.25000000,-2.50000000,3.75000000
+extra128,shift_0,shift_85,person,17,1.29629630,-1.94444444,3.24074074
+extra128,shift_0,shift_85,person,18,9.33333333,-3.83333333,13.16666667
+extra128,shift_0,shift_85,person,19,3.64583333,4.47916667,-0.83333333
+extra128,shift_0,shift_85,person,20,3.54166667,-1.14583333,4.68750000
+extra128,shift_0,shift_85,person,21,1.45833333,-4.94791667,6.40625000
+extra128,shift_0,shift_85,person,22,1.56250000,-2.86458333,4.42708333
+extra128,shift_0,shift_85,person,23,5.55555556,3.75000000,1.80555556
+extra128,shift_0,shift_85,person,24,0.29761905,5.59523810,-5.29761905
+extra128,shift_0,shift_85,person,25,1.25000000,-4.41666667,5.66666667
+extra128,shift_0,shift_85,person,26,6.94444444,0.13888889,6.80555556
+extra128,shift_0,shift_85,person,27,4.73958333,-0.93750000,5.67708333
+extra128,shift_0,shift_85,person,28,2.29166667,0.41666667,1.87500000
+extra128,shift_0,shift_85,person,29,2.67857143,-2.79761905,5.47619048
+extra128,shift_0,shift_85,person,30,2.82407407,1.43518519,1.38888889
+extra128,shift_0,shift_85,person,31,0.00000000,4.16666667,-4.16666667
+extra128,shift_0,shift_85,person,32,2.60416667,2.08333333,0.52083333
+extra128,shift_0,shift_85,person,33,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_85,person,34,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_85,person,35,4.58333333,-2.16666667,6.75000000
+extra128,shift_0,shift_85,person,36,1.30952381,1.54761905,-0.23809524
+extra128,shift_0,shift_85,person,37,-0.27777778,-2.43055556,2.15277778
+extra128,shift_0,shift_85,person,38,8.58333333,3.58333333,5.00000000
+extra128,shift_0,shift_85,person,39,6.25000000,2.67857143,3.57142857
+extra128,shift_0,shift_85,person,40,0.00000000,0.00000000,0.00000000
+extra128,shift_0,shift_85,person,41,3.09523810,1.42857143,1.66666667
+extra128,shift_0,shift_85,person,42,0.13888889,-3.33333333,3.47222222
+extra128,shift_0,shift_85,person,43,2.91666667,-0.31250000,3.22916667
+extra128,shift_0,shift_85,person,44,2.86458333,-5.52083333,8.38541667
+extra128,shift_0,shift_85,person,45,0.00000000,-2.70833333,2.70833333
+extra128,shift_0,shift_85,person,46,0.00000000,0.83333333,-0.83333333
+extra128,shift_0,shift_85,person,47,0.00000000,-0.41666667,0.41666667
+extra128,shift_0,shift_85,person,48,11.56250000,-0.41666667,11.97916667
+extra128,shift_0,shift_85,person,49,0.00000000,2.50000000,-2.50000000
+extra128,shift_0,shift_85,person,50,6.36363636,-3.25757576,9.62121212
+extra128,shift_0,shift_85,person,51,4.27083333,-0.57291667,4.84375000
+extra128,shift_0,shift_85,person,52,2.84722222,-0.62500000,3.47222222
+extra128,shift_0,shift_85,person,53,0.00000000,-5.83333333,5.83333333
+extra128,shift_0,shift_85,person,54,1.94444444,1.94444444,0.00000000
+extra128,shift_0,shift_85,class,Cycling + Exercise,5.87301587,0.01984127,5.85317460
+extra128,shift_0,shift_85,class,Lying + Sleeping,0.03289474,-0.31798246,0.35087719
+extra128,shift_0,shift_85,class,Lying + Surfing In Internet,2.01388889,0.20833333,1.80555556
+extra128,shift_0,shift_85,class,Lying + Watching TV,9.30555556,-2.08333333,11.38888889
+extra128,shift_0,shift_85,class,Running + Exercise,2.83333333,1.37500000,1.45833333
+extra128,shift_0,shift_85,class,Sitting + In Car,1.29807692,0.00000000,1.29807692
+extra128,shift_0,shift_85,class,Sitting + In Meeting,1.08108108,0.33783784,0.74324324
+extra128,shift_0,shift_85,class,Sitting + Surfing In Internet,1.73333333,-4.06666667,5.80000000
+extra128,shift_0,shift_85,class,Sitting + Watch TV,2.37179487,-3.28525641,5.65705128
+extra128,shift_0,shift_85,class,Standing + Inside,4.44444444,-3.36805556,7.81250000
+extra128,shift_0,shift_85,class,Standing + Outside,2.70833333,-4.79166667,7.50000000
+extra128,shift_0,shift_85,class,Walking + Indoor,12.50000000,1.91666667,10.58333333
+extra128,shift_0,shift_85,class,Walking + Outside,3.18910256,1.29807692,1.89102564
+extra128,shift_0,shift_85,class,Walking + Shopping,10.72916667,4.13194444,6.59722222
+extra128,shift_0,shift_85,class,Walking + Talking,5.32608696,0.57971014,4.74637681
+extra128,same_matched,foreign_matched,person,0,-2.00000000,3.50000000,-5.50000000
+extra128,same_matched,foreign_matched,person,1,-1.00000000,0.16666667,-1.16666667
+extra128,same_matched,foreign_matched,person,2,3.83333333,-4.50000000,8.33333333
+extra128,same_matched,foreign_matched,person,3,2.17391304,2.71739130,-0.54347826
+extra128,same_matched,foreign_matched,person,4,1.75000000,-3.00000000,4.75000000
+extra128,same_matched,foreign_matched,person,5,-3.68421053,-0.98684211,-2.69736842
+extra128,same_matched,foreign_matched,person,6,-5.29411765,-8.67647059,3.38235294
+extra128,same_matched,foreign_matched,person,7,-4.75000000,-3.62500000,-1.12500000
+extra128,same_matched,foreign_matched,person,8,-5.00000000,-7.29166667,2.29166667
+extra128,same_matched,foreign_matched,person,9,4.67391304,-0.76086957,5.43478261
+extra128,same_matched,foreign_matched,person,10,-0.31250000,5.93750000,-6.25000000
+extra128,same_matched,foreign_matched,person,11,-3.01470588,-4.11764706,1.10294118
+extra128,same_matched,foreign_matched,person,12,4.16666667,2.91666667,1.25000000
+extra128,same_matched,foreign_matched,person,13,1.90476190,3.57142857,-1.66666667
+extra128,same_matched,foreign_matched,person,14,-6.78571429,-6.07142857,-0.71428571
+extra128,same_matched,foreign_matched,person,15,2.68750000,0.68750000,2.00000000
+extra128,same_matched,foreign_matched,person,16,-2.97619048,-1.78571429,-1.19047619
+extra128,same_matched,foreign_matched,person,17,-4.30555556,-0.13888889,-4.16666667
+extra128,same_matched,foreign_matched,person,18,0.20833333,2.50000000,-2.29166667
+extra128,same_matched,foreign_matched,person,19,4.66666667,5.83333333,-1.16666667
+extra128,same_matched,foreign_matched,person,20,-1.15384615,-5.57692308,4.42307692
+extra128,same_matched,foreign_matched,person,21,-10.08928571,-1.33928571,-8.75000000
+extra128,same_matched,foreign_matched,person,22,-1.50000000,1.70000000,-3.20000000
+extra128,same_matched,foreign_matched,person,23,0.89285714,5.17857143,-4.28571429
+extra128,same_matched,foreign_matched,person,24,4.13793103,7.06896552,-2.93103448
+extra128,same_matched,foreign_matched,person,25,-6.66666667,-3.83333333,-2.83333333
+extra128,same_matched,foreign_matched,person,26,0.00000000,-0.83333333,0.83333333
+extra128,same_matched,foreign_matched,person,27,4.88636364,1.59090909,3.29545455
+extra128,same_matched,foreign_matched,person,28,0.00000000,0.00000000,0.00000000
+extra128,same_matched,foreign_matched,person,29,-8.18181818,-8.63636364,0.45454545
+extra128,same_matched,foreign_matched,person,30,2.44047619,1.13095238,1.30952381
+extra128,same_matched,foreign_matched,person,31,0.00000000,36.25000000,-36.25000000
+extra128,same_matched,foreign_matched,person,32,1.94444444,2.50000000,-0.55555556
+extra128,same_matched,foreign_matched,person,33,-0.41666667,-0.41666667,0.00000000
+extra128,same_matched,foreign_matched,person,34,0.00000000,0.00000000,0.00000000
+extra128,same_matched,foreign_matched,person,35,-2.14285714,-3.03571429,0.89285714
+extra128,same_matched,foreign_matched,person,36,0.23809524,-2.02380952,2.26190476
+extra128,same_matched,foreign_matched,person,37,-3.71428571,-8.71428571,5.00000000
+extra128,same_matched,foreign_matched,person,38,0.60000000,-0.80000000,1.40000000
+extra128,same_matched,foreign_matched,person,39,-3.12500000,-5.25000000,2.12500000
+extra128,same_matched,foreign_matched,person,40,0.00000000,0.00000000,0.00000000
+extra128,same_matched,foreign_matched,person,41,1.37500000,-1.62500000,3.00000000
+extra128,same_matched,foreign_matched,person,42,-12.36842105,-6.44736842,-5.92105263
+extra128,same_matched,foreign_matched,person,43,-1.04166667,0.83333333,-1.87500000
+extra128,same_matched,foreign_matched,person,44,-9.85294118,-11.47058824,1.61764706
+extra128,same_matched,foreign_matched,person,45,3.00000000,0.00000000,3.00000000
+extra128,same_matched,foreign_matched,person,46,0.00000000,-0.31250000,0.31250000
+extra128,same_matched,foreign_matched,person,47,-1.66666667,-1.77083333,0.10416667
+extra128,same_matched,foreign_matched,person,48,-4.50000000,-16.25000000,11.75000000
+extra128,same_matched,foreign_matched,person,49,1.96428571,1.25000000,0.71428571
+extra128,same_matched,foreign_matched,person,50,-0.13157895,-0.65789474,0.52631579
+extra128,same_matched,foreign_matched,person,51,-1.12500000,-5.25000000,4.12500000
+extra128,same_matched,foreign_matched,person,52,1.00000000,-0.10000000,1.10000000
+extra128,same_matched,foreign_matched,person,53,-17.50000000,-16.25000000,-1.25000000
+extra128,same_matched,foreign_matched,person,54,-1.25000000,0.00000000,-1.25000000
+extra128,same_matched,foreign_matched,class,Cycling + Exercise,-1.56250000,-1.07142857,-0.49107143
+extra128,same_matched,foreign_matched,class,Lying + Sleeping,-0.17857143,-0.66964286,0.49107143
+extra128,same_matched,foreign_matched,class,Lying + Surfing In Internet,2.50000000,2.27941176,0.22058824
+extra128,same_matched,foreign_matched,class,Lying + Watching TV,-2.91666667,-2.66666667,-0.25000000
+extra128,same_matched,foreign_matched,class,Running + Exercise,1.04729730,0.64189189,0.40540541
+extra128,same_matched,foreign_matched,class,Sitting + In Car,-0.64516129,-0.36290323,-0.28225806
+extra128,same_matched,foreign_matched,class,Sitting + In Meeting,-0.92281879,0.23489933,-1.15771812
+extra128,same_matched,foreign_matched,class,Sitting + Surfing In Internet,-1.59090909,-3.24675325,1.65584416
+extra128,same_matched,foreign_matched,class,Sitting + Watch TV,-3.51190476,-2.50000000,-1.01190476
+extra128,same_matched,foreign_matched,class,Standing + Inside,-7.65625000,-7.89062500,0.23437500
+extra128,same_matched,foreign_matched,class,Standing + Outside,-7.12264151,-6.27358491,-0.84905660
+extra128,same_matched,foreign_matched,class,Walking + Indoor,6.50000000,5.87500000,0.62500000
+extra128,same_matched,foreign_matched,class,Walking + Outside,0.73369565,-1.00543478,1.73913043
+extra128,same_matched,foreign_matched,class,Walking + Shopping,-0.35714286,-0.92857143,0.57142857
+extra128,same_matched,foreign_matched,class,Walking + Talking,-1.21710526,-4.63815789,3.42105263

@@ -17,7 +17,7 @@ MODES=("native","common_g","rms")
 SEEDS=range(1,21)
 
 
-def run(cache):
+def prepare(cache):
     meta, acc, _, latitude, _, _ = inputs(cache)
     eligible=np.isfinite(acc["native"]).all(axis=1)
     meta=meta.loc[eligible].copy().reset_index(drop=True)
@@ -55,6 +55,11 @@ def run(cache):
     background=~meta.record.isin(groups.ravel()).to_numpy()
     anchor=meta.win.eq(meta.record.map(anchors)).to_numpy()
     y,labels=pd.factorize(meta.label,sort=True)
+    return meta,x,groups,background,anchor,y,labels
+
+
+def run(cache):
+    meta,x,groups,background,anchor,y,labels=prepare(cache)
     classes=np.arange(len(labels))
     def macro(indices,p):
         return 100*f1_score(y[indices],p,labels=classes,average="macro",zero_division=0)

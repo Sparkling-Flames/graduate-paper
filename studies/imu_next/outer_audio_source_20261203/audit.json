@@ -1,0 +1,195 @@
+{
+  "eligible_recordings": 923,
+  "raw_audio_summaries_checked": 923,
+  "distinct_record_audio_vectors": 923,
+  "distinct_record_audio_vectors_float32": 923,
+  "outer_index_rows_checked": 2493,
+  "background_windows": 276,
+  "reselected_candidates_by_fold": {
+    "same_same": [
+      "native",
+      "native",
+      "native"
+    ],
+    "same_other": [
+      "rms",
+      "rms",
+      "common_g"
+    ],
+    "other_same": [
+      "native",
+      "native",
+      "native"
+    ],
+    "other_other": [
+      "rms",
+      "common_g",
+      "common_g"
+    ]
+  },
+  "routing_comparisons": [
+    {
+      "policy": "same_other",
+      "reference": "same_same",
+      "changed_folds": [
+        0,
+        1,
+        2
+      ],
+      "inner_different_predictions": 104830,
+      "inner_prediction_comparisons": 199440,
+      "outer_different_predictions": 26747,
+      "outer_prediction_comparisons": 49860
+    },
+    {
+      "policy": "other_other",
+      "reference": "other_same",
+      "changed_folds": [
+        0,
+        1,
+        2
+      ],
+      "inner_different_predictions": 112405,
+      "inner_prediction_comparisons": 199440,
+      "outer_different_predictions": 26890,
+      "outer_prediction_comparisons": 49860
+    },
+    {
+      "policy": "other_same",
+      "reference": "same_same",
+      "changed_folds": [],
+      "inner_different_predictions": 76631,
+      "inner_prediction_comparisons": 199440,
+      "outer_different_predictions": 0,
+      "outer_prediction_comparisons": 49860
+    },
+    {
+      "policy": "other_other",
+      "reference": "same_other",
+      "changed_folds": [
+        1
+      ],
+      "inner_different_predictions": 115343,
+      "inner_prediction_comparisons": 199440,
+      "outer_different_predictions": 8511,
+      "outer_prediction_comparisons": 49860
+    }
+  ],
+  "exposure_by_fold_and_cell": [
+    {
+      "fold": 0,
+      "cell": "other_other",
+      "target_windows": 1108,
+      "matches_52": 0,
+      "matches_52_float32": 0
+    },
+    {
+      "fold": 0,
+      "cell": "other_same",
+      "target_windows": 1108,
+      "matches_52": 1108,
+      "matches_52_float32": 1108
+    },
+    {
+      "fold": 0,
+      "cell": "same_other",
+      "target_windows": 1108,
+      "matches_52": 0,
+      "matches_52_float32": 0
+    },
+    {
+      "fold": 0,
+      "cell": "same_same",
+      "target_windows": 1108,
+      "matches_52": 1108,
+      "matches_52_float32": 1108
+    },
+    {
+      "fold": 1,
+      "cell": "other_other",
+      "target_windows": 1108,
+      "matches_52": 0,
+      "matches_52_float32": 0
+    },
+    {
+      "fold": 1,
+      "cell": "other_same",
+      "target_windows": 1108,
+      "matches_52": 1108,
+      "matches_52_float32": 1108
+    },
+    {
+      "fold": 1,
+      "cell": "same_other",
+      "target_windows": 1108,
+      "matches_52": 0,
+      "matches_52_float32": 0
+    },
+    {
+      "fold": 1,
+      "cell": "same_same",
+      "target_windows": 1108,
+      "matches_52": 1108,
+      "matches_52_float32": 1108
+    },
+    {
+      "fold": 2,
+      "cell": "other_other",
+      "target_windows": 1108,
+      "matches_52": 0,
+      "matches_52_float32": 0
+    },
+    {
+      "fold": 2,
+      "cell": "other_same",
+      "target_windows": 1108,
+      "matches_52": 1108,
+      "matches_52_float32": 1108
+    },
+    {
+      "fold": 2,
+      "cell": "same_other",
+      "target_windows": 1108,
+      "matches_52": 0,
+      "matches_52_float32": 0
+    },
+    {
+      "fold": 2,
+      "cell": "same_same",
+      "target_windows": 1108,
+      "matches_52": 1108,
+      "matches_52_float32": 1108
+    }
+  ],
+  "changed_audio_columns_per_swapped_anchor": {
+    "48": 6,
+    "49": 14,
+    "50": 44,
+    "51": 82,
+    "52": 1516
+  },
+  "reconstructed_training_arrangements": 12,
+  "rows_per_arrangement": 553,
+  "paired_anchor_rows_per_arrangement": 277,
+  "fixed_non_audio_columns": 67,
+  "changed_background_rows": 0,
+  "outer_rows_used_in_inner_fits_or_scoring": 0,
+  "provenance_rows_checked": 6636,
+  "inner_index_rows_checked": 3324,
+  "refitted_fold": 0,
+  "refitted_seed": 1,
+  "refitted_models": 12,
+  "refitted_candidates": [
+    "native",
+    "common_g",
+    "rms"
+  ],
+  "refitted_cells": [
+    "same_same",
+    "same_other",
+    "other_same",
+    "other_other"
+  ],
+  "refitted_prediction_entries": 13296,
+  "disagreements": 0
+}

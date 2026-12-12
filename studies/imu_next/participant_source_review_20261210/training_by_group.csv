@@ -1,0 +1,391 @@
+same_audio_gap_pp,other_audio_gap_pp,shift_pp,windows,group,group_type,anchor,first,second
+1.66666667,-6.11111111,7.77777778,18,0,person,same,native,common_g
+0.35714286,-9.58333333,9.94047619,42,1,person,same,native,common_g
+3.83333333,-6.33333333,10.16666667,30,2,person,same,native,common_g
+5.27777778,0.27777778,5.00000000,18,3,person,same,native,common_g
+6.66666667,-1.25000000,7.91666667,12,4,person,same,native,common_g
+2.00000000,-1.41666667,3.41666667,30,5,person,same,native,common_g
+2.96296296,-7.63888889,10.60185185,54,6,person,same,native,common_g
+2.83333333,-2.83333333,5.66666667,30,7,person,same,native,common_g
+3.54166667,-4.06250000,7.60416667,24,8,person,same,native,common_g
+8.88888889,-3.19444444,12.08333333,18,9,person,same,native,common_g
+3.43750000,-1.97916667,5.41666667,48,10,person,same,native,common_g
+3.95833333,-5.62500000,9.58333333,48,11,person,same,native,common_g
+7.87037037,-3.00925926,10.87962963,54,12,person,same,native,common_g
+-2.50000000,-0.08333333,-2.41666667,30,13,person,same,native,common_g
+3.88888889,0.41666667,3.47222222,18,14,person,same,native,common_g
+3.57142857,-3.69047619,7.26190476,42,15,person,same,native,common_g
+1.38888889,-4.58333333,5.97222222,54,16,person,same,native,common_g
+3.33333333,-3.41666667,6.75000000,30,17,person,same,native,common_g
+1.04166667,-0.93750000,1.97916667,24,18,person,same,native,common_g
+1.80555556,-1.04166667,2.84722222,36,19,person,same,native,common_g
+4.68750000,0.46875000,4.21875000,48,20,person,same,native,common_g
+8.12500000,-3.48958333,11.61458333,48,21,person,same,native,common_g
+4.16666667,-0.13888889,4.30555556,18,22,person,same,native,common_g
+0.55555556,0.62500000,-0.06944444,36,23,person,same,native,common_g
+5.33333333,-1.58333333,6.91666667,30,24,person,same,native,common_g
+0.00000000,1.66666667,-1.66666667,12,25,person,same,native,common_g
+5.00000000,-5.65476190,10.65476190,42,26,person,same,native,common_g
+0.00000000,-1.66666667,1.66666667,6,27,person,same,native,common_g
+1.90476190,-3.63095238,5.53571429,42,28,person,same,native,common_g
+1.90476190,-1.36904762,3.27380952,42,29,person,same,native,common_g
+6.45833333,-4.79166667,11.25000000,24,30,person,same,native,common_g
+2.16666667,-9.75000000,11.91666667,30,31,person,same,native,common_g
+2.63888889,0.90277778,1.73611111,36,32,person,same,native,common_g
+1.66666667,-5.00000000,6.66666667,72,33,person,same,native,common_g
+8.83333333,-0.08333333,8.91666667,30,34,person,same,native,common_g
+2.97619048,-4.76190476,7.73809524,42,35,person,same,native,common_g
+6.66666667,-2.08333333,8.75000000,6,36,person,same,native,common_g
+5.23809524,-5.23809524,10.47619048,42,37,person,same,native,common_g
+2.77777778,-7.15277778,9.93055556,36,38,person,same,native,common_g
+-0.83333333,1.25000000,-2.08333333,18,39,person,same,native,common_g
+6.14583333,-5.57291667,11.71875000,48,40,person,same,native,common_g
+2.08333333,-6.45833333,8.54166667,24,41,person,same,native,common_g
+2.50000000,-7.22222222,9.72222222,18,42,person,same,native,common_g
+-0.31250000,-2.03125000,1.71875000,48,43,person,same,native,common_g
+2.29166667,-6.87500000,9.16666667,24,44,person,same,native,common_g
+0.83333333,7.39583333,-6.56250000,24,45,person,same,native,common_g
+3.78787879,-0.68181818,4.46969697,66,46,person,same,native,common_g
+1.87500000,-8.38541667,10.26041667,48,47,person,same,native,common_g
+2.08333333,-2.63888889,4.72222222,36,48,person,same,native,common_g
+3.33333333,1.66666667,1.66666667,6,49,person,same,native,common_g
+2.37500000,-6.29166667,8.66666667,120,Cycling + Exercise,class_id,same,native,common_g
+0.21428571,-0.64285714,0.85714286,210,Lying + Sleeping,class_id,same,native,common_g
+2.19696970,-2.95454545,5.15151515,66,Lying + Surfing In Internet,class_id,same,native,common_g
+4.37500000,-2.13541667,6.51041667,48,Lying + Watching TV,class_id,same,native,common_g
+2.36111111,-5.94907407,8.31018519,108,Running + Exercise,class_id,same,native,common_g
+3.68055556,-7.18750000,10.86805556,144,Sitting + In Car,class_id,same,native,common_g
+2.09677419,-1.14247312,3.23924731,186,Sitting + In Meeting,class_id,same,native,common_g
+4.24603175,-0.89285714,5.13888889,126,Sitting + Surfing In Internet,class_id,same,native,common_g
+0.43650794,-2.26190476,2.69841270,126,Sitting + Watch TV,class_id,same,native,common_g
+4.51388889,-3.54166667,8.05555556,72,Standing + Inside,class_id,same,native,common_g
+5.98484848,-4.20454545,10.18939394,66,Standing + Outside,class_id,same,native,common_g
+7.16666667,-1.75000000,8.91666667,60,Walking + Indoor,class_id,same,native,common_g
+4.24242424,-5.01893939,9.26136364,132,Walking + Outside,class_id,same,native,common_g
+8.25757576,-3.71212121,11.96969697,66,Walking + Shopping,class_id,same,native,common_g
+5.03787879,-5.00000000,10.03787879,132,Walking + Talking,class_id,same,native,common_g
+2.22222222,-7.08333333,9.30555556,18,0,person,same,native,rms
+1.19047619,-8.09523810,9.28571429,42,1,person,same,native,rms
+7.16666667,-4.83333333,12.00000000,30,2,person,same,native,rms
+4.16666667,0.00000000,4.16666667,18,3,person,same,native,rms
+5.41666667,-6.25000000,11.66666667,12,4,person,same,native,rms
+3.16666667,-2.16666667,5.33333333,30,5,person,same,native,rms
+2.68518519,-4.49074074,7.17592593,54,6,person,same,native,rms
+4.66666667,-3.91666667,8.58333333,30,7,person,same,native,rms
+6.66666667,-4.58333333,11.25000000,24,8,person,same,native,rms
+13.05555556,-6.52777778,19.58333333,18,9,person,same,native,rms
+5.41666667,-2.76041667,8.17708333,48,10,person,same,native,rms
+3.85416667,-6.61458333,10.46875000,48,11,person,same,native,rms
+8.24074074,-3.79629630,12.03703704,54,12,person,same,native,rms
+-1.83333333,-1.16666667,-0.66666667,30,13,person,same,native,rms
+7.50000000,-3.61111111,11.11111111,18,14,person,same,native,rms
+4.16666667,-5.05952381,9.22619048,42,15,person,same,native,rms
+3.24074074,-3.65740741,6.89814815,54,16,person,same,native,rms
+3.00000000,-3.50000000,6.50000000,30,17,person,same,native,rms
+0.83333333,0.41666667,0.41666667,24,18,person,same,native,rms
+2.77777778,-3.88888889,6.66666667,36,19,person,same,native,rms
+6.77083333,-0.78125000,7.55208333,48,20,person,same,native,rms
+7.29166667,-2.44791667,9.73958333,48,21,person,same,native,rms
+4.16666667,-1.11111111,5.27777778,18,22,person,same,native,rms
+1.66666667,-2.98611111,4.65277778,36,23,person,same,native,rms
+8.66666667,-4.66666667,13.33333333,30,24,person,same,native,rms
+-1.66666667,3.75000000,-5.41666667,12,25,person,same,native,rms
+5.95238095,-5.05952381,11.01190476,42,26,person,same,native,rms
+0.00000000,-5.41666667,5.41666667,6,27,person,same,native,rms
+2.97619048,-3.09523810,6.07142857,42,28,person,same,native,rms
+2.50000000,-3.39285714,5.89285714,42,29,person,same,native,rms
+5.83333333,1.25000000,4.58333333,24,30,person,same,native,rms
+1.83333333,-8.33333333,10.16666667,30,31,person,same,native,rms
+4.30555556,-1.38888889,5.69444444,36,32,person,same,native,rms
+3.54166667,-6.56250000,10.10416667,72,33,person,same,native,rms
+8.66666667,-1.66666667,10.33333333,30,34,person,same,native,rms
+3.45238095,-4.52380952,7.97619048,42,35,person,same,native,rms
+5.00000000,0.83333333,4.16666667,6,36,person,same,native,rms
+4.04761905,-8.92857143,12.97619048,42,37,person,same,native,rms
+3.47222222,-5.69444444,9.16666667,36,38,person,same,native,rms
+0.55555556,0.97222222,-0.41666667,18,39,person,same,native,rms
+8.02083333,-6.77083333,14.79166667,48,40,person,same,native,rms
+4.37500000,-5.62500000,10.00000000,24,41,person,same,native,rms
+3.61111111,9.86111111,-6.25000000,18,42,person,same,native,rms
+-0.72916667,-4.32291667,3.59375000,48,43,person,same,native,rms
+5.62500000,-8.33333333,13.95833333,24,44,person,same,native,rms
+0.83333333,5.00000000,-4.16666667,24,45,person,same,native,rms
+4.09090909,-0.18939394,4.28030303,66,46,person,same,native,rms
+2.91666667,-11.09375000,14.01041667,48,47,person,same,native,rms
+3.88888889,-3.12500000,7.01388889,36,48,person,same,native,rms
+5.00000000,2.50000000,2.50000000,6,49,person,same,native,rms
+4.58333333,-7.58333333,12.16666667,120,Cycling + Exercise,class_id,same,native,rms
+0.02380952,-0.34523810,0.36904762,210,Lying + Sleeping,class_id,same,native,rms
+4.62121212,-2.99242424,7.61363636,66,Lying + Surfing In Internet,class_id,same,native,rms
+3.95833333,-4.27083333,8.22916667,48,Lying + Watching TV,class_id,same,native,rms
+2.08333333,-7.93981481,10.02314815,108,Running + Exercise,class_id,same,native,rms
+3.57638889,-6.97916667,10.55555556,144,Sitting + In Car,class_id,same,native,rms
+1.82795699,-0.59139785,2.41935484,186,Sitting + In Meeting,class_id,same,native,rms
+5.27777778,0.13888889,5.13888889,126,Sitting + Surfing In Internet,class_id,same,native,rms
+1.42857143,-3.94841270,5.37698413,126,Sitting + Watch TV,class_id,same,native,rms
+6.45833333,-4.06250000,10.52083333,72,Standing + Inside,class_id,same,native,rms
+8.48484848,-6.17424242,14.65909091,66,Standing + Outside,class_id,same,native,rms
+9.00000000,-4.12500000,13.12500000,60,Walking + Indoor,class_id,same,native,rms
+5.45454545,-4.24242424,9.69696970,132,Walking + Outside,class_id,same,native,rms
+9.62121212,-4.50757576,14.12878788,66,Walking + Shopping,class_id,same,native,rms
+7.46212121,-5.64393939,13.10606061,132,Walking + Talking,class_id,same,native,rms
+0.55555556,-0.97222222,1.52777778,18,0,person,same,common_g,rms
+0.83333333,1.48809524,-0.65476190,42,1,person,same,common_g,rms
+3.33333333,1.50000000,1.83333333,30,2,person,same,common_g,rms
+-1.11111111,-0.27777778,-0.83333333,18,3,person,same,common_g,rms
+-1.25000000,-5.00000000,3.75000000,12,4,person,same,common_g,rms
+1.16666667,-0.75000000,1.91666667,30,5,person,same,common_g,rms
+-0.27777778,3.14814815,-3.42592593,54,6,person,same,common_g,rms
+1.83333333,-1.08333333,2.91666667,30,7,person,same,common_g,rms
+3.12500000,-0.52083333,3.64583333,24,8,person,same,common_g,rms
+4.16666667,-3.33333333,7.50000000,18,9,person,same,common_g,rms
+1.97916667,-0.78125000,2.76041667,48,10,person,same,common_g,rms
+-0.10416667,-0.98958333,0.88541667,48,11,person,same,common_g,rms
+0.37037037,-0.78703704,1.15740741,54,12,person,same,common_g,rms
+0.66666667,-1.08333333,1.75000000,30,13,person,same,common_g,rms
+3.61111111,-4.02777778,7.63888889,18,14,person,same,common_g,rms
+0.59523810,-1.36904762,1.96428571,42,15,person,same,common_g,rms
+1.85185185,0.92592593,0.92592593,54,16,person,same,common_g,rms
+-0.33333333,-0.08333333,-0.25000000,30,17,person,same,common_g,rms
+-0.20833333,1.35416667,-1.56250000,24,18,person,same,common_g,rms
+0.97222222,-2.84722222,3.81944444,36,19,person,same,common_g,rms
+2.08333333,-1.25000000,3.33333333,48,20,person,same,common_g,rms
+-0.83333333,1.04166667,-1.87500000,48,21,person,same,common_g,rms
+0.00000000,-0.97222222,0.97222222,18,22,person,same,common_g,rms
+1.11111111,-3.61111111,4.72222222,36,23,person,same,common_g,rms
+3.33333333,-3.08333333,6.41666667,30,24,person,same,common_g,rms
+-1.66666667,2.08333333,-3.75000000,12,25,person,same,common_g,rms
+0.95238095,0.59523810,0.35714286,42,26,person,same,common_g,rms
+0.00000000,-3.75000000,3.75000000,6,27,person,same,common_g,rms
+1.07142857,0.53571429,0.53571429,42,28,person,same,common_g,rms
+0.59523810,-2.02380952,2.61904762,42,29,person,same,common_g,rms
+-0.62500000,6.04166667,-6.66666667,24,30,person,same,common_g,rms
+-0.33333333,1.41666667,-1.75000000,30,31,person,same,common_g,rms
+1.66666667,-2.29166667,3.95833333,36,32,person,same,common_g,rms
+1.87500000,-1.56250000,3.43750000,72,33,person,same,common_g,rms
+-0.16666667,-1.58333333,1.41666667,30,34,person,same,common_g,rms
+0.47619048,0.23809524,0.23809524,42,35,person,same,common_g,rms
+-1.66666667,2.91666667,-4.58333333,6,36,person,same,common_g,rms
+-1.19047619,-3.69047619,2.50000000,42,37,person,same,common_g,rms
+0.69444444,1.45833333,-0.76388889,36,38,person,same,common_g,rms
+1.38888889,-0.27777778,1.66666667,18,39,person,same,common_g,rms
+1.87500000,-1.19791667,3.07291667,48,40,person,same,common_g,rms
+2.29166667,0.83333333,1.45833333,24,41,person,same,common_g,rms
+1.11111111,17.08333333,-15.97222222,18,42,person,same,common_g,rms
+-0.41666667,-2.29166667,1.87500000,48,43,person,same,common_g,rms
+3.33333333,-1.45833333,4.79166667,24,44,person,same,common_g,rms
+0.00000000,-2.39583333,2.39583333,24,45,person,same,common_g,rms
+0.30303030,0.49242424,-0.18939394,66,46,person,same,common_g,rms
+1.04166667,-2.70833333,3.75000000,48,47,person,same,common_g,rms
+1.80555556,-0.48611111,2.29166667,36,48,person,same,common_g,rms
+1.66666667,0.83333333,0.83333333,6,49,person,same,common_g,rms
+2.20833333,-1.29166667,3.50000000,120,Cycling + Exercise,class_id,same,common_g,rms
+-0.19047619,0.29761905,-0.48809524,210,Lying + Sleeping,class_id,same,common_g,rms
+2.42424242,-0.03787879,2.46212121,66,Lying + Surfing In Internet,class_id,same,common_g,rms
+-0.41666667,-2.13541667,1.71875000,48,Lying + Watching TV,class_id,same,common_g,rms
+-0.27777778,-1.99074074,1.71296296,108,Running + Exercise,class_id,same,common_g,rms
+-0.10416667,0.20833333,-0.31250000,144,Sitting + In Car,class_id,same,common_g,rms
+-0.26881720,0.55107527,-0.81989247,186,Sitting + In Meeting,class_id,same,common_g,rms
+1.03174603,1.03174603,0.00000000,126,Sitting + Surfing In Internet,class_id,same,common_g,rms
+0.99206349,-1.68650794,2.67857143,126,Sitting + Watch TV,class_id,same,common_g,rms
+1.94444444,-0.52083333,2.46527778,72,Standing + Inside,class_id,same,common_g,rms
+2.50000000,-1.96969697,4.46969697,66,Standing + Outside,class_id,same,common_g,rms
+1.83333333,-2.37500000,4.20833333,60,Walking + Indoor,class_id,same,common_g,rms
+1.21212121,0.77651515,0.43560606,132,Walking + Outside,class_id,same,common_g,rms
+1.36363636,-0.79545455,2.15909091,66,Walking + Shopping,class_id,same,common_g,rms
+2.42424242,-0.64393939,3.06818182,132,Walking + Talking,class_id,same,common_g,rms
+6.80555556,-2.77777778,9.58333333,18,0,person,other,native,common_g
+4.70238095,-6.54761905,11.25000000,42,1,person,other,native,common_g
+20.75000000,-0.50000000,21.25000000,30,2,person,other,native,common_g
+3.19444444,-5.13888889,8.33333333,18,3,person,other,native,common_g
+2.70833333,-3.33333333,6.04166667,12,4,person,other,native,common_g
+5.41666667,2.00000000,3.41666667,30,5,person,other,native,common_g
+7.31481481,-0.64814815,7.96296296,54,6,person,other,native,common_g
+9.91666667,-1.83333333,11.75000000,30,7,person,other,native,common_g
+6.14583333,-0.62500000,6.77083333,24,8,person,other,native,common_g
+12.63888889,1.25000000,11.38888889,18,9,person,other,native,common_g
+12.44791667,0.93750000,11.51041667,48,10,person,other,native,common_g
+8.69791667,-1.77083333,10.46875000,48,11,person,other,native,common_g
+8.93518519,2.31481481,6.62037037,54,12,person,other,native,common_g
+-0.58333333,-0.08333333,-0.50000000,30,13,person,other,native,common_g
+5.13888889,2.22222222,2.91666667,18,14,person,other,native,common_g
+5.29761905,-3.27380952,8.57142857,42,15,person,other,native,common_g
+8.98148148,-2.12962963,11.11111111,54,16,person,other,native,common_g
+11.08333333,0.41666667,10.66666667,30,17,person,other,native,common_g
+6.66666667,0.00000000,6.66666667,24,18,person,other,native,common_g
+0.97222222,-0.20833333,1.18055556,36,19,person,other,native,common_g
+9.73958333,-2.08333333,11.82291667,48,20,person,other,native,common_g
+10.00000000,2.91666667,7.08333333,48,21,person,other,native,common_g
+3.61111111,-1.25000000,4.86111111,18,22,person,other,native,common_g
+3.26388889,-2.98611111,6.25000000,36,23,person,other,native,common_g
+11.50000000,-1.33333333,12.83333333,30,24,person,other,native,common_g
+0.83333333,0.20833333,0.62500000,12,25,person,other,native,common_g
+11.60714286,-2.61904762,14.22619048,42,26,person,other,native,common_g
+1.66666667,0.41666667,1.25000000,6,27,person,other,native,common_g
+8.92857143,-0.53571429,9.46428571,42,28,person,other,native,common_g
+3.86904762,0.00000000,3.86904762,42,29,person,other,native,common_g
+4.27083333,1.77083333,2.50000000,24,30,person,other,native,common_g
+4.75000000,1.50000000,3.25000000,30,31,person,other,native,common_g
+2.56944444,-2.70833333,5.27777778,36,32,person,other,native,common_g
+7.18750000,-1.25000000,8.43750000,72,33,person,other,native,common_g
+7.08333333,-4.75000000,11.83333333,30,34,person,other,native,common_g
+8.51190476,-1.36904762,9.88095238,42,35,person,other,native,common_g
+1.25000000,4.58333333,-3.33333333,6,36,person,other,native,common_g
+8.86904762,-4.04761905,12.91666667,42,37,person,other,native,common_g
+9.72222222,-1.04166667,10.76388889,36,38,person,other,native,common_g
+-0.27777778,1.80555556,-2.08333333,18,39,person,other,native,common_g
+11.14583333,-0.57291667,11.71875000,48,40,person,other,native,common_g
+8.12500000,0.00000000,8.12500000,24,41,person,other,native,common_g
+1.11111111,-7.22222222,8.33333333,18,42,person,other,native,common_g
+6.45833333,-0.72916667,7.18750000,48,43,person,other,native,common_g
+6.87500000,1.04166667,5.83333333,24,44,person,other,native,common_g
+1.56250000,0.72916667,0.83333333,24,45,person,other,native,common_g
+8.63636364,-1.93181818,10.56818182,66,46,person,other,native,common_g
+8.75000000,-4.42708333,13.17708333,48,47,person,other,native,common_g
+5.20833333,0.90277778,4.30555556,36,48,person,other,native,common_g
+-4.58333333,1.25000000,-5.83333333,6,49,person,other,native,common_g
+11.83333333,-1.83333333,13.66666667,120,Cycling + Exercise,class_id,other,native,common_g
+1.85714286,0.97619048,0.88095238,210,Lying + Sleeping,class_id,other,native,common_g
+8.40909091,-0.60606061,9.01515152,66,Lying + Surfing In Internet,class_id,other,native,common_g
+10.31250000,-0.57291667,10.88541667,48,Lying + Watching TV,class_id,other,native,common_g
+2.52314815,-6.15740741,8.68055556,108,Running + Exercise,class_id,other,native,common_g
+8.50694444,-2.72569444,11.23263889,144,Sitting + In Car,class_id,other,native,common_g
+2.99731183,-0.91397849,3.91129032,186,Sitting + In Meeting,class_id,other,native,common_g
+9.54365079,0.35714286,9.18650794,126,Sitting + Surfing In Internet,class_id,other,native,common_g
+5.13888889,-0.03968254,5.17857143,126,Sitting + Watch TV,class_id,other,native,common_g
+12.77777778,2.04861111,10.72916667,72,Standing + Inside,class_id,other,native,common_g
+8.52272727,-0.90909091,9.43181818,66,Standing + Outside,class_id,other,native,common_g
+11.66666667,-0.41666667,12.08333333,60,Walking + Indoor,class_id,other,native,common_g
+9.10984848,-2.91666667,12.02651515,132,Walking + Outside,class_id,other,native,common_g
+10.71969697,-0.68181818,11.40151515,66,Walking + Shopping,class_id,other,native,common_g
+9.81060606,-1.04166667,10.85227273,132,Walking + Talking,class_id,other,native,common_g
+5.55555556,-1.52777778,7.08333333,18,0,person,other,native,rms
+7.85714286,-4.34523810,12.20238095,42,1,person,other,native,rms
+21.83333333,1.41666667,20.41666667,30,2,person,other,native,rms
+6.38888889,-1.94444444,8.33333333,18,3,person,other,native,rms
+4.37500000,-2.91666667,7.29166667,12,4,person,other,native,rms
+9.75000000,-1.33333333,11.08333333,30,5,person,other,native,rms
+8.24074074,-1.62037037,9.86111111,54,6,person,other,native,rms
+9.33333333,-2.91666667,12.25000000,30,7,person,other,native,rms
+8.64583333,-0.62500000,9.27083333,24,8,person,other,native,rms
+18.61111111,-1.25000000,19.86111111,18,9,person,other,native,rms
+13.54166667,1.82291667,11.71875000,48,10,person,other,native,rms
+11.04166667,-4.84375000,15.88541667,48,11,person,other,native,rms
+11.34259259,1.57407407,9.76851852,54,12,person,other,native,rms
+2.58333333,1.25000000,1.33333333,30,13,person,other,native,rms
+4.86111111,2.50000000,2.36111111,18,14,person,other,native,rms
+6.66666667,-1.90476190,8.57142857,42,15,person,other,native,rms
+12.17592593,-1.75925926,13.93518519,54,16,person,other,native,rms
+11.83333333,1.25000000,10.58333333,30,17,person,other,native,rms
+10.20833333,0.20833333,10.00000000,24,18,person,other,native,rms
+4.58333333,-0.62500000,5.20833333,36,19,person,other,native,rms
+13.17708333,-1.92708333,15.10416667,48,20,person,other,native,rms
+12.91666667,0.36458333,12.55208333,48,21,person,other,native,rms
+5.55555556,-1.52777778,7.08333333,18,22,person,other,native,rms
+5.48611111,-2.01388889,7.50000000,36,23,person,other,native,rms
+11.41666667,-1.58333333,13.00000000,30,24,person,other,native,rms
+7.50000000,5.41666667,2.08333333,12,25,person,other,native,rms
+13.03571429,-0.77380952,13.80952381,42,26,person,other,native,rms
+3.33333333,4.16666667,-0.83333333,6,27,person,other,native,rms
+12.61904762,1.19047619,11.42857143,42,28,person,other,native,rms
+4.76190476,1.01190476,3.75000000,42,29,person,other,native,rms
+8.43750000,1.56250000,6.87500000,24,30,person,other,native,rms
+8.25000000,-0.50000000,8.75000000,30,31,person,other,native,rms
+5.48611111,-4.37500000,9.86111111,36,32,person,other,native,rms
+10.10416667,-2.91666667,13.02083333,72,33,person,other,native,rms
+6.33333333,-2.50000000,8.83333333,30,34,person,other,native,rms
+11.19047619,-2.50000000,13.69047619,42,35,person,other,native,rms
+4.16666667,5.00000000,-0.83333333,6,36,person,other,native,rms
+8.98809524,-3.03571429,12.02380952,42,37,person,other,native,rms
+8.61111111,-1.18055556,9.79166667,36,38,person,other,native,rms
+1.80555556,6.52777778,-4.72222222,18,39,person,other,native,rms
+13.90625000,0.26041667,13.64583333,48,40,person,other,native,rms
+10.20833333,-1.97916667,12.18750000,24,41,person,other,native,rms
+21.38888889,9.30555556,12.08333333,18,42,person,other,native,rms
+8.43750000,-1.09375000,9.53125000,48,43,person,other,native,rms
+11.56250000,3.54166667,8.02083333,24,44,person,other,native,rms
+2.91666667,0.10416667,2.81250000,24,45,person,other,native,rms
+11.66666667,-1.17424242,12.84090909,66,46,person,other,native,rms
+11.61458333,-5.26041667,16.87500000,48,47,person,other,native,rms
+9.23611111,-1.31944444,10.55555556,36,48,person,other,native,rms
+4.16666667,-2.91666667,7.08333333,6,49,person,other,native,rms
+15.27083333,-1.91666667,17.18750000,120,Cycling + Exercise,class_id,other,native,rms
+2.60714286,0.86904762,1.73809524,210,Lying + Sleeping,class_id,other,native,rms
+10.56818182,-0.64393939,11.21212121,66,Lying + Surfing In Internet,class_id,other,native,rms
+12.18750000,0.98958333,11.19791667,48,Lying + Watching TV,class_id,other,native,rms
+3.54166667,-5.69444444,9.23611111,108,Running + Exercise,class_id,other,native,rms
+12.62152778,-3.45486111,16.07638889,144,Sitting + In Car,class_id,other,native,rms
+4.04569892,-0.01344086,4.05913978,186,Sitting + In Meeting,class_id,other,native,rms
+12.36111111,0.11904762,12.24206349,126,Sitting + Surfing In Internet,class_id,other,native,rms
+9.60317460,-0.29761905,9.90079365,126,Sitting + Watch TV,class_id,other,native,rms
+14.82638889,1.07638889,13.75000000,72,Standing + Inside,class_id,other,native,rms
+10.26515152,-2.27272727,12.53787879,66,Standing + Outside,class_id,other,native,rms
+15.16666667,-0.12500000,15.29166667,60,Walking + Indoor,class_id,other,native,rms
+12.15909091,-1.21212121,13.37121212,132,Walking + Outside,class_id,other,native,rms
+13.03030303,0.26515152,12.76515152,66,Walking + Shopping,class_id,other,native,rms
+13.37121212,-0.51136364,13.88257576,132,Walking + Talking,class_id,other,native,rms
+-1.25000000,1.25000000,-2.50000000,18,0,person,other,common_g,rms
+3.15476190,2.20238095,0.95238095,42,1,person,other,common_g,rms
+1.08333333,1.91666667,-0.83333333,30,2,person,other,common_g,rms
+3.19444444,3.19444444,0.00000000,18,3,person,other,common_g,rms
+1.66666667,0.41666667,1.25000000,12,4,person,other,common_g,rms
+4.33333333,-3.33333333,7.66666667,30,5,person,other,common_g,rms
+0.92592593,-0.97222222,1.89814815,54,6,person,other,common_g,rms
+-0.58333333,-1.08333333,0.50000000,30,7,person,other,common_g,rms
+2.50000000,0.00000000,2.50000000,24,8,person,other,common_g,rms
+5.97222222,-2.50000000,8.47222222,18,9,person,other,common_g,rms
+1.09375000,0.88541667,0.20833333,48,10,person,other,common_g,rms
+2.34375000,-3.07291667,5.41666667,48,11,person,other,common_g,rms
+2.40740741,-0.74074074,3.14814815,54,12,person,other,common_g,rms
+3.16666667,1.33333333,1.83333333,30,13,person,other,common_g,rms
+-0.27777778,0.27777778,-0.55555556,18,14,person,other,common_g,rms
+1.36904762,1.36904762,0.00000000,42,15,person,other,common_g,rms
+3.19444444,0.37037037,2.82407407,54,16,person,other,common_g,rms
+0.75000000,0.83333333,-0.08333333,30,17,person,other,common_g,rms
+3.54166667,0.20833333,3.33333333,24,18,person,other,common_g,rms
+3.61111111,-0.41666667,4.02777778,36,19,person,other,common_g,rms
+3.43750000,0.15625000,3.28125000,48,20,person,other,common_g,rms
+2.91666667,-2.55208333,5.46875000,48,21,person,other,common_g,rms
+1.94444444,-0.27777778,2.22222222,18,22,person,other,common_g,rms
+2.22222222,0.97222222,1.25000000,36,23,person,other,common_g,rms
+-0.08333333,-0.25000000,0.16666667,30,24,person,other,common_g,rms
+6.66666667,5.20833333,1.45833333,12,25,person,other,common_g,rms
+1.42857143,1.84523810,-0.41666667,42,26,person,other,common_g,rms
+1.66666667,3.75000000,-2.08333333,6,27,person,other,common_g,rms
+3.69047619,1.72619048,1.96428571,42,28,person,other,common_g,rms
+0.89285714,1.01190476,-0.11904762,42,29,person,other,common_g,rms
+4.16666667,-0.20833333,4.37500000,24,30,person,other,common_g,rms
+3.50000000,-2.00000000,5.50000000,30,31,person,other,common_g,rms
+2.91666667,-1.66666667,4.58333333,36,32,person,other,common_g,rms
+2.91666667,-1.66666667,4.58333333,72,33,person,other,common_g,rms
+-0.75000000,2.25000000,-3.00000000,30,34,person,other,common_g,rms
+2.67857143,-1.13095238,3.80952381,42,35,person,other,common_g,rms
+2.91666667,0.41666667,2.50000000,6,36,person,other,common_g,rms
+0.11904762,1.01190476,-0.89285714,42,37,person,other,common_g,rms
+-1.11111111,-0.13888889,-0.97222222,36,38,person,other,common_g,rms
+2.08333333,4.72222222,-2.63888889,18,39,person,other,common_g,rms
+2.76041667,0.83333333,1.92708333,48,40,person,other,common_g,rms
+2.08333333,-1.97916667,4.06250000,24,41,person,other,common_g,rms
+20.27777778,16.52777778,3.75000000,18,42,person,other,common_g,rms
+1.97916667,-0.36458333,2.34375000,48,43,person,other,common_g,rms
+4.68750000,2.50000000,2.18750000,24,44,person,other,common_g,rms
+1.35416667,-0.62500000,1.97916667,24,45,person,other,common_g,rms
+3.03030303,0.75757576,2.27272727,66,46,person,other,common_g,rms
+2.86458333,-0.83333333,3.69791667,48,47,person,other,common_g,rms
+4.02777778,-2.22222222,6.25000000,36,48,person,other,common_g,rms
+8.75000000,-4.16666667,12.91666667,6,49,person,other,common_g,rms
+3.43750000,-0.08333333,3.52083333,120,Cycling + Exercise,class_id,other,common_g,rms
+0.75000000,-0.10714286,0.85714286,210,Lying + Sleeping,class_id,other,common_g,rms
+2.15909091,-0.03787879,2.19696970,66,Lying + Surfing In Internet,class_id,other,common_g,rms
+1.87500000,1.56250000,0.31250000,48,Lying + Watching TV,class_id,other,common_g,rms
+1.01851852,0.46296296,0.55555556,108,Running + Exercise,class_id,other,common_g,rms
+4.11458333,-0.72916667,4.84375000,144,Sitting + In Car,class_id,other,common_g,rms
+1.04838710,0.90053763,0.14784946,186,Sitting + In Meeting,class_id,other,common_g,rms
+2.81746032,-0.23809524,3.05555556,126,Sitting + Surfing In Internet,class_id,other,common_g,rms
+4.46428571,-0.25793651,4.72222222,126,Sitting + Watch TV,class_id,other,common_g,rms
+2.04861111,-0.97222222,3.02083333,72,Standing + Inside,class_id,other,common_g,rms
+1.74242424,-1.36363636,3.10606061,66,Standing + Outside,class_id,other,common_g,rms
+3.50000000,0.29166667,3.20833333,60,Walking + Indoor,class_id,other,common_g,rms
+3.04924242,1.70454545,1.34469697,132,Walking + Outside,class_id,other,common_g,rms
+2.31060606,0.94696970,1.36363636,66,Walking + Shopping,class_id,other,common_g,rms
+3.56060606,0.53030303,3.03030303,132,Walking + Talking,class_id,other,common_g,rms

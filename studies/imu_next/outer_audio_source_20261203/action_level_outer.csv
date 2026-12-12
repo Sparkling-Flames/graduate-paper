@@ -1,0 +1,10 @@
+selection_classes,cell,fold0,fold1,fold2,outer_six_class_macro_f1_pct
+15,same_same,native,native,native,52.30460502967908
+15,same_other,rms,rms,common_g,54.43961616946957
+15,other_same,native,native,native,52.30460502967908
+15,other_other,rms,common_g,common_g,54.49472065756349
+6,same_same,native,native,native,52.30460502967908
+6,same_other,rms,rms,common_g,54.43961616946957
+6,other_same,native,native,native,52.30460502967908
+6,other_other,common_g,common_g,common_g,54.45766405497922
+0,fixed_g,common_g,common_g,common_g,54.45766405497922
