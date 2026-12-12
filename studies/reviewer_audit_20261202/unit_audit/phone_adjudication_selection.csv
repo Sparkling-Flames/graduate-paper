@@ -1,0 +1,5 @@
+method,adjudicated,files,predict_g,predict_g_fraction
+acc_tree,False,122,43,0.3524590163934426
+acc_tree,True,341,26,0.07624633431085044
+dual_tree,False,122,19,0.1557377049180328
+dual_tree,True,341,2,0.005865102639296188

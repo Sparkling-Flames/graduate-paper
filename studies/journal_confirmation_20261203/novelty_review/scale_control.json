@@ -1,0 +1,199 @@
+{
+  "scope": "Existing data and fixed RBF design; six paired fits",
+  "paired_output_labels": 22248,
+  "reproduced_labels": 44496,
+  "fits": [
+    {
+      "rotation": 0,
+      "split": 0,
+      "training_windows": 1224,
+      "test_windows": 1236,
+      "train_acc_max_abs": 1.5734913372256187e-12,
+      "test_acc_max_abs": 1.0705880626460385e-12,
+      "other_53_features_max_abs": 0.0,
+      "decision_function_max_abs": 1.5187850976872141e-13,
+      "constant_acc_columns_zero_based": {
+        "native_android": [
+          63,
+          64,
+          65
+        ],
+        "native_iphone": [
+          63,
+          64,
+          65
+        ],
+        "common_g_android": [
+          63,
+          64,
+          65
+        ],
+        "common_g_iphone": [
+          63,
+          64,
+          65
+        ]
+      }
+    },
+    {
+      "rotation": 0,
+      "split": 1,
+      "training_windows": 1224,
+      "test_windows": 1236,
+      "train_acc_max_abs": 1.3320455849452628e-12,
+      "test_acc_max_abs": 1.0012615736521013e-12,
+      "other_53_features_max_abs": 0.0,
+      "decision_function_max_abs": 1.687538997430238e-13,
+      "constant_acc_columns_zero_based": {
+        "native_android": [
+          63,
+          64,
+          65
+        ],
+        "native_iphone": [
+          63,
+          64,
+          65
+        ],
+        "common_g_android": [
+          63,
+          64,
+          65
+        ],
+        "common_g_iphone": [
+          63,
+          64,
+          65
+        ]
+      }
+    },
+    {
+      "rotation": 1,
+      "split": 0,
+      "training_windows": 1224,
+      "test_windows": 1236,
+      "train_acc_max_abs": 1.5734913372256187e-12,
+      "test_acc_max_abs": 1.0705880626460385e-12,
+      "other_53_features_max_abs": 0.0,
+      "decision_function_max_abs": 1.4477308241112041e-13,
+      "constant_acc_columns_zero_based": {
+        "native_android": [
+          63,
+          64,
+          65
+        ],
+        "native_iphone": [
+          63,
+          64,
+          65
+        ],
+        "common_g_android": [
+          63,
+          64,
+          65
+        ],
+        "common_g_iphone": [
+          63,
+          64,
+          65
+        ]
+      }
+    },
+    {
+      "rotation": 1,
+      "split": 1,
+      "training_windows": 1224,
+      "test_windows": 1236,
+      "train_acc_max_abs": 1.3320455849452628e-12,
+      "test_acc_max_abs": 1.0012615736521013e-12,
+      "other_53_features_max_abs": 0.0,
+      "decision_function_max_abs": 2.6290081223123707e-13,
+      "constant_acc_columns_zero_based": {
+        "native_android": [
+          63,
+          64,
+          65
+        ],
+        "native_iphone": [
+          63,
+          64,
+          65
+        ],
+        "common_g_android": [
+          63,
+          64,
+          65
+        ],
+        "common_g_iphone": [
+          63,
+          64,
+          65
+        ]
+      }
+    },
+    {
+      "rotation": 2,
+      "split": 0,
+      "training_windows": 1224,
+      "test_windows": 1236,
+      "train_acc_max_abs": 1.5734913372256187e-12,
+      "test_acc_max_abs": 1.0705880626460385e-12,
+      "other_53_features_max_abs": 0.0,
+      "decision_function_max_abs": 1.7408297026122455e-13,
+      "constant_acc_columns_zero_based": {
+        "native_android": [
+          63,
+          64,
+          65
+        ],
+        "native_iphone": [
+          63,
+          64,
+          65
+        ],
+        "common_g_android": [
+          63,
+          64,
+          65
+        ],
+        "common_g_iphone": [
+          63,
+          64,
+          65
+        ]
+      }
+    },
+    {
+      "rotation": 2,
+      "split": 1,
+      "training_windows": 1224,
+      "test_windows": 1236,
+      "train_acc_max_abs": 1.3320455849452628e-12,
+      "test_acc_max_abs": 1.0012615736521013e-12,
+      "other_53_features_max_abs": 0.0,
+      "decision_function_max_abs": 1.5276668818842154e-13,
+      "constant_acc_columns_zero_based": {
+        "native_android": [
+          63,
+          64,
+          65
+        ],
+        "native_iphone": [
+          63,
+          64,
+          65
+        ],
+        "common_g_android": [
+          63,
+          64,
+          65
+        ],
+        "common_g_iphone": [
+          63,
+          64,
+          65
+        ]
+      }
+    }
+  ]
+}

@@ -4,6 +4,8 @@
 
 ## 12 月 3 日实验状态
 
+[当前研究框架](../imu_next/paper_outline_zh.md)收纳固定音频、训练端 iPhone 定位和外层选择。[独立复核与附件目录](../journal_confirmation_20261203/novelty_review/README.md)区分审查 233ad1b 的文献报告与审查 67b5cb0 的评分包，并收录针对平台构成及模型输入的本地复算。早一轮材料见[审稿分支实验](../reviewer_audit_20261202/README.md)与[框架分支实验](../paper_framework_20261202/README.md)。
+
 [重新审视历轮期刊实验](../cross_study_brainstorm_20261202/reassessment_20261203/README.md)。8 树与 128 树模型中，15 个活动情境类别均从训练见过的音频受益，并且发布尺度均比统一 g 受益更多。只换算 Android 训练数据，820 个输入原样保留的 iPhone 测试窗仍出现处理排名翻转。在 SHL 卫星任务的 530 个等距目标秒上，固定发布尺度的卫星表示，加入六列 Wi-Fi 分别提高宏 F1 32.62 和 28.95 个百分点；固定含 Wi-Fi 的模型后，换为异源邻秒的六列值，两种训练条件均零改判。
 
 | 问题 | 实验与结论 |

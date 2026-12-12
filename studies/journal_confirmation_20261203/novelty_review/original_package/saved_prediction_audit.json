@@ -1,0 +1,909 @@
+{
+  "source_commit": "67b5cb07cbeff96f22bf86f3a0432c2376e25ce5",
+  "scope": "Archived prediction rescoring and exploratory post-hoc diagnostics only.",
+  "opportunity": {
+    "verification": {
+      "windows": 28440,
+      "inner_targets_counting_reuse": 48582,
+      "max_inner_error_pp": 1.4210854715202004e-14,
+      "max_outer_error_pp": 2.842170943040401e-14,
+      "equal_policy_predictions": true,
+      "no_fit_performed": true,
+      "raw_signal_and_feature_reconstruction_performed": false
+    },
+    "validation_inflation": [
+      {
+        "fold": 1,
+        "published_same_minus_other_pp": 3.9680335845098114,
+        "rms_same_minus_other_pp": 3.8290905404407596,
+        "change_in_rms_advantage_pp": -0.13894304406905178
+      },
+      {
+        "fold": 2,
+        "published_same_minus_other_pp": 5.196492782491134,
+        "rms_same_minus_other_pp": 5.296546692939444,
+        "change_in_rms_advantage_pp": 0.10005391044830958
+      },
+      {
+        "fold": 3,
+        "published_same_minus_other_pp": 4.526026993624058,
+        "rms_same_minus_other_pp": 4.450415337513505,
+        "change_in_rms_advantage_pp": -0.07561165611055287
+      },
+      {
+        "fold": 4,
+        "published_same_minus_other_pp": 4.694936207489462,
+        "rms_same_minus_other_pp": 4.7948857321226654,
+        "change_in_rms_advantage_pp": 0.09994952463320317
+      },
+      {
+        "fold": 5,
+        "published_same_minus_other_pp": 4.837880543404324,
+        "rms_same_minus_other_pp": 4.846508159151142,
+        "change_in_rms_advantage_pp": 0.008627615746817696
+      }
+    ],
+    "groups": [
+      {
+        "group": "all",
+        "targets": 28440,
+        "published": 90.71847815101853,
+        "rms": 90.95624110454092,
+        "rms_minus_published_pp": 0.23776295352236118,
+        "rms_winning_seeds": 15,
+        "published_winning_seeds": 5
+      },
+      {
+        "group": "p1_to_3",
+        "targets": 22620,
+        "published": 90.88657378638509,
+        "rms": 91.11412017947848,
+        "rms_minus_published_pp": 0.22754639309340874,
+        "rms_winning_seeds": 12,
+        "published_winning_seeds": 8
+      },
+      {
+        "group": "fold_1",
+        "targets": 7536,
+        "published": 86.36485214801598,
+        "rms": 86.74321017421099,
+        "rms_minus_published_pp": 0.37835802619498937,
+        "rms_winning_seeds": 12,
+        "published_winning_seeds": 8
+      },
+      {
+        "group": "fold_2",
+        "targets": 5246,
+        "published": 92.50310016642163,
+        "rms": 92.62189133278511,
+        "rms_minus_published_pp": 0.1187911663634992,
+        "rms_winning_seeds": 14,
+        "published_winning_seeds": 6
+      },
+      {
+        "group": "fold_3",
+        "targets": 5250,
+        "published": 92.83585887137598,
+        "rms": 92.83725392891189,
+        "rms_minus_published_pp": 0.0013950575358968819,
+        "rms_winning_seeds": 10,
+        "published_winning_seeds": 10
+      },
+      {
+        "group": "fold_4",
+        "targets": 5274,
+        "published": 91.25326467155,
+        "rms": 91.75517324789004,
+        "rms_minus_published_pp": 0.5019085763400518,
+        "rms_winning_seeds": 14,
+        "published_winning_seeds": 6
+      },
+      {
+        "group": "fold_5",
+        "targets": 5134,
+        "published": 92.38311837639696,
+        "rms": 92.48804278482324,
+        "rms_minus_published_pp": 0.10492440842626963,
+        "rms_winning_seeds": 11,
+        "published_winning_seeds": 9
+      },
+      {
+        "group": "person_1",
+        "targets": 7912,
+        "published": 90.20591881014752,
+        "rms": 90.60054702926345,
+        "rms_minus_published_pp": 0.39462821911594614,
+        "rms_winning_seeds": 17,
+        "published_winning_seeds": 3
+      },
+      {
+        "group": "person_2",
+        "targets": 7478,
+        "published": 90.43944416532023,
+        "rms": 90.7119949238863,
+        "rms_minus_published_pp": 0.2725507585660651,
+        "rms_winning_seeds": 14,
+        "published_winning_seeds": 6
+      },
+      {
+        "group": "person_3",
+        "targets": 7230,
+        "published": 91.89402653481324,
+        "rms": 91.93187901388498,
+        "rms_minus_published_pp": 0.037852479071745646,
+        "rms_winning_seeds": 8,
+        "published_winning_seeds": 12
+      },
+      {
+        "group": "person_4",
+        "targets": 5820,
+        "published": 90.02732267376072,
+        "rms": 90.31132433938554,
+        "rms_minus_published_pp": 0.28400166562481177,
+        "rms_winning_seeds": 16,
+        "published_winning_seeds": 4
+      },
+      {
+        "group": "person_1_fold_1",
+        "targets": 2270,
+        "published": 81.52367533629607,
+        "rms": 82.06185335431618,
+        "rms_minus_published_pp": 0.5381780180201361,
+        "rms_winning_seeds": 17,
+        "published_winning_seeds": 3
+      },
+      {
+        "group": "person_1_fold_2",
+        "targets": 1404,
+        "published": 94.92049050121213,
+        "rms": 95.12627087978866,
+        "rms_minus_published_pp": 0.20578037857652873,
+        "rms_winning_seeds": 12,
+        "published_winning_seeds": 8
+      },
+      {
+        "group": "person_1_fold_3",
+        "targets": 1476,
+        "published": 95.15863646126914,
+        "rms": 95.432572042193,
+        "rms_minus_published_pp": 0.27393558092386455,
+        "rms_winning_seeds": 12,
+        "published_winning_seeds": 8
+      },
+      {
+        "group": "person_1_fold_4",
+        "targets": 1438,
+        "published": 91.6487071014207,
+        "rms": 92.0835442382324,
+        "rms_minus_published_pp": 0.4348371368117007,
+        "rms_winning_seeds": 15,
+        "published_winning_seeds": 5
+      },
+      {
+        "group": "person_1_fold_5",
+        "targets": 1324,
+        "published": 95.85172050311512,
+        "rms": 95.9052882033964,
+        "rms_minus_published_pp": 0.05356770028127613,
+        "rms_winning_seeds": 9,
+        "published_winning_seeds": 11
+      },
+      {
+        "group": "person_2_fold_1",
+        "targets": 1772,
+        "published": 82.68921699029333,
+        "rms": 83.68902232946411,
+        "rms_minus_published_pp": 0.9998053391707522,
+        "rms_winning_seeds": 11,
+        "published_winning_seeds": 9
+      },
+      {
+        "group": "person_2_fold_2",
+        "targets": 1326,
+        "published": 91.67203889077825,
+        "rms": 91.89358347223973,
+        "rms_minus_published_pp": 0.2215445814614462,
+        "rms_winning_seeds": 12,
+        "published_winning_seeds": 8
+      },
+      {
+        "group": "person_2_fold_3",
+        "targets": 1570,
+        "published": 93.03063038629811,
+        "rms": 93.14760898794573,
+        "rms_minus_published_pp": 0.11697860164759391,
+        "rms_winning_seeds": 10,
+        "published_winning_seeds": 10
+      },
+      {
+        "group": "person_2_fold_4",
+        "targets": 1494,
+        "published": 92.39418449868519,
+        "rms": 92.6858624110584,
+        "rms_minus_published_pp": 0.2916779123732013,
+        "rms_winning_seeds": 14,
+        "published_winning_seeds": 6
+      },
+      {
+        "group": "person_2_fold_5",
+        "targets": 1316,
+        "published": 93.32445382029752,
+        "rms": 93.197388935546,
+        "rms_minus_published_pp": -0.12706488475152397,
+        "rms_winning_seeds": 9,
+        "published_winning_seeds": 11
+      },
+      {
+        "group": "person_3_fold_1",
+        "targets": 1902,
+        "published": 92.85419577987521,
+        "rms": 92.78266237795967,
+        "rms_minus_published_pp": -0.07153340191554562,
+        "rms_winning_seeds": 10,
+        "published_winning_seeds": 10
+      },
+      {
+        "group": "person_3_fold_2",
+        "targets": 1444,
+        "published": 92.34837737789411,
+        "rms": 92.18510256759376,
+        "rms_minus_published_pp": -0.16327481030036067,
+        "rms_winning_seeds": 8,
+        "published_winning_seeds": 12
+      },
+      {
+        "group": "person_3_fold_3",
+        "targets": 1224,
+        "published": 90.62853056328808,
+        "rms": 90.16584569150567,
+        "rms_minus_published_pp": -0.4626848717824096,
+        "rms_winning_seeds": 6,
+        "published_winning_seeds": 14
+      },
+      {
+        "group": "person_3_fold_4",
+        "targets": 1476,
+        "published": 90.86797554865741,
+        "rms": 91.68027116691597,
+        "rms_minus_published_pp": 0.8122956182585505,
+        "rms_winning_seeds": 12,
+        "published_winning_seeds": 8
+      },
+      {
+        "group": "person_3_fold_5",
+        "targets": 1184,
+        "published": 90.12074036254981,
+        "rms": 90.26723807058909,
+        "rms_minus_published_pp": 0.14649770803925505,
+        "rms_winning_seeds": 10,
+        "published_winning_seeds": 10
+      },
+      {
+        "group": "person_4_fold_1",
+        "targets": 1592,
+        "published": 88.74617514247977,
+        "rms": 89.09472521268798,
+        "rms_minus_published_pp": 0.3485500702081971,
+        "rms_winning_seeds": 9,
+        "published_winning_seeds": 11
+      },
+      {
+        "group": "person_4_fold_2",
+        "targets": 1072,
+        "published": 90.28052199856174,
+        "rms": 90.70678700325621,
+        "rms_minus_published_pp": 0.4262650046944529,
+        "rms_winning_seeds": 15,
+        "published_winning_seeds": 5
+      },
+      {
+        "group": "person_4_fold_3",
+        "targets": 980,
+        "published": 91.52065491227053,
+        "rms": 91.50787479265067,
+        "rms_minus_published_pp": -0.012780119619848308,
+        "rms_winning_seeds": 9,
+        "published_winning_seeds": 11
+      },
+      {
+        "group": "person_4_fold_4",
+        "targets": 866,
+        "published": 89.39059669912334,
+        "rms": 89.63719904246037,
+        "rms_minus_published_pp": 0.24660234333702674,
+        "rms_winning_seeds": 10,
+        "published_winning_seeds": 10
+      },
+      {
+        "group": "person_4_fold_5",
+        "targets": 1310,
+        "published": 90.30481704613331,
+        "rms": 90.62652214999447,
+        "rms_minus_published_pp": 0.3217051038611771,
+        "rms_winning_seeds": 14,
+        "published_winning_seeds": 6
+      }
+    ],
+    "posthoc_pooled_oracle": {
+      "choices": [
+        "rms",
+        "rms",
+        "published",
+        "rms",
+        "rms"
+      ],
+      "macro_f1_pct": 90.95648050927085
+    },
+    "all_posthoc_policies": [
+      {
+        "choices": [
+          "rms",
+          "rms",
+          "published",
+          "rms",
+          "rms"
+        ],
+        "macro_f1_pct": 90.95648050927085
+      },
+      {
+        "choices": [
+          "rms",
+          "rms",
+          "rms",
+          "rms",
+          "rms"
+        ],
+        "macro_f1_pct": 90.95624110454092
+      },
+      {
+        "choices": [
+          "rms",
+          "rms",
+          "published",
+          "rms",
+          "published"
+        ],
+        "macro_f1_pct": 90.936888338557
+      },
+      {
+        "choices": [
+          "rms",
+          "rms",
+          "rms",
+          "rms",
+          "published"
+        ],
+        "macro_f1_pct": 90.93663140594099
+      },
+      {
+        "choices": [
+          "rms",
+          "published",
+          "published",
+          "rms",
+          "rms"
+        ],
+        "macro_f1_pct": 90.93377881567224
+      },
+      {
+        "choices": [
+          "rms",
+          "published",
+          "rms",
+          "rms",
+          "rms"
+        ],
+        "macro_f1_pct": 90.93354761997361
+      },
+      {
+        "choices": [
+          "rms",
+          "published",
+          "published",
+          "rms",
+          "published"
+        ],
+        "macro_f1_pct": 90.91415993132696
+      },
+      {
+        "choices": [
+          "rms",
+          "published",
+          "rms",
+          "rms",
+          "published"
+        ],
+        "macro_f1_pct": 90.91391167576234
+      },
+      {
+        "choices": [
+          "rms",
+          "rms",
+          "published",
+          "published",
+          "rms"
+        ],
+        "macro_f1_pct": 90.86634350452474
+      },
+      {
+        "choices": [
+          "rms",
+          "rms",
+          "rms",
+          "published",
+          "rms"
+        ],
+        "macro_f1_pct": 90.86612788807008
+      },
+      {
+        "choices": [
+          "published",
+          "rms",
+          "published",
+          "rms",
+          "rms"
+        ],
+        "macro_f1_pct": 90.85128452913571
+      },
+      {
+        "choices": [
+          "published",
+          "rms",
+          "rms",
+          "rms",
+          "rms"
+        ],
+        "macro_f1_pct": 90.85107915396223
+      },
+      {
+        "choices": [
+          "rms",
+          "rms",
+          "published",
+          "published",
+          "published"
+        ],
+        "macro_f1_pct": 90.84670090335945
+      },
+      {
+        "choices": [
+          "rms",
+          "rms",
+          "rms",
+          "published",
+          "published"
+        ],
+        "macro_f1_pct": 90.84646769737817
+      },
+      {
+        "choices": [
+          "rms",
+          "published",
+          "published",
+          "published",
+          "rms"
+        ],
+        "macro_f1_pct": 90.84362302984486
+      },
+      {
+        "choices": [
+          "rms",
+          "published",
+          "rms",
+          "published",
+          "rms"
+        ],
+        "macro_f1_pct": 90.84341575564022
+      },
+      {
+        "choices": [
+          "published",
+          "rms",
+          "published",
+          "rms",
+          "published"
+        ],
+        "macro_f1_pct": 90.83171769495547
+      },
+      {
+        "choices": [
+          "published",
+          "rms",
+          "rms",
+          "rms",
+          "published"
+        ],
+        "macro_f1_pct": 90.83149493340252
+      },
+      {
+        "choices": [
+          "published",
+          "published",
+          "published",
+          "rms",
+          "rms"
+        ],
+        "macro_f1_pct": 90.8285879353505
+      },
+      {
+        "choices": [
+          "published",
+          "published",
+          "rms",
+          "rms",
+          "rms"
+        ],
+        "macro_f1_pct": 90.82839108810344
+      },
+      {
+        "choices": [
+          "rms",
+          "published",
+          "published",
+          "published",
+          "published"
+        ],
+        "macro_f1_pct": 90.8239538435006
+      },
+      {
+        "choices": [
+          "rms",
+          "published",
+          "rms",
+          "published",
+          "published"
+        ],
+        "macro_f1_pct": 90.8237294480987
+      },
+      {
+        "choices": [
+          "published",
+          "published",
+          "published",
+          "rms",
+          "published"
+        ],
+        "macro_f1_pct": 90.80899532592596
+      },
+      {
+        "choices": [
+          "published",
+          "published",
+          "rms",
+          "rms",
+          "published"
+        ],
+        "macro_f1_pct": 90.80878155573131
+      },
+      {
+        "choices": [
+          "published",
+          "rms",
+          "published",
+          "published",
+          "rms"
+        ],
+        "macro_f1_pct": 90.7608355125158
+      },
+      {
+        "choices": [
+          "published",
+          "rms",
+          "rms",
+          "published",
+          "rms"
+        ],
+        "macro_f1_pct": 90.76065365053911
+      },
+      {
+        "choices": [
+          "published",
+          "rms",
+          "published",
+          "published",
+          "published"
+        ],
+        "macro_f1_pct": 90.74121872606932
+      },
+      {
+        "choices": [
+          "published",
+          "rms",
+          "rms",
+          "published",
+          "published"
+        ],
+        "macro_f1_pct": 90.7410194151548
+      },
+      {
+        "choices": [
+          "published",
+          "published",
+          "published",
+          "published",
+          "rms"
+        ],
+        "macro_f1_pct": 90.73812058782724
+      },
+      {
+        "choices": [
+          "published",
+          "published",
+          "rms",
+          "published",
+          "rms"
+        ],
+        "macro_f1_pct": 90.73794738594567
+      },
+      {
+        "choices": [
+          "published",
+          "published",
+          "published",
+          "published",
+          "published"
+        ],
+        "macro_f1_pct": 90.71847815101853
+      },
+      {
+        "choices": [
+          "published",
+          "published",
+          "rms",
+          "published",
+          "published"
+        ],
+        "macro_f1_pct": 90.7182879639799
+      }
+    ]
+  },
+  "extrasensory": {
+    "windows": 2493,
+    "people": 50,
+    "recordings": 831,
+    "pooled_scores": {
+      "native": 36.131570887701294,
+      "common_g": 38.06350632421713,
+      "rms": 37.66988769227772,
+      "select_same": 36.131570887701294,
+      "select_other": 38.25201837595605
+    },
+    "posthoc_pooled_oracle": {
+      "choices": [
+        "rms",
+        "common_g",
+        "common_g"
+      ],
+      "macro_f1_pct": 38.25201837595605
+    },
+    "all_posthoc_policies": [
+      {
+        "choices": [
+          "rms",
+          "common_g",
+          "common_g"
+        ],
+        "macro_f1_pct": 38.25201837595605
+      },
+      {
+        "choices": [
+          "common_g",
+          "common_g",
+          "common_g"
+        ],
+        "macro_f1_pct": 38.06350632421713
+      },
+      {
+        "choices": [
+          "rms",
+          "common_g",
+          "rms"
+        ],
+        "macro_f1_pct": 38.04492694794826
+      },
+      {
+        "choices": [
+          "rms",
+          "rms",
+          "common_g"
+        ],
+        "macro_f1_pct": 37.865366600894745
+      },
+      {
+        "choices": [
+          "common_g",
+          "common_g",
+          "rms"
+        ],
+        "macro_f1_pct": 37.85158961020915
+      },
+      {
+        "choices": [
+          "native",
+          "common_g",
+          "common_g"
+        ],
+        "macro_f1_pct": 37.68483146076865
+      },
+      {
+        "choices": [
+          "rms",
+          "rms",
+          "rms"
+        ],
+        "macro_f1_pct": 37.66988769227772
+      },
+      {
+        "choices": [
+          "rms",
+          "native",
+          "common_g"
+        ],
+        "macro_f1_pct": 37.65726452304253
+      },
+      {
+        "choices": [
+          "common_g",
+          "rms",
+          "common_g"
+        ],
+        "macro_f1_pct": 37.65726403319723
+      },
+      {
+        "choices": [
+          "native",
+          "common_g",
+          "rms"
+        ],
+        "macro_f1_pct": 37.48695029999449
+      },
+      {
+        "choices": [
+          "rms",
+          "native",
+          "rms"
+        ],
+        "macro_f1_pct": 37.46382362059266
+      },
+      {
+        "choices": [
+          "common_g",
+          "rms",
+          "rms"
+        ],
+        "macro_f1_pct": 37.456366191649494
+      },
+      {
+        "choices": [
+          "common_g",
+          "native",
+          "common_g"
+        ],
+        "macro_f1_pct": 37.45186863047871
+      },
+      {
+        "choices": [
+          "rms",
+          "common_g",
+          "native"
+        ],
+        "macro_f1_pct": 37.30074697785215
+      },
+      {
+        "choices": [
+          "native",
+          "rms",
+          "common_g"
+        ],
+        "macro_f1_pct": 37.28105149630875
+      },
+      {
+        "choices": [
+          "common_g",
+          "native",
+          "rms"
+        ],
+        "macro_f1_pct": 37.253097456484724
+      },
+      {
+        "choices": [
+          "common_g",
+          "common_g",
+          "native"
+        ],
+        "macro_f1_pct": 37.123472348761894
+      },
+      {
+        "choices": [
+          "native",
+          "rms",
+          "rms"
+        ],
+        "macro_f1_pct": 37.094200505592674
+      },
+      {
+        "choices": [
+          "native",
+          "native",
+          "common_g"
+        ],
+        "macro_f1_pct": 37.08467715109011
+      },
+      {
+        "choices": [
+          "rms",
+          "rms",
+          "native"
+        ],
+        "macro_f1_pct": 36.91895538188131
+      },
+      {
+        "choices": [
+          "native",
+          "native",
+          "rms"
+        ],
+        "macro_f1_pct": 36.89946420452094
+      },
+      {
+        "choices": [
+          "native",
+          "common_g",
+          "native"
+        ],
+        "macro_f1_pct": 36.7303284710166
+      },
+      {
+        "choices": [
+          "common_g",
+          "rms",
+          "native"
+        ],
+        "macro_f1_pct": 36.72175470724941
+      },
+      {
+        "choices": [
+          "rms",
+          "native",
+          "native"
+        ],
+        "macro_f1_pct": 36.70750882582824
+      },
+      {
+        "choices": [
+          "common_g",
+          "native",
+          "native"
+        ],
+        "macro_f1_pct": 36.512354953855024
+      },
+      {
+        "choices": [
+          "native",
+          "rms",
+          "native"
+        ],
+        "macro_f1_pct": 36.32989884740348
+      },
+      {
+        "choices": [
+          "native",
+          "native",
+          "native"
+        ],
+        "macro_f1_pct": 36.131570887701294
+      }
+    ],
+    "finite_fold_policy_regret_pp": {
+      "native": 2.1204474882547544,
+      "common_g": 0.18851205173891827,
+      "rms": 0.5821306836783293,
+      "select_same": 2.1204474882547544,
+      "select_other": 0.0
+    },
+    "best_fixed_candidate_score": 38.06350632421713,
+    "select_other_minus_select_same_pp": 2.1204474882547544,
+    "select_other_minus_fixed_g_pp": 0.18851205173891827,
+    "no_fit_performed": true
+  }
+}

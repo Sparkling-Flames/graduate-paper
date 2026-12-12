@@ -1,0 +1,28 @@
+{
+  "features.zip": {
+    "bytes": 225374973,
+    "sha256": "412d307bdf54a60dff81a705c2f25833889a46dca64a184e3b588ad99c69cb56"
+  },
+  "original_labels.zip": {
+    "bytes": 992570,
+    "sha256": "7c017f75cbf3ca6d157a6ecfd8aacb1173493d9864772ab648ba27ac81373e79"
+  },
+  "locations.zip": {
+    "bytes": 2303359,
+    "sha256": "09d06c2bf1f69d306b2e529d50d5fe2c8c5d56a832ddd3b64c8ee3e4908b750e"
+  },
+  "partition.zip": {
+    "bytes": 10803,
+    "sha256": "66183635452d8c1b250b570fba3000296bf29e4d54eda6af270d2b4f5a3b9ee6"
+  },
+  "Attoumi2025_feature_extraction.ipynb": {
+    "bytes": 59561,
+    "sha256": "d2675f970518595dffd05ff6ed33a495031a79e6286a3cd41f50e07ea2da9638"
+  },
+  "02-label_mapping_multiclass_extrasensory.ipynb": {
+    "bytes": 5329,
+    "sha256": "7433899de9750962991773ed532923e15b09ac3733ca0017e5c038b2232350da"
+  },
+  "raw_acc_url": "https://extrasensory.ucsd.edu/data/raw_measurements/ExtraSensory.raw_measurements.raw_acc.zip",
+  "author_commit": "6f46185013cfa568c6813e2ce55938abe7f0306b"
+}

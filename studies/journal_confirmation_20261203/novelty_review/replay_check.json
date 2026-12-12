@@ -1,0 +1,15 @@
+{
+  "revision": "67b5cb07cbeff96f22bf86f3a0432c2376e25ce5",
+  "inputs_from_fixed_git_commit": 10,
+  "versions": {
+    "python": "3.11.7",
+    "numpy": "1.26.4",
+    "pandas": "2.3.1",
+    "sklearn": "1.2.2",
+    "scipy": "1.11.4"
+  },
+  "max_absolute_numeric_difference": {
+    "saved_prediction_audit.json": 2.842170943040401e-14,
+    "extra128/extra128_metric_and_mixture_diagnostic.json": 0.0
+  }
+}

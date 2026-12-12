@@ -1,0 +1,336 @@
+{
+  "status": "post-hoc, frozen fitted predictions only; no refitting",
+  "input_snapshot": "67b5cb07cbeff96f22bf86f3a0432c2376e25ce5",
+  "groups": {
+    "all": {
+      "n_windows": 1236,
+      "n_people": 55,
+      "accuracy": {
+        "gains_source_offset_pp": [
+          [
+            -3.2780474649406557,
+            0.7659115426106098,
+            0.9897518878101295
+          ],
+          [
+            0.22518878101401896,
+            0.38834951456307465,
+            0.20765911542609672
+          ]
+        ],
+        "same_exposure_effect_pp": -4.155879180151025,
+        "other_position_effect_pp": -0.07281553398056673,
+        "difference_of_effects_pp": -4.083063646170459,
+        "same_unseen_gain_pp": 0.8778317152103696
+      },
+      "macro_f1": {
+        "gains_source_offset_pp": [
+          [
+            -3.823222402316972,
+            0.7149083430429499,
+            0.9953555965931855
+          ],
+          [
+            0.311952861180373,
+            0.44358379633251843,
+            0.3103031235564515
+          ]
+        ],
+        "same_exposure_effect_pp": -4.67835437213504,
+        "other_position_effect_pp": -0.06499059876411195,
+        "difference_of_effects_pp": -4.613363773370928,
+        "same_unseen_gain_pp": 0.8551319698180677
+      },
+      "accuracy_95pct_participant_bootstrap": {
+        "same_exposure_effect_pp": [
+          -5.254183755189548,
+          -3.0608603395061786
+        ],
+        "other_position_effect_pp": [
+          -0.4194791759780512,
+          0.2683899720032488
+        ],
+        "difference_of_effects_pp": [
+          -5.269639806423233,
+          -2.91257188752764
+        ],
+        "same_seen_gain_pp": [
+          -4.149048615545,
+          -2.4669587724316315
+        ],
+        "same_unseen_gain_pp": [
+          0.02337786478402891,
+          1.738147344370325
+        ]
+      },
+      "prediction_change_fraction_source_offset": [
+        [
+          0.0482740021574973,
+          0.13429072276159654,
+          0.13290183387270765
+        ],
+        [
+          0.20298004314994605,
+          0.2022653721682848,
+          0.20148327939590074
+        ]
+      ],
+      "errors_corrected_fraction_source_offset": [
+        [
+          0.0027777777777777775,
+          0.047208737864077664,
+          0.04739751887810138
+        ],
+        [
+          0.04761326860841424,
+          0.04862459546925567,
+          0.046574973031283703
+        ]
+      ],
+      "errors_introduced_fraction_source_offset": [
+        [
+          0.035558252427184474,
+          0.039549622437971936,
+          0.0375
+        ],
+        [
+          0.045361380798274,
+          0.04474110032362459,
+          0.044498381877022666
+        ]
+      ]
+    },
+    "android": {
+      "n_windows": 416,
+      "n_people": 23,
+      "accuracy": {
+        "gains_source_offset_pp": [
+          [
+            -2.724358974358921,
+            -1.6306089743589638,
+            -1.414262820512846
+          ],
+          [
+            -1.06570512820511,
+            -0.3165064102563804,
+            -0.6089743589743648
+          ]
+        ],
+        "same_exposure_effect_pp": -1.2019230769230163,
+        "other_position_effect_pp": -0.6029647435897374,
+        "difference_of_effects_pp": -0.5989583333332789,
+        "same_unseen_gain_pp": -1.522435897435905
+      },
+      "macro_f1": {
+        "gains_source_offset_pp": [
+          [
+            -2.733102218568334,
+            -1.7584975640787803,
+            -1.3023944856171852
+          ],
+          [
+            -1.0007816499023932,
+            -0.33871781123307443,
+            -0.8803950771204896
+          ]
+        ],
+        "same_exposure_effect_pp": -1.202656193720351,
+        "other_position_effect_pp": -0.39122520572561115,
+        "difference_of_effects_pp": -0.8114309879947399,
+        "same_unseen_gain_pp": -1.5304460248479828
+      },
+      "accuracy_95pct_participant_bootstrap": {
+        "same_exposure_effect_pp": [
+          -2.559598214285722,
+          0.2512884097813864
+        ],
+        "other_position_effect_pp": [
+          -1.1481944444444412,
+          -0.08844339622642713
+        ],
+        "difference_of_effects_pp": [
+          -1.9861449115043939,
+          0.9670307443365649
+        ],
+        "same_seen_gain_pp": [
+          -3.6352330705009392,
+          -1.870412535833729
+        ],
+        "same_unseen_gain_pp": [
+          -2.494860525732025,
+          -0.49061803971099194
+        ]
+      },
+      "prediction_change_fraction_source_offset": [
+        [
+          0.04174679487179489,
+          0.10761217948717952,
+          0.10476762820512821
+        ],
+        [
+          0.20669070512820514,
+          0.20869391025641032,
+          0.20853365384615377
+        ]
+      ],
+      "errors_corrected_fraction_source_offset": [
+        [
+          0.0026842948717948722,
+          0.029166666666666678,
+          0.028966346153846155
+        ],
+        [
+          0.04310897435897435,
+          0.04611378205128205,
+          0.04543269230769232
+        ]
+      ],
+      "errors_introduced_fraction_source_offset": [
+        [
+          0.029927884615384613,
+          0.045472756410256415,
+          0.04310897435897436
+        ],
+        [
+          0.05376602564102564,
+          0.049278846153846145,
+          0.0515224358974359
+        ]
+      ]
+    },
+    "iphone": {
+      "n_windows": 820,
+      "n_people": 32,
+      "accuracy": {
+        "gains_source_offset_pp": [
+          [
+            -3.5589430894309118,
+            1.9817073170731447,
+            2.209349593495901
+          ],
+          [
+            0.8800813008130035,
+            0.7459349593496043,
+            0.621951219512205
+          ]
+        ],
+        "same_exposure_effect_pp": -5.654471544715435,
+        "other_position_effect_pp": 0.19613821138209886,
+        "difference_of_effects_pp": -5.850609756097533,
+        "same_unseen_gain_pp": 2.095528455284523
+      },
+      "macro_f1": {
+        "gains_source_offset_pp": [
+          [
+            -4.0806170394352534,
+            1.861813088198474,
+            2.1489950982964103
+          ],
+          [
+            1.0003904936292969,
+            0.8872844799400781,
+            0.8386017363773703
+          ]
+        ],
+        "same_exposure_effect_pp": -6.086021132682696,
+        "other_position_effect_pp": 0.13744738547057267,
+        "difference_of_effects_pp": -6.223468518153268,
+        "same_unseen_gain_pp": 2.005404093247442
+      },
+      "accuracy_95pct_participant_bootstrap": {
+        "same_exposure_effect_pp": [
+          -6.7258219305392375,
+          -4.600450213929298
+        ],
+        "other_position_effect_pp": [
+          -0.1814654599432634,
+          0.5658402799883224
+        ],
+        "difference_of_effects_pp": [
+          -6.933148370879034,
+          -4.715898130611671
+        ],
+        "same_seen_gain_pp": [
+          -4.750459831409418,
+          -2.440468559218586
+        ],
+        "same_unseen_gain_pp": [
+          1.207117462216128,
+          2.9360032088904595
+        ]
+      },
+      "prediction_change_fraction_source_offset": [
+        [
+          0.05158536585365855,
+          0.1478252032520326,
+          0.14717479674796746
+        ],
+        [
+          0.20109756097560977,
+          0.19900406504065046,
+          0.19790650406504068
+        ]
+      ],
+      "errors_corrected_fraction_source_offset": [
+        [
+          0.0028252032520325225,
+          0.056361788617886176,
+          0.05674796747967478
+        ],
+        [
+          0.04989837398373984,
+          0.04989837398373985,
+          0.047154471544715464
+        ]
+      ],
+      "errors_introduced_fraction_source_offset": [
+        [
+          0.03841463414634147,
+          0.03654471544715448,
+          0.03465447154471546
+        ],
+        [
+          0.041097560975609765,
+          0.04243902439024392,
+          0.0409349593495935
+        ]
+      ]
+    }
+  },
+  "platform_mixture": {
+    "definition": "alpha=iPhone window mass; each platform conditional confusion tables frozen; average score over 3 rotations and 20 seeds after recomputing mixture macro-F1; unseen average of two offsets",
+    "observed_iphone_fraction": 0.6634304207119741,
+    "pooled_macro_f1_unseen_roots": [
+      0.3995616857213986
+    ],
+    "accuracy_unseen_root": 0.42079903200017754,
+    "mean_of_platform_macro_f1_unseen_root": 0.4328367927745628,
+    "sample_alpha_and_gains": {
+      "0": [
+        -2.7331022185683196,
+        -1.530446024847997
+      ],
+      "0.25": [
+        -3.2776753840374937,
+        -0.5150470323273382
+      ],
+      "0.5": [
+        -3.6423846673067715,
+        0.3293665418900886
+      ],
+      "0.6634304207119741": [
+        -3.823222402316972,
+        0.8551319698180677
+      ],
+      "0.75": [
+        -3.9041097588291365,
+        1.1356608466491807
+      ],
+      "1": [
+        -4.0806170394352534,
+        2.0054040932474493
+      ]
+    },
+    "limits": "descriptive reweighting sensitivity, no refit, no deployment guarantee or uncertainty interval for root"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-02",
+  "evidence_commit": "46acba388cb834452fd801c7e8df861df207eb63",
+  "source_sha256": {
+    "studies/imu_intake_audit/extrasensory/raw_evidence.csv": "3f7d26b872e457963ff76fe25774caf8da4398075999fd5711d1b80e86d17ec2",
+    "studies/imu_next/review_20261202/paired_scores.csv": "d8e2cd8ec1cedfb22bfd11bc4d932ed89104f88eaed36e709e4d0e0d16e18b65",
+    "studies/imu_next/review_20261202/participant_intervals.csv": "0bd4133e981430044434af409483a8f278821064c12dc99e4cfaa3275dd3b1b5",
+    "studies/paper_framework_20261202/unit_control/scores.csv": "bdd6391af96b8c212a0b77f20be376e6cc10b72842a94f2ab7e272e2417a7c44",
+    "studies/paper_framework_20261202/unit_control/participant_intervals.csv": "c60887bc41d180b03d26f73dae54604298f65b6d963fd2a7c4a6b37c1f0a69db"
+  },
+  "release_platform_counts": {
+    "iphone": 34,
+    "android": 26
+  },
+  "paired_macro_f1_percent": {
+    "sibling": {
+      "full_native": 94.20597166499999,
+      "full_common_g": 90.934953595,
+      "full_rms": 89.73168035500001
+    },
+    "other_record": {
+      "full_native": 34.635058085,
+      "full_common_g": 36.399507035,
+      "full_rms": 36.648266629999995
+    }
+  },
+  "unit_gain_pp": {
+    "sibling": -3.271018069999998,
+    "other_record": 1.7644489500000027
+  },
+  "gain_change_pp": 5.035467020000001,
+  "seeds_gain_increases": 20,
+  "seeds_negative_to_positive": 16,
+  "acc_only_unit_gain_pp": {
+    "sibling": -0.38332169573082053,
+    "other_record": -0.5668730382068554
+  },
+  "cross_model_note": "119-feature archival results use sklearn 1.2.2; the additional 66-feature control uses 1.8.0. Feature-count-dependent tree sampling also differs. This is not identification of one contextual feature's causal effect.",
+  "interval_note": "Published participant bootstrap intervals conditional on one recording allocation and fixed fitted models; not independent training repetitions."
+}

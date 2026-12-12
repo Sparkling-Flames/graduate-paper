@@ -1,0 +1,67 @@
+{
+  "review_date": "2026-12-02",
+  "source_commit": "a0b7f45daa7b51e890f826b658fbafd2b90312f6",
+  "atol": 0.0001,
+  "rtol": 0.0001,
+  "matched_records": 1036,
+  "matched_people": 57,
+  "all_passed_tolerance": true,
+  "platforms": {
+    "android": {
+      "records": 412,
+      "people": 24,
+      "raw_official_ratio_min": 9.806608578724441,
+      "raw_official_ratio_max": 9.806686948832423,
+      "max_absolute_error_after_known_conversion": 8.719461514150595e-06,
+      "max_relative_error_after_known_conversion": 4.223794625001025e-06,
+      "failed_tolerance": 0
+    },
+    "iphone": {
+      "records": 624,
+      "people": 33,
+      "raw_official_ratio_min": 0.9999994991042616,
+      "raw_official_ratio_max": 1.0000005133019547,
+      "max_absolute_error_after_known_conversion": 4.999842324604487e-07,
+      "max_relative_error_after_known_conversion": 5.133019547442988e-07,
+      "failed_tolerance": 0
+    }
+  },
+  "eligible_time_boundary": {
+    "android": {
+      "records": 336,
+      "people": 23,
+      "maximum_gap_crossing12_seconds": 0.059966999979224056,
+      "crossing_gap_above150ms": 0,
+      "records_with_constant_tail": 186,
+      "maximum_constant_tail_seconds": 0.041695999980438714,
+      "maximum_constant_tail_grid_samples": 5
+    },
+    "iphone": {
+      "records": 622,
+      "people": 33,
+      "maximum_gap_crossing12_seconds": 0.03514604107476771,
+      "crossing_gap_above150ms": 0,
+      "records_with_constant_tail": 438,
+      "maximum_constant_tail_seconds": 0.023929666678887074,
+      "maximum_constant_tail_grid_samples": 3
+    }
+  },
+  "normalized_feature_spot_check": {
+    "selection": "first archived record of each of 24 Android participants; all three legacy windows",
+    "windows": 72,
+    "features_per_window": 66,
+    "maximum_scaled_absolute_difference": 3.5751728431545877e-13,
+    "all_passed": true
+  },
+  "prediction_audit": {
+    "seed1_metric_rows": 18,
+    "maximum_metric_absolute_difference": 8.326672684688674e-17,
+    "all_seeds_aggregate_rows": 18,
+    "people": 56,
+    "recordings": 958,
+    "windows": 2874,
+    "methods": 6,
+    "saved_prediction_rows": 34488,
+    "all_checks_passed": true
+  }
+}

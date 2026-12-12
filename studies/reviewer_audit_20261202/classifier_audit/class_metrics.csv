@@ -1,0 +1,631 @@
+split,task,method,label,support,correct,predicted,recall,f1
+random_rows,joint15,native,Cycling + Exercise,83,76,89,0.9156626506024096,0.8837209302325582
+random_rows,joint15,native,Lying + Sleeping,151,148,153,0.9801324503311258,0.9736842105263158
+random_rows,joint15,native,Lying + Surfing In Internet,47,45,49,0.9574468085106383,0.9375
+random_rows,joint15,native,Lying + Watching TV,44,40,46,0.9090909090909091,0.8888888888888888
+random_rows,joint15,native,Running + Exercise,83,83,87,1.0,0.9764705882352941
+random_rows,joint15,native,Sitting + In Car,101,98,110,0.9702970297029703,0.9289099526066351
+random_rows,joint15,native,Sitting + In Meeting,134,124,127,0.9253731343283582,0.9501915708812261
+random_rows,joint15,native,Sitting + Surfing In Internet,102,86,96,0.8431372549019608,0.8686868686868687
+random_rows,joint15,native,Sitting + Watch TV,95,91,91,0.9578947368421052,0.978494623655914
+random_rows,joint15,native,Standing + Inside,47,44,44,0.9361702127659575,0.967032967032967
+random_rows,joint15,native,Standing + Outside,48,47,53,0.9791666666666666,0.9306930693069307
+random_rows,joint15,native,Walking + Indoor,47,44,47,0.9361702127659575,0.9361702127659575
+random_rows,joint15,native,Walking + Outside,106,96,106,0.9056603773584906,0.9056603773584906
+random_rows,joint15,native,Walking + Shopping,50,43,45,0.86,0.9052631578947369
+random_rows,joint15,native,Walking + Talking,106,93,101,0.8773584905660378,0.8985507246376812
+random_rows,joint15,common_g,Cycling + Exercise,83,75,84,0.9036144578313253,0.8982035928143712
+random_rows,joint15,common_g,Lying + Sleeping,151,148,155,0.9801324503311258,0.9673202614379085
+random_rows,joint15,common_g,Lying + Surfing In Internet,47,43,46,0.9148936170212766,0.9247311827956989
+random_rows,joint15,common_g,Lying + Watching TV,44,37,42,0.8409090909090909,0.8604651162790697
+random_rows,joint15,common_g,Running + Exercise,83,76,79,0.9156626506024096,0.9382716049382716
+random_rows,joint15,common_g,Sitting + In Car,101,99,113,0.9801980198019802,0.9252336448598131
+random_rows,joint15,common_g,Sitting + In Meeting,134,125,133,0.9328358208955224,0.9363295880149812
+random_rows,joint15,common_g,Sitting + Surfing In Internet,102,93,100,0.9117647058823529,0.9207920792079208
+random_rows,joint15,common_g,Sitting + Watch TV,95,91,95,0.9578947368421052,0.9578947368421052
+random_rows,joint15,common_g,Standing + Inside,47,43,45,0.9148936170212766,0.9347826086956522
+random_rows,joint15,common_g,Standing + Outside,48,45,51,0.9375,0.9090909090909091
+random_rows,joint15,common_g,Walking + Indoor,47,41,48,0.8723404255319149,0.8631578947368421
+random_rows,joint15,common_g,Walking + Outside,106,92,114,0.8679245283018868,0.8363636363636363
+random_rows,joint15,common_g,Walking + Shopping,50,35,39,0.7,0.7865168539325843
+random_rows,joint15,common_g,Walking + Talking,106,87,100,0.8207547169811321,0.8446601941747572
+random_rows,joint15,context_only,Cycling + Exercise,83,75,87,0.9036144578313253,0.8823529411764706
+random_rows,joint15,context_only,Lying + Sleeping,151,151,151,1.0,1.0
+random_rows,joint15,context_only,Lying + Surfing In Internet,47,47,51,1.0,0.9591836734693877
+random_rows,joint15,context_only,Lying + Watching TV,44,40,40,0.9090909090909091,0.9523809523809523
+random_rows,joint15,context_only,Running + Exercise,83,79,83,0.9518072289156626,0.9518072289156626
+random_rows,joint15,context_only,Sitting + In Car,101,101,109,1.0,0.9619047619047619
+random_rows,joint15,context_only,Sitting + In Meeting,134,134,134,1.0,1.0
+random_rows,joint15,context_only,Sitting + Surfing In Internet,102,90,94,0.8823529411764706,0.9183673469387755
+random_rows,joint15,context_only,Sitting + Watch TV,95,95,103,1.0,0.9595959595959596
+random_rows,joint15,context_only,Standing + Inside,47,47,47,1.0,1.0
+random_rows,joint15,context_only,Standing + Outside,48,48,48,1.0,1.0
+random_rows,joint15,context_only,Walking + Indoor,47,47,47,1.0,1.0
+random_rows,joint15,context_only,Walking + Outside,106,94,98,0.8867924528301887,0.9215686274509803
+random_rows,joint15,context_only,Walking + Shopping,50,46,46,0.92,0.9583333333333334
+random_rows,joint15,context_only,Walking + Talking,106,94,106,0.8867924528301887,0.8867924528301887
+random_rows,joint15,native_acc_only,Cycling + Exercise,83,62,97,0.7469879518072289,0.6888888888888889
+random_rows,joint15,native_acc_only,Lying + Sleeping,151,144,165,0.9536423841059603,0.9113924050632911
+random_rows,joint15,native_acc_only,Lying + Surfing In Internet,47,34,44,0.723404255319149,0.7472527472527473
+random_rows,joint15,native_acc_only,Lying + Watching TV,44,32,36,0.7272727272727273,0.8
+random_rows,joint15,native_acc_only,Running + Exercise,83,55,79,0.6626506024096386,0.6790123456790124
+random_rows,joint15,native_acc_only,Sitting + In Car,101,71,125,0.7029702970297029,0.6283185840707964
+random_rows,joint15,native_acc_only,Sitting + In Meeting,134,119,158,0.8880597014925373,0.815068493150685
+random_rows,joint15,native_acc_only,Sitting + Surfing In Internet,102,61,89,0.5980392156862745,0.6387434554973822
+random_rows,joint15,native_acc_only,Sitting + Watch TV,95,74,90,0.7789473684210526,0.8
+random_rows,joint15,native_acc_only,Standing + Inside,47,26,36,0.5531914893617021,0.6265060240963856
+random_rows,joint15,native_acc_only,Standing + Outside,48,28,48,0.5833333333333334,0.5833333333333334
+random_rows,joint15,native_acc_only,Walking + Indoor,47,14,33,0.2978723404255319,0.35
+random_rows,joint15,native_acc_only,Walking + Outside,106,75,122,0.7075471698113207,0.6578947368421053
+random_rows,joint15,native_acc_only,Walking + Shopping,50,12,29,0.24,0.3037974683544304
+random_rows,joint15,native_acc_only,Walking + Talking,106,54,93,0.5094339622641509,0.542713567839196
+random_rows,joint15,common_g_acc_only,Cycling + Exercise,83,64,114,0.7710843373493976,0.649746192893401
+random_rows,joint15,common_g_acc_only,Lying + Sleeping,151,142,170,0.9403973509933775,0.8847352024922118
+random_rows,joint15,common_g_acc_only,Lying + Surfing In Internet,47,34,46,0.723404255319149,0.7311827956989247
+random_rows,joint15,common_g_acc_only,Lying + Watching TV,44,31,38,0.7045454545454546,0.7560975609756098
+random_rows,joint15,common_g_acc_only,Running + Exercise,83,60,78,0.7228915662650602,0.7453416149068323
+random_rows,joint15,common_g_acc_only,Sitting + In Car,101,69,119,0.6831683168316832,0.6272727272727273
+random_rows,joint15,common_g_acc_only,Sitting + In Meeting,134,119,155,0.8880597014925373,0.8235294117647058
+random_rows,joint15,common_g_acc_only,Sitting + Surfing In Internet,102,67,92,0.6568627450980392,0.6907216494845361
+random_rows,joint15,common_g_acc_only,Sitting + Watch TV,95,73,84,0.7684210526315789,0.8156424581005587
+random_rows,joint15,common_g_acc_only,Standing + Inside,47,24,37,0.5106382978723404,0.5714285714285714
+random_rows,joint15,common_g_acc_only,Standing + Outside,48,32,41,0.6666666666666666,0.7191011235955056
+random_rows,joint15,common_g_acc_only,Walking + Indoor,47,14,31,0.2978723404255319,0.358974358974359
+random_rows,joint15,common_g_acc_only,Walking + Outside,106,67,113,0.6320754716981132,0.6118721461187214
+random_rows,joint15,common_g_acc_only,Walking + Shopping,50,19,31,0.38,0.4691358024691358
+random_rows,joint15,common_g_acc_only,Walking + Talking,106,53,95,0.5,0.527363184079602
+random_rows,joint15,invariant_plus_context,Cycling + Exercise,83,75,92,0.9036144578313253,0.8571428571428571
+random_rows,joint15,invariant_plus_context,Lying + Sleeping,151,151,152,1.0,0.9966996699669967
+random_rows,joint15,invariant_plus_context,Lying + Surfing In Internet,47,47,51,1.0,0.9591836734693877
+random_rows,joint15,invariant_plus_context,Lying + Watching TV,44,40,41,0.9090909090909091,0.9411764705882353
+random_rows,joint15,invariant_plus_context,Running + Exercise,83,79,80,0.9518072289156626,0.9693251533742331
+random_rows,joint15,invariant_plus_context,Sitting + In Car,101,101,122,1.0,0.905829596412556
+random_rows,joint15,invariant_plus_context,Sitting + In Meeting,134,128,133,0.9552238805970149,0.9588014981273408
+random_rows,joint15,invariant_plus_context,Sitting + Surfing In Internet,102,92,100,0.9019607843137255,0.9108910891089109
+random_rows,joint15,invariant_plus_context,Sitting + Watch TV,95,91,93,0.9578947368421052,0.9680851063829787
+random_rows,joint15,invariant_plus_context,Standing + Inside,47,47,47,1.0,1.0
+random_rows,joint15,invariant_plus_context,Standing + Outside,48,47,47,0.9791666666666666,0.9894736842105263
+random_rows,joint15,invariant_plus_context,Walking + Indoor,47,47,49,1.0,0.9791666666666666
+random_rows,joint15,invariant_plus_context,Walking + Outside,106,92,95,0.8679245283018868,0.9154228855721394
+random_rows,joint15,invariant_plus_context,Walking + Shopping,50,46,46,0.92,0.9583333333333334
+random_rows,joint15,invariant_plus_context,Walking + Talking,106,93,96,0.8773584905660378,0.9207920792079208
+random_rows,activity6,native,Cycling,83,76,89,0.9156626506024096,0.8837209302325582
+random_rows,activity6,native,Lying,242,236,248,0.9752066115702479,0.963265306122449
+random_rows,activity6,native,Running,83,83,87,1.0,0.9764705882352941
+random_rows,activity6,native,Sitting,432,408,424,0.9444444444444444,0.9532710280373832
+random_rows,activity6,native,Standing,95,91,97,0.9578947368421052,0.9479166666666666
+random_rows,activity6,native,Walking,309,281,299,0.9093851132686084,0.9243421052631579
+random_rows,activity6,common_g,Cycling,83,75,84,0.9036144578313253,0.8982035928143712
+random_rows,activity6,common_g,Lying,242,234,243,0.9669421487603306,0.9649484536082474
+random_rows,activity6,common_g,Running,83,76,79,0.9156626506024096,0.9382716049382716
+random_rows,activity6,common_g,Sitting,432,414,441,0.9583333333333334,0.9484536082474226
+random_rows,activity6,common_g,Standing,95,88,96,0.9263157894736842,0.9214659685863874
+random_rows,activity6,common_g,Walking,309,276,301,0.8932038834951457,0.9049180327868852
+random_rows,activity6,context_only,Cycling,83,75,87,0.9036144578313253,0.8823529411764706
+random_rows,activity6,context_only,Lying,242,238,242,0.9834710743801653,0.9834710743801653
+random_rows,activity6,context_only,Running,83,79,83,0.9518072289156626,0.9518072289156626
+random_rows,activity6,context_only,Sitting,432,424,440,0.9814814814814815,0.9724770642201835
+random_rows,activity6,context_only,Standing,95,95,95,1.0,1.0
+random_rows,activity6,context_only,Walking,309,289,297,0.9352750809061489,0.9537953795379538
+random_rows,activity6,native_acc_only,Cycling,83,62,97,0.7469879518072289,0.6888888888888889
+random_rows,activity6,native_acc_only,Lying,242,212,245,0.8760330578512396,0.8706365503080082
+random_rows,activity6,native_acc_only,Running,83,55,79,0.6626506024096386,0.6790123456790124
+random_rows,activity6,native_acc_only,Sitting,432,362,462,0.8379629629629629,0.8098434004474273
+random_rows,activity6,native_acc_only,Standing,95,56,84,0.5894736842105263,0.6256983240223464
+random_rows,activity6,native_acc_only,Walking,309,206,277,0.6666666666666666,0.7030716723549488
+random_rows,activity6,common_g_acc_only,Cycling,83,64,114,0.7710843373493976,0.649746192893401
+random_rows,activity6,common_g_acc_only,Lying,242,211,254,0.871900826446281,0.8508064516129032
+random_rows,activity6,common_g_acc_only,Running,83,60,78,0.7228915662650602,0.7453416149068323
+random_rows,activity6,common_g_acc_only,Sitting,432,359,450,0.8310185185185185,0.8140589569160998
+random_rows,activity6,common_g_acc_only,Standing,95,57,78,0.6,0.6589595375722543
+random_rows,activity6,common_g_acc_only,Walking,309,204,270,0.6601941747572816,0.7046632124352331
+random_rows,activity6,invariant_plus_context,Cycling,83,75,92,0.9036144578313253,0.8571428571428571
+random_rows,activity6,invariant_plus_context,Lying,242,238,244,0.9834710743801653,0.9794238683127572
+random_rows,activity6,invariant_plus_context,Running,83,79,80,0.9518072289156626,0.9693251533742331
+random_rows,activity6,invariant_plus_context,Sitting,432,422,448,0.9768518518518519,0.9590909090909091
+random_rows,activity6,invariant_plus_context,Standing,95,94,94,0.9894736842105263,0.9947089947089947
+random_rows,activity6,invariant_plus_context,Walking,309,280,286,0.9061488673139159,0.9411764705882353
+group_recordings,joint15,native,Cycling + Exercise,84,37,142,0.44047619047619047,0.3274336283185841
+group_recordings,joint15,native,Lying + Sleeping,152,119,239,0.7828947368421053,0.6086956521739131
+group_recordings,joint15,native,Lying + Surfing In Internet,48,10,34,0.20833333333333334,0.24390243902439024
+group_recordings,joint15,native,Lying + Watching TV,44,8,42,0.18181818181818182,0.18604651162790697
+group_recordings,joint15,native,Running + Exercise,84,47,73,0.5595238095238095,0.5987261146496815
+group_recordings,joint15,native,Sitting + In Car,100,45,118,0.45,0.41284403669724773
+group_recordings,joint15,native,Sitting + In Meeting,136,107,217,0.7867647058823529,0.6062322946175638
+group_recordings,joint15,native,Sitting + Surfing In Internet,100,13,105,0.13,0.12682926829268293
+group_recordings,joint15,native,Sitting + Watch TV,96,20,54,0.20833333333333334,0.26666666666666666
+group_recordings,joint15,native,Standing + Inside,48,8,18,0.16666666666666666,0.24242424242424243
+group_recordings,joint15,native,Standing + Outside,48,6,20,0.125,0.17647058823529413
+group_recordings,joint15,native,Walking + Indoor,48,6,20,0.125,0.17647058823529413
+group_recordings,joint15,native,Walking + Outside,104,16,55,0.15384615384615385,0.20125786163522014
+group_recordings,joint15,native,Walking + Shopping,48,4,19,0.08333333333333333,0.11940298507462686
+group_recordings,joint15,native,Walking + Talking,104,23,88,0.22115384615384615,0.23958333333333334
+group_recordings,joint15,common_g,Cycling + Exercise,84,26,120,0.30952380952380953,0.2549019607843137
+group_recordings,joint15,common_g,Lying + Sleeping,152,118,233,0.7763157894736842,0.612987012987013
+group_recordings,joint15,common_g,Lying + Surfing In Internet,48,20,43,0.4166666666666667,0.43956043956043955
+group_recordings,joint15,common_g,Lying + Watching TV,44,1,18,0.022727272727272728,0.03225806451612903
+group_recordings,joint15,common_g,Running + Exercise,84,49,84,0.5833333333333334,0.5833333333333334
+group_recordings,joint15,common_g,Sitting + In Car,100,40,135,0.4,0.3404255319148936
+group_recordings,joint15,common_g,Sitting + In Meeting,136,103,232,0.7573529411764706,0.5597826086956522
+group_recordings,joint15,common_g,Sitting + Surfing In Internet,100,14,94,0.14,0.14432989690721648
+group_recordings,joint15,common_g,Sitting + Watch TV,96,20,54,0.20833333333333334,0.26666666666666666
+group_recordings,joint15,common_g,Standing + Inside,48,5,13,0.10416666666666667,0.16393442622950818
+group_recordings,joint15,common_g,Standing + Outside,48,7,23,0.14583333333333334,0.19718309859154928
+group_recordings,joint15,common_g,Walking + Indoor,48,1,30,0.020833333333333332,0.02564102564102564
+group_recordings,joint15,common_g,Walking + Outside,104,26,103,0.25,0.25120772946859904
+group_recordings,joint15,common_g,Walking + Shopping,48,8,18,0.16666666666666666,0.24242424242424243
+group_recordings,joint15,common_g,Walking + Talking,104,11,44,0.10576923076923077,0.14864864864864866
+group_recordings,joint15,context_only,Cycling + Exercise,84,12,104,0.14285714285714285,0.1276595744680851
+group_recordings,joint15,context_only,Lying + Sleeping,152,108,204,0.7105263157894737,0.6067415730337079
+group_recordings,joint15,context_only,Lying + Surfing In Internet,48,8,52,0.16666666666666666,0.16
+group_recordings,joint15,context_only,Lying + Watching TV,44,12,64,0.2727272727272727,0.2222222222222222
+group_recordings,joint15,context_only,Running + Exercise,84,28,104,0.3333333333333333,0.2978723404255319
+group_recordings,joint15,context_only,Sitting + In Car,100,24,84,0.24,0.2608695652173913
+group_recordings,joint15,context_only,Sitting + In Meeting,136,104,184,0.7647058823529411,0.65
+group_recordings,joint15,context_only,Sitting + Surfing In Internet,100,8,80,0.08,0.08888888888888889
+group_recordings,joint15,context_only,Sitting + Watch TV,96,28,116,0.2916666666666667,0.2641509433962264
+group_recordings,joint15,context_only,Standing + Inside,48,0,0,0.0,0.0
+group_recordings,joint15,context_only,Standing + Outside,48,8,20,0.16666666666666666,0.23529411764705882
+group_recordings,joint15,context_only,Walking + Indoor,48,8,16,0.16666666666666666,0.25
+group_recordings,joint15,context_only,Walking + Outside,104,28,124,0.2692307692307692,0.24561403508771928
+group_recordings,joint15,context_only,Walking + Shopping,48,8,36,0.16666666666666666,0.19047619047619047
+group_recordings,joint15,context_only,Walking + Talking,104,8,56,0.07692307692307693,0.1
+group_recordings,joint15,native_acc_only,Cycling + Exercise,84,35,91,0.4166666666666667,0.4
+group_recordings,joint15,native_acc_only,Lying + Sleeping,152,84,170,0.5526315789473685,0.5217391304347826
+group_recordings,joint15,native_acc_only,Lying + Surfing In Internet,48,13,45,0.2708333333333333,0.27956989247311825
+group_recordings,joint15,native_acc_only,Lying + Watching TV,44,8,23,0.18181818181818182,0.23880597014925373
+group_recordings,joint15,native_acc_only,Running + Exercise,84,42,75,0.5,0.5283018867924528
+group_recordings,joint15,native_acc_only,Sitting + In Car,100,38,114,0.38,0.35514018691588783
+group_recordings,joint15,native_acc_only,Sitting + In Meeting,136,86,187,0.6323529411764706,0.5325077399380805
+group_recordings,joint15,native_acc_only,Sitting + Surfing In Internet,100,28,130,0.28,0.24347826086956523
+group_recordings,joint15,native_acc_only,Sitting + Watch TV,96,36,86,0.375,0.3956043956043956
+group_recordings,joint15,native_acc_only,Standing + Inside,48,6,29,0.125,0.15584415584415584
+group_recordings,joint15,native_acc_only,Standing + Outside,48,10,41,0.20833333333333334,0.2247191011235955
+group_recordings,joint15,native_acc_only,Walking + Indoor,48,5,44,0.10416666666666667,0.10869565217391304
+group_recordings,joint15,native_acc_only,Walking + Outside,104,28,89,0.2692307692307692,0.29015544041450775
+group_recordings,joint15,native_acc_only,Walking + Shopping,48,7,41,0.14583333333333334,0.15730337078651685
+group_recordings,joint15,native_acc_only,Walking + Talking,104,12,79,0.11538461538461539,0.13114754098360656
+group_recordings,joint15,common_g_acc_only,Cycling + Exercise,84,40,98,0.47619047619047616,0.43956043956043955
+group_recordings,joint15,common_g_acc_only,Lying + Sleeping,152,92,181,0.6052631578947368,0.5525525525525525
+group_recordings,joint15,common_g_acc_only,Lying + Surfing In Internet,48,13,45,0.2708333333333333,0.27956989247311825
+group_recordings,joint15,common_g_acc_only,Lying + Watching TV,44,15,55,0.3409090909090909,0.30303030303030304
+group_recordings,joint15,common_g_acc_only,Running + Exercise,84,42,76,0.5,0.525
+group_recordings,joint15,common_g_acc_only,Sitting + In Car,100,47,113,0.47,0.4413145539906103
+group_recordings,joint15,common_g_acc_only,Sitting + In Meeting,136,83,157,0.6102941176470589,0.5665529010238908
+group_recordings,joint15,common_g_acc_only,Sitting + Surfing In Internet,100,27,114,0.27,0.2523364485981308
+group_recordings,joint15,common_g_acc_only,Sitting + Watch TV,96,37,94,0.3854166666666667,0.3894736842105263
+group_recordings,joint15,common_g_acc_only,Standing + Inside,48,6,26,0.125,0.16216216216216217
+group_recordings,joint15,common_g_acc_only,Standing + Outside,48,6,30,0.125,0.15384615384615385
+group_recordings,joint15,common_g_acc_only,Walking + Indoor,48,6,39,0.125,0.13793103448275862
+group_recordings,joint15,common_g_acc_only,Walking + Outside,104,39,117,0.375,0.35294117647058826
+group_recordings,joint15,common_g_acc_only,Walking + Shopping,48,6,29,0.125,0.15584415584415584
+group_recordings,joint15,common_g_acc_only,Walking + Talking,104,11,70,0.10576923076923077,0.12643678160919541
+group_recordings,joint15,invariant_plus_context,Cycling + Exercise,84,12,91,0.14285714285714285,0.13714285714285715
+group_recordings,joint15,invariant_plus_context,Lying + Sleeping,152,124,230,0.8157894736842105,0.6492146596858639
+group_recordings,joint15,invariant_plus_context,Lying + Surfing In Internet,48,14,45,0.2916666666666667,0.3010752688172043
+group_recordings,joint15,invariant_plus_context,Lying + Watching TV,44,4,35,0.09090909090909091,0.10126582278481013
+group_recordings,joint15,invariant_plus_context,Running + Exercise,84,28,84,0.3333333333333333,0.3333333333333333
+group_recordings,joint15,invariant_plus_context,Sitting + In Car,100,27,98,0.27,0.2727272727272727
+group_recordings,joint15,invariant_plus_context,Sitting + In Meeting,136,81,204,0.5955882352941176,0.4764705882352941
+group_recordings,joint15,invariant_plus_context,Sitting + Surfing In Internet,100,9,141,0.09,0.07468879668049792
+group_recordings,joint15,invariant_plus_context,Sitting + Watch TV,96,31,76,0.3229166666666667,0.36046511627906974
+group_recordings,joint15,invariant_plus_context,Standing + Inside,48,4,24,0.08333333333333333,0.1111111111111111
+group_recordings,joint15,invariant_plus_context,Standing + Outside,48,8,33,0.16666666666666666,0.19753086419753085
+group_recordings,joint15,invariant_plus_context,Walking + Indoor,48,8,26,0.16666666666666666,0.21621621621621623
+group_recordings,joint15,invariant_plus_context,Walking + Outside,104,24,88,0.23076923076923078,0.25
+group_recordings,joint15,invariant_plus_context,Walking + Shopping,48,0,21,0.0,0.0
+group_recordings,joint15,invariant_plus_context,Walking + Talking,104,6,48,0.057692307692307696,0.07894736842105263
+group_recordings,activity6,native,Cycling,84,37,142,0.44047619047619047,0.3274336283185841
+group_recordings,activity6,native,Lying,244,165,315,0.6762295081967213,0.590339892665474
+group_recordings,activity6,native,Running,84,47,73,0.5595238095238095,0.5987261146496815
+group_recordings,activity6,native,Sitting,432,288,494,0.6666666666666666,0.6220302375809935
+group_recordings,activity6,native,Standing,96,14,38,0.14583333333333334,0.208955223880597
+group_recordings,activity6,native,Walking,304,114,182,0.375,0.4691358024691358
+group_recordings,activity6,common_g,Cycling,84,26,120,0.30952380952380953,0.2549019607843137
+group_recordings,activity6,common_g,Lying,244,173,294,0.7090163934426229,0.6431226765799256
+group_recordings,activity6,common_g,Running,84,49,84,0.5833333333333334,0.5833333333333334
+group_recordings,activity6,common_g,Sitting,432,285,515,0.6597222222222222,0.6019007391763463
+group_recordings,activity6,common_g,Standing,96,12,36,0.125,0.18181818181818182
+group_recordings,activity6,common_g,Walking,304,100,195,0.32894736842105265,0.40080160320641284
+group_recordings,activity6,context_only,Cycling,84,12,104,0.14285714285714285,0.1276595744680851
+group_recordings,activity6,context_only,Lying,244,164,320,0.6721311475409836,0.5815602836879432
+group_recordings,activity6,context_only,Running,84,28,104,0.3333333333333333,0.2978723404255319
+group_recordings,activity6,context_only,Sitting,432,256,464,0.5925925925925926,0.5714285714285714
+group_recordings,activity6,context_only,Standing,96,8,20,0.08333333333333333,0.13793103448275862
+group_recordings,activity6,context_only,Walking,304,108,232,0.35526315789473684,0.40298507462686567
+group_recordings,activity6,native_acc_only,Cycling,84,35,91,0.4166666666666667,0.4
+group_recordings,activity6,native_acc_only,Lying,244,139,238,0.569672131147541,0.5767634854771784
+group_recordings,activity6,native_acc_only,Running,84,42,75,0.5,0.5283018867924528
+group_recordings,activity6,native_acc_only,Sitting,432,290,517,0.6712962962962963,0.6111696522655427
+group_recordings,activity6,native_acc_only,Standing,96,21,70,0.21875,0.25301204819277107
+group_recordings,activity6,native_acc_only,Walking,304,147,253,0.48355263157894735,0.5278276481149012
+group_recordings,activity6,common_g_acc_only,Cycling,84,40,98,0.47619047619047616,0.43956043956043955
+group_recordings,activity6,common_g_acc_only,Lying,244,170,281,0.6967213114754098,0.6476190476190476
+group_recordings,activity6,common_g_acc_only,Running,84,42,76,0.5,0.525
+group_recordings,activity6,common_g_acc_only,Sitting,432,287,478,0.6643518518518519,0.6307692307692307
+group_recordings,activity6,common_g_acc_only,Standing,96,14,56,0.14583333333333334,0.18421052631578946
+group_recordings,activity6,common_g_acc_only,Walking,304,156,255,0.5131578947368421,0.5581395348837209
+group_recordings,activity6,invariant_plus_context,Cycling,84,12,91,0.14285714285714285,0.13714285714285715
+group_recordings,activity6,invariant_plus_context,Lying,244,166,310,0.680327868852459,0.5992779783393501
+group_recordings,activity6,invariant_plus_context,Running,84,28,84,0.3333333333333333,0.3333333333333333
+group_recordings,activity6,invariant_plus_context,Sitting,432,278,519,0.6435185185185185,0.5846477392218717
+group_recordings,activity6,invariant_plus_context,Standing,96,17,57,0.17708333333333334,0.2222222222222222
+group_recordings,activity6,invariant_plus_context,Walking,304,94,183,0.3092105263157895,0.3860369609856263
+official_pooled,joint15,native,Cycling + Exercise,276,105,526,0.3804347826086957,0.26184538653366585
+official_pooled,joint15,native,Lying + Sleeping,504,385,750,0.7638888888888888,0.6140350877192983
+official_pooled,joint15,native,Lying + Surfing In Internet,156,7,106,0.04487179487179487,0.05343511450381679
+official_pooled,joint15,native,Lying + Watching TV,148,11,137,0.07432432432432433,0.07719298245614035
+official_pooled,joint15,native,Running + Exercise,276,64,191,0.2318840579710145,0.2740899357601713
+official_pooled,joint15,native,Sitting + In Car,336,112,407,0.3333333333333333,0.30148048452220727
+official_pooled,joint15,native,Sitting + In Meeting,448,228,614,0.5089285714285714,0.4293785310734463
+official_pooled,joint15,native,Sitting + Surfing In Internet,340,52,320,0.15294117647058825,0.15757575757575756
+official_pooled,joint15,native,Sitting + Watch TV,316,36,188,0.11392405063291139,0.14285714285714285
+official_pooled,joint15,native,Standing + Inside,156,4,66,0.02564102564102564,0.036036036036036036
+official_pooled,joint15,native,Standing + Outside,160,11,87,0.06875,0.08906882591093117
+official_pooled,joint15,native,Walking + Indoor,156,8,82,0.05128205128205128,0.06722689075630252
+official_pooled,joint15,native,Walking + Outside,352,71,313,0.20170454545454544,0.21353383458646616
+official_pooled,joint15,native,Walking + Shopping,168,3,90,0.017857142857142856,0.023255813953488372
+official_pooled,joint15,native,Walking + Talking,352,42,267,0.11931818181818182,0.13570274636510501
+official_pooled,joint15,common_g,Cycling + Exercise,276,76,443,0.2753623188405797,0.2114047287899861
+official_pooled,joint15,common_g,Lying + Sleeping,504,384,779,0.7619047619047619,0.5985970381917382
+official_pooled,joint15,common_g,Lying + Surfing In Internet,156,17,117,0.10897435897435898,0.12454212454212454
+official_pooled,joint15,common_g,Lying + Watching TV,148,21,153,0.14189189189189189,0.13953488372093023
+official_pooled,joint15,common_g,Running + Exercise,276,90,233,0.32608695652173914,0.35363457760314343
+official_pooled,joint15,common_g,Sitting + In Car,336,147,466,0.4375,0.36658354114713215
+official_pooled,joint15,common_g,Sitting + In Meeting,448,240,566,0.5357142857142857,0.47337278106508873
+official_pooled,joint15,common_g,Sitting + Surfing In Internet,340,47,308,0.13823529411764707,0.14506172839506173
+official_pooled,joint15,common_g,Sitting + Watch TV,316,54,216,0.17088607594936708,0.20300751879699247
+official_pooled,joint15,common_g,Standing + Inside,156,5,88,0.03205128205128205,0.040983606557377046
+official_pooled,joint15,common_g,Standing + Outside,160,0,69,0.0,0.0
+official_pooled,joint15,common_g,Walking + Indoor,156,9,71,0.057692307692307696,0.07929515418502203
+official_pooled,joint15,common_g,Walking + Outside,352,62,300,0.17613636363636365,0.1901840490797546
+official_pooled,joint15,common_g,Walking + Shopping,168,2,85,0.011904761904761904,0.015810276679841896
+official_pooled,joint15,common_g,Walking + Talking,352,54,250,0.1534090909090909,0.17940199335548174
+official_pooled,joint15,context_only,Cycling + Exercise,276,56,532,0.2028985507246377,0.13861386138613863
+official_pooled,joint15,context_only,Lying + Sleeping,504,388,792,0.7698412698412699,0.5987654320987654
+official_pooled,joint15,context_only,Lying + Surfing In Internet,156,12,96,0.07692307692307693,0.09523809523809523
+official_pooled,joint15,context_only,Lying + Watching TV,148,12,124,0.08108108108108109,0.08823529411764706
+official_pooled,joint15,context_only,Running + Exercise,276,20,268,0.07246376811594203,0.07352941176470588
+official_pooled,joint15,context_only,Sitting + In Car,336,88,384,0.2619047619047619,0.24444444444444444
+official_pooled,joint15,context_only,Sitting + In Meeting,448,168,616,0.375,0.3157894736842105
+official_pooled,joint15,context_only,Sitting + Surfing In Internet,340,20,272,0.058823529411764705,0.06535947712418301
+official_pooled,joint15,context_only,Sitting + Watch TV,316,32,264,0.10126582278481013,0.1103448275862069
+official_pooled,joint15,context_only,Standing + Inside,156,0,76,0.0,0.0
+official_pooled,joint15,context_only,Standing + Outside,160,8,72,0.05,0.06896551724137931
+official_pooled,joint15,context_only,Walking + Indoor,156,0,88,0.0,0.0
+official_pooled,joint15,context_only,Walking + Outside,352,20,292,0.056818181818181816,0.062111801242236024
+official_pooled,joint15,context_only,Walking + Shopping,168,0,96,0.0,0.0
+official_pooled,joint15,context_only,Walking + Talking,352,16,172,0.045454545454545456,0.061068702290076333
+official_pooled,joint15,native_acc_only,Cycling + Exercise,276,96,387,0.34782608695652173,0.2895927601809955
+official_pooled,joint15,native_acc_only,Lying + Sleeping,504,231,697,0.4583333333333333,0.38467943380516234
+official_pooled,joint15,native_acc_only,Lying + Surfing In Internet,156,13,149,0.08333333333333333,0.08524590163934426
+official_pooled,joint15,native_acc_only,Lying + Watching TV,148,17,152,0.11486486486486487,0.11333333333333333
+official_pooled,joint15,native_acc_only,Running + Exercise,276,80,265,0.2898550724637681,0.2957486136783734
+official_pooled,joint15,native_acc_only,Sitting + In Car,336,122,417,0.3630952380952381,0.3240371845949535
+official_pooled,joint15,native_acc_only,Sitting + In Meeting,448,136,442,0.30357142857142855,0.3056179775280899
+official_pooled,joint15,native_acc_only,Sitting + Surfing In Internet,340,41,310,0.12058823529411765,0.12615384615384614
+official_pooled,joint15,native_acc_only,Sitting + Watch TV,316,26,314,0.08227848101265822,0.08253968253968254
+official_pooled,joint15,native_acc_only,Standing + Inside,156,3,96,0.019230769230769232,0.023809523809523808
+official_pooled,joint15,native_acc_only,Standing + Outside,160,8,125,0.05,0.056140350877192984
+official_pooled,joint15,native_acc_only,Walking + Indoor,156,3,92,0.019230769230769232,0.024193548387096774
+official_pooled,joint15,native_acc_only,Walking + Outside,352,95,341,0.26988636363636365,0.2741702741702742
+official_pooled,joint15,native_acc_only,Walking + Shopping,168,10,109,0.05952380952380952,0.07220216606498195
+official_pooled,joint15,native_acc_only,Walking + Talking,352,38,248,0.10795454545454546,0.12666666666666668
+official_pooled,joint15,common_g_acc_only,Cycling + Exercise,276,102,382,0.3695652173913043,0.3100303951367781
+official_pooled,joint15,common_g_acc_only,Lying + Sleeping,504,259,826,0.5138888888888888,0.3894736842105263
+official_pooled,joint15,common_g_acc_only,Lying + Surfing In Internet,156,9,131,0.057692307692307696,0.0627177700348432
+official_pooled,joint15,common_g_acc_only,Lying + Watching TV,148,17,113,0.11486486486486487,0.13026819923371646
+official_pooled,joint15,common_g_acc_only,Running + Exercise,276,79,222,0.286231884057971,0.3172690763052209
+official_pooled,joint15,common_g_acc_only,Sitting + In Car,336,158,407,0.47023809523809523,0.4253028263795424
+official_pooled,joint15,common_g_acc_only,Sitting + In Meeting,448,142,465,0.3169642857142857,0.31106243154435925
+official_pooled,joint15,common_g_acc_only,Sitting + Surfing In Internet,340,20,249,0.058823529411764705,0.06791171477079797
+official_pooled,joint15,common_g_acc_only,Sitting + Watch TV,316,26,264,0.08227848101265822,0.0896551724137931
+official_pooled,joint15,common_g_acc_only,Standing + Inside,156,2,66,0.01282051282051282,0.018018018018018018
+official_pooled,joint15,common_g_acc_only,Standing + Outside,160,6,108,0.0375,0.04477611940298507
+official_pooled,joint15,common_g_acc_only,Walking + Indoor,156,4,109,0.02564102564102564,0.03018867924528302
+official_pooled,joint15,common_g_acc_only,Walking + Outside,352,84,385,0.23863636363636365,0.22795115332428764
+official_pooled,joint15,common_g_acc_only,Walking + Shopping,168,4,126,0.023809523809523808,0.027210884353741496
+official_pooled,joint15,common_g_acc_only,Walking + Talking,352,38,291,0.10795454545454546,0.1181959564541213
+official_pooled,joint15,invariant_plus_context,Cycling + Exercise,276,51,505,0.18478260869565216,0.13060179257362356
+official_pooled,joint15,invariant_plus_context,Lying + Sleeping,504,371,756,0.7361111111111112,0.5888888888888889
+official_pooled,joint15,invariant_plus_context,Lying + Surfing In Internet,156,8,116,0.05128205128205128,0.058823529411764705
+official_pooled,joint15,invariant_plus_context,Lying + Watching TV,148,12,119,0.08108108108108109,0.0898876404494382
+official_pooled,joint15,invariant_plus_context,Running + Exercise,276,24,208,0.08695652173913043,0.09917355371900827
+official_pooled,joint15,invariant_plus_context,Sitting + In Car,336,105,412,0.3125,0.2807486631016043
+official_pooled,joint15,invariant_plus_context,Sitting + In Meeting,448,240,683,0.5357142857142857,0.4244031830238727
+official_pooled,joint15,invariant_plus_context,Sitting + Surfing In Internet,340,48,318,0.1411764705882353,0.1458966565349544
+official_pooled,joint15,invariant_plus_context,Sitting + Watch TV,316,43,252,0.1360759493670886,0.15140845070422534
+official_pooled,joint15,invariant_plus_context,Standing + Inside,156,0,71,0.0,0.0
+official_pooled,joint15,invariant_plus_context,Standing + Outside,160,0,78,0.0,0.0
+official_pooled,joint15,invariant_plus_context,Walking + Indoor,156,5,45,0.03205128205128205,0.04975124378109453
+official_pooled,joint15,invariant_plus_context,Walking + Outside,352,58,293,0.16477272727272727,0.17984496124031008
+official_pooled,joint15,invariant_plus_context,Walking + Shopping,168,7,60,0.041666666666666664,0.06140350877192982
+official_pooled,joint15,invariant_plus_context,Walking + Talking,352,14,228,0.03977272727272727,0.04827586206896552
+official_pooled,activity6,native,Cycling,276,105,526,0.3804347826086957,0.26184538653366585
+official_pooled,activity6,native,Lying,808,477,993,0.5903465346534653,0.529705719044975
+official_pooled,activity6,native,Running,276,64,191,0.2318840579710145,0.2740899357601713
+official_pooled,activity6,native,Sitting,1440,800,1529,0.5555555555555556,0.5389019872010778
+official_pooled,activity6,native,Standing,316,18,153,0.056962025316455694,0.0767590618336887
+official_pooled,activity6,native,Walking,1028,360,752,0.35019455252918286,0.4044943820224719
+official_pooled,activity6,common_g,Cycling,276,76,443,0.2753623188405797,0.2114047287899861
+official_pooled,activity6,common_g,Lying,808,507,1049,0.6274752475247525,0.5460420032310178
+official_pooled,activity6,common_g,Running,276,90,233,0.32608695652173914,0.35363457760314343
+official_pooled,activity6,common_g,Sitting,1440,877,1556,0.6090277777777777,0.5854472630173565
+official_pooled,activity6,common_g,Standing,316,22,157,0.06962025316455696,0.09302325581395349
+official_pooled,activity6,common_g,Walking,1028,358,706,0.34824902723735407,0.4129181084198385
+official_pooled,activity6,context_only,Cycling,276,56,532,0.2028985507246377,0.13861386138613863
+official_pooled,activity6,context_only,Lying,808,500,1012,0.6188118811881188,0.5494505494505495
+official_pooled,activity6,context_only,Running,276,20,268,0.07246376811594203,0.07352941176470588
+official_pooled,activity6,context_only,Sitting,1440,708,1536,0.49166666666666664,0.47580645161290325
+official_pooled,activity6,context_only,Standing,316,8,148,0.02531645569620253,0.034482758620689655
+official_pooled,activity6,context_only,Walking,1028,192,648,0.1867704280155642,0.22911694510739858
+official_pooled,activity6,native_acc_only,Cycling,276,96,387,0.34782608695652173,0.2895927601809955
+official_pooled,activity6,native_acc_only,Lying,808,348,998,0.4306930693069307,0.3853820598006645
+official_pooled,activity6,native_acc_only,Running,276,80,265,0.2898550724637681,0.2957486136783734
+official_pooled,activity6,native_acc_only,Sitting,1440,679,1483,0.47152777777777777,0.46459117345193296
+official_pooled,activity6,native_acc_only,Standing,316,25,221,0.07911392405063292,0.0931098696461825
+official_pooled,activity6,native_acc_only,Walking,1028,407,790,0.3959143968871595,0.44774477447744776
+official_pooled,activity6,common_g_acc_only,Cycling,276,102,382,0.3695652173913043,0.3100303951367781
+official_pooled,activity6,common_g_acc_only,Lying,808,382,1070,0.47277227722772275,0.4068157614483493
+official_pooled,activity6,common_g_acc_only,Running,276,79,222,0.286231884057971,0.3172690763052209
+official_pooled,activity6,common_g_acc_only,Sitting,1440,632,1385,0.4388888888888889,0.4474336283185841
+official_pooled,activity6,common_g_acc_only,Standing,316,17,174,0.05379746835443038,0.06938775510204082
+official_pooled,activity6,common_g_acc_only,Walking,1028,481,911,0.4678988326848249,0.4961320268179474
+official_pooled,activity6,invariant_plus_context,Cycling,276,51,505,0.18478260869565216,0.13060179257362356
+official_pooled,activity6,invariant_plus_context,Lying,808,480,991,0.594059405940594,0.5336297943301834
+official_pooled,activity6,invariant_plus_context,Running,276,24,208,0.08695652173913043,0.09917355371900827
+official_pooled,activity6,invariant_plus_context,Sitting,1440,879,1665,0.6104166666666667,0.5661835748792271
+official_pooled,activity6,invariant_plus_context,Standing,316,12,149,0.0379746835443038,0.05161290322580645
+official_pooled,activity6,invariant_plus_context,Walking,1028,263,626,0.25583657587548636,0.3180169286577993
+to_android,joint15,native,Cycling + Exercise,92,51,448,0.5543478260869565,0.18888888888888888
+to_android,joint15,native,Lying + Sleeping,180,149,717,0.8277777777777777,0.33221850613154963
+to_android,joint15,native,Lying + Surfing In Internet,84,4,68,0.047619047619047616,0.05263157894736842
+to_android,joint15,native,Lying + Watching TV,56,1,19,0.017857142857142856,0.02666666666666667
+to_android,joint15,native,Running + Exercise,120,27,159,0.225,0.1935483870967742
+to_android,joint15,native,Sitting + In Car,132,0,65,0.0,0.0
+to_android,joint15,native,Sitting + In Meeting,160,0,0,0.0,0.0
+to_android,joint15,native,Sitting + Surfing In Internet,160,1,11,0.00625,0.011695906432748537
+to_android,joint15,native,Sitting + Watch TV,168,0,0,0.0,0.0
+to_android,joint15,native,Standing + Inside,36,0,19,0.0,0.0
+to_android,joint15,native,Standing + Outside,52,0,3,0.0,0.0
+to_android,joint15,native,Walking + Indoor,56,0,27,0.0,0.0
+to_android,joint15,native,Walking + Outside,156,4,72,0.02564102564102564,0.03508771929824561
+to_android,joint15,native,Walking + Shopping,48,0,4,0.0,0.0
+to_android,joint15,native,Walking + Talking,148,4,36,0.02702702702702703,0.043478260869565216
+to_android,joint15,common_g,Cycling + Exercise,92,58,385,0.6304347826086957,0.2431865828092243
+to_android,joint15,common_g,Lying + Sleeping,180,164,810,0.9111111111111111,0.33131313131313134
+to_android,joint15,common_g,Lying + Surfing In Internet,84,3,56,0.03571428571428571,0.04285714285714286
+to_android,joint15,common_g,Lying + Watching TV,56,0,4,0.0,0.0
+to_android,joint15,common_g,Running + Exercise,120,23,91,0.19166666666666668,0.21800947867298578
+to_android,joint15,common_g,Sitting + In Car,132,18,101,0.13636363636363635,0.15450643776824036
+to_android,joint15,common_g,Sitting + In Meeting,160,10,22,0.0625,0.10989010989010989
+to_android,joint15,common_g,Sitting + Surfing In Internet,160,4,22,0.025,0.04395604395604396
+to_android,joint15,common_g,Sitting + Watch TV,168,0,2,0.0,0.0
+to_android,joint15,common_g,Standing + Inside,36,0,23,0.0,0.0
+to_android,joint15,common_g,Standing + Outside,52,0,6,0.0,0.0
+to_android,joint15,common_g,Walking + Indoor,56,0,15,0.0,0.0
+to_android,joint15,common_g,Walking + Outside,156,21,60,0.1346153846153846,0.19444444444444445
+to_android,joint15,common_g,Walking + Shopping,48,0,9,0.0,0.0
+to_android,joint15,common_g,Walking + Talking,148,6,42,0.04054054054054054,0.06315789473684211
+to_android,joint15,context_only,Cycling + Exercise,92,0,136,0.0,0.0
+to_android,joint15,context_only,Lying + Sleeping,180,172,1304,0.9555555555555556,0.23180592991913745
+to_android,joint15,context_only,Lying + Surfing In Internet,84,0,8,0.0,0.0
+to_android,joint15,context_only,Lying + Watching TV,56,4,8,0.07142857142857142,0.125
+to_android,joint15,context_only,Running + Exercise,120,0,28,0.0,0.0
+to_android,joint15,context_only,Sitting + In Car,132,8,44,0.06060606060606061,0.09090909090909091
+to_android,joint15,context_only,Sitting + In Meeting,160,8,8,0.05,0.09523809523809523
+to_android,joint15,context_only,Sitting + Surfing In Internet,160,0,8,0.0,0.0
+to_android,joint15,context_only,Sitting + Watch TV,168,0,8,0.0,0.0
+to_android,joint15,context_only,Standing + Inside,36,0,16,0.0,0.0
+to_android,joint15,context_only,Standing + Outside,52,0,0,0.0,0.0
+to_android,joint15,context_only,Walking + Indoor,56,0,0,0.0,0.0
+to_android,joint15,context_only,Walking + Outside,156,4,16,0.02564102564102564,0.046511627906976744
+to_android,joint15,context_only,Walking + Shopping,48,0,16,0.0,0.0
+to_android,joint15,context_only,Walking + Talking,148,0,48,0.0,0.0
+to_android,joint15,native_acc_only,Cycling + Exercise,92,15,146,0.16304347826086957,0.12605042016806722
+to_android,joint15,native_acc_only,Lying + Sleeping,180,17,48,0.09444444444444444,0.14912280701754385
+to_android,joint15,native_acc_only,Lying + Surfing In Internet,84,8,68,0.09523809523809523,0.10526315789473684
+to_android,joint15,native_acc_only,Lying + Watching TV,56,1,118,0.017857142857142856,0.011494252873563218
+to_android,joint15,native_acc_only,Running + Exercise,120,76,518,0.6333333333333333,0.23824451410658307
+to_android,joint15,native_acc_only,Sitting + In Car,132,12,384,0.09090909090909091,0.046511627906976744
+to_android,joint15,native_acc_only,Sitting + In Meeting,160,3,18,0.01875,0.033707865168539325
+to_android,joint15,native_acc_only,Sitting + Surfing In Internet,160,0,18,0.0,0.0
+to_android,joint15,native_acc_only,Sitting + Watch TV,168,0,4,0.0,0.0
+to_android,joint15,native_acc_only,Standing + Inside,36,0,51,0.0,0.0
+to_android,joint15,native_acc_only,Standing + Outside,52,0,15,0.0,0.0
+to_android,joint15,native_acc_only,Walking + Indoor,56,1,14,0.017857142857142856,0.02857142857142857
+to_android,joint15,native_acc_only,Walking + Outside,156,14,137,0.08974358974358974,0.09556313993174062
+to_android,joint15,native_acc_only,Walking + Shopping,48,1,83,0.020833333333333332,0.015267175572519083
+to_android,joint15,native_acc_only,Walking + Talking,148,3,26,0.02027027027027027,0.034482758620689655
+to_android,joint15,common_g_acc_only,Cycling + Exercise,92,39,152,0.42391304347826086,0.319672131147541
+to_android,joint15,common_g_acc_only,Lying + Sleeping,180,94,419,0.5222222222222223,0.31385642737896496
+to_android,joint15,common_g_acc_only,Lying + Surfing In Internet,84,4,58,0.047619047619047616,0.056338028169014086
+to_android,joint15,common_g_acc_only,Lying + Watching TV,56,3,48,0.05357142857142857,0.057692307692307696
+to_android,joint15,common_g_acc_only,Running + Exercise,120,28,74,0.23333333333333334,0.28865979381443296
+to_android,joint15,common_g_acc_only,Sitting + In Car,132,41,225,0.3106060606060606,0.22969187675070027
+to_android,joint15,common_g_acc_only,Sitting + In Meeting,160,28,134,0.175,0.19047619047619047
+to_android,joint15,common_g_acc_only,Sitting + Surfing In Internet,160,2,32,0.0125,0.020833333333333332
+to_android,joint15,common_g_acc_only,Sitting + Watch TV,168,20,113,0.11904761904761904,0.1423487544483986
+to_android,joint15,common_g_acc_only,Standing + Inside,36,1,39,0.027777777777777776,0.02666666666666667
+to_android,joint15,common_g_acc_only,Standing + Outside,52,1,34,0.019230769230769232,0.023255813953488372
+to_android,joint15,common_g_acc_only,Walking + Indoor,56,0,40,0.0,0.0
+to_android,joint15,common_g_acc_only,Walking + Outside,156,32,110,0.20512820512820512,0.24060150375939848
+to_android,joint15,common_g_acc_only,Walking + Shopping,48,2,48,0.041666666666666664,0.041666666666666664
+to_android,joint15,common_g_acc_only,Walking + Talking,148,13,122,0.08783783783783784,0.0962962962962963
+to_android,joint15,invariant_plus_context,Cycling + Exercise,92,16,93,0.17391304347826086,0.17297297297297298
+to_android,joint15,invariant_plus_context,Lying + Sleeping,180,174,1347,0.9666666666666667,0.22789783889980353
+to_android,joint15,invariant_plus_context,Lying + Surfing In Internet,84,0,31,0.0,0.0
+to_android,joint15,invariant_plus_context,Lying + Watching TV,56,0,1,0.0,0.0
+to_android,joint15,invariant_plus_context,Running + Exercise,120,4,46,0.03333333333333333,0.04819277108433735
+to_android,joint15,invariant_plus_context,Sitting + In Car,132,1,1,0.007575757575757576,0.015037593984962405
+to_android,joint15,invariant_plus_context,Sitting + In Meeting,160,0,0,0.0,0.0
+to_android,joint15,invariant_plus_context,Sitting + Surfing In Internet,160,0,22,0.0,0.0
+to_android,joint15,invariant_plus_context,Sitting + Watch TV,168,0,0,0.0,0.0
+to_android,joint15,invariant_plus_context,Standing + Inside,36,0,4,0.0,0.0
+to_android,joint15,invariant_plus_context,Standing + Outside,52,0,6,0.0,0.0
+to_android,joint15,invariant_plus_context,Walking + Indoor,56,0,18,0.0,0.0
+to_android,joint15,invariant_plus_context,Walking + Outside,156,5,16,0.03205128205128205,0.05813953488372093
+to_android,joint15,invariant_plus_context,Walking + Shopping,48,0,55,0.0,0.0
+to_android,joint15,invariant_plus_context,Walking + Talking,148,0,8,0.0,0.0
+to_android,activity6,native,Cycling,92,51,448,0.5543478260869565,0.18888888888888888
+to_android,activity6,native,Lying,320,253,804,0.790625,0.4501779359430605
+to_android,activity6,native,Running,120,27,159,0.225,0.1935483870967742
+to_android,activity6,native,Sitting,620,62,76,0.1,0.1781609195402299
+to_android,activity6,native,Standing,88,1,22,0.011363636363636364,0.01818181818181818
+to_android,activity6,native,Walking,408,26,139,0.06372549019607843,0.09506398537477148
+to_android,activity6,common_g,Cycling,92,58,385,0.6304347826086957,0.2431865828092243
+to_android,activity6,common_g,Lying,320,279,870,0.871875,0.4689075630252101
+to_android,activity6,common_g,Running,120,23,91,0.19166666666666668,0.21800947867298578
+to_android,activity6,common_g,Sitting,620,100,147,0.16129032258064516,0.2607561929595828
+to_android,activity6,common_g,Standing,88,0,29,0.0,0.0
+to_android,activity6,common_g,Walking,408,55,126,0.13480392156862744,0.20599250936329588
+to_android,activity6,context_only,Cycling,92,0,136,0.0,0.0
+to_android,activity6,context_only,Lying,320,280,1320,0.875,0.34146341463414637
+to_android,activity6,context_only,Running,120,0,28,0.0,0.0
+to_android,activity6,context_only,Sitting,620,28,68,0.04516129032258064,0.08139534883720931
+to_android,activity6,context_only,Standing,88,0,16,0.0,0.0
+to_android,activity6,context_only,Walking,408,12,80,0.029411764705882353,0.04918032786885246
+to_android,activity6,native_acc_only,Cycling,92,15,146,0.16304347826086957,0.12605042016806722
+to_android,activity6,native_acc_only,Lying,320,85,234,0.265625,0.30685920577617326
+to_android,activity6,native_acc_only,Running,120,76,518,0.6333333333333333,0.23824451410658307
+to_android,activity6,native_acc_only,Sitting,620,214,424,0.34516129032258064,0.4099616858237548
+to_android,activity6,native_acc_only,Standing,88,0,66,0.0,0.0
+to_android,activity6,native_acc_only,Walking,408,53,260,0.12990196078431374,0.15868263473053892
+to_android,activity6,common_g_acc_only,Cycling,92,39,152,0.42391304347826086,0.319672131147541
+to_android,activity6,common_g_acc_only,Lying,320,170,525,0.53125,0.40236686390532544
+to_android,activity6,common_g_acc_only,Running,120,28,74,0.23333333333333334,0.28865979381443296
+to_android,activity6,common_g_acc_only,Sitting,620,211,504,0.3403225806451613,0.37544483985765126
+to_android,activity6,common_g_acc_only,Standing,88,5,73,0.056818181818181816,0.062111801242236024
+to_android,activity6,common_g_acc_only,Walking,408,136,320,0.3333333333333333,0.37362637362637363
+to_android,activity6,invariant_plus_context,Cycling,92,16,93,0.17391304347826086,0.17297297297297298
+to_android,activity6,invariant_plus_context,Lying,320,311,1379,0.971875,0.3660977045320777
+to_android,activity6,invariant_plus_context,Running,120,4,46,0.03333333333333333,0.04819277108433735
+to_android,activity6,invariant_plus_context,Sitting,620,9,23,0.014516129032258065,0.027993779160186624
+to_android,activity6,invariant_plus_context,Standing,88,0,10,0.0,0.0
+to_android,activity6,invariant_plus_context,Walking,408,38,97,0.09313725490196079,0.1504950495049505
+to_iphone,joint15,native,Cycling + Exercise,184,7,21,0.03804347826086957,0.06829268292682927
+to_iphone,joint15,native,Lying + Sleeping,324,4,10,0.012345679012345678,0.023952095808383235
+to_iphone,joint15,native,Lying + Surfing In Internet,72,0,12,0.0,0.0
+to_iphone,joint15,native,Lying + Watching TV,92,12,220,0.13043478260869565,0.07692307692307693
+to_iphone,joint15,native,Running + Exercise,156,0,4,0.0,0.0
+to_iphone,joint15,native,Sitting + In Car,204,19,158,0.09313725490196079,0.10497237569060773
+to_iphone,joint15,native,Sitting + In Meeting,288,270,1604,0.9375,0.2854122621564482
+to_iphone,joint15,native,Sitting + Surfing In Internet,180,4,78,0.022222222222222223,0.031007751937984496
+to_iphone,joint15,native,Sitting + Watch TV,148,6,71,0.04054054054054054,0.0547945205479452
+to_iphone,joint15,native,Standing + Inside,120,5,9,0.041666666666666664,0.07751937984496124
+to_iphone,joint15,native,Standing + Outside,108,0,2,0.0,0.0
+to_iphone,joint15,native,Walking + Indoor,100,0,0,0.0,0.0
+to_iphone,joint15,native,Walking + Outside,196,8,22,0.04081632653061224,0.07339449541284404
+to_iphone,joint15,native,Walking + Shopping,120,0,20,0.0,0.0
+to_iphone,joint15,native,Walking + Talking,204,28,265,0.13725490196078433,0.11940298507462686
+to_iphone,joint15,common_g,Cycling + Exercise,184,32,211,0.17391304347826086,0.1620253164556962
+to_iphone,joint15,common_g,Lying + Sleeping,324,0,0,0.0,0.0
+to_iphone,joint15,common_g,Lying + Surfing In Internet,72,2,105,0.027777777777777776,0.022598870056497175
+to_iphone,joint15,common_g,Lying + Watching TV,92,6,179,0.06521739130434782,0.04428044280442804
+to_iphone,joint15,common_g,Running + Exercise,156,23,31,0.14743589743589744,0.24598930481283424
+to_iphone,joint15,common_g,Sitting + In Car,204,54,333,0.2647058823529412,0.2011173184357542
+to_iphone,joint15,common_g,Sitting + In Meeting,288,124,631,0.4305555555555556,0.26985854189336234
+to_iphone,joint15,common_g,Sitting + Surfing In Internet,180,8,95,0.044444444444444446,0.05818181818181818
+to_iphone,joint15,common_g,Sitting + Watch TV,148,50,336,0.33783783783783783,0.2066115702479339
+to_iphone,joint15,common_g,Standing + Inside,120,0,9,0.0,0.0
+to_iphone,joint15,common_g,Standing + Outside,108,0,21,0.0,0.0
+to_iphone,joint15,common_g,Walking + Indoor,100,3,67,0.03,0.03592814371257485
+to_iphone,joint15,common_g,Walking + Outside,196,36,175,0.1836734693877551,0.1940700808625337
+to_iphone,joint15,common_g,Walking + Shopping,120,0,12,0.0,0.0
+to_iphone,joint15,common_g,Walking + Talking,204,60,291,0.29411764705882354,0.24242424242424243
+to_iphone,joint15,context_only,Cycling + Exercise,184,0,12,0.0,0.0
+to_iphone,joint15,context_only,Lying + Sleeping,324,4,72,0.012345679012345678,0.020202020202020204
+to_iphone,joint15,context_only,Lying + Surfing In Internet,72,0,12,0.0,0.0
+to_iphone,joint15,context_only,Lying + Watching TV,92,24,352,0.2608695652173913,0.10810810810810811
+to_iphone,joint15,context_only,Running + Exercise,156,8,24,0.05128205128205128,0.08888888888888889
+to_iphone,joint15,context_only,Sitting + In Car,204,0,24,0.0,0.0
+to_iphone,joint15,context_only,Sitting + In Meeting,288,108,724,0.375,0.2134387351778656
+to_iphone,joint15,context_only,Sitting + Surfing In Internet,180,12,216,0.06666666666666667,0.06060606060606061
+to_iphone,joint15,context_only,Sitting + Watch TV,148,4,324,0.02702702702702703,0.01694915254237288
+to_iphone,joint15,context_only,Standing + Inside,120,4,12,0.03333333333333333,0.06060606060606061
+to_iphone,joint15,context_only,Standing + Outside,108,0,4,0.0,0.0
+to_iphone,joint15,context_only,Walking + Indoor,100,0,8,0.0,0.0
+to_iphone,joint15,context_only,Walking + Outside,196,8,312,0.04081632653061224,0.031496062992125984
+to_iphone,joint15,context_only,Walking + Shopping,120,0,0,0.0,0.0
+to_iphone,joint15,context_only,Walking + Talking,204,40,400,0.19607843137254902,0.13245033112582782
+to_iphone,joint15,native_acc_only,Cycling + Exercise,184,0,1,0.0,0.0
+to_iphone,joint15,native_acc_only,Lying + Sleeping,324,16,50,0.04938271604938271,0.0855614973262032
+to_iphone,joint15,native_acc_only,Lying + Surfing In Internet,72,0,0,0.0,0.0
+to_iphone,joint15,native_acc_only,Lying + Watching TV,92,0,0,0.0,0.0
+to_iphone,joint15,native_acc_only,Running + Exercise,156,2,38,0.01282051282051282,0.020618556701030927
+to_iphone,joint15,native_acc_only,Sitting + In Car,204,35,568,0.1715686274509804,0.09067357512953368
+to_iphone,joint15,native_acc_only,Sitting + In Meeting,288,62,575,0.2152777777777778,0.1436848203939745
+to_iphone,joint15,native_acc_only,Sitting + Surfing In Internet,180,0,1,0.0,0.0
+to_iphone,joint15,native_acc_only,Sitting + Watch TV,148,75,1230,0.5067567567567568,0.10885341074020319
+to_iphone,joint15,native_acc_only,Standing + Inside,120,0,0,0.0,0.0
+to_iphone,joint15,native_acc_only,Standing + Outside,108,0,1,0.0,0.0
+to_iphone,joint15,native_acc_only,Walking + Indoor,100,0,1,0.0,0.0
+to_iphone,joint15,native_acc_only,Walking + Outside,196,0,16,0.0,0.0
+to_iphone,joint15,native_acc_only,Walking + Shopping,120,0,0,0.0,0.0
+to_iphone,joint15,native_acc_only,Walking + Talking,204,3,15,0.014705882352941176,0.0273972602739726
+to_iphone,joint15,common_g_acc_only,Cycling + Exercise,184,71,512,0.3858695652173913,0.20402298850574713
+to_iphone,joint15,common_g_acc_only,Lying + Sleeping,324,75,263,0.23148148148148148,0.2555366269165247
+to_iphone,joint15,common_g_acc_only,Lying + Surfing In Internet,72,13,269,0.18055555555555555,0.07624633431085044
+to_iphone,joint15,common_g_acc_only,Lying + Watching TV,92,0,3,0.0,0.0
+to_iphone,joint15,common_g_acc_only,Running + Exercise,156,55,156,0.3525641025641026,0.3525641025641026
+to_iphone,joint15,common_g_acc_only,Sitting + In Car,204,77,308,0.37745098039215685,0.30078125
+to_iphone,joint15,common_g_acc_only,Sitting + In Meeting,288,0,108,0.0,0.0
+to_iphone,joint15,common_g_acc_only,Sitting + Surfing In Internet,180,12,85,0.06666666666666667,0.09056603773584905
+to_iphone,joint15,common_g_acc_only,Sitting + Watch TV,148,33,215,0.22297297297297297,0.18181818181818182
+to_iphone,joint15,common_g_acc_only,Standing + Inside,120,0,0,0.0,0.0
+to_iphone,joint15,common_g_acc_only,Standing + Outside,108,10,51,0.09259259259259259,0.12578616352201258
+to_iphone,joint15,common_g_acc_only,Walking + Indoor,100,0,43,0.0,0.0
+to_iphone,joint15,common_g_acc_only,Walking + Outside,196,31,150,0.15816326530612246,0.1791907514450867
+to_iphone,joint15,common_g_acc_only,Walking + Shopping,120,0,12,0.0,0.0
+to_iphone,joint15,common_g_acc_only,Walking + Talking,204,29,321,0.14215686274509803,0.11047619047619048
+to_iphone,joint15,invariant_plus_context,Cycling + Exercise,184,4,37,0.021739130434782608,0.03619909502262444
+to_iphone,joint15,invariant_plus_context,Lying + Sleeping,324,0,66,0.0,0.0
+to_iphone,joint15,invariant_plus_context,Lying + Surfing In Internet,72,0,4,0.0,0.0
+to_iphone,joint15,invariant_plus_context,Lying + Watching TV,92,11,340,0.11956521739130435,0.05092592592592592
+to_iphone,joint15,invariant_plus_context,Running + Exercise,156,0,0,0.0,0.0
+to_iphone,joint15,invariant_plus_context,Sitting + In Car,204,20,428,0.09803921568627451,0.06329113924050633
+to_iphone,joint15,invariant_plus_context,Sitting + In Meeting,288,41,338,0.1423611111111111,0.13099041533546327
+to_iphone,joint15,invariant_plus_context,Sitting + Surfing In Internet,180,21,243,0.11666666666666667,0.09929078014184398
+to_iphone,joint15,invariant_plus_context,Sitting + Watch TV,148,53,533,0.3581081081081081,0.15565345080763582
+to_iphone,joint15,invariant_plus_context,Standing + Inside,120,0,6,0.0,0.0
+to_iphone,joint15,invariant_plus_context,Standing + Outside,108,3,41,0.027777777777777776,0.040268456375838924
+to_iphone,joint15,invariant_plus_context,Walking + Indoor,100,4,27,0.04,0.06299212598425197
+to_iphone,joint15,invariant_plus_context,Walking + Outside,196,16,280,0.08163265306122448,0.06722689075630252
+to_iphone,joint15,invariant_plus_context,Walking + Shopping,120,0,0,0.0,0.0
+to_iphone,joint15,invariant_plus_context,Walking + Talking,204,4,153,0.0196078431372549,0.022408963585434174
+to_iphone,activity6,native,Cycling,184,7,21,0.03804347826086957,0.06829268292682927
+to_iphone,activity6,native,Lying,488,57,242,0.1168032786885246,0.15616438356164383
+to_iphone,activity6,native,Running,156,0,4,0.0,0.0
+to_iphone,activity6,native,Sitting,820,719,1911,0.8768292682926829,0.5265470523617722
+to_iphone,activity6,native,Standing,228,5,11,0.021929824561403508,0.04184100418410042
+to_iphone,activity6,native,Walking,620,73,307,0.11774193548387096,0.1574973031283711
+to_iphone,activity6,common_g,Cycling,184,32,211,0.17391304347826086,0.1620253164556962
+to_iphone,activity6,common_g,Lying,488,59,284,0.12090163934426229,0.15284974093264247
+to_iphone,activity6,common_g,Running,156,23,31,0.14743589743589744,0.24598930481283424
+to_iphone,activity6,common_g,Sitting,820,547,1395,0.6670731707317074,0.49390519187358917
+to_iphone,activity6,common_g,Standing,228,1,30,0.0043859649122807015,0.007751937984496124
+to_iphone,activity6,common_g,Walking,620,237,545,0.38225806451612904,0.4068669527896996
+to_iphone,activity6,context_only,Cycling,184,0,12,0.0,0.0
+to_iphone,activity6,context_only,Lying,488,36,436,0.07377049180327869,0.07792207792207792
+to_iphone,activity6,context_only,Running,156,8,24,0.05128205128205128,0.08888888888888889
+to_iphone,activity6,context_only,Sitting,820,408,1288,0.4975609756097561,0.3870967741935484
+to_iphone,activity6,context_only,Standing,228,4,16,0.017543859649122806,0.03278688524590164
+to_iphone,activity6,context_only,Walking,620,164,720,0.2645161290322581,0.24477611940298508
+to_iphone,activity6,native_acc_only,Cycling,184,0,1,0.0,0.0
+to_iphone,activity6,native_acc_only,Lying,488,16,50,0.03278688524590164,0.05947955390334572
+to_iphone,activity6,native_acc_only,Running,156,2,38,0.01282051282051282,0.020618556701030927
+to_iphone,activity6,native_acc_only,Sitting,820,800,2374,0.975609756097561,0.5009392611145899
+to_iphone,activity6,native_acc_only,Standing,228,0,1,0.0,0.0
+to_iphone,activity6,native_acc_only,Walking,620,5,32,0.008064516129032258,0.015337423312883436
+to_iphone,activity6,common_g_acc_only,Cycling,184,71,512,0.3858695652173913,0.20402298850574713
+to_iphone,activity6,common_g_acc_only,Lying,488,203,535,0.41598360655737704,0.396871945259042
+to_iphone,activity6,common_g_acc_only,Running,156,55,156,0.3525641025641026,0.3525641025641026
+to_iphone,activity6,common_g_acc_only,Sitting,820,269,716,0.3280487804878049,0.3502604166666667
+to_iphone,activity6,common_g_acc_only,Standing,228,14,51,0.06140350877192982,0.1003584229390681
+to_iphone,activity6,common_g_acc_only,Walking,620,213,526,0.3435483870967742,0.3717277486910995
+to_iphone,activity6,invariant_plus_context,Cycling,184,4,37,0.021739130434782608,0.03619909502262444
+to_iphone,activity6,invariant_plus_context,Lying,488,35,410,0.07172131147540983,0.0779510022271715
+to_iphone,activity6,invariant_plus_context,Running,156,0,0,0.0,0.0
+to_iphone,activity6,invariant_plus_context,Sitting,820,467,1542,0.5695121951219512,0.3954276037256562
+to_iphone,activity6,invariant_plus_context,Standing,228,10,47,0.043859649122807015,0.07272727272727272
+to_iphone,activity6,invariant_plus_context,Walking,620,94,460,0.15161290322580645,0.17407407407407408

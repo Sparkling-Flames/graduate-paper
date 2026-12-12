@@ -1,0 +1,14 @@
+dataset,total,known,unknown,groups,acc_errors,dual_errors,acc_only_error,dual_only_error,both_wrong,both_right,agree_capacity,agree_known,agree_known_errors
+MoveSmart_native,13,13,0,7,6,0,6,0,0,7,7,7,0
+ThreePositions_native,463,341,122,34,26,2,25,1,1,314,405,315,1
+ThreePositions_native_strict,463,165,298,32,11,1,11,1,0,153,405,153,0
+ExtraSensory_native,48,48,0,48,4,3,4,3,0,41,41,41,0
+BROAD_12s_paired,48,48,0,12,24,6,24,6,0,18,18,18,0
+HAR-PMD_96s_paired_UCI,2616,2616,0,111,955,24,947,16,8,1645,1653,1653,8
+HAR-PMD_96s_paired_all_other_corpora,2616,2616,0,111,596,22,591,17,5,2003,2008,2008,5
+OxIOD_96s_paired_UCI,170,170,0,6,16,2,16,2,0,152,152,152,0
+OxIOD_96s_paired_all_other_corpora,170,170,0,6,0,0,0,0,0,170,170,170,0
+RIDI_96s_paired_UCI,104,104,0,9,0,0,0,0,0,104,104,104,0
+RIDI_96s_paired_all_other_corpora,104,104,0,9,0,0,0,0,0,104,104,104,0
+SHL_96s_paired_UCI,72,72,0,3,35,11,24,0,11,37,48,48,11
+SHL_96s_paired_all_prior,72,72,0,3,36,3,33,0,3,36,39,39,3

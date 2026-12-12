@@ -1,0 +1,508 @@
+{
+  "scope": "Post hoc; fixed models and within-platform composition of retained windows. Not a confidence interval.",
+  "grid_step": 0.01,
+  "all": {
+    "unseen_roots": [
+      0.39956168572122813
+    ],
+    "max_seen_gain_on_grid_pp": -2.7331022185683453,
+    "unseen_gain_at_observed_weight_pp": 0.8551319698180706
+  },
+  "leave_one_out": [
+    {
+      "omitted_platform": "android",
+      "omitted_person": 3,
+      "unseen_roots": [
+        0.4011482665861709
+      ],
+      "max_seen_gain_on_grid_pp": -2.657762811099469,
+      "unseen_gain_at_observed_weight_pp": 0.8525176884742478
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 4,
+      "unseen_roots": [
+        0.3839810831907999
+      ],
+      "max_seen_gain_on_grid_pp": -2.7079955126683957,
+      "unseen_gain_at_observed_weight_pp": 0.8789065592363716
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 5,
+      "unseen_roots": [
+        0.41680021399362377
+      ],
+      "max_seen_gain_on_grid_pp": -2.6372383965067647,
+      "unseen_gain_at_observed_weight_pp": 0.8151627188440073
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 9,
+      "unseen_roots": [
+        0.38855610177037453
+      ],
+      "max_seen_gain_on_grid_pp": -2.8294050365920196,
+      "unseen_gain_at_observed_weight_pp": 0.881827929305117
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 12,
+      "unseen_roots": [
+        0.38853450588922767
+      ],
+      "max_seen_gain_on_grid_pp": -3.075324900630313,
+      "unseen_gain_at_observed_weight_pp": 0.8827402193416798
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 14,
+      "unseen_roots": [
+        0.4688310058469514
+      ],
+      "max_seen_gain_on_grid_pp": -2.7407694432838356,
+      "unseen_gain_at_observed_weight_pp": 0.7106758842396859
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 15,
+      "unseen_roots": [
+        0.38226697932047693
+      ],
+      "max_seen_gain_on_grid_pp": -2.6617392991702435,
+      "unseen_gain_at_observed_weight_pp": 0.8898059434052357
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 19,
+      "unseen_roots": [
+        0.38583094690719427
+      ],
+      "max_seen_gain_on_grid_pp": -2.789922752348501,
+      "unseen_gain_at_observed_weight_pp": 0.8792616843573353
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 20,
+      "unseen_roots": [
+        0.4025386619213099
+      ],
+      "max_seen_gain_on_grid_pp": -2.736804615103795,
+      "unseen_gain_at_observed_weight_pp": 0.8474367088285948
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 23,
+      "unseen_roots": [
+        0.3949596748681522
+      ],
+      "max_seen_gain_on_grid_pp": -2.668818184167258,
+      "unseen_gain_at_observed_weight_pp": 0.8623120278169044
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 24,
+      "unseen_roots": [
+        0.37160008264647765
+      ],
+      "max_seen_gain_on_grid_pp": -2.9650739062676146,
+      "unseen_gain_at_observed_weight_pp": 0.9144308828492804
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 26,
+      "unseen_roots": [
+        0.3989402898679353
+      ],
+      "max_seen_gain_on_grid_pp": -2.632022493154857,
+      "unseen_gain_at_observed_weight_pp": 0.8557212576009828
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 30,
+      "unseen_roots": [
+        0.4022057553881481
+      ],
+      "max_seen_gain_on_grid_pp": -2.700611135852776,
+      "unseen_gain_at_observed_weight_pp": 0.8471452545038333
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 31,
+      "unseen_roots": [
+        0.3985710268361953
+      ],
+      "max_seen_gain_on_grid_pp": -2.745182169502551,
+      "unseen_gain_at_observed_weight_pp": 0.8598359418817556
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 33,
+      "unseen_roots": [
+        0.422585165727218
+      ],
+      "max_seen_gain_on_grid_pp": -3.037864123330246,
+      "unseen_gain_at_observed_weight_pp": 0.8219740084576937
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 34,
+      "unseen_roots": [
+        0.4012922572647434
+      ],
+      "max_seen_gain_on_grid_pp": -2.73431758817332,
+      "unseen_gain_at_observed_weight_pp": 0.8510985362166301
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 36,
+      "unseen_roots": [
+        0.3903538196555059
+      ],
+      "max_seen_gain_on_grid_pp": -2.760675928561925,
+      "unseen_gain_at_observed_weight_pp": 0.876737549024319
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 38,
+      "unseen_roots": [
+        0.383629534903175
+      ],
+      "max_seen_gain_on_grid_pp": -2.2619437748352964,
+      "unseen_gain_at_observed_weight_pp": 0.8635650302402663
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 40,
+      "unseen_roots": [
+        0.4012922572647434
+      ],
+      "max_seen_gain_on_grid_pp": -2.73431758817332,
+      "unseen_gain_at_observed_weight_pp": 0.8510985362166301
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 43,
+      "unseen_roots": [
+        0.40545382621429155
+      ],
+      "max_seen_gain_on_grid_pp": -2.6572806454024516,
+      "unseen_gain_at_observed_weight_pp": 0.8402310907872614
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 46,
+      "unseen_roots": [
+        0.40571992875041557
+      ],
+      "max_seen_gain_on_grid_pp": -2.7956906679063507,
+      "unseen_gain_at_observed_weight_pp": 0.8473309429757859
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 49,
+      "unseen_roots": [
+        0.36652766407846127
+      ],
+      "max_seen_gain_on_grid_pp": -2.766437109820321,
+      "unseen_gain_at_observed_weight_pp": 0.9044840269584307
+    },
+    {
+      "omitted_platform": "android",
+      "omitted_person": 54,
+      "unseen_roots": [
+        0.40253530292691886
+      ],
+      "max_seen_gain_on_grid_pp": -2.7200470798812195,
+      "unseen_gain_at_observed_weight_pp": 0.8490891269488082
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 0,
+      "unseen_roots": [
+        0.40247499818149707
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8421078139942126
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 1,
+      "unseen_roots": [
+        0.3999309573928588
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.852870438156943
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 2,
+      "unseen_roots": [
+        0.3638541713683467
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 1.05481643187069
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 6,
+      "unseen_roots": [
+        0.4184138294176349
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.7970436589039486
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 7,
+      "unseen_roots": [
+        0.38850683715724194
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.9054522755320492
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 8,
+      "unseen_roots": [
+        0.40552398219098107
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8055271101390895
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 10,
+      "unseen_roots": [
+        0.3953511244926652
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.877985350672481
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 11,
+      "unseen_roots": [
+        0.39734257227765546
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8670593659104366
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 13,
+      "unseen_roots": [
+        0.37328669015769506
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 1.0051350818508522
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 16,
+      "unseen_roots": [
+        0.41915273594775326
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.7527402487897208
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 17,
+      "unseen_roots": [
+        0.4059632184702967
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8053856365587255
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 18,
+      "unseen_roots": [
+        0.39908292792215977
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8497146296994814
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 21,
+      "unseen_roots": [
+        0.42022249756835167
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.757207714231366
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 22,
+      "unseen_roots": [
+        0.4005578599649381
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.840185047620654
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 25,
+      "unseen_roots": [
+        0.41381581907965087
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8053257617059228
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 27,
+      "unseen_roots": [
+        0.37533346628427594
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.978291069663975
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 28,
+      "unseen_roots": [
+        0.39705316196147067
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8668828197551028
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 29,
+      "unseen_roots": [
+        0.3889053092318807
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8997318183900911
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 32,
+      "unseen_roots": [
+        0.3884885356954178
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.9101890394557426
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 35,
+      "unseen_roots": [
+        0.4136280314314097
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.7940956915475823
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 37,
+      "unseen_roots": [
+        0.4303516885907116
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.7050332764564733
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 39,
+      "unseen_roots": [
+        0.38658297728902236
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.9092028396678339
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 41,
+      "unseen_roots": [
+        0.38832954915238627
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.9242409848186952
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 42,
+      "unseen_roots": [
+        0.3986741209954766
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.851582862858351
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 44,
+      "unseen_roots": [
+        0.43528386802081914
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.7076898470974409
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 45,
+      "unseen_roots": [
+        0.3990989251221149
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8667336797034509
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 47,
+      "unseen_roots": [
+        0.3927457065585829
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8831614034487301
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 48,
+      "unseen_roots": [
+        0.4049251393784283
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8267743154465352
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 50,
+      "unseen_roots": [
+        0.4236143043417639
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.7426383545817301
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 51,
+      "unseen_roots": [
+        0.3856035247480354
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.9321907471168249
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 52,
+      "unseen_roots": [
+        0.3929507658868845
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8988597811265038
+    },
+    {
+      "omitted_platform": "iphone",
+      "omitted_person": 53,
+      "unseen_roots": [
+        0.400612093248271
+      ],
+      "max_seen_gain_on_grid_pp": -2.7331022185683453,
+      "unseen_gain_at_observed_weight_pp": 0.8480000795000682
+    }
+  ]
+}

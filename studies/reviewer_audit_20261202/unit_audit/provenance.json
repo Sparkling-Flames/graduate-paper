@@ -1,0 +1,21 @@
+{
+  "base_commit": "a0b7f45daa7b51e890f826b658fbafd2b90312f6",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "inputs": {
+    "studies/codex7_20261201/external/learned_decisions.csv": "eeb10ef453c16172b5108f4f20e791a59274da076031edf02b712cfe8fdc8728",
+    "studies/codex7_20261201/waveform_predictions.csv.gz": "18e724fd41a17746cd251960dcbe2637caa1233629ef844055413b138dab88db",
+    "studies/imu_intake_audit/export/native_inventory.csv": "d620bafcab4baa2742d134840c42de560de7cfab814f331e3b805c3f3657d18e",
+    "studies/imu_intake_audit/export/native_predictions.csv": "beacf2d139e0c4cfad230c444bfbe37aa9fe82ebb5d9470fbf9a1d6a47eae315",
+    "studies/imu_intake_audit/export/native_scores.csv": "5fced61cf16c19c36ad69899ace6402c0d28fd534d97a526c2d6704faa397d8f",
+    "studies/imu_intake_audit/extrasensory/native_decisions.csv": "418adf634e058f23ec6c15808c137d4dc1481787d674a21f7a291bce24d5a1a8",
+    "studies/imu_intake_audit/extrasensory/raw_evidence.csv": "3f7d26b872e457963ff76fe25774caf8da4398075999fd5711d1b80e86d17ec2",
+    "studies/imu_intake_audit/platform/recordings.csv.gz": "c2e652c78de9f89201a24850330556d22e4c04bbe87157b856e5108ec3e5f78e",
+    "studies/imu_validation_dec/slow/decisions.csv.gz": "9b24b996beed2b12c53c81eb288cf452babb3e74e5a81d71ed11efaebfef9232",
+    "studies/reviewer_audit_20261202/unit_audit/phone_person_map.csv": "b1652c26ebd83c339375c9056e31ffe71b45547e9d5e5b48f6533d315ffce4a5",
+    "studies/reviewer_audit_20261202/unit_audit/watch_person_map.csv": "281c141c0aa9ed7438f54dff368305411dba9d9ba8d3e8dac7348bb3bc6c0847"
+  },
+  "phone_tree": "https://api.github.com/repos/AZI350/Smartphone-IMU-Three-Positions-Dataset/git/trees/348768b8034ccd7d01d696cd62cc1d673a34a186?recursive=1",
+  "watch_manifest": "https://raw.githubusercontent.com/ParvinGhaffarzadeh/Apple-Watches-and-Force-Plate-dataset/406a9f0552dd7ef1261d961e48a3a06b43f1fcff/trial_manifest.csv"
+}

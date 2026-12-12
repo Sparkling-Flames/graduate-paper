@@ -1,0 +1,46 @@
+{
+  "repository": "Sparkling-Flames/graduate-paper",
+  "commit": "67b5cb07cbeff96f22bf86f3a0432c2376e25ce5",
+  "inputs": [
+    {
+      "local_path": "evidence/studies/opportunity_rank_20261203/outer_scores.csv",
+      "url": "https://raw.githubusercontent.com/Sparkling-Flames/graduate-paper/67b5cb07cbeff96f22bf86f3a0432c2376e25ce5/studies/opportunity_rank_20261203/outer_scores.csv"
+    },
+    {
+      "local_path": "evidence/studies/opportunity_rank_20261203/inner_choices.csv",
+      "url": "https://raw.githubusercontent.com/Sparkling-Flames/graduate-paper/67b5cb07cbeff96f22bf86f3a0432c2376e25ce5/studies/opportunity_rank_20261203/inner_choices.csv"
+    },
+    {
+      "local_path": "evidence/studies/opportunity_rank_20261203/window_index.csv",
+      "url": "https://raw.githubusercontent.com/Sparkling-Flames/graduate-paper/67b5cb07cbeff96f22bf86f3a0432c2376e25ce5/studies/opportunity_rank_20261203/window_index.csv"
+    },
+    {
+      "local_path": "evidence/studies/opportunity_rank_20261203/assignment.csv.gz",
+      "url": "https://raw.githubusercontent.com/Sparkling-Flames/graduate-paper/67b5cb07cbeff96f22bf86f3a0432c2376e25ce5/studies/opportunity_rank_20261203/assignment.csv.gz"
+    },
+    {
+      "local_path": "evidence/studies/opportunity_rank_20261203/inner_predictions.npz",
+      "url": "https://raw.githubusercontent.com/Sparkling-Flames/graduate-paper/67b5cb07cbeff96f22bf86f3a0432c2376e25ce5/studies/opportunity_rank_20261203/inner_predictions.npz"
+    },
+    {
+      "local_path": "evidence/studies/opportunity_rank_20261203/outer_predictions.npz",
+      "url": "https://raw.githubusercontent.com/Sparkling-Flames/graduate-paper/67b5cb07cbeff96f22bf86f3a0432c2376e25ce5/studies/opportunity_rank_20261203/outer_predictions.npz"
+    },
+    {
+      "local_path": "evidence/studies/imu_next/outer_record_choice_20261203/outer_predictions.npz",
+      "url": "https://raw.githubusercontent.com/Sparkling-Flames/graduate-paper/67b5cb07cbeff96f22bf86f3a0432c2376e25ce5/studies/imu_next/outer_record_choice_20261203/outer_predictions.npz"
+    },
+    {
+      "local_path": "evidence/studies/imu_next/outer_record_choice_20261203/test_index.csv",
+      "url": "https://raw.githubusercontent.com/Sparkling-Flames/graduate-paper/67b5cb07cbeff96f22bf86f3a0432c2376e25ce5/studies/imu_next/outer_record_choice_20261203/test_index.csv"
+    },
+    {
+      "local_path": "extra128/extra128.npz",
+      "url": "https://raw.githubusercontent.com/Sparkling-Flames/graduate-paper/67b5cb07cbeff96f22bf86f3a0432c2376e25ce5/studies/imu_next/fixed_audio_learners_20261203/extra128.npz"
+    },
+    {
+      "local_path": "extra128/test_index.csv",
+      "url": "https://raw.githubusercontent.com/Sparkling-Flames/graduate-paper/67b5cb07cbeff96f22bf86f3a0432c2376e25ce5/studies/imu_next/fixed_audio_learners_20261203/test_index.csv"
+    }
+  ]
+}

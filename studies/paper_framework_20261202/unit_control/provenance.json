@@ -1,0 +1,52 @@
+{
+  "status": "post-hoc same-cohort mechanism diagnostic, not external replication",
+  "files": {
+    "features": {
+      "path": "/workspace/scratch/29d2c47d35d9/graduate-paper/data/reviewer_20261202/time_unit_features.npz",
+      "sha256": "d45304820fbdf1f37bea7d894df4d95cae4b5771ea092ead07707fc164646a14"
+    },
+    "inventory": {
+      "path": "/workspace/scratch/29d2c47d35d9/graduate-paper/studies/reviewer_audit_20261202/time_unit/window_inventory.csv",
+      "sha256": "7a7dbbb24fd83424aa730e2757b3236ee8cc4791fe93de6749cfdd51fbcf9dbb"
+    },
+    "review_code": {
+      "path": "/workspace/scratch/29d2c47d35d9/inverse-review/studies/imu_next/review_20261202/review.py",
+      "sha256": "2c48b1acc6feac4b82de210ce57412421d46a4ae6528bf3cb2b50331565e7b62"
+    },
+    "protocol": {
+      "path": "/workspace/scratch/29d2c47d35d9/framework_check_tmp/units/protocol.md",
+      "sha256": "14c8127aa194c6b367b7fd2190ee0471721e50825aa4463cbdd6af6b44d224c1"
+    },
+    "runner": {
+      "path": "/workspace/scratch/29d2c47d35d9/framework_check_tmp/units/run.py",
+      "sha256": "39576a36d8da05c6b66f9496dc65c83545536c032330b31a59ef2002daea3d0b"
+    }
+  },
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0"
+  },
+  "label_names": [
+    "Cycling + Exercise",
+    "Lying + Sleeping",
+    "Lying + Surfing In Internet",
+    "Lying + Watching TV",
+    "Running + Exercise",
+    "Sitting + In Car",
+    "Sitting + In Meeting",
+    "Sitting + Surfing In Internet",
+    "Sitting + Watch TV",
+    "Standing + Inside",
+    "Standing + Outside",
+    "Walking + Indoor",
+    "Walking + Outside",
+    "Walking + Shopping",
+    "Walking + Talking"
+  ],
+  "bootstrap": "2000 participant resamples; fixed models and recording pairs",
+  "feature_dimension": 66,
+  "training_windows_per_version": 1264,
+  "test_windows": 1288
+}
