@@ -19,7 +19,7 @@ A 与 B 的错误仅相差一份。按原有单文件固定拒判设置，A 对�
 
 ## 样本究竟是什么
 
-SHL 预览版三包的中央目录共给出 36 个独立位置文件，覆盖三名参与者，每人三个记录日，每天同时在包、手、裤兜、躯干四处携带 Huawei Mate 9。同日的四部位来自同一人同一天。官方原作者格式说明第 3 页载明，运动文件是作者已同步到共同 100 Hz 网格的发布时序，线性加速度为第 18–20 列 m/s²、角速度为第 5–7 列 rad/s、时间为第 1 列 Unix 毫秒。第一包内数据字典已经整文件核对长度及 ZIP CRC。[Sussex 实验室](https://www.sussex.ac.uk/strc/research/wearable/locomotion-transportation) · [官方预览包](http://www.shl-dataset.org/download/) · [包内格式字典](../../../data/SHL_preview_openings/doc_dataset.pdf)
+SHL 预览版三包的中央目录共给出 36 个独立位置文件，覆盖三名参与者，每人三个记录日，每天同时在包、手、裤兜、躯干四处携带 Huawei Mate 9。同日的四部位来自同一人同一天。官方原作者格式说明第 3 页载明，运动文件是作者已同步到共同 100 Hz 网格的发布时序，线性加速度为第 18–20 列 m/s²、角速度为第 5–7 列 rad/s、时间为第 1 列 Unix 毫秒。第一包内数据字典已经整文件核对长度及 ZIP CRC。[Sussex 实验室](https://www.sussex.ac.uk/strc/research/wearable/locomotion-transportation) · [官方预览包及所附格式字典，第 3 页](http://www.shl-dataset.org/download/)
 
 从各文件开头依次读取，共取回 395,401 行，保留 34,491 行存在六轴缺值的原始时标。36 段都包含连续 96 秒有效样本，但均从发布序列初始缺失之后开始，偏移中位 1.00 秒，范围 0.12–136.90 秒。每段重力模长中位数在 9.806583–9.806633 m/s² 之间。规则结果封存后单独查读每个记录日原版 Label.txt，36 × 9,600 个对应时标的粗标注全部为 0（Null）。因此不能给这些开头赋予静止、步行、汽车等八种具体交通活动标签。[源文件清单](members.csv) · [时钟与重力审计](source_audit.csv) · [事后标签核对](opening_labels.csv)
 

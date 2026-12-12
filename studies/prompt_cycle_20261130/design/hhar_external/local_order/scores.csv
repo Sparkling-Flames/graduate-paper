@@ -1,0 +1,11 @@
+batch,method,native_SI,artificial_g,both,groups
+first32,absolute_BN,1,45,1,45
+first32,gyro_64,45,45,45,45
+first32,raw_gravity,45,45,45,45
+first32,relative_BN,20,45,20,45
+first32,source_RMS,1,45,1,45
+random32,absolute_BN,45,45,45,45
+random32,gyro_64,45,45,45,45
+random32,raw_gravity,45,45,45,45
+random32,relative_BN,28,45,28,45
+random32,source_RMS,43,45,43,45
